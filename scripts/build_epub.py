@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(r"e:\Projects\github_star\physiography-zh")
 DOCS_DATA = ROOT / "docs" / "data"
 PLATES_DIR = ROOT / "docs" / "images" / "plates"
+FIGS_DIR = ROOT / "docs" / "images" / "figures"
 OUT_DIR = ROOT / "docs" / "downloads"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -92,6 +93,19 @@ def build_epub(bilingual: bool):
                 zf.writestr(f"OEBPS/images/{fname}", img_path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
                 manifest_items.append(f'<item id="{pid}" href="images/{fname}" media-type="image/jpeg"/>')
 
+        # Embed extracted woodcut figures
+        added_figs = set()
+        for ch in chapters:
+            for p in ch["paragraphs"]:
+                frel = p.get("fig")
+                if frel and frel not in added_figs:
+                    fpath = ROOT / "docs" / frel
+                    if fpath.exists():
+                        added_figs.add(frel)
+                        fid = fpath.stem.replace("-", "_")
+                        zf.writestr(f"OEBPS/images/{fpath.name}", fpath.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
+                        manifest_items.append(f'<item id="{fid}" href="images/{fpath.name}" media-type="image/jpeg"/>')
+
         title_body = f"""
         <h1>{html.escape(book_title)}</h1>
         <p class="en-sub">Physiography: An Introduction to the Study of Nature (1877 / 1892)</p>
@@ -121,6 +135,14 @@ def build_epub(bilingual: bool):
                     )
             for p in ch["paragraphs"]:
                 is_cap = p.get("kind") == "caption"
+                if is_cap and p.get("fig"):
+                    fname_fig = Path(p["fig"]).name
+                    cap_txt = f"{html.escape(p['zh'])}<br/><em>{html.escape(p['en'])}</em>" if bilingual else html.escape(p["zh"])
+                    parts.append(
+                        f'<figure><img src="images/{fname_fig}" alt="{html.escape(p["zh"])}"/>'
+                        f'<figcaption>{cap_txt}</figcaption></figure>'
+                    )
+                    continue
                 if bilingual:
                     cls = "caption" if is_cap else "en"
                     parts.append(f'<p class="{cls}">{html.escape(p["en"])}</p>')
@@ -128,6 +150,12 @@ def build_epub(bilingual: bool):
                 else:
                     cls = ' class="caption"' if is_cap else ""
                     parts.append(f'<p{cls}>{html.escape(p["zh"])}</p>')
+            if ch.get("footnotes"):
+                fn_li = "".join(
+                    f"<li>{html.escape(f['zh'])}" + (f"<br/><em>{html.escape(f['en'])}</em>" if bilingual else "") + "</li>"
+                    for f in ch["footnotes"]
+                )
+                parts.append(f'<div class="notes"><h3>原著脚注</h3><ul style="list-style:none;padding-left:0">{fn_li}</ul></div>')
             if ch.get("notes"):
                 note_li = "".join(
                     f"<li><strong>{html.escape(n['term'])}</strong>：{html.escape(n['note'])}</li>"

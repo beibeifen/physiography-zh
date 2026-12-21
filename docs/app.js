@@ -147,13 +147,36 @@ async function loadChapter(num) {
     .join("");
 
   const parasHtml = data.paragraphs
-    .map(
-      (p) => `<div class="para-block ${p.kind === "caption" ? "caption" : ""}" id="${p.id}">
+    .map((p) => {
+      if (p.kind === "caption" && p.fig) {
+        return `<figure class="inline-fig" id="${p.id}">
+          <img src="${p.fig}" alt="${escapeHtml(p.zh)}" data-fig-src="${p.fig}" data-fig-zh="${escapeHtml(p.zh)}" data-fig-en="${escapeHtml(p.en)}" loading="lazy" />
+          <figcaption>
+            <span class="para-zh">${escapeHtml(p.zh)}</span>
+            <span class="para-en">${escapeHtml(p.en)}</span>
+          </figcaption>
+        </figure>`;
+      }
+      return `<div class="para-block ${p.kind === "caption" ? "caption" : ""}" id="${p.id}">
         <p class="para-zh">${escapeHtml(p.zh)}</p>
         <p class="para-en">${escapeHtml(p.en)}</p>
-      </div>`
-    )
+      </div>`;
+    })
     .join("");
+
+  const footnotesHtml =
+    data.footnotes && data.footnotes.length
+      ? `<section class="notes-section footnotes-section">
+          <h3 class="notes-title">原著脚注（T·H·赫胥黎原注）</h3>
+          <ul class="notes-list footnotes-list">
+            ${data.footnotes
+              .map(
+                (f) => `<li><span class="para-zh">${escapeHtml(f.zh)}</span><span class="para-en">${escapeHtml(f.en)}</span></li>`
+              )
+              .join("")}
+          </ul>
+        </section>`
+      : "";
 
   const notesHtml =
     data.notes && data.notes.length
@@ -178,6 +201,7 @@ async function loadChapter(num) {
     </header>
     ${platesHtml}
     <div class="chapter-body">${parasHtml}</div>
+    ${footnotesHtml}
     ${notesHtml}
     <nav class="chapter-nav">
       <button id="prev-ch" class="nav-btn" type="button" ${prevDisabled}>← 上一章</button>
@@ -192,6 +216,12 @@ async function loadChapter(num) {
     img.addEventListener("click", () => {
       const p = PLATES.find((x) => x.id === img.dataset.plateId);
       if (p) openLightbox(p);
+    });
+  });
+
+  content.querySelectorAll("[data-fig-src]").forEach((img) => {
+    img.addEventListener("click", () => {
+      openLightbox({ file: img.dataset.figSrc, zh: img.dataset.figZh, en: img.dataset.figEn });
     });
   });
 

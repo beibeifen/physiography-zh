@@ -6,17 +6,9 @@ The disquisitions contained in the preceding chapters have been devoted to the d
 
 前面各章的论述，一直专注于泰晤士河这一个河流流域，记述并阐释它在日常观察中呈现出的种种自然现象。不过我们也曾顺带提及，它只是大不列颠众多河流流域中的一个；现在，我们有必要越过它的边界，看看外面是什么光景。跨过它的北侧分水线，便进入乌斯河流域；向西行进，则步入塞文河流域；南面则是梅德韦河（它几乎可算作泰晤士河的一条支流）以及若干较小河流的流域。上述每一个流域，乃至更远处的任何流域，本都可以充当我们的讲述范本；不过，很少有哪个流域能像泰晤士河流域这般恰切适用。
 
-Passing from river-basin to river-basin, the observer would find bolder reliefs than he has met with in the Thames valley, in the almost mountainous hills of Wales, Cumberland, and Scotland; the strata would often possess a different composition, and would contain organic remains of other kinds; and the rainfall and other climatal conditions would, sometimes, differ widely from those of the
+Passing from river-basin to river-basin, the observer would find bolder reliefs than he has met with in the Thames valley, in the almost mountainous hills of Wales, Cumberland, and Scotland; the strata would often possess a different composition, and would contain organic remains of other kinds; and the rainfall and other climatal conditions would, sometimes, differ widely from those of the Thames basin; but there would be nothing new in the general truths exemplified by the study of these additional facts.
 
-从一个流域走向另一个流域，观察者会在威尔士、坎伯兰和苏格兰那些几乎堪比高山的丘陵间，看到比泰晤士河谷更为雄峻的地势起伏；那里的地层往往成分迥异，所含的生物遗存也属于另一些种类；降雨量及其他气候条件，有时更会大不同于
-
-¹ Prof. Ramsay's Physical Geology and Geography of Great Britain should be studied by those who desire further information on these subjects.
-
-¹ 欲深入了解这些课题的读者，宜研读拉姆齐教授（Ramsay）的《大不列颠自然地质学与地理学》（Physical Geology and Geography of Great Britain）。
-
-Thames basin; but there would be nothing new in the general truths exemplified by the study of these additional facts.
-
-泰晤士河流域；然而，研究这些新增事实所能印证的普遍真理，却并无任何新的内容。
+从一个流域走向另一个流域，观察者会在威尔士、坎伯兰和苏格兰那些几乎堪比高山的丘陵间，看到比泰晤士河谷更为雄峻的地势起伏；那里的地层往往成分迥异，所含的生物遗存也属于另一些种类；降雨量及其他气候条件，有时更会大不同于泰晤士河流域；然而，研究这些新增事实所能印证的普遍真理，却并无任何新的内容。
 
 Whatever direction the journey of the traveller from London might take, he would, sooner or later, reach seawater, which, whatever its local name, is really a dependence of the Atlantic Ocean; and he would, thereby, convince himself that the land of Great Britain constitutes what geographers term an island. Indeed, it is an island of no great magnitude; for there is no point of its surface from which the sea coast may not be reached, by three days' good walking.
 
@@ -26,33 +18,21 @@ Of a roughly triangular form, it measures about 600 miles from south to north, b
 
 此岛大致呈三角形，南北长约 600 英里，东西最宽处约 320 英里，总面积为 89,644 平方英里。换言之，它的面积几乎相当于一个边长 300 英里的正方形（300 × 300 = 90,000）。要论世人对什么问题观念最为模糊，莫过于地球表面各区域的相对面积了；因此在考察世界其他地区时，不妨取大不列颠的面积作为面积计量单位，以罗马数字 I 表示。于是，I 代表 90,000 平方英里（约 23.3 万平方公里），II 代表 180,000 平方英里，½ 代表 45,000 平方英里，依此类推。
 
-Separated from Britain on the west, by a sea which is not more than thirteen miles wide, where it is narrowest (between Fair-head and the Mull of Cantire) is another island of considerable size, that of Ireland. This island measures 300 miles from north to south, by 180 miles, from east to west, and has an area of 32,513 square miles (⅓). Moreover, fringing the west coast of Britain, especially in its northern part, and extending beyond its northern end,
+Separated from Britain on the west, by a sea which is not more than thirteen miles wide, where it is narrowest (between Fair-head and the Mull of Cantire) is another island of considerable size, that of Ireland. This island measures 300 miles from north to south, by 180 miles, from east to west, and has an area of 32,513 square miles (⅓). Moreover, fringing the west coast of Britain, especially in its northern part, and extending beyond its northern end, there are numerous smaller islands, such as the Hebrides, the Orkneys, and the Shetlands. There are a few small islands off the eastern and the southern coasts; but only one, the Isle of Wight, is of sufficient magnitude to make it worth mention. Soundings, taken in the seas which surround the group of British islands, show that they all rise from a sort of submarine plain, which slopes gradually downwards, from the eastward, to the westward. In the German Ocean and the British Channel, as the seas in the east and south are termed, the depth of water rarely exceeds fifty fathoms (300 feet); and, to reach a general depth of as much as 100 fathoms, we must sail many miles to the north of the Shetlands; or to the west of the Hebrides and Ireland; or still further to the south and west of Cornwall. (Fig. 90, p. 302.)¹ This shelving plateau is a westward continuation of the shores of Norway, Denmark, Holland, Belgium, and France, which form a continuous coast line to the eastward of Britain. They are separated from it by an extent of sea, which is very narrow (twenty-one miles) at the straits of Dover, but gradually widens to the north-east and southwest of that point.
 
-在大不列颠以西，隔着一道最窄处（位于费尔角与金泰尔岬之间）不过 13 英里（约 21 公里）宽的海面，另有一座面积颇为可观的岛屿，便是爱尔兰。此岛南北长 300 英里，东西宽 180 英里，面积为 32,513 平方英里（约为 I 的 ⅓）。此外，在大不列颠西海岸外缘，尤其是北部一带，并一直延伸至其北端之外，
-
-there are numerous smaller islands, such as the Hebrides, the Orkneys, and the Shetlands. There are a few small islands off the eastern and the southern coasts; but only one, the Isle of Wight, is of sufficient magnitude to make it worth mention. Soundings, taken in the seas which surround the group of British islands, show that they all rise from a sort of submarine plain, which slopes gradually downwards, from the eastward, to the westward. In the German Ocean and the British Channel, as the seas in the east and south are termed, the depth of water rarely exceeds fifty fathoms (300 feet); and, to reach a general depth of as much as 100 fathoms, we must sail many miles to the north of the Shetlands; or to the west of the Hebrides and Ireland; or still further to the south and west of Cornwall. (Fig. 90, p. 302.)¹
-
-分布着众多较小的岛屿，如赫布里底群岛、奥克尼群岛和设得兰群岛。东岸和南岸外也有寥寥几座小岛，但面积大到值得一提的，唯有怀特岛一座。在不列颠群岛周遭海域所作的测深表明，这些岛屿全都耸立于一片宛如海底平原的基底之上，这片平原自东向西缓缓倾斜。东面和南面的海域（分别称为德意志洋和不列颠海峡）中，水深很少超过 50 浔（300 英尺，约 91 米）；若想见到普遍深达 100 浔（约 183 米）的海水，就须驶出设得兰群岛以北许多英里，或驶往赫布里底群岛与爱尔兰以西，抑或驶至康沃尔西南更远的海域。（图 90，第 302 页。）¹
-
-This shelving plateau is a westward continuation of the shores of Norway, Denmark, Holland, Belgium, and France, which form a continuous coast line to the eastward of Britain. They are separated from it by an extent of sea, which is very narrow (twenty-one miles) at the straits of Dover, but gradually widens to the north-east and southwest of that point.
-
-这片缓缓倾斜的海底台地，正是挪威、丹麦、荷兰、比利时和法国沿岸向西的延续；这几国海岸在大不列颠以东连成一条不间断的海岸线，与大不列颠之间隔着一片海域。这片海域在多佛尔海峡处极为狭窄，仅宽 21 英里（约 34 公里），自此向东北和西南两个方向逐渐展宽。
+在大不列颠以西，隔着一道最窄处（位于费尔角与金泰尔岬之间）不过 13 英里（约 21 公里）宽的海面，另有一座面积颇为可观的岛屿，便是爱尔兰。此岛南北长 300 英里，东西宽 180 英里，面积为 32,513 平方英里（约为 I 的 ⅓）。此外，在大不列颠西海岸外缘，尤其是北部一带，并一直延伸至其北端之外，分布着众多较小的岛屿，如赫布里底群岛、奥克尼群岛和设得兰群岛。东岸和南岸外也有寥寥几座小岛，但面积大到值得一提的，唯有怀特岛一座。在不列颠群岛周遭海域所作的测深表明，这些岛屿全都耸立于一片宛如海底平原的基底之上，这片平原自东向西缓缓倾斜。东面和南面的海域（分别称为德意志洋和不列颠海峡）中，水深很少超过 50 浔（300 英尺，约 91 米）；若想见到普遍深达 100 浔（约 183 米）的海水，就须驶出设得兰群岛以北许多英里，或驶往赫布里底群岛与爱尔兰以西，抑或驶至康沃尔西南更远的海域。（图 90，第 302 页。）¹这片缓缓倾斜的海底台地，正是挪威、丹麦、荷兰、比利时和法国沿岸向西的延续；这几国海岸在大不列颠以东连成一条不间断的海岸线，与大不列颠之间隔着一片海域。这片海域在多佛尔海峡处极为狭窄，仅宽 21 英里（约 34 公里），自此向东北和西南两个方向逐渐展宽。
 
 On crossing this narrow strait, the traveller sets foot upon the largest continuous mass of land in the world. Starting thence towards the east, and bearing a little to the north, he might travel for more than 7,000 miles, through northern Europe and Siberia, without seeing the sea, until he struck upon its shores in Behring's Straits; at the narrowest part of which, he would be separated, by only thirty-six miles, from the opposite shore of North America. A more circuitous route, through Eastern Russia, and then, by way of Armenia and Syria, to Egypt, would enable the pedestrian to travel ¹ From De la Beche's Researches in Theoretical Geology.
 
 一旦跨过这道狭窄的海峡，旅人便踏上了世界上最大的一块连续陆地。从这里出发，向东略微偏北行进，他可以穿越北欧与西伯利亚，走上 7,000 多英里而不见大海，直到抵达白令海峡的海岸；在海峡最窄处，他与对岸的北美洲也不过相隔 36 英里（约 58 公里）。若改走一条更为迂回的路线，穿越俄罗斯东部，经由亚美尼亚和叙利亚进入埃及，这位步行者便可以 ¹ 录自德·拉·贝什《理论地质学研究》（Researches in Theoretical Geology）。
 
-almost due south, until he again met the sea at the Cape of Good Hope, nearly 6,000 miles, in a straight line, from his starting-point. China, Burmah, India, Persia, Arabia, Algeria, Morocco and the Gold Coast, might all be reached
+almost due south, until he again met the sea at the Cape of Good Hope, nearly 6,000 miles, in a straight line, from his starting-point. China, Burmah, India, Persia, Arabia, Algeria, Morocco and the Gold Coast, might all be reached by a foot passenger from any point of this expanse of dry land; the longest dimension of which, from the west coast of Africa to Behring's Straits is somewhere about 15,000 miles.
 
-几乎一路向正南行进，直到在好望角再次遇见大海；此地距他的出发点直线距离将近 6,000 英里。中国、缅甸、印度、波斯、阿拉伯、阿尔及利亚、摩洛哥以及黄金海岸，全都可以
+几乎一路向正南行进，直到在好望角再次遇见大海；此地距他的出发点直线距离将近 6,000 英里。中国、缅甸、印度、波斯、阿拉伯、阿尔及利亚、摩洛哥以及黄金海岸，全都可以从这片广袤陆地的任何一点出发徒步抵达；而这片陆地最长的跨度——从非洲西海岸至白令海峡——大约有 15,000 英里（约 24,140 公里）。
 
 > Fig. 90. — Map showing the effect of an upheaval of the sea-bottom around the British Isles, to the extent of 100 fathoms. The half-shade represents the area which would then become dry land; the extent of this area is indicated by the fact that 1,000 square miles on the same scale is represented by this square □
 >
 > 图 90：不列颠群岛周围海底隆起 100 浔后的示意图。浅阴影部分表示届时将露为陆地的区域；同一比例尺下，这个小方框 □ 代表 1,000 平方英里，借此可推知这片区域的范围。
-
-by a foot passenger from any point of this expanse of dry land; the longest dimension of which, from the west coast of Africa to Behring's Straits is somewhere about 15,000 miles.
-
-从这片广袤陆地的任何一点出发徒步抵达；而这片陆地最长的跨度——从非洲西海岸至白令海峡——大约有 15,000 英里（约 24,140 公里）。
 
 The total area of this great surface of dry land, which, with its islands, constitutes the Old World of geographers, is 33,682,460 square miles (CCCLXXIV. nearly). Although it is surrounded by water on all sides, it no longer receives the name of an island, but is termed a continent; or is more usually regarded as composed of the three continents of Europe, Asia, and Africa. Between the two former, there is no natural demarcation, and they would be, for most purposes, better spoken of as one region, under the name of Eurasia. But Africa is obviously marked off from the rest, in consequence of its connection with Eurasia only by a very narrow neck of land, the Isthmus of Suez, now cut through by the Suez Canal.
 
@@ -66,29 +46,15 @@ The mountains of England, as we have seen, stand apart from its main water-parti
 
 正如我们所见，英格兰的山脉与其主要分水线并不重合；而欧亚大陆的山脉，却与各大流域的分界线正相一致。一条蜿蜒的高地带几乎绵延不绝地横贯欧亚大陆，西起大西洋之滨，东抵太平洋沿岸；它往往高出海平面 1 英里（约 1.6 公里），最高峰有时可达这一高度的五至六倍。（见地图，图 91。）
 
-At the western end, this highland zone is narrow and not very high, and, as the mountain range of the Pyrenees, separates France from Spain; this is followed by the
+At the western end, this highland zone is narrow and not very high, and, as the mountain range of the Pyrenees, separates France from Spain; this is followed by the broader and higher mass of the Alps, which splits to inclose the plain of Hungary; and is then continued, to the eastward, by the Balkans, the mountains of Asia Minor, and those of Armenia and the Caucasus. The highlands of Persia and of Beloochistan connect these last with the Hindu Kush; beyond which the elevated land spreads out into an immense half-moon-shaped mass, the southern and eastern escarpment of which is formed by the Himalayas and the ranges continued from them into China; while the northern and western escarpment is constituted by the Thian-Shian and Altai mountains. The interval between these is occupied by lower, but still much elevated, table lands; and the area of these eastern Asiatic highlands is probably not less than five-and-twenty times as great as that of Britain.
 
-在西端，这条高地带狭窄而不甚高峻，即比利牛斯山脉，将法国与西班牙分隔开来；紧随其后的是
+在西端，这条高地带狭窄而不甚高峻，即比利牛斯山脉，将法国与西班牙分隔开来；紧随其后的是更为宽阔高耸的阿尔卑斯山系，它在此分叉，将匈牙利平原环抱其中；随后继续向东延伸，依次为巴尔干山脉、小亚细亚群山，以及亚美尼亚和高加索诸山。波斯和俾路支的高地将后者与兴都库什山脉衔接起来；越过兴都库什山脉后，高地向四周铺展开来，形成一片巨大的半月形高地，其南缘与东缘的陡崖由喜马拉雅山脉及其延入中国境内的诸山脉构成，北缘与西缘的陡崖则由天山山脉和阿尔泰山脉组成。两缘之间是地势略低、但海拔依然颇高的高原；这片亚洲东部高地的面积，大概不下于大不列颠的二十五倍。
 
-broader and higher mass of the Alps, which splits to inclose the plain of Hungary; and is then continued, to the eastward, by the Balkans, the mountains of Asia Minor, and those of Armenia and the Caucasus. The highlands of Persia and of Beloochistan connect these last with the Hindu Kush; beyond which the elevated land spreads out into an immense half-moon-shaped mass, the southern and eastern escarpment of which is formed by the Himalayas and the ranges continued from them into China; while the northern and western escarpment is constituted by the Thian-Shian and Altai mountains. The interval between these is occupied by lower, but still much elevated, table lands; and the area of these eastern Asiatic highlands is probably not less than five-and-twenty times as great as that of Britain.
+To the north of this great mountain system, there is an enormous plain, which stretches through northern Eurasia to the Arctic Ocean. It commences in Europe, in what are called the Netherlands, or the Low Countries; or rather, its beginning may be traced in the flat districts of our eastern counties, for Britain, as already explained, is but an extension of north-western Europe. Thence it is continued by the great North-German plain, which stretches across Europe to Russia, where its continuity is broken by the low range of the Ural mountains; but only to be renewed, on their eastern side, by the vast plains of Siberia. To the south of the east-and-west mountain-system of Eurasia, there is no similar plain; and the mountains come down much nearer to the sea on the south, than on the north, side. In fact, the great line of elevation does not traverse the middle of the continent, so as to divide it into two equal halves, one lying on the north and the other on the south; but it runs very much nearer to the southern than to the northern shores, of the continent. As a consequence of this arrangement, a section taken across Eurasia from south to north would show — first a short slope rising rather abruptly from the sea to the top of the mountains; and then, on the other side of the ridge, a very long slope, running gradually down to the sea-level in the north. This kind of relief is illustrated, though exaggerated, in the contour given in Fig. 92, where a represents a section across India culminating in the Himalayas, b; at d, the section runs across another range called the Kuenlun, which has a general direction parallel to the Himalayas. Between these two mountain-chains is the elevated plateau or table-land of Tibet c; at e the Altai mountains are crossed, the land between the two ridges d, e, representing the plains of S
 
-更为宽阔高耸的阿尔卑斯山系，它在此分叉，将匈牙利平原环抱其中；随后继续向东延伸，依次为巴尔干山脉、小亚细亚群山，以及亚美尼亚和高加索诸山。波斯和俾路支的高地将后者与兴都库什山脉衔接起来；越过兴都库什山脉后，高地向四周铺展开来，形成一片巨大的半月形高地，其南缘与东缘的陡崖由喜马拉雅山脉及其延入中国境内的诸山脉构成，北缘与西缘的陡崖则由天山山脉和阿尔泰山脉组成。两缘之间是地势略低、但海拔依然颇高的高原；这片亚洲东部高地的面积，大概不下于大不列颠的二十五倍。
+在这个宏大山系的北侧，铺展着一片辽阔无垠的大平原，纵贯欧亚大陆北部，直抵北冰洋。它起自欧洲的尼德兰（又称低地国家）；或者更确切地说，其发端还可追溯至我国东部各郡的平坦地带——因为正如前文所言，大不列颠不过是欧洲西北部的延伸。由此向东，它延展为宽广的北德平原，横越欧洲直达俄罗斯；在那里，低矮的乌拉尔山脉虽打断了它的连续性，但到了山脉以东，它又重现为辽阔的西伯利亚平原。然而，在欧亚大陆这一东西向山系的南侧，却并无类似的平原；南侧的山脉远比北侧更逼近海岸。事实上，这条宏伟的隆起轴线并非横贯大陆正中，将欧亚大陆平分为南北两半；相反，它的走向远更贴近南部较之大陆北岸更为接近。正因如此，自南向北横切欧亚大陆作一剖面，便会呈现出：先是一段较短的斜坡，自海面相当陡峭地抬升至山巅；随后越过山脊，另一侧则是一段极为漫长的斜坡，缓缓降至北方的海平面。图 92 所绘的轮廓线虽有所夸张，却清晰地展现了这种地势起伏：其中 a 代表横贯印度、直抵喜马拉雅山脉（b）巅顶的剖面；在 d 处，剖面穿过另一条名为昆仑的山脉，其大体走向与喜马拉雅山脉平行。夹在这两条山链之间的，是高耸的西藏高原（或称台地）c；在 e 处，剖面跨越阿尔泰山脉；两条山脊 d 与 e 之间的地带，则代表着S（南）
 
-To the north of this great mountain system, there is an enormous plain, which stretches through northern Eurasia to the Arctic Ocean. It commences in Europe, in what are called the Netherlands, or the Low Countries; or rather, its beginning may be traced in the flat districts of our eastern counties, for Britain, as already explained, is but an extension of north-western Europe. Thence it is continued by the great North-German plain, which stretches across Europe to Russia, where its continuity is broken by the low range of the Ural mountains; but only to be renewed, on their eastern side, by the vast plains of Siberia. To the south of the east-and-west mountain-system of Eurasia, there is no similar plain; and the mountains come down much nearer to the sea on the south, than on the north, side. In fact, the great line of elevation does not traverse the middle of the continent, so as to divide it into two equal halves, one lying on the north and the other on the south; but it runs very much nearer to the southern
-
-在这个宏大山系的北侧，铺展着一片辽阔无垠的大平原，纵贯欧亚大陆北部，直抵北冰洋。它起自欧洲的尼德兰（又称低地国家）；或者更确切地说，其发端还可追溯至我国东部各郡的平坦地带——因为正如前文所言，大不列颠不过是欧洲西北部的延伸。由此向东，它延展为宽广的北德平原，横越欧洲直达俄罗斯；在那里，低矮的乌拉尔山脉虽打断了它的连续性，但到了山脉以东，它又重现为辽阔的西伯利亚平原。然而，在欧亚大陆这一东西向山系的南侧，却并无类似的平原；南侧的山脉远比北侧更逼近海岸。事实上，这条宏伟的隆起轴线并非横贯大陆正中，将欧亚大陆平分为南北两半；相反，它的走向远更贴近南部
-
-than to the northern shores, of the continent. As a consequence of this arrangement, a section taken across Eurasia from south to north would show — first a short slope rising rather abruptly from the sea to the top of the mountains; and then, on the other side of the ridge, a very long slope, running gradually down to the sea-level in the north. This kind of relief is illustrated, though exaggerated, in the contour given in Fig. 92, where a represents a section across India culminating in the Himalayas, b; at d, the section runs across another range called the Kuenlun, which has a general direction parallel to the Himalayas. Between these two mountain-chains is the elevated plateau or table-land of Tibet c; at e the Altai mountains are crossed, the land between the two ridges d, e, representing the plains of
-
-较之大陆北岸更为接近。正因如此，自南向北横切欧亚大陆作一剖面，便会呈现出：先是一段较短的斜坡，自海面相当陡峭地抬升至山巅；随后越过山脊，另一侧则是一段极为漫长的斜坡，缓缓降至北方的海平面。图 92 所绘的轮廓线虽有所夸张，却清晰地展现了这种地势起伏：其中 a 代表横贯印度、直抵喜马拉雅山脉（b）巅顶的剖面；在 d 处，剖面穿过另一条名为昆仑的山脉，其大体走向与喜马拉雅山脉平行。夹在这两条山链之间的，是高耸的西藏高原（或称台地）c；在 e 处，剖面跨越阿尔泰山脉；两条山脊 d 与 e 之间的地带，则代表着
-
-S
-
-S（南）
-
-N a f
-
-N（北） a f
+![图 92：欧亚大陆示意剖面图](../docs/images/figures/fig-092.jpg)
 
 > Fig. 92. — Diagrammatic section across Eurasia
 >
@@ -122,13 +88,9 @@ Regions of inland drainage may be found in some of the table-lands in the heart 
 
 非洲腹地的一些台地上也分布着内流区。例如，乍得湖便是一片汇聚四周径流的浅水水体，早已为人所知。但在过去二十年间，人们在中非东部又发现了若干规模极大的淡水湖，包括坦噶尼喀湖与尼亚萨湖，以及维多利亚尼扬扎湖、艾伯特尼扬扎湖和亚历山大尼扬扎湖。维多利亚尼扬扎湖这片壮阔水域海拔约 3,800 英尺，大抵是这一海拔高度上已知最大的淡水湖；据信其面积约为 30,000 平方英里（⅓）。非洲最引人注目的两条大河——北流的尼罗河与西流的刚果河——便发源于这片大湖区。尼罗河途经阿比西尼亚、努比亚与埃及，尤为奇特的是，它奔流一千余英里，竟不曾接纳一条支流。
 
-The eastern coast of Eurasia, as we have seen, is washed by the Pacific ocean. Lying off its whole length, in somewhat the same fashion as Iceland and the British islands lie off its west coast, and as the Canaries and the Cape de Verd islands lie off the west coast of Africa, is a long series of outlying isolated masses of land of various sizes, termed the Kuriles, the Japanese islands, Formosa, and the Philippine Islands; and these are continued, southwards and eastwards, by the islands of Celebes and New Guinea. On the other hand, the general direction of the southernmost prolongation of the eastern end of Eurasia, the Malay Peninsula, is continued to the south and to the east, by Sumatra and Borneo, and by other smaller islands. They rise from an Asiatic submarine plain, just as Britain rises from the European submarine plain (Fig. 90, p. 302). Borneo has twice the area of Britain, while Sumatra is also very large. These Asiatic islands, which constitute the
+The eastern coast of Eurasia, as we have seen, is washed by the Pacific ocean. Lying off its whole length, in somewhat the same fashion as Iceland and the British islands lie off its west coast, and as the Canaries and the Cape de Verd islands lie off the west coast of Africa, is a long series of outlying isolated masses of land of various sizes, termed the Kuriles, the Japanese islands, Formosa, and the Philippine Islands; and these are continued, southwards and eastwards, by the islands of Celebes and New Guinea. On the other hand, the general direction of the southernmost prolongation of the eastern end of Eurasia, the Malay Peninsula, is continued to the south and to the east, by Sumatra and Borneo, and by other smaller islands. They rise from an Asiatic submarine plain, just as Britain rises from the European submarine plain (Fig. 90, p. 302). Borneo has twice the area of Britain, while Sumatra is also very large. These Asiatic islands, which constitute the Malay archipelago, are separated, between Bali and Lombok, by a narrow, but deep, channel from the Papuan Islands, of which New Guinea is the largest. Separated from it only by the narrow straits of Torres, is the sub-continental land of Australia, which has an area of about 3,000,000 square miles (XXXIII.), and is therefore considerably smaller than Europe (3,775,400 square miles, XLII.); and this, again, is divided only by a narrow strait, that of Bass, from Tasmania. Nearly parallel with the east coast of Australia, but more than a thousand miles distant from it, is a great chain of islands, beginning near New Guinea, with New Britain and the Solomon islands; and, with a great break to the south of New Caledonia, ending in the islands of New Zealand.
 
-如我们所见，欧亚大陆的东岸濒临太平洋。恰如冰岛与不列颠群岛列布其西岸之外、加那利群岛与佛得角群岛列布非洲西岸之外一般，沿欧亚大陆东岸全线外侧，绵延着一长串大小不一、孤立海外的陆块，依次称为千岛群岛、日本列岛、福尔摩沙与菲律宾群岛；再向南、向东，则由西里伯斯岛与新几内亚岛延续其走向。另一方面，作为欧亚大陆东端最南侧延伸部分的马来半岛，其大致走向则由苏门答腊岛、婆罗洲及其他较小的岛屿向南、向东接续下去。这些岛屿从一片亚洲海底平原上隆起，恰如不列颠从欧洲海底平原上隆起一般（见第 302 页图 90）。婆罗洲的面积约为不列颠的两倍，苏门答腊岛也十分辽阔。这些亚洲岛屿构成了
-
-Malay archipelago, are separated, between Bali and Lombok, by a narrow, but deep, channel from the Papuan Islands, of which New Guinea is the largest. Separated from it only by the narrow straits of Torres, is the sub-continental land of Australia, which has an area of about 3,000,000 square miles (XXXIII.), and is therefore considerably smaller than Europe (3,775,400 square miles, XLII.); and this, again, is divided only by a narrow strait, that of Bass, from Tasmania. Nearly parallel with the east coast of Australia, but more than a thousand miles distant from it, is a great chain of islands, beginning near New Guinea, with New Britain and the Solomon islands; and, with a great break to the south of New Caledonia, ending in the islands of New Zealand.
-
-马来群岛；在巴厘岛与龙目岛之间，一道狭窄却深邃的海峡将它们与巴布亚群岛（以新几内亚岛为最大）分隔开来。与新几内亚仅隔一道狭窄的托雷斯海峡的，便是澳大利亚这块次大陆般的陆地，其面积约为 3,000,000 平方英里（XXXIII），因此远小于欧洲（3,775,400 平方英里，XLII）；而澳大利亚与塔斯马尼亚岛之间，也仅隔着一道狭窄的巴斯海峡。在与澳大利亚东岸大致平行、却相距一千余英里的洋面上，横亘着一条宏伟的岛链：它起于新几内亚附近的新不列颠岛与所罗门群岛，在新喀里多尼亚以南出现一处宽阔的缺口，最终止于新西兰诸岛。
+如我们所见，欧亚大陆的东岸濒临太平洋。恰如冰岛与不列颠群岛列布其西岸之外、加那利群岛与佛得角群岛列布非洲西岸之外一般，沿欧亚大陆东岸全线外侧，绵延着一长串大小不一、孤立海外的陆块，依次称为千岛群岛、日本列岛、福尔摩沙与菲律宾群岛；再向南、向东，则由西里伯斯岛与新几内亚岛延续其走向。另一方面，作为欧亚大陆东端最南侧延伸部分的马来半岛，其大致走向则由苏门答腊岛、婆罗洲及其他较小的岛屿向南、向东接续下去。这些岛屿从一片亚洲海底平原上隆起，恰如不列颠从欧洲海底平原上隆起一般（见第 302 页图 90）。婆罗洲的面积约为不列颠的两倍，苏门答腊岛也十分辽阔。这些亚洲岛屿构成了马来群岛；在巴厘岛与龙目岛之间，一道狭窄却深邃的海峡将它们与巴布亚群岛（以新几内亚岛为最大）分隔开来。与新几内亚仅隔一道狭窄的托雷斯海峡的，便是澳大利亚这块次大陆般的陆地，其面积约为 3,000,000 平方英里（XXXIII），因此远小于欧洲（3,775,400 平方英里，XLII）；而澳大利亚与塔斯马尼亚岛之间，也仅隔着一道狭窄的巴斯海峡。在与澳大利亚东岸大致平行、却相距一千余英里的洋面上，横亘着一条宏伟的岛链：它起于新几内亚附近的新不列颠岛与所罗门群岛，在新喀里多尼亚以南出现一处宽阔的缺口，最终止于新西兰诸岛。
 
 These islands stand in the same sort of relation to the great dry-land area of Australia, as the Japanese and Philippine islands, of which they are, in a sense, the continuation, do to that of Asia. Beyond them, to the eastward, a broad zone of the Pacific ocean is dotted over with the small islands of Polynesia.
 
@@ -138,45 +100,33 @@ On looking at a map of the land area which has now been described (Fig. 91), it 
 
 检视方才述及的这片陆地的地图（图 91），便不难看出：其主体部分位于北方，越往南越趋收窄，化作尖削或破碎的陆块。东侧的马来群岛、巴布亚群岛与澳大利亚，仿佛恰与西侧的非洲两相平衡；倘若我们姑且将其视作欧亚大陆向东南方向的延伸，恰与西南方向延伸出的非洲遥相对应，便会发现东海岸线与西海岸线大致平行：在北部，西海岸向西凸出，东海岸向东凹入；而在南部，西海岸凹入，东海岸凸出。
 
-Seventeen hundred miles of sea separate the westernmost part of the British Islands from another, considerably smaller,
+Seventeen hundred miles of sea separate the westernmost part of the British Islands from another, considerably smaller, but still great, continental land which stretches for 10,000 miles from north to south, and has an area of 15,800,000 square miles (CLXXV.). This is the New World, formed of the two almost distinct masses of North and South America, joined by the narrow isthmus of Panama.
 
-一千七百英里宽的海面，将不列颠群岛的最西端与另一片面积小得多、
-
-but still great, continental land which stretches for 10,000 miles from north to south, and has an area of 15,800,000 square miles (CLXXV.). This is the New World, formed of the two almost distinct masses of North and South America, joined by the narrow isthmus of Panama.
-
-却依然宏伟的大陆分隔开来；它自北向南绵延 10,000 英里，面积达 15,800,000 平方英里（CLXXV）。这便是新大陆，由北美洲和南美洲这两块几乎彼此独立的陆地构成，二者由狭窄的巴拿马地峡相连。
+一千七百英里宽的海面，将不列颠群岛的最西端与另一片面积小得多、却依然宏伟的大陆分隔开来；它自北向南绵延 10,000 英里，面积达 15,800,000 平方英里（CLXXV）。这便是新大陆，由北美洲和南美洲这两块几乎彼此独立的陆地构成，二者由狭窄的巴拿马地峡相连。
 
 It will be observed that the eastern coast of the American continent presents the same sort of rough parallelism with the western coast of the old world, as the latter does with its eastern coast. Where the one is convex, the other is concave, and vice versa; and the Atlantic ocean lies, like a great winding canal, from 800 to nearly 4,000 miles broad, between the two. The western coast of the American continent would repeat the curvature of the western coast of the old world, were it not that, in its northern portion, it trends far away to the west, to approach Asia in Behring's Straits. Again, in the new world, as in the old, the larger mass of land lies to the north; the area of North America standing to that of South America, in the proportion of about 17 to 14; while there is a remarkable similarity of form between South America and Africa. But, instead of being much longer, from east to west, than it is from north to south, the American continent is much longer, from north to south, than it is from east to west.
 
 可以看出，美洲大陆的东海岸与旧大陆西海岸之间，同样呈现出大致平行的走势，一如旧大陆西海岸与其东海岸之间的关系。一方向外凸出，另一方即向内凹陷，反之亦然；大西洋恰似一条蜿蜒的大运河，宽约 800 至近 4,000 英里，横亘在二者之间。若非美洲大陆西海岸的北段大幅向西延伸，直抵白令海峡附近逼近亚洲，它原本也会重现旧大陆西海岸那般的弯曲轮廓。同样，新大陆与旧大陆一样，面积较大的陆块都位于北方：北美洲与南美洲的面积之比约为 17 比 14；而南美洲与非洲在形态上也极为相似。然而，美洲大陆并非东西长、南北短，恰恰相反，它的南北长度远大于东西宽度。
 
-In accordance with this north-and-south elongation, an elevated tract runs from south to north, through nearly the whole length of the two continents. Narrow in the south, it attains a considerable breadth, and a great elevation in the Andes of Bolivia, Peru, and Chile; in which last country, Aconcagua rises to 24,000 feet. After sinking to a mere range of hills in the isthmus, it rises and widens out into a great table-land, which occupies more than a third of the width of North America. Several ranges of mountains, known under the general name of the Rocky Mountains,
+In accordance with this north-and-south elongation, an elevated tract runs from south to north, through nearly the whole length of the two continents. Narrow in the south, it attains a considerable breadth, and a great elevation in the Andes of Bolivia, Peru, and Chile; in which last country, Aconcagua rises to 24,000 feet. After sinking to a mere range of hills in the isthmus, it rises and widens out into a great table-land, which occupies more than a third of the width of North America. Several ranges of mountains, known under the general name of the Rocky Mountains, which have a more or less north-and-south direction, take their rise in Mexico and in the western territories of the United States, from this table-land, or from its escarpments. Just as the east-and-west line of mountains in Eurasia, is nearer to the south than to the north coast; so the north and south axis of America is nearer to the west than to the east coast. Hence, the western slope of the American conti- W [a b] c d
 
-与这种南北狭长的伸展方向相应，一条隆起的高地自南而北延伸，几乎纵贯南北两洲全境。它在南端颇为狭窄，到了玻利维亚、秘鲁和智利的安第斯山脉一带，便变得相当宽阔，海拔也极高；其中位于智利的阿空加瓜山，海拔高达 24,000 英尺。到了地峡处，这片高地低伏为区区一列丘陵；再往北，它又重新隆起并展宽为一片广袤的高原，占据了北美洲东西宽度的三分之一以上。若干条统称为落基山脉的山列，
+与这种南北狭长的伸展方向相应，一条隆起的高地自南而北延伸，几乎纵贯南北两洲全境。它在南端颇为狭窄，到了玻利维亚、秘鲁和智利的安第斯山脉一带，便变得相当宽阔，海拔也极高；其中位于智利的阿空加瓜山，海拔高达 24,000 英尺。到了地峡处，这片高地低伏为区区一列丘陵；再往北，它又重新隆起并展宽为一片广袤的高原，占据了北美洲东西宽度的三分之一以上。若干条统称为落基山脉的山列，大致呈南北走向，起自墨西哥以及美国西部各领地，自这片高原或其陡崖上耸立而起。正如欧亚大陆东西走向的山脉线偏近南海岸而非北海岸一样，美洲南北走向的山脉轴线也偏近西海岸而非东海岸。因此，美洲大—W（西）、[a、b]、c、d（图 93 剖面图标注）
 
-which have a more or less north-and-south direction, take their rise in Mexico and in the western territories of the United States, from this table-land, or from its escarpments. Just as the east-and-west line of mountains in Eurasia, is nearer to the south than to the north coast; so the north and south axis of America is nearer to the west than to the east coast. Hence, the western slope of the American conti-
-
-大致呈南北走向，起自墨西哥以及美国西部各领地，自这片高原或其陡崖上耸立而起。正如欧亚大陆东西走向的山脉线偏近南海岸而非北海岸一样，美洲南北走向的山脉轴线也偏近西海岸而非东海岸。因此，美洲大—
-
-W [a b] c d
-
-W（西）、[a、b]、c、d（图 93 剖面图标注）
+![图 93：横贯北美洲的示意剖面图](../docs/images/figures/fig-093.jpg)
 
 > Fig. 93. — Diagrammatic section across North America.
 >
 > 图 93：横贯北美洲的示意剖面图
 
-nent is very abrupt, while the eastern side is carried gradually down to great plains, which are drained by some of the noblest streams in the world; such as the Mississippi in North, and the Amazon, in South, America. If then, a section were made across North America, from west to east, it would present an appearance something like that represented diagrammatically in Fig. 93. Here, it is seen that a b
+nent is very abrupt, while the eastern side is carried gradually down to great plains, which are drained by some of the noblest streams in the world; such as the Mississippi in North, and the Amazon, in South, America. If then, a section were made across North America, from west to east, it would present an appearance something like that represented diagrammatically in Fig. 93. Here, it is seen that a b there is a sharp rise, from the Pacific coast on the west, to the Washington range, a; and, thence, to the summit of the parallel chain of the Rocky mountains, b. From the eastern slope of the Rocky mountains, the section runs across the basin of the Mississippi, but rises again before reaching the eastern coast. This rise, d, represents the Appalachians, which form a range of mountains running XVIII.] LAND AND WATER. 313 parallel to the eastern side of the continent; and thus reproducing, on a smaller scale, the physical features of the opposite shore. South America presents a similar section (Fig. 94). A very sharp rise leads from the Pacific to the range of the Andes, a, whence a broad plain stretches to the Atlantic coast, relieved only by the highlands of Brazil, b.
 
-陆西坡极为陡峭，东侧则平缓倾斜而下，伸展成广袤的大平原，北美洲的密西西比河与南美洲的亚马孙河等世界上最为壮阔的大河正奔流其间。因此，若自西向东横剖北美洲，所得剖面大致便如图 93 所示。从图中可见〔图 94 标注：a、b〕，
+陆西坡极为陡峭，东侧则平缓倾斜而下，伸展成广袤的大平原，北美洲的密西西比河与南美洲的亚马孙河等世界上最为壮阔的大河正奔流其间。因此，若自西向东横剖北美洲，所得剖面大致便如图 93 所示。从图中可见〔图 94 标注：a、b〕，西侧自太平洋海岸起地势陡然拔高，直抵华盛顿山脉（a），随后再攀升至与之平行的落基山脉之巅（b）。自落基山脉东坡而下，剖面横穿密西西比河流域，在抵达东海岸之前又再度隆起。这处隆起（d）即阿巴拉契亚山脉，它是一列与大陆东侧平行的山脉〔第十八章 · 海陆分布 · 313〕，从而以较小的规模重现了大陆另一侧海岸的地形特征。南美洲的剖面轮廓与此相似（图 94）：地势自太平洋海岸急剧跃升至安第斯山脉（a），由此向东便是绵延至大西洋海岸的广袤平原，唯有巴西高原（b）隆起其间，打破了它的平旷。
+
+![图 94：横贯南美洲的示意剖面图](../docs/images/figures/fig-094.jpg)
 
 > Fig. 94. — Diagrammatic section across South America.
 >
 > 图 94：横贯南美洲的示意剖面图
-
-there is a sharp rise, from the Pacific coast on the west, to the Washington range, a; and, thence, to the summit of the parallel chain of the Rocky mountains, b. From the eastern slope of the Rocky mountains, the section runs across the basin of the Mississippi, but rises again before reaching the eastern coast. This rise, d, represents the Appalachians, which form a range of mountains running XVIII.] LAND AND WATER. 313 parallel to the eastern side of the continent; and thus reproducing, on a smaller scale, the physical features of the opposite shore. South America presents a similar section (Fig. 94). A very sharp rise leads from the Pacific to the range of the Andes, a, whence a broad plain stretches to the Atlantic coast, relieved only by the highlands of Brazil, b.
-
-西侧自太平洋海岸起地势陡然拔高，直抵华盛顿山脉（a），随后再攀升至与之平行的落基山脉之巅（b）。自落基山脉东坡而下，剖面横穿密西西比河流域，在抵达东海岸之前又再度隆起。这处隆起（d）即阿巴拉契亚山脉，它是一列与大陆东侧平行的山脉〔第十八章 · 海陆分布 · 313〕，从而以较小的规模重现了大陆另一侧海岸的地形特征。南美洲的剖面轮廓与此相似（图 94）：地势自太平洋海岸急剧跃升至安第斯山脉（a），由此向东便是绵延至大西洋海岸的广袤平原，唯有巴西高原（b）隆起其间，打破了它的平旷。
 
 It has been pointed out by Professor Dana¹ that, in all parts of the world, the highest mountains border the largest oceanic basins. This rule is strikingly illustrated by the relief of the American continent. Thus, the Rocky mountains, which face the vast Pacific ocean, are considerably higher than the Appalachians, or Alleghanies, which are opposite to the much narrower Atlantic.
 
@@ -186,10 +136,6 @@ America presents the grandest illustrations of fresh-water phenomena to be found
 
 美洲呈现了世界各地最为宏伟壮观的淡水景观。其河流水系规模极为宏大：例如，亚马孙河流域面积达 1,500,000 平方英里（XVII），密西西比河流域约 980,000 平方英里（XI）。美洲西北部的水系尤为引人注目，它连接着一连串总面积达 90,000 平方英里（I）的淡水湖泊，即苏必利尔湖、密歇根湖、休伦湖、伊利湖和安大略湖；湖水最终经由圣劳伦斯河注入大西洋。正是当河水从伊利湖奔向安大略湖时，水流骤然跌落 162 英尺，造就了尼亚加拉大瀑布。至于北美洲部分河流所穿行的奇特深谷，第 137 页所绘的科罗拉多峡谷便是极好的例证。
 
-¹ From whose Manual of Geology the contours of the sections in Figs.
-
-¹ 其《地质学手册》提供了图
-
 92 to 94 are taken.
 
 92 至 94 剖面图的轮廓。
@@ -198,46 +144,47 @@ The preceding sketch of the disposition of the form and size of the dry land tak
 
 上文关于陆地形态、大小与分布的概述，尚未计入许多面积可观的岛屿；尤其是像格陵兰那样覆满冰雪的岛屿，因周围海域海冰堆积而几乎难以接近，更是未曾论及（见图 95）。
 
+![图 95：北极地区地图](../docs/images/figures/fig-095.jpg)
+
 > Fig. 95. — Map of Arctic regions.
 >
 > 图 95：北极地区地图
 
-The total area of dry land has been estimated at about 52,500,000 square miles (DLXXXIII.). Whether the voyager travels south, or north, from the coasts of this dry land, his progress is, sooner or later, stopped by the ice, which
+The total area of dry land has been estimated at about 52,500,000 square miles (DLXXXIII.). Whether the voyager travels south, or north, from the coasts of this dry land, his progress is, sooner or later, stopped by the ice, which LAND AND WATER.
 
-据估算，陆地总面积约为 52,500,000 平方英里（DLXXXIII）。无论航海者从这些陆地的海岸出发，向南抑或向北航行，迟早都会被冰拦住去路——这些冰
-
-LAND AND WATER.
-
-海陆分布。
+据估算，陆地总面积约为 52,500,000 平方英里（DLXXXIII）。无论航海者从这些陆地的海岸出发，向南抑或向北航行，迟早都会被冰拦住去路——这些冰海陆分布。
 
 accumulates in the seas of the cold northern and southern regions; but, without taking the frozen seas into account, the area of the ocean is twice as great as that of the land. Moreover, though it is doubtful if the sea anywhere attains a depth greater than the height of the highest mountains, the average depth of the sea is greater than the average height of the land above the sea; so that, in all ways, there is much more sea than dry land.
 
 聚积在南北寒冷地区的海域中；不过，即便不计冰封的海域，大洋的面积也是陆地的两倍。况且，尽管海洋中是否真有某处深逾最高山峰的海拔仍存疑问，但海洋的平均深度却大于陆地高出海平面的平均高度；因此，无论从哪方面看，海洋都远多于陆地。
 
-It has been calculated that of the entire surface of the earth, 144,500,000 square miles are covered by water; and
+It has been calculated that of the entire surface of the earth, 144,500,000 square miles are covered by water; and as there are 52,500,000 square miles of dry land, the quantity of water exceeds the quantity of land, nearly in the proportion that 8 exceeds 3. In other words, for every square mile on the earth's surface, there are nearly three square miles of water.
 
-据推算，整个地球表面有 144,500,000 平方英里为水所覆盖；而
+据推算，整个地球表面有 144,500,000 平方英里为水所覆盖；而既然陆地共有 52,500,000 平方英里，水域面积多于陆地面积，二者之比几乎近于 8 比 3。换言之，地球表面每有 1 平方英里陆地，便有将近 3 平方英里的水域。
+
+![图 96：大陆半球（陆半球）](../docs/images/figures/fig-096.jpg)
 
 > Fig. 96. — Continental or land hemisphere.
 >
 > 图 96：大陆半球（陆半球）
 
+![图 97：大洋半球（水半球）](../docs/images/figures/fig-097.jpg)
+
 > Fig. 97. — Oceanic, or water hemisphere.
 >
 > 图 97：大洋半球（水半球）
 
-as there are 52,500,000 square miles of dry land, the quantity of water exceeds the quantity of land, nearly in the proportion that 8 exceeds 3. In other words, for every square mile on the earth's surface, there are nearly three square miles of water.
+Again, it may be observed that the land and water are not uniformly distributed, so as to preserve the same proportions in all parts of the world. The northern parts evidently contain much more land than water, while the southern parts contain much more water than land. There is, in fact, about three times as much land in the northern half of the world as in the southern half. Fig. 96 represents that half of the world which contains the greatest amount of land, and Fig. 97 the other half, which contains the greatest proportion of water.
 
-既然陆地共有 52,500,000 平方英里，水域面积多于陆地面积，二者之比几乎近于 8 比 3。换言之，地球表面每有 1 平方英里陆地，便有将近 3 平方英里的水域。
+此外还可以看出，海陆分布并不均匀，并非世界各地都保持着相同的比例。地球北半部的陆地显然远多于水域，而〔316 自然地理学 · 第十八章〕南半部则水域远多于陆地。事实上，北半球的陆地面积约为南半球的三倍。图 96 绘出陆地面积最大的那一半地球，图 97 则绘出另一半，即水域占比最大的那一半。
 
-Again, it may be observed that the land and water are not uniformly distributed, so as to preserve the same proportions in all parts of the world. The northern parts evidently contain much more land than water, while the
 
-此外还可以看出，海陆分布并不均匀，并非世界各地都保持着相同的比例。地球北半部的陆地显然远多于水域，而
+## 原著脚注
 
-southern parts contain much more water than land. There is, in fact, about three times as much land in the northern half of the world as in the southern half. Fig. 96 represents that half of the world which contains the greatest amount of land, and Fig. 97 the other half, which contains the greatest proportion of water.
-
-〔316 自然地理学 · 第十八章〕南半部则水域远多于陆地。事实上，北半球的陆地面积约为南半球的三倍。图 96 绘出陆地面积最大的那一半地球，图 97 则绘出另一半，即水域占比最大的那一半。
-
+- ¹ 欲深入了解这些课题的读者，宜研读拉姆齐教授（Ramsay）的《大不列颠自然地质学与地理学》（Physical Geology and Geography of Great Britain）。  
+  *¹ Prof. Ramsay's Physical Geology and Geography of Great Britain should be studied by those who desire further information on these subjects.*
+- ¹ 其《地质学手册》提供了图  
+  *¹ From whose Manual of Geology the contours of the sections in Figs.*
 
 ## 历史地名与现代视角译注
 

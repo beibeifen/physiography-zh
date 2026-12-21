@@ -343,6 +343,73 @@ html[data-mode="bilingual"] .chapter-article {
 
 .plate-meta strong { color: var(--ink); }
 
+/* Inline 1892 Woodcut Figures */
+.inline-fig {
+  margin: 26px auto;
+  padding: 14px 16px;
+  max-width: 580px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.inline-fig img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 440px;
+  height: auto;
+  cursor: zoom-in;
+  mix-blend-mode: multiply;
+}
+
+html[data-theme="night"] .inline-fig img {
+  mix-blend-mode: normal;
+  filter: invert(0.88) hue-rotate(180deg) contrast(1.05);
+  border-radius: 2px;
+}
+
+.inline-fig figcaption {
+  margin-top: 10px;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.inline-fig figcaption .para-zh,
+.inline-fig figcaption .para-en {
+  display: block;
+  text-indent: 0;
+  text-align: center;
+  font-size: 0.86rem;
+}
+
+html[data-mode="zh"] .inline-fig .para-en,
+html[data-mode="zh"] .footnotes-list .para-en { display: none; }
+html[data-mode="en"] .inline-fig .para-zh,
+html[data-mode="en"] .footnotes-list .para-zh { display: none; }
+
+.footnotes-section {
+  border-top-color: var(--brass);
+}
+
+.footnotes-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footnotes-list li {
+  margin-bottom: 10px;
+}
+
+.footnotes-list .para-zh,
+.footnotes-list .para-en {
+  display: block;
+  text-indent: 0;
+  font-size: 0.9rem;
+  line-height: 1.72;
+}
+
 /* Paragraphs */
 .para-block {
   margin-bottom: 1.15em;

@@ -6,10 +6,6 @@ The operations of the reef-building coral polypes, described in the last chapter
 
 上一章所述造礁珊瑚虫的作用，规模可谓宏大。单是澳大利亚大堡礁，就在比苏格兰还辽阔的海域上铺开了一层不断增厚的珊瑚灰岩沉积；¹ 而整个太平洋上珊瑚礁分布区的总面积，更是超过了亚洲。况且，珊瑚礁与环礁都是显眼之物，既以其瑰丽奇特之姿闯入旅行者的眼帘，又因暗藏凶险而警醒航海者。然而，在更为广袤的海域里，还有另一些毫不显眼、甚至多半肉眼难见的营力，正以恐怕同样迅捷的速度，不断将海水中的物质转化为坚硬岩石。它们之所以不为人知，不仅因为身形微细，更因为其工作成果并非堆积在浅水之中，而是沉淀在深海之底。眼不见，心亦不念；若非近年来种种机缘促使人们细致探测大洋深处，这些营力原本也就会被人置之脑后。
 
-¹ The area of the barrier-reef is estimated to be 33,000 square miles; that of Scotland is 31,324 square miles.
-
-¹ 这道堡礁的面积估计为 33,000 平方英里；苏格兰面积为 31,324 平方英里。
-
 CH. XVI.] FORAMINIFERAL LAND. 261
 
 第 16 章］有孔虫造陆　261
@@ -18,29 +14,17 @@ Almost everything that is known about the deep-sea bottom and its inhabitants ha
 
 我们对深海海底及其栖息生物的几乎全部认识，都是在过去四分之一世纪里获得的。当初有人首次提出铺设海底电报电缆、将旧大陆与新大陆连接起来时，人们便不得不对预定铺设电缆的那片海床展开细致勘测。1853 年，美国海军双桅帆船“海豚”号（Dolphin）上的贝里曼上尉首次对北大西洋海床作了详细探测；1857 年，英国皇家海军“独眼巨人”号（H.M.S. Cyclops）上的戴曼舰长又在爱尔兰与纽芬兰之间的海域进行了全面勘测。在这些勘测中，人们采集到众多海底样本：美方获得的样本送交埃伦贝格（Ehrenberg）和贝利（Bailey）研究，英方带回的样本则由我本人检验。此后数年间，世界各地积极开展了海床探测工作；而英国皇家海军“挑战者”号（H.M.S. Challenger）远征期间取得的一系列宝贵观测资料，更使我们对各大洋众多测站的海底性质获得了确切的认识。
 
-In the ordinary method of sounding, or ascertaining the depth of the sea, a leaden weight is attached to the end of a graduated line, and rapidly run out until the weight strikes the bottom. To procure a sample of this bottom, the lead is "armed;" that is to say, the bottom of the weight, which should be slightly hollow, is covered with tallow, and a small quantity of the mud or other material at the bottom sticks to this grease, and may thus be brought up for examination. Such rude means are sufficient for sounding in shallow water, but more complicated instruments are required for deep-sea soundings. Most of these instruments act upon a principle first suggested by Lieutenant Brooke, of the U.S. Navy — that of causing the weight to detach itself from the
+In the ordinary method of sounding, or ascertaining the depth of the sea, a leaden weight is attached to the end of a graduated line, and rapidly run out until the weight strikes the bottom. To procure a sample of this bottom, the lead is "armed;" that is to say, the bottom of the weight, which should be slightly hollow, is covered with tallow, and a small quantity of the mud or other material at the bottom sticks to this grease, and may thus be brought up for examination. Such rude means are sufficient for sounding in shallow water, but more complicated instruments are required for deep-sea soundings. Most of these instruments act upon a principle first suggested by Lieutenant Brooke, of the U.S. Navy — that of causing the weight to detach itself from the line on reaching the bottom. The sounding-line thus runs down carrying a weight, but comes up free, bringing only a sample of the bottom, which is collected on the floor of the sea in a cup, or a tube, or a scoop.
 
-测量海水深度的常规方法，是在带刻度的测深线末端系上一块铅锤，迅速放线，直至铅锤触底。若要同时取一份海底样本，则需给铅锤“装脂”（armed）——也就是说，在略微凹陷的铅锤底面涂上一层牛脂，让海底的一小撮淤泥或其他物质黏附在油脂上，随绳提上来供检验。这种简陋的办法在浅水测深中尚可凑合，可要探测深海，就必须动用更为复杂的仪器了。此类仪器大多遵循美国海军布鲁克上尉（Lieutenant Brooke）率先提出的原理，即让重锤脱离
-
-line on reaching the bottom. The sounding-line thus runs down carrying a weight, but comes up free, bringing only a sample of the bottom, which is collected on the floor of the sea in a cup, or a tube, or a scoop.
-
-测深线，在抵达海底时自行脱落。这样，测深线带着重锤放下去，收上来时却卸去了负重，只带回一份由采集杯、采样管或挖斗从海床上取来的海底样本。
+测量海水深度的常规方法，是在带刻度的测深线末端系上一块铅锤，迅速放线，直至铅锤触底。若要同时取一份海底样本，则需给铅锤“装脂”（armed）——也就是说，在略微凹陷的铅锤底面涂上一层牛脂，让海底的一小撮淤泥或其他物质黏附在油脂上，随绳提上来供检验。这种简陋的办法在浅水测深中尚可凑合，可要探测深海，就必须动用更为复杂的仪器了。此类仪器大多遵循美国海军布鲁克上尉（Lieutenant Brooke）率先提出的原理，即让重锤脱离测深线，在抵达海底时自行脱落。这样，测深线带着重锤放下去，收上来时却卸去了负重，只带回一份由采集杯、采样管或挖斗从海床上取来的海底样本。
 
 Without referring to the various modifications of sounding apparatus which have been employed by successive deep-sea expeditions,¹ it will be sufficient to describe the sounding machine which was very largely used, during the recent voyage of the Challenger. This is represented in Fig. 76, and a section is given in Fig. 77. The apparatus is a modification of one which had been used by Captain Shortland in H.M.S. Hydra, whence it is sometimes called the "Hydra Machine;" its present form, however, is due to Lieutenant Baillie.
 
 历次深海考察曾使用过各式改良测深装置，此处无须一一列举，¹ 只需介绍“挑战者”号近期航行中广泛采用的那台测深机即可。该装置外形见图 76，剖面见图 77。它是由肖特兰舰长在英国皇家海军“九头蛇”号（H.M.S. Hydra）上用过的装置改进而来，因此有时也叫作“九头蛇”机；不过，如今这种形制则归功于贝利上尉（Lieutenant Baillie）。
 
-This apparatus consists of a metal tube a, mostly of iron, five and-a-half feet in length, and two and-a-half inches in diameter. Its upper end is furnished with a brass cylinder, b, in which a heavy piece of iron works up and down, like a piston in a cylinder. At c, this iron is furnished with a shoulder, which carries the iron-wire sling to which the sinking-weights are attached. These sinkers, d, are made of iron, cast in the form of cylinders, each with a central hole; they are provided with teeth and notches, so as to fit one
+This apparatus consists of a metal tube a, mostly of iron, five and-a-half feet in length, and two and-a-half inches in diameter. Its upper end is furnished with a brass cylinder, b, in which a heavy piece of iron works up and down, like a piston in a cylinder. At c, this iron is furnished with a shoulder, which carries the iron-wire sling to which the sinking-weights are attached. These sinkers, d, are made of iron, cast in the form of cylinders, each with a central hole; they are provided with teeth and notches, so as to fit one Fig.
 
-这台装置由一根主要用铁制成的金属管 a 构成，长五英尺半，直径两英寸半。其上端装有一个黄铜圆筒 b，里面有一根沉重的铁柱像活塞在气缸里一样上下滑动。在 c 处，这根铁柱带有一个凸肩，用来承托悬挂沉锤的铁丝吊索。这些沉锤 d 是铸铁制成的圆筒，每个中央都开有一个圆孔；它们带有凸齿与凹口，以便彼此
-
-¹ Descriptions and figures of these instruments will be found in The Depths of the Sea, by Sir C. Wyville Thomson. The sounding apparatus itself may be seen in the Museum at South Kensington.
-
-¹ 关于这些仪器的说明与插图，可参阅 C·怀维尔·汤姆森爵士（Sir C. Wyville Thomson）所著《深海》（The Depths of the Sea）。该测深装置实物在南肯辛顿博物馆有陈列。
-
-Fig.
-
-图（原书图号漏识）
+这台装置由一根主要用铁制成的金属管 a 构成，长五英尺半，直径两英寸半。其上端装有一个黄铜圆筒 b，里面有一根沉重的铁柱像活塞在气缸里一样上下滑动。在 c 处，这根铁柱带有一个凸肩，用来承托悬挂沉锤的铁丝吊索。这些沉锤 d 是铸铁制成的圆筒，每个中央都开有一个圆孔；它们带有凸齿与凹口，以便彼此图（原书图号漏识）
 
 Fig.
 
@@ -54,21 +38,11 @@ into another; and thus several may be fitted together, forming a compact mass pe
 
 嵌合在一起；如此可将数个沉锤叠合，构成一个中央贯穿孔道的紧密整体，让金属管从中穿过。仪器下沉时，海水从管子 a 敞开的底端 e 涌入，再经上部的孔眼排出。一旦触底，金属管便扎入淤泥或其他底质之中，少量底质随即进入管内；底端 e 处装有一对向内开启的蝶形活门，可防止样本漏出。触及海床的瞬间，黄铜圆筒 b 被向上顶起，撞击铁活塞的凸肩 c，将吊索顶脱，从而释放重锤。这样，当系着仪器的测深线被收回时，回到水面的便只剩那根装满海底样本的金属管了。正是凭借此类仪器，人们才得以测得大洋深处的深度，并将海底样本带回水面供科学研究。
 
-The careful soundings made during these surveys revealed the remarkable configuration of the Atlantic sea-bed. This is shown in Fig. 78, which shows the contour of the floor of the sea between Valentia Island off Ireland, and St. John's in Newfoundland. It will be seen that there is a gradual downward slope from the Irish coast, for a distance of about 200 miles; then there is a more rapid descent,¹ leading to a vast undulating plain which stretches across the ocean, until it reaches a distance of about 300 miles from Newfoundland, and from thence it gradually ascends towards the American coast. This great submarine plain, which has been called the
+The careful soundings made during these surveys revealed the remarkable configuration of the Atlantic sea-bed. This is shown in Fig. 78, which shows the contour of the floor of the sea between Valentia Island off Ireland, and St. John's in Newfoundland. It will be seen that there is a gradual downward slope from the Irish coast, for a distance of about 200 miles; then there is a more rapid descent,¹ leading to a vast undulating plain which stretches across the ocean, until it reaches a distance of about 300 miles from Newfoundland, and from thence it gradually ascends towards the American coast. This great submarine plain, which has been called the "telegraph plateau," has a width of more than 1000 miles, and an average depth of more than 1000 fathoms. It is almost uniformly covered with a wide-spread deposit of fine creamy or greyish mud, generally called "ooze." When this mud is dried, it hardens into a grey friable substance, which may be used for writing on a board, as chalk is used. Moreover, when any acid is poured upon the mud, the greater part of it
 
-这些勘测中细致的测深工作，揭示了大西洋海床令人瞩目的地形轮廓。图 78 展示了爱尔兰近海的瓦伦西亚岛与纽芬兰圣约翰斯之间的海底剖面。可以看出，自爱尔兰海岸向外约 200 英里内，海床缓缓下倾；随后坡度转陡，¹ 由此降入一片横跨大洋、广袤而起伏平缓的平原，一直延伸至距纽芬兰约 300 英里处，此后又逐渐向美洲海岸缓升。这片辽阔的海底平原，便是人们所称的
+这些勘测中细致的测深工作，揭示了大西洋海床令人瞩目的地形轮廓。图 78 展示了爱尔兰近海的瓦伦西亚岛与纽芬兰圣约翰斯之间的海底剖面。可以看出，自爱尔兰海岸向外约 200 英里内，海床缓缓下倾；随后坡度转陡，¹ 由此降入一片横跨大洋、广袤而起伏平缓的平原，一直延伸至距纽芬兰约 300 英里处，此后又逐渐向美洲海岸缓升。这片辽阔的海底平原，便是人们所称的“电报海台”，宽度超过 1,000 英里，平均深度逾 1,000 浔（约合 1,829 米）。海台表面几乎均匀地覆盖着一层分布极广的细腻乳白色或浅灰色淤泥，通常称为“软泥”（ooze）。这种淤泥干燥后会硬化成一种灰色的易碎物质，像白垩一样能在黑板上写字。不仅如此，若将任何酸倒在这种淤泥上，它的大部分便会
 
-¹ In the diagram this descent looks like a steep cliff. But this is a deception arising from the exaggeration of the vertical height. Drawn to a true scale as in D, Fig. 78, the inclination of the slope is seen to be not more than 1 in 25, or that of a hill of moderate steepness. If it were a mere question of gradients, a waggon could be driven along the sea-bottom from Ireland to Newfoundland without any difficulty.
-
-¹ 在示意图中，这段下降看似悬崖峭壁，但这其实是垂直比例尺被夸大所造成的错觉。若像图 78 的 D 那样按真实比例绘制，便能看出这段斜坡的坡度不过 1 比 25，相当于一座坡度适中的小山。单就坡度而言，赶一辆四轮马车沿海底从爱尔兰一路驶向纽芬兰，也毫不费力。
-
-FORAMINIFERAL LAND.
-
-有孔虫造陆
-
-"telegraph plateau," has a width of more than 1000 miles, and an average depth of more than 1000 fathoms. It is almost uniformly covered with a wide-spread deposit of fine creamy or greyish mud, generally called "ooze." When this mud is dried, it hardens into a grey friable substance, which may be used for writing on a board, as chalk is used. Moreover, when any acid is poured upon the mud, the greater part of it
-
-“电报海台”，宽度超过 1,000 英里，平均深度逾 1,000 浔（约合 1,829 米）。海台表面几乎均匀地覆盖着一层分布极广的细腻乳白色或浅灰色淤泥，通常称为“软泥”（ooze）。这种淤泥干燥后会硬化成一种灰色的易碎物质，像白垩一样能在黑板上写字。不仅如此，若将任何酸倒在这种淤泥上，它的大部分便会
+![图 79：A. 泡抱球虫（Globigerina bulloides, D'Orb.）；B. 普生圆球虫（Orbulina universa, D'Orb.）；C. 颗石球；D. 颗石，侧面观与四分之三侧面观（据海克尔绘，放大倍率高得多）。](../docs/images/figures/fig-079.jpg)
 
 > Fig. 79 — A. Globigerina bulloides, D'Orb.; B. Orbulina universa, D'Orb.; C. A coccosphere; D. A coccolith, profile and three-quarters view (after Haeckel, much more highly magnified).
 >
@@ -78,21 +52,13 @@ dissolves with effervescence, just as a piece of chalk would do; and it can read
 
 起泡溶解，正如白垩一般；由此不难断定，这种软泥和白垩一样，主要由碳酸钙构成。
 
-This calcareous ooze, however, is not mere mineral matter; for, when a little is placed under the microscope, the greater part of it is seen to consist of such bodies as those represented in Fig. 79 A. Each of these consists of several globular chambers, one of which is smallest and one
+This calcareous ooze, however, is not mere mineral matter; for, when a little is placed under the microscope, the greater part of it is seen to consist of such bodies as those represented in Fig. 79 A. Each of these consists of several globular chambers, one of which is smallest and one largest, while the others are of intermediate dimensions, disposed around a common centre, and adherent together. Each chamber has an opening in the face which is turned towards the centre; and, in the living state, all the chambers are filled with a protoplasmic substance, which spreads over the surfaces of the chambers, and sends out long radiating contractile threads. The walls of the chambers are hard and brittle, from the large quantity of carbonate of lime which they contain; and, in the smaller chambers, they are very thin and quite transparent. In the larger, they become thick, and the outer part of their substance acquires a prismatic structure. In specimens taken from the sea with great care, the outer surfaces of the chambers are beset with long slender calcareous processes, like threads of glass; but these very readily break off.
 
-不过，这种钙质软泥并非纯粹的矿物质；因为只要取少许置于显微镜下，就会发现它的大部分是由图 79 A 所示的那类小体构成的。每一个这样的小体都由若干球形房室组成，其中一个最小，一个
+不过，这种钙质软泥并非纯粹的矿物质；因为只要取少许置于显微镜下，就会发现它的大部分是由图 79 A 所示的那类小体构成的。每一个这样的小体都由若干球形房室组成，其中一个最小，一个最大，其余的尺寸居中，环绕一个共同的中心排列，并彼此粘连。每个房室朝向中心的面上都有一个开口；活体状态下，所有房室里都充盈着原生质，它漫布于房室表面，并向外伸出细长、呈放射状且能收缩的细丝。由于含有大量碳酸钙，房室壁既硬且脆；在较小的房室里，室壁极薄且完全透明；到了较大的房室中，室壁变厚，其外层质地还会形成棱柱状结构。在极其谨慎地采自海中的标本上，房室的外表面密生着细长的钙质突起，宛如玻璃细丝，不过这些突起极易折断。
 
-largest, while the others are of intermediate dimensions, disposed around a common centre, and adherent together. Each chamber has an opening in the face which is turned towards the centre; and, in the living state, all the chambers are filled with a protoplasmic substance, which spreads over the surfaces of the chambers, and sends out long radiating contractile threads. The walls of the chambers are hard and brittle, from the large quantity of carbonate of lime which they contain; and, in the smaller chambers, they are very thin and quite transparent. In the larger, they become thick, and the outer part of their substance acquires a prismatic structure. In specimens taken from the sea with great care, the outer surfaces of the chambers are beset with long slender calcareous processes, like threads of glass; but these very readily break off.
+The bodies thus described are the skeletons of animals of a very simple character, known as Globigerina bulloides, belonging to the group which has been named the Foraminifera,¹ in consequence of the numerous perforations usually visible in their hard parts. It has been a question whether the Globigerinæ live and die at the bottom of the sea, where their skeletons are found; or, whether they live at the surface, and the shells in the ooze are therefore merely the skeletons of those which have died at the surface, and have thence fallen to the bottom. The investigations of the Challenger have now placed it beyond doubt that, whether any of them live at the bottom or not, they certainly swarm in prodigious numbers at, and a few fathoms below, the surface. They were taken by the tow-net, in all latitudes, over an area extending for between 50° and 60° on both sides of the equator; and though they abounded most in warm and temperate climates, they were not entirely ¹ Foraminifera, Lat. foramen, an aperture; and fero, I carry. absent towards the northern or the southern limits of this range.
 
-最大，其余的尺寸居中，环绕一个共同的中心排列，并彼此粘连。每个房室朝向中心的面上都有一个开口；活体状态下，所有房室里都充盈着原生质，它漫布于房室表面，并向外伸出细长、呈放射状且能收缩的细丝。由于含有大量碳酸钙，房室壁既硬且脆；在较小的房室里，室壁极薄且完全透明；到了较大的房室中，室壁变厚，其外层质地还会形成棱柱状结构。在极其谨慎地采自海中的标本上，房室的外表面密生着细长的钙质突起，宛如玻璃细丝，不过这些突起极易折断。
-
-The bodies thus described are the skeletons of animals of a very simple character, known as Globigerina bulloides, belonging to the group which has been named the Foraminifera,¹ in consequence of the numerous perforations usually visible in their hard parts. It has been a question whether the Globigerinæ live and die at the bottom of the sea, where their skeletons are found; or, whether they live at the surface, and the shells in the ooze are therefore merely the skeletons of those which have died at the surface, and have thence fallen to the bottom. The investigations of the Challenger have now placed it beyond doubt that, whether any of them live at the bottom or not, they certainly swarm in prodigious numbers at, and a few fathoms below, the surface. They were taken by the tow-net, in all latitudes, over an area extending for between 50° and 60° on both sides of the equator; and though they abounded most in warm and temperate climates, they were not entirely ¹ Foraminifera, Lat. foramen, an aperture; and fero, I carry.
-
-上述这些小体，是一种构造极为简单的动物的骨骼，这种动物称为泡抱球虫（Globigerina bulloides），隶属于有孔虫类（Foraminifera）¹——之所以如此命名，是因为它们的硬质部分上通常可见许多细孔。长期以来，学界一直存疑：抱球虫究竟是在发现其骨骼的海底生存和死去，还是生活在海面，而软泥中的壳体只是它们死在海面后沉落海底的遗骸？“挑战者”号的调查如今已确凿无误地证明：无论海底是否确有抱球虫生存，它们在海面及海面以下数浔深处必定成群结队、数量惊人。人们用拖网在各纬度都捕捞到了它们，分布区域从赤道向南北两侧各延伸 50° 至 60°；尽管它们在温暖与温带气候的海域最为繁盛，却也并非完全〔¹ 原注：Foraminifera（有孔虫）源自拉丁语 foramen（孔口）与 fero（携带、具有）。〕
-
-absent towards the northern or the southern limits of this range.
-
-16 章］有孔虫造陆　267　绝迹于这一分布区的北缘或南缘附近。
+上述这些小体，是一种构造极为简单的动物的骨骼，这种动物称为泡抱球虫（Globigerina bulloides），隶属于有孔虫类（Foraminifera）¹——之所以如此命名，是因为它们的硬质部分上通常可见许多细孔。长期以来，学界一直存疑：抱球虫究竟是在发现其骨骼的海底生存和死去，还是生活在海面，而软泥中的壳体只是它们死在海面后沉落海底的遗骸？“挑战者”号的调查如今已确凿无误地证明：无论海底是否确有抱球虫生存，它们在海面及海面以下数浔深处必定成群结队、数量惊人。人们用拖网在各纬度都捕捞到了它们，分布区域从赤道向南北两侧各延伸 50° 至 60°；尽管它们在温暖与温带气候的海域最为繁盛，却也并非完全〔¹ 原注：Foraminifera（有孔虫）源自拉丁语 foramen（孔口）与 fero（携带、具有）。〕16 章］有孔虫造陆　267　绝迹于这一分布区的北缘或南缘附近。
 
 Over the whole of this enormous extent of the ocean, therefore, we must imagine an incessant rain of Globigerina shells; which, after falling from the surface, through perhaps two or three miles of sea-water, at length rest in, and add to, the ooze at the bottom. It is probably an over-estimate if we assume that the average bulk of the calcareous matter contained in each full grown Globigerina amounts to 1/1,000,000th of a cubic inch. Nevertheless, the example of the effect of pluvial denudation, however slow and insignificant the wear and tear of rain and rivers on dry land may appear to be, when continued through long ages, in destroying the solids of the globe, prepares the mind to view, in this incessant downpour of lime-drizzle, a no less potent agent of reconstruction. If we suppose that the total thickness of the deposit of solid matter on the sea-bottom, arising from the foraminiferal shower, is as much as one-tenth of an inch a year; then, if the present state of the Atlantic and Pacific oceans has existed for only 100,000 years, this apparently unimportant operation will have sufficed to cover their floors with a bed of limestone no less than eight hundred feet thick.
 
@@ -130,13 +96,9 @@ There can be no doubt that the foraminiferal shower falls over the area, occupie
 
 毫无疑问，有孔虫壳雨同样会持续不断地落在灰色软泥和红黏土所占据的海域，与别处并无二致。那么，这些介壳究竟到哪里去了呢？看来我们只能得出一个无可回避的结论：构成介壳的钙质物质被溶解掉了。抱球虫如此微小，其骨骼要想穿过覆盖在深邃海底上方那三四英里（约 4.8 至 6.4 公里）深的海水沉落下去，势必耗费漫长的时间。而海水中含有大量碳酸，况且前文早已讲明，碳酸钙——尤其是极其细微的碳酸钙——能够溶解于这种含碳酸的水中。因此，极有可能发生的情形是：这场有孔虫壳雨在抵达海底之前便已部分重新溶解；而且在其他条件相同的情况下，海水越深，以此方式损失的介壳也就越多。
 
-The difficulty is to understand, not why the Globigerinæ should disappear from the bottom of the very deep parts of the ocean, but why the process of solution should be so
+The difficulty is to understand, not why the Globigerinæ should disappear from the bottom of the very deep parts of the ocean, but why the process of solution should be so [chap. much hastened, at depths between 2,500 and 3,000 fathoms, that an abundant residuum of undissolved shells is left at the former depth, and none at all at the latter. Here is a question which cannot as yet be answered.
 
-真正难以理解的，并不是抱球虫何以会从大洋极深处的海底消失，而是溶解过程何以会
-
-[chap. much hastened, at depths between 2,500 and 3,000 fathoms, that an abundant residuum of undissolved shells is left at the former depth, and none at all at the latter. Here is a question which cannot as yet be answered.
-
-在 2,500 浔至 3,000 浔（约 4,572 至 5,486 米）的深度之间加快得如此显著，以致在前一深度尚有大量未溶解的介壳残留，到了后一深度却已荡然无存。这个问题，迄今仍无法解答。
+真正难以理解的，并不是抱球虫何以会从大洋极深处的海底消失，而是溶解过程何以会在 2,500 浔至 3,000 浔（约 4,572 至 5,486 米）的深度之间加快得如此显著，以致在前一深度尚有大量未溶解的介壳残留，到了后一深度却已荡然无存。这个问题，迄今仍无法解答。
 
 Again, what is the "red clay" which takes the place of the Globigerina ooze? It has been suggested that it is the residuum left after the Globigerinæ have been dissolved; but there is no sufficient evidence that pure and clean Globigerina shells contain any appreciable proportion of such mineral matter.
 
@@ -154,6 +116,15 @@ It would, in fact, be a highly "fossiliferous" limestone with more or less silex
 
 事实上，这将是一种高度“富含化石”的石灰岩，岩体中或多或少散布着以放射虫骨骼和海绵骨针形态存在的硅质，在地壳的构成中无疑会成为一个规模与分量皆不容小觑的组成部分。
 
+
+## 原著脚注
+
+- ¹ 这道堡礁的面积估计为 33,000 平方英里；苏格兰面积为 31,324 平方英里。  
+  *¹ The area of the barrier-reef is estimated to be 33,000 square miles; that of Scotland is 31,324 square miles.*
+- ¹ 关于这些仪器的说明与插图，可参阅 C·怀维尔·汤姆森爵士（Sir C. Wyville Thomson）所著《深海》（The Depths of the Sea）。该测深装置实物在南肯辛顿博物馆有陈列。  
+  *¹ Descriptions and figures of these instruments will be found in The Depths of the Sea, by Sir C. Wyville Thomson. The sounding apparatus itself may be seen in the Museum at South Kensington.*
+- ¹ 在示意图中，这段下降看似悬崖峭壁，但这其实是垂直比例尺被夸大所造成的错觉。若像图 78 的 D 那样按真实比例绘制，便能看出这段斜坡的坡度不过 1 比 25，相当于一座坡度适中的小山。单就坡度而言，赶一辆四轮马车沿海底从爱尔兰一路驶向纽芬兰，也毫不费力。  
+  *¹ In the diagram this descent looks like a steep cliff. But this is a deception arising from the exaggeration of the vertical height. Drawn to a true scale as in D, Fig. 78, the inclination of the slope is seen to be not more than 1 in 25, or that of a hill of moderate steepness. If it were a mere question of gradients, a waggon could be driven along the sea-bottom from Ireland to Newfoundland without any difficulty.*
 
 ## 历史地名与现代视角译注
 

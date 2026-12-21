@@ -2,7 +2,7 @@
   "number": 0,
   "en_title": "Preface",
   "zh_title": "序言",
-  "paragraph_count": 23,
+  "paragraph_count": 22,
   "zh_chars": 2215,
   "paragraphs": [
     {
@@ -80,14 +80,8 @@
     {
       "id": "c00-p014",
       "kind": "p",
-      "en": "In preparing the substance of the lectures for the press,",
-      "zh": "在将讲演内容整理定稿、准备付印的过程中，"
-    },
-    {
-      "id": "c00-p015",
-      "kind": "p",
-      "en": "Mr. Rudler has entirely fulfilled my expectations, and has made many valuable suggestions and additions. I have entirely re-written such parts of the work as I thought I could improve; I have added to others; and I have carefully revised the proofs of every chapter.",
-      "zh": "拉德勒先生完全不负我的期望，提出了许多宝贵的建议并补充了不少内容。凡是我觉得尚可改进之处，我都已全部重写；其余部分也有所增补；每一章的校样，我都仔细审校了一遍。"
+      "en": "In preparing the substance of the lectures for the press, Mr. Rudler has entirely fulfilled my expectations, and has made many valuable suggestions and additions. I have entirely re-written such parts of the work as I thought I could improve; I have added to others; and I have carefully revised the proofs of every chapter.",
+      "zh": "在将讲演内容整理定稿、准备付印的过程中，拉德勒先生完全不负我的期望，提出了许多宝贵的建议并补充了不少内容。凡是我觉得尚可改进之处，我都已全部重写；其余部分也有所增补；每一章的校样，我都仔细审校了一遍。"
     },
     {
       "id": "c00-p016",
@@ -144,6 +138,7 @@
       "zh": "伦敦，1880 年 6 月"
     }
   ],
+  "footnotes": [],
   "notes": [
     {
       "term": "Physiography（自然地理学）",

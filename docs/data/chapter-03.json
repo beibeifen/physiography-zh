@@ -2,8 +2,8 @@
   "number": 3,
   "en_title": "Rain and Dew",
   "zh_title": "雨与露",
-  "paragraph_count": 76,
-  "zh_chars": 8208,
+  "paragraph_count": 36,
+  "zh_chars": 7722,
   "paragraphs": [
     {
       "id": "c03-p001",
@@ -14,14 +14,8 @@
     {
       "id": "c03-p002",
       "kind": "p",
-      "en": "It is instructive to observe the dense clouds of steam which roll forth from the spout of a kettle of boiling water, or from the escape-pipe of a steam-engine. In most cases, nothing can be seen close to the point from which the vapour issues, and it is only at some distance from this point that the white clouds first make their appearance. But, since that intervening space lies directly in the path of the issuing vapour, it is clear that it must be traversed by steam, though the eye fails to detect it. In fact, the steam, or watery vapour, when pure and uncondensed, is as transparent, as colourless, and as invisible as the air we breathe or the gas we burn. It is only when the vapour",
-      "zh": "观察从沸水壶嘴或蒸汽机排汽管滚滚涌出的浓密蒸汽团，是一件颇有启发的事。多数情况下，紧挨着水汽喷出的出口处什么也看不见，要离开出口一段距离，白雾般的云团才会显现出来。然而，中间那段空隙正处在喷出水汽的路径上，可见其中必然有蒸汽穿过，只是肉眼无从察觉罢了。事实上，纯净且未凝结的蒸汽（即水蒸气）像我们呼吸的空气、燃烧的煤气一样透明、无色、不可见。只有当水蒸气"
-    },
-    {
-      "id": "c03-p004",
-      "kind": "p",
-      "en": "is partially condensed, and therefore ceases to be true vapour, that it appears in those cloud-like forms which are popularly called \"steam.\" Could you look into the interior of a kettle or of a boiler from which clouds of so-called steam are issuing, you would see absolutely nothing in the space above the boiling water. It is only necessary to boil water in a glass vessel, such as a Florence flask, in order to observe that the steam remains invisible until exposed to some chilling influence, such as that of a body of cold air.",
-      "zh": "发生部分凝结、从而不再是真正的水蒸气时，它才会呈现出人们俗称“蒸汽”的那种云雾形态。假如你能窥见正在喷吐所谓“蒸汽”云团的水壶或锅炉内部，便会发现沸水上方的空间里其实什么也看不见。只要在玻璃容器（如佛罗伦萨烧瓶）里把水煮沸，就能观察到蒸汽在受到冷空气之类的冷却作用之前，始终是无形不可见的。"
+      "en": "It is instructive to observe the dense clouds of steam which roll forth from the spout of a kettle of boiling water, or from the escape-pipe of a steam-engine. In most cases, nothing can be seen close to the point from which the vapour issues, and it is only at some distance from this point that the white clouds first make their appearance. But, since that intervening space lies directly in the path of the issuing vapour, it is clear that it must be traversed by steam, though the eye fails to detect it. In fact, the steam, or watery vapour, when pure and uncondensed, is as transparent, as colourless, and as invisible as the air we breathe or the gas we burn. It is only when the vapour is partially condensed, and therefore ceases to be true vapour, that it appears in those cloud-like forms which are popularly called \"steam.\" Could you look into the interior of a kettle or of a boiler from which clouds of so-called steam are issuing, you would see absolutely nothing in the space above the boiling water. It is only necessary to boil water in a glass vessel, such as a Florence flask, in order to observe that the steam remains invisible until exposed to some chilling influence, such as that of a body of cold air.",
+      "zh": "观察从沸水壶嘴或蒸汽机排汽管滚滚涌出的浓密蒸汽团，是一件颇有启发的事。多数情况下，紧挨着水汽喷出的出口处什么也看不见，要离开出口一段距离，白雾般的云团才会显现出来。然而，中间那段空隙正处在喷出水汽的路径上，可见其中必然有蒸汽穿过，只是肉眼无从察觉罢了。事实上，纯净且未凝结的蒸汽（即水蒸气）像我们呼吸的空气、燃烧的煤气一样透明、无色、不可见。只有当水蒸气发生部分凝结、从而不再是真正的水蒸气时，它才会呈现出人们俗称“蒸汽”的那种云雾形态。假如你能窥见正在喷吐所谓“蒸汽”云团的水壶或锅炉内部，便会发现沸水上方的空间里其实什么也看不见。只要在玻璃容器（如佛罗伦萨烧瓶）里把水煮沸，就能观察到蒸汽在受到冷空气之类的冷却作用之前，始终是无形不可见的。"
     },
     {
       "id": "c03-p005",
@@ -44,14 +38,8 @@
     {
       "id": "c03-p008",
       "kind": "p",
-      "en": "When a current of warm air, laden with moisture, rises from the surface of the earth, and reaches the higher and colder regions, the uppermost portion of the ascending current deposits its moisture in visible form, and thus produces a cloud, supported at the top of an invisible column. If the temperature fall, or the course of the current be arrested, the cloud descends, and regaining the lower and warmer regions, returns to its original state of invisible vapour, and thus becomes dissipated. Observe the clouds of steam which issue from the chimney of a locomotive engine, and you will see that as they float away in the air they gradually disappear. The minute particles",
-      "zh": "当一股饱含水汽的暖气流从地面升起，抵达更高、更冷的区域时，上升气流的顶端部分便会将所携水汽以可见形态析出，从而形成一朵仿佛托举在无形气柱顶端的云。倘若温度下降，或者上升气流受阻停歇，这朵云就会下沉；一旦重新回到较低、较暖的区域，它便又复归为原本不可见的水蒸气，就此消散。观察一下蒸汽机车烟囱喷出的蒸汽云团吧，你会看到它们在空气中飘散时渐渐消失不见。构成这些蒸汽云团的微小"
-    },
-    {
-      "id": "c03-p010",
-      "kind": "p",
-      "en": "of water of which they are composed, in fact, are speedily converted into invisible vapour, and mingle with the atmosphere; and the drier and hotter the air happens to be, the more rapidly does this change take place.",
-      "zh": "水粒，事实上会迅速转化为不可见的水蒸气，混入大气之中；而且空气越干热，这种转化就发生得越迅速。"
+      "en": "When a current of warm air, laden with moisture, rises from the surface of the earth, and reaches the higher and colder regions, the uppermost portion of the ascending current deposits its moisture in visible form, and thus produces a cloud, supported at the top of an invisible column. If the temperature fall, or the course of the current be arrested, the cloud descends, and regaining the lower and warmer regions, returns to its original state of invisible vapour, and thus becomes dissipated. Observe the clouds of steam which issue from the chimney of a locomotive engine, and you will see that as they float away in the air they gradually disappear. The minute particles of water of which they are composed, in fact, are speedily converted into invisible vapour, and mingle with the atmosphere; and the drier and hotter the air happens to be, the more rapidly does this change take place.",
+      "zh": "当一股饱含水汽的暖气流从地面升起，抵达更高、更冷的区域时，上升气流的顶端部分便会将所携水汽以可见形态析出，从而形成一朵仿佛托举在无形气柱顶端的云。倘若温度下降，或者上升气流受阻停歇，这朵云就会下沉；一旦重新回到较低、较暖的区域，它便又复归为原本不可见的水蒸气，就此消散。观察一下蒸汽机车烟囱喷出的蒸汽云团吧，你会看到它们在空气中飘散时渐渐消失不见。构成这些蒸汽云团的微小水粒，事实上会迅速转化为不可见的水蒸气，混入大气之中；而且空气越干热，这种转化就发生得越迅速。"
     },
     {
       "id": "c03-p011",
@@ -62,68 +50,20 @@
     {
       "id": "c03-p012",
       "kind": "p",
-      "en": "So fantastic and varied are the forms presented by clouds that they seem, at first sight, to defy scientific classification. In 1802, however, Mr. Luke Howard, an eminent meteorologist, proposed, in an essay On the Modifications of Clouds, a system of nomenclature and classification, which has since been so commonly adopted that his terms are frequently used, even in popular descriptions of scenery. Reference to Plate III. will convey a better idea of the typical forms of clouds than could be got from any long technical descriptions.¹",
-      "zh": "云的形态奇幻多变，乍看之下似乎难以用科学方法加以分类。然而在 1802 年，杰出的气象学家卢克·霍华德先生在《论云的形态变化》（On the Modifications of Clouds）一文中提出了一套命名与分类体系。此后这套体系广为采用，以致他创用的术语甚至常见于通俗的写景文字之中。参阅图版三，比阅读任何冗长的专业描述都能更直观地领会各种典型的云形。¹"
-    },
-    {
-      "id": "c03-p013",
-      "kind": "p",
-      "en": "Delicate white fleecy clouds may often be seen floating in the upper regions of the atmosphere, where they are arranged in groups running in more or less parallel directions. Frequently a cloud of this class will present the appearance of hair, or feather, with its fibres curled, and hence it has received the name of cirrus.² The cirrus clouds are always lofty, sometimes as much as ten miles above the surface of the earth; and, being wafted along by currents in the upper regions of the atmosphere, they may often be seen to move in",
-      "zh": "我们常能看见纤柔洁白、如羊毛絮般的云飘浮在大气高层，成群地大致沿平行方向排布。这类云往往形似发丝或羽毛，其纤维微微卷曲，因此得名“卷云”（cirrus）。² 卷云的位置始终很高，有时高达地表以上十英里（约 16 千米）；由于随高空气流飘移，人们常能看到它们朝着"
-    },
-    {
-      "id": "c03-p014",
-      "kind": "p",
-      "en": "¹ These figures are partly taken from Instructions in the Use of Meteorological Instruments, by R. H. Scott, M.A., F.R.S. 1875.",
-      "zh": "¹ 这些插图部分取材于文学硕士、英国皇家学会会员 R·H·斯科特（R. H. Scott）1875 年所著的《气象仪器使用指南》（Instructions in the Use of Meteorological Instruments）。"
-    },
-    {
-      "id": "c03-p015",
-      "kind": "p",
-      "en": "² Cirrus, a curl.",
-      "zh": "² Cirrus（拉丁语），意为“一缕鬈发”。"
-    },
-    {
-      "id": "c03-p017",
-      "kind": "p",
-      "en": "a direction opposite to that of the wind which happens to be blowing over the surface. It is these clouds that are supposed to be made up of minute ice-particles (p. 41), since they produce, when they come between us and the sun or moon, those coloured circles which are known as halos.",
-      "zh": "与地面当时风向相反的方向移动。人们认为正是这类云由微小的冰粒构成（见第 41 页），因为当它们飘至我们与太阳或月亮之间时，会产生那些被称为“晕”的彩色光环。"
+      "en": "So fantastic and varied are the forms presented by clouds that they seem, at first sight, to defy scientific classification. In 1802, however, Mr. Luke Howard, an eminent meteorologist, proposed, in an essay On the Modifications of Clouds, a system of nomenclature and classification, which has since been so commonly adopted that his terms are frequently used, even in popular descriptions of scenery. Reference to Plate III. will convey a better idea of the typical forms of clouds than could be got from any long technical descriptions.¹ Delicate white fleecy clouds may often be seen floating in the upper regions of the atmosphere, where they are arranged in groups running in more or less parallel directions. Frequently a cloud of this class will present the appearance of hair, or feather, with its fibres curled, and hence it has received the name of cirrus.² The cirrus clouds are always lofty, sometimes as much as ten miles above the surface of the earth; and, being wafted along by currents in the upper regions of the atmosphere, they may often be seen to move in a direction opposite to that of the wind which happens to be blowing over the surface. It is these clouds that are supposed to be made up of minute ice-particles (p. 41), since they produce, when they come between us and the sun or moon, those coloured circles which are known as halos.",
+      "zh": "云的形态奇幻多变，乍看之下似乎难以用科学方法加以分类。然而在 1802 年，杰出的气象学家卢克·霍华德先生在《论云的形态变化》（On the Modifications of Clouds）一文中提出了一套命名与分类体系。此后这套体系广为采用，以致他创用的术语甚至常见于通俗的写景文字之中。参阅图版三，比阅读任何冗长的专业描述都能更直观地领会各种典型的云形。¹我们常能看见纤柔洁白、如羊毛絮般的云飘浮在大气高层，成群地大致沿平行方向排布。这类云往往形似发丝或羽毛，其纤维微微卷曲，因此得名“卷云”（cirrus）。² 卷云的位置始终很高，有时高达地表以上十英里（约 16 千米）；由于随高空气流飘移，人们常能看到它们朝着与地面当时风向相反的方向移动。人们认为正是这类云由微小的冰粒构成（见第 41 页），因为当它们飘至我们与太阳或月亮之间时，会产生那些被称为“晕”的彩色光环。"
     },
     {
       "id": "c03-p018",
       "kind": "p",
-      "en": "Very different from the cirrus is the well-known cumulus,³ a dense cloud which forms towering heaps of convex or concave form resting on a nearly horizontal base. Different again are the continuous sheets of cloud which are often to be seen extending widely in a horizontal direction, and are known consequently as the stratus.⁴",
-      "zh": "与卷云截然不同的，是人们熟知的“积云”（cumulus）³——这是一种浓密的云，底面近乎水平，向上堆叠成轮廓或凸或凹的高耸云堆。还有一种同样截然不同的云，是常见于水平方向上广为铺展的连续云层，因而得名“层云”（stratus）。⁴"
-    },
-    {
-      "id": "c03-p019",
-      "kind": "p",
-      "en": "It often happens that the clouds under observation will not fall into any place in the foregoing classification. Instead of belonging definitely to any one class they may combine the characters of two or more groups, and in such cases expressive designations are framed by combining the preceding elementary terms. Thus, the beautiful effect of what is known popularly as the \"mackerel sky\" is due to numerous detached clouds of the composite forms termed cirro-cumulus. In like manner we may have a cirro-stratus and a cumulo-stratus, but such words sufficiently explain themselves. The dull rain-cloud, termed the nimbus,⁵ is a composite form sometimes described as a cumulo-cirrostratus. It is the dark grey cloud, or system of clouds, from which rain is actually falling. Before leaving the nomenclature of clouds, it may be useful to remark that the term scud is frequently applied to any loose detached clouds which drift rapidly before the wind.",
-      "zh": "我们观察到的云，常常无法归入上述分类中的任何一类。它们可能并不明确属于哪一类，而是兼有两类乃至多类云的特征；遇到这种情况，便将前述基本术语组合起来，构成贴切传神的名称。例如，俗称“鱼鳞天”的美景，就是由无数分散的复合云形——卷积云（cirro-cumulus）——造成的。同样，还有卷层云（cirro-stratus）和积层云（cumulo-stratus），这些名称望文生义，便不言自明。那种色泽暗沉、称为“雨云”（nimbus）⁵的降水云，也是一种复合云形，有时被描述为积卷层云（cumulo-cirrostratus）；它正是实际正在降雨的深灰色云块或云系。在结束云的命名介绍之前，还有一点值得一说：任何松散孤立、随风疾驰的云片，常常都被称为“飞云”（scud）。"
+      "en": "Very different from the cirrus is the well-known cumulus,³ a dense cloud which forms towering heaps of convex or concave form resting on a nearly horizontal base. Different again are the continuous sheets of cloud which are often to be seen extending widely in a horizontal direction, and are known consequently as the stratus.⁴ It often happens that the clouds under observation will not fall into any place in the foregoing classification. Instead of belonging definitely to any one class they may combine the characters of two or more groups, and in such cases expressive designations are framed by combining the preceding elementary terms. Thus, the beautiful effect of what is known popularly as the \"mackerel sky\" is due to numerous detached clouds of the composite forms termed cirro-cumulus. In like manner we may have a cirro-stratus and a cumulo-stratus, but such words sufficiently explain themselves. The dull rain-cloud, termed the nimbus,⁵ is a composite form sometimes described as a cumulo-cirrostratus. It is the dark grey cloud, or system of clouds, from which rain is actually falling. Before leaving the nomenclature of clouds, it may be useful to remark that the term scud is frequently applied to any loose detached clouds which drift rapidly before the wind.",
+      "zh": "与卷云截然不同的，是人们熟知的“积云”（cumulus）³——这是一种浓密的云，底面近乎水平，向上堆叠成轮廓或凸或凹的高耸云堆。还有一种同样截然不同的云，是常见于水平方向上广为铺展的连续云层，因而得名“层云”（stratus）。⁴我们观察到的云，常常无法归入上述分类中的任何一类。它们可能并不明确属于哪一类，而是兼有两类乃至多类云的特征；遇到这种情况，便将前述基本术语组合起来，构成贴切传神的名称。例如，俗称“鱼鳞天”的美景，就是由无数分散的复合云形——卷积云（cirro-cumulus）——造成的。同样，还有卷层云（cirro-stratus）和积层云（cumulo-stratus），这些名称望文生义，便不言自明。那种色泽暗沉、称为“雨云”（nimbus）⁵的降水云，也是一种复合云形，有时被描述为积卷层云（cumulo-cirrostratus）；它正是实际正在降雨的深灰色云块或云系。在结束云的命名介绍之前，还有一点值得一说：任何松散孤立、随风疾驰的云片，常常都被称为“飞云”（scud）。"
     },
     {
       "id": "c03-p020",
       "kind": "p",
-      "en": "In meteorological reports, it is convenient to express approximately the proportion of sky which, at any given time, is covered by cloud. This is effected by using an",
-      "zh": "在气象报告中，为简便起见，通常以近似方式表示某一时刻云层遮蔽天空的比例。这一做法借助的是一套"
-    },
-    {
-      "id": "c03-p021",
-      "kind": "p",
-      "en": "³ Cumulus, a heap. ⁴ Stratus or stratum, a bed.",
-      "zh": "³ Cumulus（拉丁语），意为“堆积物”。⁴ Stratus 或 stratum（拉丁语），意为“床”或“铺展的层”。"
-    },
-    {
-      "id": "c03-p022",
-      "kind": "p",
-      "en": "⁵ Nimbus, a rain-cloud.",
-      "zh": "⁵ Nimbus（拉丁语），意为“雨云”。"
-    },
-    {
-      "id": "c03-p024",
-      "kind": "p",
-      "en": "arbitrary scale. Thus, a clear blue sky is represented by a cipher, while a sky completely obscured is designated by 10; the intermediate numbers from 0 to 10 being used to express varying proportions of cloudiness.",
-      "zh": "人为设定的标度。具体而言，万里无云的晴空用“0”表示，而完全被云遮蔽的天空则记为“10”；0 与 10 之间的各中间数字，用来表示不同程度的云量。"
+      "en": "In meteorological reports, it is convenient to express approximately the proportion of sky which, at any given time, is covered by cloud. This is effected by using an arbitrary scale. Thus, a clear blue sky is represented by a cipher, while a sky completely obscured is designated by 10; the intermediate numbers from 0 to 10 being used to express varying proportions of cloudiness.",
+      "zh": "在气象报告中，为简便起见，通常以近似方式表示某一时刻云层遮蔽天空的比例。这一做法借助的是一套人为设定的标度。具体而言，万里无云的晴空用“0”表示，而完全被云遮蔽的天空则记为“10”；0 与 10 之间的各中间数字，用来表示不同程度的云量。"
     },
     {
       "id": "c03-p025",
@@ -134,20 +74,8 @@
     {
       "id": "c03-p026",
       "kind": "p",
-      "en": "Whenever moist air near the surface of the earth has its temperature sufficiently reduced, the moisture may be condensed as mist or fog. Thus fogs almost constantly hang over the banks off the coast of Newfoundland, where they are produced by the warm moist air of the Gulf Stream¹ coming in contact with the cold air of the Labrador current. In like manner, icebergs are often attended by fogs, simply because the mass of ice cools the surrounding air, and thus precipitates its moisture. Mountains, again, are frequently enveloped in mist, since the warm air, on being driven up the slope of the hill, becomes chilled to",
-      "zh": "每当地表附近的湿润空气温度降得足够低时，其中的水汽便可能凝结成霭或雾。纽芬兰沿岸的浅滩上空几乎常年大雾弥漫，正是因为墨西哥湾暖流¹上空的暖湿空气与拉布拉多寒流上空的冷空气在此相遇。同样，冰山周围也常常雾气缭绕，道理很简单：巨大的冰体冷却了四周的空气，促使其中的水汽凝结析出。群山之所以时常为雾霭所笼罩，则是因为暖空气被迫沿山坡抬升时，会冷却到"
-    },
-    {
-      "id": "c03-p027",
-      "kind": "p",
-      "en": "¹ It will be explained in Chapter XI. that the Gulf Stream is a body of warm water which flows from the Gulf of Mexico across the Atlantic Ocean; the Labrador current is a body of cold water coming down from the north along the coast of Labrador.",
-      "zh": "¹ 第十一章将说明：墨西哥湾暖流是一股从墨西哥湾横越大西洋的暖水；拉布拉多寒流是一股自北向南沿拉布拉多海岸流下的冷水。"
-    },
-    {
-      "id": "c03-p029",
-      "kind": "p",
-      "en": "the point at which its moisture is partially condensed. So too the position of a river is often marked by mist; and this whether the water be colder or warmer than the overlying air: in the former case, the air is cooled down by contact with the water, and its moisture discharged; in the latter case, the warm water yields more vapour than the air can retain at the given temperature. The British Isles, washed by warm water on their western shores, are peculiarly subject to fogs; and, of all places, large towns seated on rivers are the most affected, since the artificial heat, coupled with the moisture of the air over the river, produces conditions favourable to the formation of fogs whenever the air becomes sufficiently cooled. The proverbial London fog owes its density and darkness to the smoke, or particles of carbonaceous matter, disseminated through the atmosphere and mingled with the partially condensed water.",
-      "zh": "水汽开始部分凝结的温度。同样，河流的所在也常由薄雾显现出来，无论河水比上方的空气更冷还是更暖皆然：在前一种情况下，空气与冷水接触而降温，水汽随之凝结析出；在后一种情况下，暖水蒸发出的水汽超过了空气在当时温度下所能容纳的限度。不列颠群岛西岸受暖水冲刷，因而格外多雾；而各地之中，又以濒河而建的大城镇受影响最深——只要空气冷却得足够充分，人为散发的热量加上河面上空的湿润空气，便为起雾提供了有利条件。素以浓重昏暗著称的伦敦雾，正是由于散布在大气中的烟尘——即碳质微粒——与部分凝结的水分混杂在一起所致。"
+      "en": "Whenever moist air near the surface of the earth has its temperature sufficiently reduced, the moisture may be condensed as mist or fog. Thus fogs almost constantly hang over the banks off the coast of Newfoundland, where they are produced by the warm moist air of the Gulf Stream¹ coming in contact with the cold air of the Labrador current. In like manner, icebergs are often attended by fogs, simply because the mass of ice cools the surrounding air, and thus precipitates its moisture. Mountains, again, are frequently enveloped in mist, since the warm air, on being driven up the slope of the hill, becomes chilled to the point at which its moisture is partially condensed. So too the position of a river is often marked by mist; and this whether the water be colder or warmer than the overlying air: in the former case, the air is cooled down by contact with the water, and its moisture discharged; in the latter case, the warm water yields more vapour than the air can retain at the given temperature. The British Isles, washed by warm water on their western shores, are peculiarly subject to fogs; and, of all places, large towns seated on rivers are the most affected, since the artificial heat, coupled with the moisture of the air over the river, produces conditions favourable to the formation of fogs whenever the air becomes sufficiently cooled. The proverbial London fog owes its density and darkness to the smoke, or particles of carbonaceous matter, disseminated through the atmosphere and mingled with the partially condensed water.",
+      "zh": "每当地表附近的湿润空气温度降得足够低时，其中的水汽便可能凝结成霭或雾。纽芬兰沿岸的浅滩上空几乎常年大雾弥漫，正是因为墨西哥湾暖流¹上空的暖湿空气与拉布拉多寒流上空的冷空气在此相遇。同样，冰山周围也常常雾气缭绕，道理很简单：巨大的冰体冷却了四周的空气，促使其中的水汽凝结析出。群山之所以时常为雾霭所笼罩，则是因为暖空气被迫沿山坡抬升时，会冷却到水汽开始部分凝结的温度。同样，河流的所在也常由薄雾显现出来，无论河水比上方的空气更冷还是更暖皆然：在前一种情况下，空气与冷水接触而降温，水汽随之凝结析出；在后一种情况下，暖水蒸发出的水汽超过了空气在当时温度下所能容纳的限度。不列颠群岛西岸受暖水冲刷，因而格外多雾；而各地之中，又以濒河而建的大城镇受影响最深——只要空气冷却得足够充分，人为散发的热量加上河面上空的湿润空气，便为起雾提供了有利条件。素以浓重昏暗著称的伦敦雾，正是由于散布在大气中的烟尘——即碳质微粒——与部分凝结的水分混杂在一起所致。"
     },
     {
       "id": "c03-p030",
@@ -158,14 +86,8 @@
     {
       "id": "c03-p031",
       "kind": "p",
-      "en": "What does a meteorologist mean when he says, in his technical language, that the annual rainfall in London is about 24 inches? By such a statement he means, simply, that if all the rain which falls on any level piece of ground in London during an average year could be collected — none being lost by drying up, none running off the soil, and none soaking into it — then, at the end of the year, it would form a layer covering that piece of ground to the uniform depth of two feet. The year's accumulation of rain",
-      "zh": "气象学家用专业语言说伦敦的年降雨量约为 24 英寸，这话究竟是什么意思呢？他的意思其实很简单：假如把伦敦任意一块平地在普通年份里落下的雨水全部收集起来——既不因蒸发而散失，也不从地面流走，更不渗入土中——那么到年底时，这些雨水就会把那块地面均匀覆盖成 2 英尺深的水层。全年积攒下来的雨水"
-    },
-    {
-      "id": "c03-p033",
-      "kind": "p",
-      "en": "would thus form a vast mass of water. Remembering that an inch of rain represents about 100 tons of water to the acre, it will be found that every acre of land in the metropolis receives during the year, when the year is neither very wet nor very dry, not less than 2,400 tons of rain.",
-      "zh": "便会形成如此庞大的水体。别忘了，每英亩地面上降下 1 英寸雨水，约合 100 吨水；由此算来，在既不过于多雨也不过于干旱的年份，这座大都会里的每一英亩土地一年所承受的雨水，不下 2,400 吨。"
+      "en": "What does a meteorologist mean when he says, in his technical language, that the annual rainfall in London is about 24 inches? By such a statement he means, simply, that if all the rain which falls on any level piece of ground in London during an average year could be collected — none being lost by drying up, none running off the soil, and none soaking into it — then, at the end of the year, it would form a layer covering that piece of ground to the uniform depth of two feet. The year's accumulation of rain would thus form a vast mass of water. Remembering that an inch of rain represents about 100 tons of water to the acre, it will be found that every acre of land in the metropolis receives during the year, when the year is neither very wet nor very dry, not less than 2,400 tons of rain.",
+      "zh": "气象学家用专业语言说伦敦的年降雨量约为 24 英寸，这话究竟是什么意思呢？他的意思其实很简单：假如把伦敦任意一块平地在普通年份里落下的雨水全部收集起来——既不因蒸发而散失，也不从地面流走，更不渗入土中——那么到年底时，这些雨水就会把那块地面均匀覆盖成 2 英尺深的水层。全年积攒下来的雨水便会形成如此庞大的水体。别忘了，每英亩地面上降下 1 英寸雨水，约合 100 吨水；由此算来，在既不过于多雨也不过于干旱的年份，这座大都会里的每一英亩土地一年所承受的雨水，不下 2,400 吨。"
     },
     {
       "id": "c03-p034",
@@ -182,32 +104,14 @@
     {
       "id": "c03-p036",
       "kind": "p",
-      "en": "A general view of the rainfall throughout England and Wales is presented by the accompanying rain-map (Plate IV.), which is reduced from the map published in the",
-      "zh": "所附雨量图（图版四）展示了英格兰与威尔士全境降雨量的大致分布，此图系根据"
-    },
-    {
-      "id": "c03-p037",
-      "kind": "p",
-      "en": "sixth report of the Rivers Pollution Commission, for which it was prepared by Mr. G. J. Symons. Such maps are generally called Hyetographical¹ or Hyetological maps. In the one given here, the differences of rainfall are indicated by differences of tint, which are sufficiently explained by the accompanying index.",
-      "zh": "第三章］ 雨与露。47 《河流污染委员会第六次报告》所载地图缩绘而成，原图由 G·J·西蒙斯先生绘制。这类地图通常称为雨量分布图（Hyetographical）¹或雨量学图（Hyetological）。在这张图上，降雨量的差异用不同的色调表示，旁附的图例已将其交代得十分清楚。"
+      "en": "A general view of the rainfall throughout England and Wales is presented by the accompanying rain-map (Plate IV.), which is reduced from the map published in the sixth report of the Rivers Pollution Commission, for which it was prepared by Mr. G. J. Symons. Such maps are generally called Hyetographical¹ or Hyetological maps. In the one given here, the differences of rainfall are indicated by differences of tint, which are sufficiently explained by the accompanying index.",
+      "zh": "所附雨量图（图版四）展示了英格兰与威尔士全境降雨量的大致分布，此图系根据第三章］ 雨与露。47 《河流污染委员会第六次报告》所载地图缩绘而成，原图由 G·J·西蒙斯先生绘制。这类地图通常称为雨量分布图（Hyetographical）¹或雨量学图（Hyetological）。在这张图上，降雨量的差异用不同的色调表示，旁附的图例已将其交代得十分清楚。"
     },
     {
       "id": "c03-p038",
       "kind": "p",
-      "en": "In examining the distribution of rain, it will be found to be regulated partly by the physical features of the country, and partly by the character of the prevailing winds. In the neighbourhood of mountains, the rainfall is increased, since, as has already been pointed out, a mass of moist air, when forced up the side of a mountain, is chilled in the ascent, and its moisture consequently discharged. Among our western counties, in the neighbourhood of hills, the rainfall rises to eighty, or even to a hundred, inches, and upwards; while away from hills, though still in the west, it is only from thirty to forty-five inches. A table-land, or high plain surrounded by mountains, will generally receive but little rain, since the winds which reach it have been more or less drained of moisture in sweeping over the surrounding hills. For a like reason, but little rain is likely to fall on the lee side of a high hill, and many mountains, consequently, have a wet and a dry side; the wet side being, of course, that towards which the predominant winds blow. As regards the influence of winds on rain, it is evident that, when air has blown over a large expanse of warm water, it must have become laden with moisture, which will be readily precipitated on exposure to refrigerating influences. Hence, as in Britain, so in the greater part of Europe, the southerly and westerly winds bring rain; and most rain falls in the exposed westerly parts, such as the coasts of Portugal, Spain, France,",
-      "zh": "考察降雨的分布，我们会发现它一方面受地形特征的制约，另一方面也受盛行风性质的左右。山地附近雨量偏多，因为正如前文所述，湿润气团被迫沿山坡抬升时，会在上升过程中冷却，其中的水汽也就随之析出。在英国西部的各郡，山丘附近的年降雨量可达 80 英寸，甚至 100 英寸以上；而在同样位于西部、却远离山丘的地方，降雨量却只有 30 至 45 英寸。高原——即群山环抱的高地平原——通常降雨稀少，因为吹抵那里的风在翻越四周山岭时，水汽或多或少已被耗尽。出于同样的道理，高山的背风坡也往往少雨，因此许多山脉都有湿润的一面和干燥的一面；湿润的一面，自然就是迎向盛行风吹来的那一面。至于风对降雨的影响，道理显而易见：空气掠过辽阔的暖海面后，必然饱含水汽，一旦遭遇冷却作用，便极易化雨降落。因此，不独不列颠如此，欧洲大部分地区也是由南风和西风带来雨水；而降雨最丰沛的，正是毫无遮蔽地直面西风的西部地带，例如葡萄牙、西班牙、法国、"
-    },
-    {
-      "id": "c03-p039",
-      "kind": "p",
-      "en": "¹ From ὑετός, huetos, rain.",
-      "zh": "¹ 源自希腊语 ὑετός（huetos），意为“雨”。"
-    },
-    {
-      "id": "c03-p041",
-      "kind": "p",
-      "en": "Britain and Norway. There are certain conditions, however, under which rain is brought to our islands by easterly rather than by westerly winds.",
-      "zh": "不列颠和挪威的海岸。不过，在某些特定条件下，为不列颠群岛带来雨水的也会是东风，而非西风。"
+      "en": "In examining the distribution of rain, it will be found to be regulated partly by the physical features of the country, and partly by the character of the prevailing winds. In the neighbourhood of mountains, the rainfall is increased, since, as has already been pointed out, a mass of moist air, when forced up the side of a mountain, is chilled in the ascent, and its moisture consequently discharged. Among our western counties, in the neighbourhood of hills, the rainfall rises to eighty, or even to a hundred, inches, and upwards; while away from hills, though still in the west, it is only from thirty to forty-five inches. A table-land, or high plain surrounded by mountains, will generally receive but little rain, since the winds which reach it have been more or less drained of moisture in sweeping over the surrounding hills. For a like reason, but little rain is likely to fall on the lee side of a high hill, and many mountains, consequently, have a wet and a dry side; the wet side being, of course, that towards which the predominant winds blow. As regards the influence of winds on rain, it is evident that, when air has blown over a large expanse of warm water, it must have become laden with moisture, which will be readily precipitated on exposure to refrigerating influences. Hence, as in Britain, so in the greater part of Europe, the southerly and westerly winds bring rain; and most rain falls in the exposed westerly parts, such as the coasts of Portugal, Spain, France, Britain and Norway. There are certain conditions, however, under which rain is brought to our islands by easterly rather than by westerly winds.",
+      "zh": "考察降雨的分布，我们会发现它一方面受地形特征的制约，另一方面也受盛行风性质的左右。山地附近雨量偏多，因为正如前文所述，湿润气团被迫沿山坡抬升时，会在上升过程中冷却，其中的水汽也就随之析出。在英国西部的各郡，山丘附近的年降雨量可达 80 英寸，甚至 100 英寸以上；而在同样位于西部、却远离山丘的地方，降雨量却只有 30 至 45 英寸。高原——即群山环抱的高地平原——通常降雨稀少，因为吹抵那里的风在翻越四周山岭时，水汽或多或少已被耗尽。出于同样的道理，高山的背风坡也往往少雨，因此许多山脉都有湿润的一面和干燥的一面；湿润的一面，自然就是迎向盛行风吹来的那一面。至于风对降雨的影响，道理显而易见：空气掠过辽阔的暖海面后，必然饱含水汽，一旦遭遇冷却作用，便极易化雨降落。因此，不独不列颠如此，欧洲大部分地区也是由南风和西风带来雨水；而降雨最丰沛的，正是毫无遮蔽地直面西风的西部地带，例如葡萄牙、西班牙、法国、不列颠和挪威的海岸。不过，在某些特定条件下，为不列颠群岛带来雨水的也会是东风，而非西风。"
     },
     {
       "id": "c03-p042",
@@ -230,116 +134,8 @@
     {
       "id": "c03-p045",
       "kind": "p",
-      "en": "It is matter of common observation that the rainfall varies not only in different localities, but in the same locality at different times. One year may be much wetter than another. A remarkable instance of this was presented by the exceptional rainfall of 1872, a fall which, in most",
-      "zh": "日常观察即可发现，降雨量不仅因地而异，同一地点在不同时期也各不相同。这一年可能比那一年多雨得多。1872 年的反常多雨便是显著一例；那一年的降雨量在大多数"
-    },
-    {
-      "id": "c03-p046",
-      "kind": "p",
-      "en": "Plate IV.",
-      "zh": "图版四"
-    },
-    {
-      "id": "c03-p047",
-      "kind": "p",
-      "en": "HYETOGRAPHICAL MAP",
-      "zh": "雨量分布图"
-    },
-    {
-      "id": "c03-p048",
-      "kind": "p",
-      "en": "OF",
-      "zh": "——"
-    },
-    {
-      "id": "c03-p049",
-      "kind": "p",
-      "en": "ENGLAND AND WALES",
-      "zh": "英格兰与威尔士"
-    },
-    {
-      "id": "c03-p050",
-      "kind": "p",
-      "en": "REFERENCE",
-      "zh": "图例"
-    },
-    {
-      "id": "c03-p051",
-      "kind": "p",
-      "en": "Annual Rainfall under 25 inches",
-      "zh": "年降雨量低于 25 英寸"
-    },
-    {
-      "id": "c03-p052",
-      "kind": "p",
-      "en": "\" from 25 to 30 \"",
-      "zh": "25 至 30 英寸"
-    },
-    {
-      "id": "c03-p053",
-      "kind": "p",
-      "en": "\" 30 to 40 \"",
-      "zh": "30 至 40 英寸"
-    },
-    {
-      "id": "c03-p054",
-      "kind": "p",
-      "en": "\" 40 to 50 \"; over 50 [map OCR: ^m y N o]",
-      "zh": "40 至 50 英寸；50 英寸以上［原图另含模糊字符］"
-    },
-    {
-      "id": "c03-p055",
-      "kind": "p",
-      "en": "[map OCR: S E ^]",
-      "zh": "［原图注记残文：S E ^］"
-    },
-    {
-      "id": "c03-p056",
-      "kind": "p",
-      "en": "[map OCR: J ) SS^^uanpton, over]",
-      "zh": "［原图注记残文：疑含南安普敦（Southampton）、多佛（Dover）等字样，扫描件模糊残缺］"
-    },
-    {
-      "id": "c03-p057",
-      "kind": "p",
-      "en": "[map OCR: JiA ^]",
-      "zh": "［原图注记残文：JiA ^］"
-    },
-    {
-      "id": "c03-p058",
-      "kind": "p",
-      "en": "[map OCR: 7 y E L]",
-      "zh": "［原图注记残文：7 y E L］"
-    },
-    {
-      "id": "c03-p059",
-      "kind": "p",
-      "en": "Lizard [map OCR: s^ £ y; G]",
-      "zh": "利泽德角（Lizard）［原图另含模糊字符］"
-    },
-    {
-      "id": "c03-p060",
-      "kind": "p",
-      "en": "[map OCR: L I]",
-      "zh": "［原图注记残文：L I］"
-    },
-    {
-      "id": "c03-p061",
-      "kind": "p",
-      "en": "Stanford's Geographl. Estabt.",
-      "zh": "斯坦福德地理制图所"
-    },
-    {
-      "id": "c03-p062",
-      "kind": "p",
-      "en": "London: Macmillan & Co.",
-      "zh": "伦敦：麦克米伦公司"
-    },
-    {
-      "id": "c03-p064",
-      "kind": "p",
-      "en": "RAIN AND DEW.",
-      "zh": "雨与露。"
+      "en": "It is matter of common observation that the rainfall varies not only in different localities, but in the same locality at different times. One year may be much wetter than another. A remarkable instance of this was presented by the exceptional rainfall of 1872, a fall which, in most Plate IV. HYETOGRAPHICAL MAP OF ENGLAND AND WALES REFERENCE Annual Rainfall under 25 inches \" from 25 to 30 \" \" 30 to 40 \" \" 40 to 50 \"; over 50 [map OCR: ^m y N o] [map OCR: S E ^] [map OCR: J ) SS^^uanpton, over] [map OCR: JiA ^] [map OCR: 7 y E L] Lizard [map OCR: s^ £ y; G] [map OCR: L I] Stanford's Geographl. Estabt. London: Macmillan & Co. RAIN AND DEW.",
+      "zh": "日常观察即可发现，降雨量不仅因地而异，同一地点在不同时期也各不相同。这一年可能比那一年多雨得多。1872 年的反常多雨便是显著一例；那一年的降雨量在大多数图版四雨量分布图——英格兰与威尔士图例年降雨量低于 25 英寸25 至 30 英寸30 至 40 英寸40 至 50 英寸；50 英寸以上［原图另含模糊字符］［原图注记残文：S E ^］［原图注记残文：疑含南安普敦（Southampton）、多佛（Dover）等字样，扫描件模糊残缺］［原图注记残文：JiA ^］［原图注记残文：7 y E L］利泽德角（Lizard）［原图另含模糊字符］［原图注记残文：L I］斯坦福德地理制图所伦敦：麦克米伦公司雨与露。"
     },
     {
       "id": "c03-p065",
@@ -356,20 +152,16 @@
     {
       "id": "c03-p067",
       "kind": "p",
-      "en": "It may be useful, before quitting the subject of rain, to explain how the rainfall at any given station may be determined. Although the operation is extremely simple, numerous kinds of rain-gauge have been devised. The accompanying figure (Fig. 12) represents a simple form recommended in the Instructions in the use of Meteorological Instruments (1875), compiled by Mr. R. H. Scott, director of the Meteorological Office. The instrument consists of little more than a circular metallic funnel for catching the rain, and a vessel for storing it. All the rain which falls upon the open mouth is collected, and, when collected, is exposed to but little loss by evaporation. The area of the collecting vessel varies in different forms of apparatus, the Meteorological Office employing a funnel eight inches in diameter. By means of the high cylinder around the top of the funnel, snow may be collected; but there are great difficulties in making accurate observations",
-      "zh": "在结束“雨”这一话题之前，说明一下如何测定某一观测站的降雨量，或许颇有裨益。尽管操作极其简单，人们却已设计出许多种雨量计。附图（图 12）展示的是英国气象局局长 R·H·斯科特先生于 1875 年编纂的《气象仪器使用指南》中所推荐的一种简易样式。这件仪器的构造很简单，无非是一个接雨的圆形金属漏斗，再加一个储水的容器。凡是落入漏斗敞口的雨水，都会悉数汇入其中，而且收集之后几乎不会因蒸发而散失。在不同样式的仪器中，集水容器的面积各不相同；英国气象局使用的是直径 8 英寸（约 20.3 厘米）的漏斗。借助漏斗顶部周围高出的圆筒，也能把雪收集起来；不过，要准确观测"
+      "en": "It may be useful, before quitting the subject of rain, to explain how the rainfall at any given station may be determined. Although the operation is extremely simple, numerous kinds of rain-gauge have been devised. The accompanying figure (Fig. 12) represents a simple form recommended in the Instructions in the use of Meteorological Instruments (1875), compiled by Mr. R. H. Scott, director of the Meteorological Office. The instrument consists of little more than a circular metallic funnel for catching the rain, and a vessel for storing it. All the rain which falls upon the open mouth is collected, and, when collected, is exposed to but little loss by evaporation. The area of the collecting vessel varies in different forms of apparatus, the Meteorological Office employing a funnel eight inches in diameter. By means of the high cylinder around the top of the funnel, snow may be collected; but there are great difficulties in making accurate observations — Rain-gauge.",
+      "zh": "在结束“雨”这一话题之前，说明一下如何测定某一观测站的降雨量，或许颇有裨益。尽管操作极其简单，人们却已设计出许多种雨量计。附图（图 12）展示的是英国气象局局长 R·H·斯科特先生于 1875 年编纂的《气象仪器使用指南》中所推荐的一种简易样式。这件仪器的构造很简单，无非是一个接雨的圆形金属漏斗，再加一个储水的容器。凡是落入漏斗敞口的雨水，都会悉数汇入其中，而且收集之后几乎不会因蒸发而散失。在不同样式的仪器中，集水容器的面积各不相同；英国气象局使用的是直径 8 英寸（约 20.3 厘米）的漏斗。借助漏斗顶部周围高出的圆筒，也能把雪收集起来；不过，要准确观测雨量计。"
     },
     {
       "id": "c03-p068",
-      "kind": "p",
+      "kind": "caption",
       "en": "Fig. 12.",
-      "zh": "图 12："
-    },
-    {
-      "id": "c03-p069",
-      "kind": "p",
-      "en": "— Rain-gauge.",
-      "zh": "雨量计。"
+      "zh": "图 12：",
+      "fig_num": 12,
+      "fig": "images/figures/fig-012.jpg"
     },
     {
       "id": "c03-p071",
@@ -380,20 +172,8 @@
     {
       "id": "c03-p072",
       "kind": "p",
-      "en": "Of the rain which falls in any given district, such as the basin of the Thames, part is lost by evaporation and passes invisibly into the air; at the same time another part soaks into the soil, and this also appears to be lost; whilst part again flows off the surface of the ground to lower levels. Rain is thus disposed of in a threefold way, but the relative proportion between the three parts will vary considerably in different localities, and at different times in the same locality. It is dependent on climate and season, on the character of the soil, and on the physical features of the district. But whatever the proportion may be, the rain which is absorbed by the ground and that which flows off the surface will contribute sooner or later to the formation of springs and streams.¹ And in this way the rains indirectly nourish the rivers, since we have already seen that rivers are mainly fed by springs and streams. The more rain which",
-      "zh": "在任何特定地区——例如泰晤士河流域——降下的雨水，有一部分会因蒸发而散失，化作无形的水汽升入空气；与此同时，另一部分会渗入土壤，看上去也仿佛消失无踪；还有一部分则沿着地面流向低处。雨水就这样分作三条去路，但三者之间的相对比例，在不同地区以及同一地区的不同时期，都会有很大差异；它取决于气候与季节、土壤的性质，以及当地的地形地貌。不过，无论比例如何，被地面吸收的雨水和沿地表流走的雨水，迟早都会促成泉水与溪流的形成。¹ 也正因如此，雨水间接地滋养了河流，因为我们已经看到，河流主要是由泉水和溪流补给的。降落在"
-    },
-    {
-      "id": "c03-p073",
-      "kind": "p",
-      "en": "¹ From what has been said respecting the origin of springs, it is obvious that, independently of the effects of evaporation, the quantity of water which reaches a river may be less than that which falls in the shape of rain upon its catchment basin; inasmuch as some may go to feed the springs of other catchment basins. And, on the other hand, the quantity of water conveyed by a river may be indefinitely greater than that which falls upon its catchment basin, if the geological structure of the basin is such as to lead the rain from beyond its limits into the springs of the river.",
-      "zh": "¹ 根据上文关于泉水成因的论述，显而易见，即便不考虑蒸发的影响，最终流入某条河流的水量，也可能少于以雨水形式降落在其集水盆地内的水量，因为其中一部分雨水可能会流去补给其他集水盆地的泉水。反过来，倘若某个盆地的地质构造恰好能把盆地界限以外的雨水引入该河的泉水中，那么这条河流所输送的水量，也可能远远超过降落在其集水盆地内的雨水量，且超出多少并无定限。"
-    },
-    {
-      "id": "c03-p074",
-      "kind": "p",
-      "en": "falls upon the surface, the greater therefore will be the yield of the river. \"Rivers,\" said Captain Maury, \"are the rain-gauges of Nature.\"",
-      "zh": "雨与露 51〕地表的雨水越多，河流的出水量也就越大。莫里船长曾说：“河流是大自然的雨量计。”"
+      "en": "Of the rain which falls in any given district, such as the basin of the Thames, part is lost by evaporation and passes invisibly into the air; at the same time another part soaks into the soil, and this also appears to be lost; whilst part again flows off the surface of the ground to lower levels. Rain is thus disposed of in a threefold way, but the relative proportion between the three parts will vary considerably in different localities, and at different times in the same locality. It is dependent on climate and season, on the character of the soil, and on the physical features of the district. But whatever the proportion may be, the rain which is absorbed by the ground and that which flows off the surface will contribute sooner or later to the formation of springs and streams.¹ And in this way the rains indirectly nourish the rivers, since we have already seen that rivers are mainly fed by springs and streams. The more rain which falls upon the surface, the greater therefore will be the yield of the river. \"Rivers,\" said Captain Maury, \"are the rain-gauges of Nature.\"",
+      "zh": "在任何特定地区——例如泰晤士河流域——降下的雨水，有一部分会因蒸发而散失，化作无形的水汽升入空气；与此同时，另一部分会渗入土壤，看上去也仿佛消失无踪；还有一部分则沿着地面流向低处。雨水就这样分作三条去路，但三者之间的相对比例，在不同地区以及同一地区的不同时期，都会有很大差异；它取决于气候与季节、土壤的性质，以及当地的地形地貌。不过，无论比例如何，被地面吸收的雨水和沿地表流走的雨水，迟早都会促成泉水与溪流的形成。¹ 也正因如此，雨水间接地滋养了河流，因为我们已经看到，河流主要是由泉水和溪流补给的。降落在雨与露 51〕地表的雨水越多，河流的出水量也就越大。莫里船长曾说：“河流是大自然的雨量计。”"
     },
     {
       "id": "c03-p075",
@@ -404,32 +184,22 @@
     {
       "id": "c03-p076",
       "kind": "p",
-      "en": "The proportion of watery vapour that can be held in the atmosphere depends principally on the temperature of the air; the lower the temperature the less it retains. If charged",
-      "zh": "大气所能容纳的水汽比例，主要取决于空气的温度：温度越低，它所能保留的水汽就越少。如果空气中含有的"
-    },
-    {
-      "id": "c03-p079",
-      "kind": "p",
-      "en": "so highly with moisture that it can take up no more, the air is then said to be saturated. When a body of moist air is cooled, the point of saturation is gradually reached; and, when saturated, any further cooling causes a deposition of dew: hence the temperature at which this occurs is called the dew-point. This point may be determined in a variety of ways, but it is interesting to note that some of the instruments used for this determination are based on the principle to which reference has just been made. Thus, the instru-",
-      "zh": "水汽多到再也无法容纳的程度，这时便说空气达到了饱和状态。当一团湿润的空气逐渐冷却时，它会慢慢达到饱和点；而一旦饱和，再进一步冷却就会导致露水析出，因此发生这一现象时的温度便叫作“露点”。测定露点的方法多种多样，但值得一提的是，其中某些测定仪器正是基于方才提到的原理制成的。例如，"
+      "en": "The proportion of watery vapour that can be held in the atmosphere depends principally on the temperature of the air; the lower the temperature the less it retains. If charged so highly with moisture that it can take up no more, the air is then said to be saturated. When a body of moist air is cooled, the point of saturation is gradually reached; and, when saturated, any further cooling causes a deposition of dew: hence the temperature at which this occurs is called the dew-point. This point may be determined in a variety of ways, but it is interesting to note that some of the instruments used for this determination are based on the principle to which reference has just been made. Thus, the instru-",
+      "zh": "大气所能容纳的水汽比例，主要取决于空气的温度：温度越低，它所能保留的水汽就越少。如果空气中含有的水汽多到再也无法容纳的程度，这时便说空气达到了饱和状态。当一团湿润的空气逐渐冷却时，它会慢慢达到饱和点；而一旦饱和，再进一步冷却就会导致露水析出，因此发生这一现象时的温度便叫作“露点”。测定露点的方法多种多样，但值得一提的是，其中某些测定仪器正是基于方才提到的原理制成的。例如，"
     },
     {
       "id": "c03-p080",
       "kind": "caption",
       "en": "Fig. 13. — Daniell's hygrometer",
-      "zh": "图 13：丹尼尔湿度计"
+      "zh": "图 13：丹尼尔湿度计",
+      "fig_num": 13,
+      "fig": "images/figures/fig-013.jpg"
     },
     {
       "id": "c03-p081",
       "kind": "p",
-      "en": "ment designed by the late Prof. Daniell, and represented in Fig. 13, consists of a glass tube bent twice at right angles, and terminated at each extremity by a bulb: one of these bulbs, A, contains ether, while the other, B, is empty and inclosed in muslin. If a few drops of ether be poured upon this muslin, the ether-vapour within the tube is condensed, and the liquid in A rapidly evaporates; but this evaporation is attended with reduction of temperature, and",
-      "zh": "已故丹尼尔教授（Prof. Daniell）设计的这件仪器（见图 13），由一根两次弯成直角的玻璃管组成，管的两端各连有一个球泡：其中一个球泡 A 里装着乙醚，另一个球泡 B 是空的，外面包着一层细棉布。如果在细棉布上滴几滴乙醚，管内的乙醚蒸气就会凝结，球泡 A 中的液体便迅速蒸发；而这一蒸发过程会伴随温度下降，"
-    },
-    {
-      "id": "c03-p082",
-      "kind": "p",
-      "en": "consequently the bulb A is rapidly cooled. When the temperature of the surrounding air is sufficiently lowered, the dew-point is reached, and a film of moisture is then deposited on the outside of the bulb A. The temperature at which this takes place is indicated approximately by the thermometer inside the bulb, while the temperature of the air outside is given by the thermometer placed on the upright stand. In another form of the instrument, devised by M. Regnault, the moisture is precipitated upon the surface of a small vessel of polished silver. It will be seen, however, that both instruments are but refined modifications of our familiar experiment with the tumbler of cold water.",
-      "zh": "雨与露 53〕球泡 A 于是迅速冷却下来。当周围空气的温度降到足够低时，就达到了露点，一层薄薄的水膜便会凝结在球泡 A 的外壁上。这一现象发生时的温度，可由球泡内部的温度计大致指示出来，而外部空气的温度，则由直立支架上的另一支温度计读出。在勒尼奥先生（M. Regnault）设计的另一种仪器中，水汽凝结在一只抛光的银质小容器表面上。不过可以看出，这两种仪器归根结底都只是我们熟悉的冷水玻璃杯实验的精致改良而已。"
+      "en": "ment designed by the late Prof. Daniell, and represented in Fig. 13, consists of a glass tube bent twice at right angles, and terminated at each extremity by a bulb: one of these bulbs, A, contains ether, while the other, B, is empty and inclosed in muslin. If a few drops of ether be poured upon this muslin, the ether-vapour within the tube is condensed, and the liquid in A rapidly evaporates; but this evaporation is attended with reduction of temperature, and consequently the bulb A is rapidly cooled. When the temperature of the surrounding air is sufficiently lowered, the dew-point is reached, and a film of moisture is then deposited on the outside of the bulb A. The temperature at which this takes place is indicated approximately by the thermometer inside the bulb, while the temperature of the air outside is given by the thermometer placed on the upright stand. In another form of the instrument, devised by M. Regnault, the moisture is precipitated upon the surface of a small vessel of polished silver. It will be seen, however, that both instruments are but refined modifications of our familiar experiment with the tumbler of cold water.",
+      "zh": "已故丹尼尔教授（Prof. Daniell）设计的这件仪器（见图 13），由一根两次弯成直角的玻璃管组成，管的两端各连有一个球泡：其中一个球泡 A 里装着乙醚，另一个球泡 B 是空的，外面包着一层细棉布。如果在细棉布上滴几滴乙醚，管内的乙醚蒸气就会凝结，球泡 A 中的液体便迅速蒸发；而这一蒸发过程会伴随温度下降，雨与露 53〕球泡 A 于是迅速冷却下来。当周围空气的温度降到足够低时，就达到了露点，一层薄薄的水膜便会凝结在球泡 A 的外壁上。这一现象发生时的温度，可由球泡内部的温度计大致指示出来，而外部空气的温度，则由直立支架上的另一支温度计读出。在勒尼奥先生（M. Regnault）设计的另一种仪器中，水汽凝结在一只抛光的银质小容器表面上。不过可以看出，这两种仪器归根结底都只是我们熟悉的冷水玻璃杯实验的精致改良而已。"
     },
     {
       "id": "c03-p083",
@@ -440,14 +210,8 @@
     {
       "id": "c03-p084",
       "kind": "p",
-      "en": "Whatever prevents the radiation or giving-off of heat from terrestrial bodies tends to hinder the formation of dew. A cloud, for example, acts in this way, since it reflects, or throws back upon the earth, the heat which would otherwise",
-      "zh": "凡是阻碍地面物体辐射或散发热量的一切因素，往往都会妨碍露水的形成。例如，云层就是如此，因为它会把本该"
-    },
-    {
-      "id": "c03-p086",
-      "kind": "p",
-      "en": "be projected into space. Dew is therefore most copious on a cloudless night. A calm atmosphere also promotes the formation of dew, for it is obvious that agitation by currents of air must be unfavourable to local refrigeration; while it promotes the evaporation of any dew that may have been deposited.",
-      "zh": "散逸到太空中的热量反射或折回地面。因此，在无云的晴夜，露水最为丰沛。平静的大气同样利于露水的形成，因为显而易见，气流扰动势必不利于局部冷却，同时还会加速已凝结露水的蒸发。"
+      "en": "Whatever prevents the radiation or giving-off of heat from terrestrial bodies tends to hinder the formation of dew. A cloud, for example, acts in this way, since it reflects, or throws back upon the earth, the heat which would otherwise be projected into space. Dew is therefore most copious on a cloudless night. A calm atmosphere also promotes the formation of dew, for it is obvious that agitation by currents of air must be unfavourable to local refrigeration; while it promotes the evaporation of any dew that may have been deposited.",
+      "zh": "凡是阻碍地面物体辐射或散发热量的一切因素，往往都会妨碍露水的形成。例如，云层就是如此，因为它会把本该散逸到太空中的热量反射或折回地面。因此，在无云的晴夜，露水最为丰沛。平静的大气同样利于露水的形成，因为显而易见，气流扰动势必不利于局部冷却，同时还会加速已凝结露水的蒸发。"
     },
     {
       "id": "c03-p087",
@@ -460,6 +224,43 @@
       "kind": "p",
       "en": "Atmospheric moisture is precipitated not only as rain and dew — the particular forms which have been studied in this chapter — but also occasionally as snow and hoar-frost; the formation of these will form the subject of the next chapter.",
       "zh": "大气中的水汽不仅会以雨和露的形式——即本章所探讨的两种特定形态——析出，有时还会化作雪和白霜；它们的形成将是下一章的主题。"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c03-p014",
+      "en": "¹ These figures are partly taken from Instructions in the Use of Meteorological Instruments, by R. H. Scott, M.A., F.R.S. 1875.",
+      "zh": "¹ 这些插图部分取材于文学硕士、英国皇家学会会员 R·H·斯科特（R. H. Scott）1875 年所著的《气象仪器使用指南》（Instructions in the Use of Meteorological Instruments）。"
+    },
+    {
+      "id": "c03-p015",
+      "en": "² Cirrus, a curl.",
+      "zh": "² Cirrus（拉丁语），意为“一缕鬈发”。"
+    },
+    {
+      "id": "c03-p021",
+      "en": "³ Cumulus, a heap. ⁴ Stratus or stratum, a bed.",
+      "zh": "³ Cumulus（拉丁语），意为“堆积物”。⁴ Stratus 或 stratum（拉丁语），意为“床”或“铺展的层”。"
+    },
+    {
+      "id": "c03-p022",
+      "en": "⁵ Nimbus, a rain-cloud.",
+      "zh": "⁵ Nimbus（拉丁语），意为“雨云”。"
+    },
+    {
+      "id": "c03-p027",
+      "en": "¹ It will be explained in Chapter XI. that the Gulf Stream is a body of warm water which flows from the Gulf of Mexico across the Atlantic Ocean; the Labrador current is a body of cold water coming down from the north along the coast of Labrador.",
+      "zh": "¹ 第十一章将说明：墨西哥湾暖流是一股从墨西哥湾横越大西洋的暖水；拉布拉多寒流是一股自北向南沿拉布拉多海岸流下的冷水。"
+    },
+    {
+      "id": "c03-p039",
+      "en": "¹ From ὑετός, huetos, rain.",
+      "zh": "¹ 源自希腊语 ὑετός（huetos），意为“雨”。"
+    },
+    {
+      "id": "c03-p073",
+      "en": "¹ From what has been said respecting the origin of springs, it is obvious that, independently of the effects of evaporation, the quantity of water which reaches a river may be less than that which falls in the shape of rain upon its catchment basin; inasmuch as some may go to feed the springs of other catchment basins. And, on the other hand, the quantity of water conveyed by a river may be indefinitely greater than that which falls upon its catchment basin, if the geological structure of the basin is such as to lead the rain from beyond its limits into the springs of the river.",
+      "zh": "¹ 根据上文关于泉水成因的论述，显而易见，即便不考虑蒸发的影响，最终流入某条河流的水量，也可能少于以雨水形式降落在其集水盆地内的水量，因为其中一部分雨水可能会流去补给其他集水盆地的泉水。反过来，倘若某个盆地的地质构造恰好能把盆地界限以外的雨水引入该河的泉水中，那么这条河流所输送的水量，也可能远远超过降落在其集水盆地内的雨水量，且超出多少并无定限。"
     }
   ],
   "notes": [

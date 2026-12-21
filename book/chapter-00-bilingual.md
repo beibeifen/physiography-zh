@@ -50,13 +50,9 @@ I then had the good fortune to be able to obtain the services of my friend Mr. R
 
 当时我有幸邀得友人拉德勒先生（Mr. Rudler）相助。我素知他在自然科学的诸多分支上都学识渊博，也深知他作为编者严谨笃实、精确周密，完全值得我毫无保留地信赖。
 
-In preparing the substance of the lectures for the press,
+In preparing the substance of the lectures for the press, Mr. Rudler has entirely fulfilled my expectations, and has made many valuable suggestions and additions. I have entirely re-written such parts of the work as I thought I could improve; I have added to others; and I have carefully revised the proofs of every chapter.
 
-在将讲演内容整理定稿、准备付印的过程中，
-
-Mr. Rudler has entirely fulfilled my expectations, and has made many valuable suggestions and additions. I have entirely re-written such parts of the work as I thought I could improve; I have added to others; and I have carefully revised the proofs of every chapter.
-
-拉德勒先生完全不负我的期望，提出了许多宝贵的建议并补充了不少内容。凡是我觉得尚可改进之处，我都已全部重写；其余部分也有所增补；每一章的校样，我都仔细审校了一遍。
+在将讲演内容整理定稿、准备付印的过程中，拉德勒先生完全不负我的期望，提出了许多宝贵的建议并补充了不少内容。凡是我觉得尚可改进之处，我都已全部重写；其余部分也有所增补；每一章的校样，我都仔细审校了一遍。
 
 I trust therefore that the book may be useful to both learners and teachers; but, I am most concerned, that the latter should find in it the ground-work of an introduction to the study of nature, on which their practical experience will enable them to erect a far better superstructure than that which I have been able to raise.
 

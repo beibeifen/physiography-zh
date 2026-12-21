@@ -6,53 +6,27 @@ Reference has frequently been made, in the course of the foregoing chapters, to 
 
 前面各章曾屡次提到太阳热对地球的影响，但大多只是顺带提及，并未正面论述；至于太阳本身，更是几乎未曾专门谈过。因此，在这最后一章里，我们打算简明勾勒人类目前对太阳本质的认识，并阐明泰晤士河流域内呈现的大多数现象，都可以视为以太阳的作用为原动力。
 
-When the sun is shining in its full splendour, it is much too dazzling an object to be looked at with the unprotected eye. Viewed, however, through a misty atmosphere, or through a dark-coloured glass, it presents the appearance of a luminous disc, which is usually perfectly circular in shape and homogeneous over its entire surface.¹ The size of this bright disc does not, however, remain precisely the same throughout the year. It was explained in the last chapter
+When the sun is shining in its full splendour, it is much too dazzling an object to be looked at with the unprotected eye. Viewed, however, through a misty atmosphere, or through a dark-coloured glass, it presents the appearance of a luminous disc, which is usually perfectly circular in shape and homogeneous over its entire surface.¹ The size of this bright disc does not, however, remain precisely the same throughout the year. It was explained in the last chapter (p. 354) that, in consequence of the shape of the earth's orbit, we are not always separated from the sun by the same distance; being, in fact, much nearer in December than in July. This difference of distance causes a corresponding difference of apparent magnitude in the solar disc. The apparent size of an object, as every one knows, varies according to the distance at which it is viewed, so that a halfpenny, held at arm's length, may actually seem larger than the entire sun.
 
-太阳光芒全盛之时，耀眼夺目，肉眼若无遮护，绝不可直视。然而，若透过薄雾弥漫的大气，或透过深色玻璃望去，它便呈现为一个发光的圆盘，形状通常浑圆，整个盘面均匀一致。¹ 不过，这个明亮日面的大小并非终年分毫不差。上一章已经说明
+太阳光芒全盛之时，耀眼夺目，肉眼若无遮护，绝不可直视。然而，若透过薄雾弥漫的大气，或透过深色玻璃望去，它便呈现为一个发光的圆盘，形状通常浑圆，整个盘面均匀一致。¹ 不过，这个明亮日面的大小并非终年分毫不差。上一章已经说明（第 354 页），由于地球轨道的形状，我们与太阳之间的距离并非始终相同；事实上，十二月离太阳要比七月近得多。这种距离的差异，使得日面的视大小也随之发生相应的变化。人人都知道，物体的视大小会随观察距离而改变，因此，伸直手臂举起一枚半便士硬币，它看上去甚至可能比整个太阳还要大。
 
-¹ "Usually," because the shape of the disc is sometimes distorted by atmospheric refraction, while its uniformity is occasionally, though rarely, broken by dark spots large enough to be seen by the unassisted eye.
+Suppose that an object is situated at A B (Fig. 117); its apparent height will be measured by the inclination of the two lines, A O, B O, which are drawn from the opposite extremities of the object to the centre of the eye. A larger object will give a larger angle, and a smaller object a smaller angle. The apparent magnitude of an object will therefore depend upon the angle which it forms, or subtends, at the eye. If a small object, C D, be interposed in the line of sight, it may be so placed as to subtend precisely the same angle. Hence, a small object, near to the eye, may appear just as big as a large object which is a great way off.
 
-¹ 之所以说“通常”，是因为日面的形状有时会因大气折射而扭曲变形，均匀一致的盘面偶尔（尽管罕见）也会被肉眼足以看见的暗斑所打破。
+设想有一物体位于 AB 处（图 117），从物体相对的两端引向眼球中心的两条连线 AO、BO 之间的夹角，便可用来量度它的视高度。较大的物体所张的角更大，较小的物体所张的角则更小。因此，物体的视大小取决于它在人眼处所形成（或所对）的角。倘若在视线上插入一个较小的物体 CD，总能将它置于恰当的位置，使它所对的角与大物体完全相同。由此可见，一个近在眼前的小物体，看上去完全可以和一个极其遥远的大物体一般大。
 
-(p. 354) that, in consequence of the shape of the earth's orbit, we are not always separated from the sun by the same distance; being, in fact, much nearer in December than in July. This difference of distance causes a corresponding difference of apparent magnitude in the solar disc. The apparent size of an object, as every one knows, varies according to the distance at which it is viewed, so that a halfpenny, held at arm's length, may actually seem larger than the entire sun.
-
-（第 354 页），由于地球轨道的形状，我们与太阳之间的距离并非始终相同；事实上，十二月离太阳要比七月近得多。这种距离的差异，使得日面的视大小也随之发生相应的变化。人人都知道，物体的视大小会随观察距离而改变，因此，伸直手臂举起一枚半便士硬币，它看上去甚至可能比整个太阳还要大。
-
-Suppose that an object is situated at A B (Fig. 117); its apparent height will be measured by the inclination of the two lines, A O, B O, which are drawn from the opposite extremities of the object to the centre of the eye. A larger
-
-设想有一物体位于 AB 处（图 117），从物体相对的两端引向眼球中心的两条连线 AO、BO 之间的夹角，便可用来量度它的视高度。较大的
+![图 117：说明视大小取决于视角的示意图](../docs/images/figures/fig-117.jpg)
 
 > Fig. 117.— Figure to show that apparent magnitude depends upon the visual angle
 >
 > 图 117：说明视大小取决于视角的示意图
 
-object will give a larger angle, and a smaller object a smaller angle. The apparent magnitude of an object will therefore depend upon the angle which it forms, or subtends, at the eye. If a small object, C D, be interposed in the line of sight, it may be so placed as to subtend precisely the same angle. Hence, a small object, near to the eye, may appear just as big as a large object which is a great way off.
+It is easy to see from such a diagram as Fig. 117, how the actual size of the sun may be measured. Let a circular disc, say one inch in diameter, be cut out of cardboard; or take the halfpenny mentioned above, for this has exactly the diameter of one inch. Hold the disc, or the coin, at such a distance from the eye that it just covers the solar disc; keeping the object, of course, square to the line of sight. It will be found that the required distance is about nine feet. Now on reference to Fig. 117 it will be seen that the object A B has exactly twice the height of the object C D, and that it is also placed at exactly twice the distance; under these circumstances the two objects appear to the eye at O to have precisely the same height. To speak generally, the actual heights of two bodies which have the same apparent height, are directly proportional to their distances. Hence, the distance of the halfpenny bears to the distance of the sun just the same proportion that the actual diameter of the halfpenny bears to the actual diameter of the sun. The actual diameter of the sun is therefore found by a simple rule-of-three sum;¹ provided, of course, that the sun's distance be known. Astronomers have measured this distance, by methods too complicated to be described here, and have found it to be rather more than ninety-one million miles.² Hence, it follows, that the diameter of the sun — that is to say, the distance measured from side to side through the centre of the sun — is about 852,900 miles. The sun's diameter is therefore more than 107 times as great as the earth's diameter.
 
-物体所张的角更大，较小的物体所张的角则更小。因此，物体的视大小取决于它在人眼处所形成（或所对）的角。倘若在视线上插入一个较小的物体 CD，总能将它置于恰当的位置，使它所对的角与大物体完全相同。由此可见，一个近在眼前的小物体，看上去完全可以和一个极其遥远的大物体一般大。
+从图 117 这样的示意图不难看出，太阳的实际大小可以如何测算。不妨用硬纸板剪一个圆盘，比如直径 1 英寸（2.54 厘米）；或者直接拿前面提到的半便士硬币，因为它的直径恰巧就是［第二十一章 太阳 · 第 361 页］1 英寸。将圆盘或硬币举到眼前恰当的距离处，使它正好遮住日面——当然，其盘面须与视线保持垂直。你会发现，所需的距离大约是 9 英尺（约 2.74 米）。此时再看图 117，便知物体 AB 的高度恰好是物体 CD 的两倍，它距眼睛的距离也恰好是 CD 的两倍；在这种情况下，从 O 处的眼睛望去，两物体的高度完全相等。一般而言，凡视高度相同的两个物体，其实际高度与距离成正比。因此，半便士到眼睛的距离与太阳到地球的距离之比，正等于半便士的实际直径与太阳实际直径之比。于是，只要已知日地距离，用一个简单的比例算法（三率法）便可求出太阳的实际直径。¹ 天文学家已凭借若干极为复杂、不便在此详述的方法测得这一距离，结果略高于 9100 万英里（逾 1.46 亿千米）。² 由此推知，太阳的直径——即穿过太阳中心、从一侧量至另一侧的距离——约为 852,900 英里（约 137.3 万千米）。因此，太阳的直径是地球直径的 107 倍多。
 
-It is easy to see from such a diagram as Fig. 117, how the actual size of the sun may be measured. Let a circular disc, say one inch in diameter, be cut out of cardboard; or take the halfpenny mentioned above, for this has exactly
+This comparison refers only to diameters. If sections of the sun and of the earth were made exactly through the centre of each, the area of the sun's section would be 107 times 107 times as great as the earth's section. And if the volumes, or bulks, of the two bodies were compared, it would be found that the sun's bulk is 107 × 107 × 107 times greater than the earth's bulk. In other words, it would require more than a million and a quarter of bodies, having the same bulk as the earth, to be rolled together, in order to form a globe equal in size to the sun.
 
-从图 117 这样的示意图不难看出，太阳的实际大小可以如何测算。不妨用硬纸板剪一个圆盘，比如直径 1 英寸（2.54 厘米）；或者直接拿前面提到的半便士硬币，因为它的直径恰巧就是
-
-the diameter of one inch. Hold the disc, or the coin, at such a distance from the eye that it just covers the solar disc; keeping the object, of course, square to the line of sight. It will be found that the required distance is about nine feet. Now on reference to Fig. 117 it will be seen that the object A B has exactly twice the height of the object C D, and that it is also placed at exactly twice the distance; under these circumstances the two objects appear to the eye at O to have precisely the same height. To speak generally, the actual heights of two bodies which have the same apparent height, are directly proportional to their distances. Hence, the distance of the halfpenny bears to the distance of the sun just the same proportion that the actual diameter of the halfpenny bears to the actual diameter of the sun. The actual diameter of the sun is therefore found by a simple rule-of-three sum;¹ provided, of course, that the sun's distance be known. Astronomers have measured this distance, by methods too complicated to be described here, and have found it to be rather more than ninety-one million miles.² Hence, it follows, that the diameter of the sun — that is to say, the distance measured from side to side through the centre of the sun — is about 852,900 miles. The sun's diameter is therefore more than 107 times as great as the earth's diameter.
-
-［第二十一章 太阳 · 第 361 页］1 英寸。将圆盘或硬币举到眼前恰当的距离处，使它正好遮住日面——当然，其盘面须与视线保持垂直。你会发现，所需的距离大约是 9 英尺（约 2.74 米）。此时再看图 117，便知物体 AB 的高度恰好是物体 CD 的两倍，它距眼睛的距离也恰好是 CD 的两倍；在这种情况下，从 O 处的眼睛望去，两物体的高度完全相等。一般而言，凡视高度相同的两个物体，其实际高度与距离成正比。因此，半便士到眼睛的距离与太阳到地球的距离之比，正等于半便士的实际直径与太阳实际直径之比。于是，只要已知日地距离，用一个简单的比例算法（三率法）便可求出太阳的实际直径。¹ 天文学家已凭借若干极为复杂、不便在此详述的方法测得这一距离，结果略高于 9100 万英里（逾 1.46 亿千米）。² 由此推知，太阳的直径——即穿过太阳中心、从一侧量至另一侧的距离——约为 852,900 英里（约 137.3 万千米）。因此，太阳的直径是地球直径的 107 倍多。
-
-This comparison refers only to diameters. If sections of the sun and of the earth were made exactly through the centre of each, the area of the sun's section would be 107
-
-上述比较仅限于直径。倘若分别精确地穿过太阳与地球的中心将其剖开，那么太阳截面的面积将是地球截面面积的 107
-
-¹ It will be understood that this rough method is simply introduced to illustrate the principle on which such measurements are made.
-
-¹ 不难理解，此处引入这一粗略的方法，只是为了说明这类测量所依据的原理。
-
-² As the earth is nearer to the sun at one season than at another (p. 354), the mean, or average distance, may be taken. The sun's greatest distance from the earth is 92,963,000 miles, and its least distance 89,897,000 miles; hence the mean is 91,430,000 miles, or about 107 diameters of the sun.
-
-² 由于地球在不同季节离太阳远近不一（第 354 页），这里可以取其均值，即平均距离。太阳距地球最远为 92,963,000 英里（约 1.496 亿千米），最近为 89,897,000 英里（约 1.447 亿千米）；故平均距离为 91,430,000 英里（约 1.471 亿千米），约合太阳自身直径的 107 倍。
-
-times 107 times as great as the earth's section. And if the volumes, or bulks, of the two bodies were compared, it would be found that the sun's bulk is 107 × 107 × 107 times greater than the earth's bulk. In other words, it would require more than a million and a quarter of bodies, having the same bulk as the earth, to be rolled together, in order to form a globe equal in size to the sun.
-
-乘以 107 倍。若再比较这两个天体的体积，便会发现太阳的体积是地球体积的 107 × 107 × 107 倍。换句话说，必须将一百二十五万多个与地球同样大小的球体揉合在一起，才能聚成一颗与太阳等大的巨球。
+上述比较仅限于直径。倘若分别精确地穿过太阳与地球的中心将其剖开，那么太阳截面的面积将是地球截面面积的 107乘以 107 倍。若再比较这两个天体的体积，便会发现太阳的体积是地球体积的 107 × 107 × 107 倍。换句话说，必须将一百二十五万多个与地球同样大小的球体揉合在一起，才能聚成一颗与太阳等大的巨球。
 
 No adequate notion of the dimensions and of the distance of the sun is gained by casting the eye over the figures, which represent these magnitudes. But some conception of its enormous size may be formed by reference to Fig. 118, which shows a section of the sun, taken through its centre, compared with a similar section of the earth. It was shown in Chapter XIX. that the earth is a ball of vast dimensions; but it is seen by Fig. 118, that this huge ball sinks into utter insignificance when compared with the mighty sphere around which it revolves.
 
@@ -66,29 +40,19 @@ Soon after the discovery of the telescope, it was directed to the examination of
 
 望远镜问世不久，人们便将它对准日面加以观测。于是，在十七世纪初，人们发现太阳表面并非处处均匀明亮，而是通常散布着一些斑块；它们之所以看上去发暗，是因为其亮度不及周围极其炽亮的日面。稍加观测便不难看出，这些黑子无论形状还是位置，都并非恒定不变：
 
-sometimes indeed, though but rarely, they are altogether absent, and the face of the sun then seems perfectly pure. If the spots are watched day after day, they may be seen to march slowly across the disc, all moving in the same
+sometimes indeed, though but rarely, they are altogether absent, and the face of the sun then seems perfectly pure. If the spots are watched day after day, they may be seen to march slowly across the disc, all moving in the same EARTH
 
-［第二十一章 太阳 · 第 363 页］有时（尽管极为罕见），它们甚至会完全绝迹，那时的日面便显得纯净无瑕。倘若日复一日地观测这些黑子，就会看见它们缓缓横越日面，并且全部沿着同一
-
-EARTH
-
-地球（图 118 标注）
+［第二十一章 太阳 · 第 363 页］有时（尽管极为罕见），它们甚至会完全绝迹，那时的日面便显得纯净无瑕。倘若日复一日地观测这些黑子，就会看见它们缓缓横越日面，并且全部沿着同一地球（图 118 标注）
 
 > Fig. 118.— Comparative sizes of the sun and the earth. In the course of engraving, the circle representing the earth has become a little too large. In order to represent the true distance of the earth from the sun, the two figures ought to be about twenty-seven feet apart.
 >
 > 图 118：太阳与地球的大小对比。制版雕刻时，代表地球的小圆圈刻得略大了些。若要按比例表现真实的日地距离，这两个图形应相距约 27 英尺（约 8.2 米）。
 
-direction from the eastern edge or limb, towards the western side, and completing the march in about fourteen days. A fortnight afterwards, some of the very same spots which were lost may possibly reappear on the eastern edge, though
+direction from the eastern edge or limb, towards the western side, and completing the march in about fourteen days. A fortnight afterwards, some of the very same spots which were lost may possibly reappear on the eastern edge, though altered in shape. This regular movement of the spots teaches us that the sun rotates on its axis, and thus resembles the earth. One rotation of the sun is accomplished in about twenty-six of our days.¹ From the different forms which the same spot appears to assume, in passing across the disc, it may be inferred that the shape of the sun is spherical; an inference which has been abundantly corroborated by other observations. A given spot, when near to the margin of the disc, is fore-
 
-方向，自东侧边缘（即日轮东缘）向西侧移动，大约历时十四天走完全程。再过两星期，先前消失的那批黑子中，有些或许还会重新出现在东侧边缘，只是
+方向，自东侧边缘（即日轮东缘）向西侧移动，大约历时十四天走完全程。再过两星期，先前消失的那批黑子中，有些或许还会重新出现在东侧边缘，只是形状已有所改变。黑子的这种规律性运动表明，太阳像地球一样绕自身的轴线自转。太阳自转一周，约需二十六个地球日。¹从同一颗黑子在横越日面过程中所呈现的种种形态，还可推断太阳是一个球体；这一推论也已得到其他大量观测的充分印证。任何一颗黑子靠近盘面边缘时，都会因透视而显得
 
-altered in shape. This regular movement of the spots teaches us that the sun rotates on its axis, and thus resembles the earth. One rotation of the sun is accomplished in about twenty-six of our days.¹
-
-形状已有所改变。黑子的这种规律性运动表明，太阳像地球一样绕自身的轴线自转。太阳自转一周，约需二十六个地球日。¹
-
-From the different forms which the same spot appears to assume, in passing across the disc, it may be inferred that the shape of the sun is spherical; an inference which has been abundantly corroborated by other observations. A given spot, when near to the margin of the disc, is fore-
-
-从同一颗黑子在横越日面过程中所呈现的种种形态，还可推断太阳是一个球体；这一推论也已得到其他大量观测的充分印证。任何一颗黑子靠近盘面边缘时，都会因透视而显得
+![图 119：1865 年大黑子于 10 月 14 日呈现的形态（豪利特）。](../docs/images/figures/fig-119.jpg)
 
 > Fig. 119.— The great sun-spot of 1865 as it appeared on Oct. 14. (Howlett).
 >
@@ -98,69 +62,41 @@ shortened, and presents quite a different appearance from that which it shows wh
 
 缩短，其外观与位于日面中央、显露全貌时所呈现的模样截然不同。图 119 展示的正是 1865 年出现的一颗大黑子位于日面中央时的形态。
 
-If the spots always travelled across the disc in straight lines parallel to the sun's equator, it would obviously indicate that the sun revolved in an upright position; that is, with
+If the spots always travelled across the disc in straight lines parallel to the sun's equator, it would obviously indicate that the sun revolved in an upright position; that is, with its axis perpendicular to the plane of the earth's orbit. But, as a matter of fact, the spots travel in this direction only at certain seasons, and, at other times of the year, they may be seen moving in curved lines; the direction of the curve being sometimes towards the north, and sometimes towards the south. This change of direction is represented, though very much exaggerated, in Fig. 120; where the first figure indicates the apparent direction of movement in March, the second in June, the third in September, and the fourth in December. These varying directions of the paths of the spots at different periods are easily explained by supposing that the sun's axis is not perpendicular, but is oblique to the plane of the ecliptic; so that, sometimes, the sun's axis is inclined towards us, and, at other times, is directed from us. The rotation of the sun therefore takes place, like the rotation of the earth, around an inclined axis. The inclination of the sun's axis, however, is very much less than that of the earth's axis; being, in fact, only about 7½° from the vertical.
 
-倘若黑子始终沿平行于太阳赤道的直线横越日面，那显然表明太阳是直立着自转的，也就是说，
-
-¹ This time differs from the time given above as that at which a spot appears and reappears at the same edge of the disc (about 28 days). The difference is due to the earth's revolution.
-
-¹ 这一周期与上文所述同一黑子从日面同一边缘出现至再次出现的间隔（约 28 天）有所不同，其差异源于地球的公转。
-
-its axis perpendicular to the plane of the earth's orbit. But, as a matter of fact, the spots travel in this direction only at certain seasons, and, at other times of the year, they may be seen moving in curved lines; the direction of the curve being sometimes towards the north, and sometimes towards the south. This change of direction is represented, though very much exaggerated, in Fig. 120; where the first figure indicates the apparent direction of movement in March, the second in June, the third in September, and the fourth in December. These varying directions of the paths of the spots at different periods are easily explained by supposing that the sun's axis is not perpendicular, but is oblique to the plane of the ecliptic; so that, sometimes, the sun's axis is inclined towards us, and, at other times, is directed from us. The rotation of the sun therefore takes place, like the rotation of the earth, around an inclined axis. The inclination of the sun's axis, however, is very much less than that of the earth's axis; being, in fact, only about 7½° from the vertical.
-
-［第二十一章 太阳 · 第 365 页］其自转轴垂直于地球轨道面。然而事实上，黑子只在一年中的某些时节如此沿直线行进，其余时间则可见它们沿曲线移动，曲线时而向北弯曲，时而向南弯曲。图 120 以极为夸张的画法展示了这种方向变化：第一幅示出三月的视运动方向，第二幅为六月，第三幅为九月，第四幅为十二月。黑子轨迹在不同时期呈现不同方向，这一点不难解释——只需假定太阳的自转轴并不垂直于黄道面，而是与之斜交，于是太阳自转轴有时朝我们倾斜，有时背离我们倾斜。可见，太阳与地球一样，是围绕一根倾斜的轴线自转的；只不过，太阳自转轴的倾角比地球小得多，偏离垂直方向仅约 7.5°。
+倘若黑子始终沿平行于太阳赤道的直线横越日面，那显然表明太阳是直立着自转的，也就是说，［第二十一章 太阳 · 第 365 页］其自转轴垂直于地球轨道面。然而事实上，黑子只在一年中的某些时节如此沿直线行进，其余时间则可见它们沿曲线移动，曲线时而向北弯曲，时而向南弯曲。图 120 以极为夸张的画法展示了这种方向变化：第一幅示出三月的视运动方向，第二幅为六月，第三幅为九月，第四幅为十二月。黑子轨迹在不同时期呈现不同方向，这一点不难解释——只需假定太阳的自转轴并不垂直于黄道面，而是与之斜交，于是太阳自转轴有时朝我们倾斜，有时背离我们倾斜。可见，太阳与地球一样，是围绕一根倾斜的轴线自转的；只不过，太阳自转轴的倾角比地球小得多，偏离垂直方向仅约 7.5°。
 
 Observations on the motion of the sun-spots have also established the fact that the sun is not strictly a fixed body, around which the earth revolves, but that it has a motion of its own through space. The earth, indeed, not only revolves in a nearly circular path round the sun, but, as it travels, it is carried along with the sun at an enormous speed. Hence, the actual path which the earth describes in the heavens must be compounded of these two motions, and will probably be a spiral.
 
 对太阳黑子运动的观测还证实，严格说来，太阳并非固定不动、单由地球绕之公转的天体，它自身也在宇宙空间中运动。事实上，地球不仅沿着一条近乎圆形的轨道绕太阳公转，在行进途中还随太阳以极高的速度一同运行。因此，地球在天穹中实际描绘出的轨迹，必然是这两种运动的合成，很可能呈螺旋线形。
 
-As so much of our knowledge of the sun has been derived from a study of its spots, it is worth while to inquire a little more closely into their nature. Reference to Fig. 119 will show that a spot is not equally dark throughout; the fringed margin, represented by a half-shade in the figure, is
+As so much of our knowledge of the sun has been derived from a study of its spots, it is worth while to inquire a little more closely into their nature. Reference to Fig. 119 will show that a spot is not equally dark throughout; the fringed margin, represented by a half-shade in the figure, is called the penumbra,¹ while the darker shade represents the umbra; and, within the umbra itself, there may sometimes be detected a yet darker part, which is called the nucleus. There is reason to believe that these spots are nothing but gigantic cavities, and that differences of shade correspond to differences of depth, the nucleus thus representing the most profound part of the hollow. The intensely luminous part of the sun, which is the seat of these spots, is called the photosphere.² It appears to consist of incandescent cloudlike matter, which is subject to violent disturbances, whereby depressions are produced, into which the solar atmosphere rushes from higher regions. The rapid changes in the shape 1 r a 3
 
-既然我们对太阳的认识有如此之多源自对太阳黑子的研究，不妨更细致地探究一下黑子的本质。参看图 119 便会发现，黑子并非通体同样暗黑；图中以半阴影绘出的毛边状外缘，
+既然我们对太阳的认识有如此之多源自对太阳黑子的研究，不妨更细致地探究一下黑子的本质。参看图 119 便会发现，黑子并非通体同样暗黑；图中以半阴影绘出的毛边状外缘，称为半影¹，而较暗的阴影则代表本影；在本影之内，有时还能分辨出一块更加暗黑的区域，称为核。我们有理由相信，这些黑子无非是巨大的凹穴，明暗差异对应着深浅不同，因而核便代表这洼穴的最深处。太阳上那极其明亮、黑子所处的部分，称为光球层²。它似乎由白炽的云状物质构成，常遭剧烈扰动而形成凹陷，高层的太阳大气随即涌入其中。形状的迅速变化1 r a 3（原书图 120 内标注残片）
 
-called the penumbra,¹ while the darker shade represents the umbra; and, within the umbra itself, there may sometimes be detected a yet darker part, which is called the nucleus. There is reason to believe that these spots are nothing but gigantic cavities, and that differences of shade correspond to differences of depth, the nucleus thus representing the most profound part of the hollow. The intensely luminous part of the sun, which is the seat of these spots, is called the photosphere.² It appears to consist of incandescent cloudlike matter, which is subject to violent disturbances, whereby depressions are produced, into which the solar atmosphere rushes from higher regions. The rapid changes in the shape
+![图 120：一年中不同时期太阳黑子的视运动轨迹。](../docs/images/figures/fig-120.jpg)
 
-称为半影¹，而较暗的阴影则代表本影；在本影之内，有时还能分辨出一块更加暗黑的区域，称为核。我们有理由相信，这些黑子无非是巨大的凹穴，明暗差异对应着深浅不同，因而核便代表这洼穴的最深处。太阳上那极其明亮、黑子所处的部分，称为光球层²。它似乎由白炽的云状物质构成，常遭剧烈扰动而形成凹陷，高层的太阳大气随即涌入其中。形状的迅速变化
-
-1 r a 3
-
-1 r a 3（原书图 120 内标注残片）
-
-Fig. 120. — Apparent paths of sun-spots at different times of the year.
-
-图 120：一年中不同时期太阳黑子的视运动轨迹。
+> Fig. 120. — Apparent paths of sun-spots at different times of the year.
+>
+> 图 120：一年中不同时期太阳黑子的视运动轨迹。
 
 of certain sun-spots indicates the violence of this action. Some of the spots are so large as to occupy millions of square miles on the sun's surface.
 
 ——就某些太阳黑子而言——正显示出这种作用何等剧烈。有些黑子极为庞大，在太阳表面竟占据数百万平方英里的面积。
 
-Viewed through a powerful telescope, the whole surface of the sun seems to be coarsely mottled. This mottling is probably due to irregularities in the cloudy surface. Lower levels are indicated by the darkened spots, and, in these parts, light is lost by absorption through the overlying atmosphere; where, on the contrary, the light is unusually bright, there the sun-clouds are probably unusually
+Viewed through a powerful telescope, the whole surface of the sun seems to be coarsely mottled. This mottling is probably due to irregularities in the cloudy surface. Lower levels are indicated by the darkened spots, and, in these parts, light is lost by absorption through the overlying atmosphere; where, on the contrary, the light is unusually bright, there the sun-clouds are probably unusually high: such brilliant patches generally appear as streaks near the margin of the solar disc, and are termed faculæ.¹
 
-透过强力望远镜观察，整个太阳表面似乎呈现出粗糙的斑驳纹理。这种斑驳形态，多半源自云状表面的起伏不平。暗黑的黑子标志出较低的部位，在这些区域，光线穿过上方大气时因吸收而损耗；相反，在光芒异常明亮之处，太阳云层多半也格外
+透过强力望远镜观察，整个太阳表面似乎呈现出粗糙的斑驳纹理。这种斑驳形态，多半源自云状表面的起伏不平。暗黑的黑子标志出较低的部位，在这些区域，光线穿过上方大气时因吸收而损耗；相反，在光芒异常明亮之处，太阳云层多半也格外XXI.] 太阳 367 高耸：这类明亮的斑块通常呈条纹状出现在日面边缘附近，称为光斑¹。
 
-¹ Penumbra, from pæne, almost; umbra, a shadow.
+Above the luminous photosphere is another envelope, which is known as the chromosphere. During a total solar eclipse, when the sun is obscured by the moon's shadow, the dark disc is seen to be surrounded by a "glory," or fringe of radiant light, which is called the corona (Fig. 121). Within the corona, around the margin of the disc, variously 1851 (Dawes).
 
-¹ 半影（Penumbra），源自拉丁语 pæne（意为“几乎”）与 umbra（意为“影子”）。
+在发光的光球层上方是另一层包层，称为色球层。发生日全食时，太阳被月球的阴影遮蔽，人们可以看到黑暗的日面周围环绕着一圈“荣光”，也就是光芒四射的晕边，称为日冕（图 121）。在日冕之内、日面边缘四周，各种1851 年（道斯）。
 
-² Photosphere, from φῶς, phos, light; the light-giving sphere.
-
-² 光球层（Photosphere），源自希腊语 φῶς（phos，意为“光”），即发光的球层。
-
-high: such brilliant patches generally appear as streaks near the margin of the solar disc, and are termed faculæ.¹
-
-XXI.] 太阳 367 高耸：这类明亮的斑块通常呈条纹状出现在日面边缘附近，称为光斑¹。
-
-Above the luminous photosphere is another envelope, which is known as the chromosphere. During a total solar eclipse, when the sun is obscured by the moon's shadow, the dark disc is seen to be surrounded by a "glory," or fringe of radiant light, which is called the corona (Fig. 121). Within the corona, around the margin of the disc, variously
-
-在发光的光球层上方是另一层包层，称为色球层。发生日全食时，太阳被月球的阴影遮蔽，人们可以看到黑暗的日面周围环绕着一圈“荣光”，也就是光芒四射的晕边，称为日冕（图 121）。在日冕之内、日面边缘四周，各种
+![图 121：日全食期间所见的日冕与日珥，](../docs/images/figures/fig-121.jpg)
 
 > Fig. 121. — The corona and solar prominences as seen during a total eclipse in
 >
 > 图 121：日全食期间所见的日冕与日珥，
-
-1851 (Dawes).
-
-1851 年（道斯）。
 
 coloured prominences may be detected; and fantastically-shaped tongues of red flame may be seen to dart forth, sometimes to the extent of 70,000 miles or even to greater distances. Under ordinary circumstances, these effects are not visible, in consequence of the overpowering light of the photosphere. But a method has been devised by M. ¹ Facula, a little torch, diminutive of Lat. fax.
 
@@ -174,29 +110,19 @@ It seems almost incredible that a person situated on the earth should be able to
 
 身处地球上的人，竟能探知太阳的化学组成——须知太阳距我们至少有 9,100 万英里之遥——这听起来几乎令人难以置信。想要对太阳动用实验室里任何寻常的化学手段，自然无从谈起；但近二十年来，一种新的分析方法问世了：只要妥善检验某一未知物体受热发光时所辐射出的光线，往往就能对其化学成分和物理结构了解颇多。
 
-Without entering into a close description of this method, which has been applied with such signal success to the examination of the sun, it is sufficient to remark that, when a beam of sunshine is allowed to pass through a small aperture in the wall of a dark chamber, and then to traverse a three-sided glass prism, like the drop of a lustre, it does not fall as a spot of white light, but is turned aside from its course, and spreads out into a broad band, which presents all the colours of the rainbow. This coloured band is called a spectrum. The course of such a beam of light is exhibited in Fig. 122; where A is the slit through
+Without entering into a close description of this method, which has been applied with such signal success to the examination of the sun, it is sufficient to remark that, when a beam of sunshine is allowed to pass through a small aperture in the wall of a dark chamber, and then to traverse a three-sided glass prism, like the drop of a lustre, it does not fall as a spot of white light, but is turned aside from its course, and spreads out into a broad band, which presents all the colours of the rainbow. This coloured band is called a spectrum. The course of such a beam of light is exhibited in Fig. 122; where A is the slit through which the light is admitted, and C is the cross-section of the prism: instead of falling as white light at B, the beam is deflected from its original path, and widens into a many-tinted band, DE, with red at one end and violet at the other extremity.
 
-这一方法在太阳观测中已取得如此卓著的成效；此处无需细述其原理，只需指出：让一束阳光穿过暗室墙壁上的小孔，再穿过一块三棱玻璃棱镜——形似枝形吊灯上的玻璃垂饰——这束光便不会仍作一斑白光投落，而是偏离原有路径，散展成一条宽阔的色带，呈现出彩虹的全部色彩。这条彩色光带称为光谱。图 122 展示了这样一束光的路径，其中 A 为供光线
+这一方法在太阳观测中已取得如此卓著的成效；此处无需细述其原理，只需指出：让一束阳光穿过暗室墙壁上的小孔，再穿过一块三棱玻璃棱镜——形似枝形吊灯上的玻璃垂饰——这束光便不会仍作一斑白光投落，而是偏离原有路径，散展成一条宽阔的色带，呈现出彩虹的全部色彩。这条彩色光带称为光谱。图 122 展示了这样一束光的路径，其中 A 为供光线射入的狭缝，C 为棱镜的横截面：光束并未化作白光落在 B 处，而是偏离原有路径，展宽成一条色彩纷呈的光带 DE，一端为红，另一端为紫。
 
-THE SUN.
+On closely examining the spectrum of the sun, which has thus been formed through a narrow slit, it is found to be crossed by a multitude of fine dark lines, which are indeed so many spaces in the bright band. A spectrum obtained from an ordinary gas-flame, or from the electric light, differs from the solar spectrum by being destitute of these dark lines; the light of the flame being unbroken from end to end. But, if certain gases or vapours, such as hydrogen or sodium-vapour, be burnt in the path of the artificial light, lines are immediately produced in the spectrum. If the temperature of the substance which produces the lines be lower than that of the substance which gives the continuous spectrum, the lines will appear dark; if the temperature be higher, the lines appear bright. Lines produced in this way have a definite position in the spectrum, so that the same chemical element, under the same circumstances, always gives the same set of lines. It is plain, therefore, that, by observing the position of the lines in the solar spectrum,
 
-太阳
+仔细观察这样穿过狭缝形成的太阳光谱，就会发现其中横截着无数纤细的暗线，它们实际上就是明亮光带中的一道道空隙。由寻常煤气火焰或电光所得的光谱，与太阳光谱的不同之处在于并无这些暗线；火焰发出的光从一端到另一端连续不断。但是，倘若在人造光的传播路径上燃烧某些气体或蒸气，例如氢气或钠蒸气，光谱中便会立刻产生谱线。倘若产生谱线的物质温度低于发出连续光谱的物质，谱线便呈暗色；若前者温度更高，谱线便呈亮色。以此法产生的谱线在光谱中各有固定位置，因此同一种化学元素在相同条件下，总是产生同一组谱线。由此显而易见，只要观察太阳光谱中各条谱线的位置，
 
-which the light is admitted, and C is the cross-section of the prism: instead of falling as white light at B, the beam is deflected from its original path, and widens into a many-tinted band, DE, with red at one end and violet at the other extremity.
-
-射入的狭缝，C 为棱镜的横截面：光束并未化作白光落在 B 处，而是偏离原有路径，展宽成一条色彩纷呈的光带 DE，一端为红，另一端为紫。
-
-On closely examining the spectrum of the sun, which has thus been formed through a narrow slit, it is found to be crossed by a multitude of fine dark lines, which are indeed so many spaces in the bright band. A spectrum obtained from an ordinary gas-flame, or from the electric light, differs from the solar spectrum by being destitute of these dark
-
-仔细观察这样穿过狭缝形成的太阳光谱，就会发现其中横截着无数纤细的暗线，它们实际上就是明亮光带中的一道道空隙。由寻常煤气火焰或电光所得的光谱，与太阳光谱的不同之处在于并无这些暗
+![图 122：太阳光谱的形成。](../docs/images/figures/fig-122.jpg)
 
 > Fig. 122. — Formation of the solar spectrum.
 >
 > 图 122：太阳光谱的形成。
-
-lines; the light of the flame being unbroken from end to end. But, if certain gases or vapours, such as hydrogen or sodium-vapour, be burnt in the path of the artificial light, lines are immediately produced in the spectrum. If the temperature of the substance which produces the lines be lower than that of the substance which gives the continuous spectrum, the lines will appear dark; if the temperature be higher, the lines appear bright. Lines produced in this way have a definite position in the spectrum, so that the same chemical element, under the same circumstances, always gives the same set of lines. It is plain, therefore, that, by observing the position of the lines in the solar spectrum,
-
-线；火焰发出的光从一端到另一端连续不断。但是，倘若在人造光的传播路径上燃烧某些气体或蒸气，例如氢气或钠蒸气，光谱中便会立刻产生谱线。倘若产生谱线的物质温度低于发出连续光谱的物质，谱线便呈暗色；若前者温度更高，谱线便呈亮色。以此法产生的谱线在光谱中各有固定位置，因此同一种化学元素在相同条件下，总是产生同一组谱线。由此显而易见，只要观察太阳光谱中各条谱线的位置，
 
 B B
 
@@ -214,33 +140,17 @@ From the surface of the sun, enormous quantities of light and heat are continual
 
 太阳表面源源不断地向太空四面八方辐射——亦即抛射出——极为庞大的光和热。然而，由于地球体积微小且相距遥远，所能接收到的，不过是太阳如此抛散出来的总量中微乎其微的一部分。事实上，据测算，地球接收到的光和热还不到太阳光热总量的二十亿分之一。因此，一切依赖太阳光热的地球现象，都是凭借太阳能量储备中这微乎其微的一份而实现的。
 
-The sun is not only the principal source of heat and light to our earth, but it is the centre of attraction by which the revolving globe is maintained in its regular orbit. If a piece of iron be held in front of a powerful magnet, it will rush to the magnet, although there is no visible bond between them. If the same piece of iron be left unsupported in the air, it does not remain suspended, but at once falls to the ground: in other words, it moves towards
+The sun is not only the principal source of heat and light to our earth, but it is the centre of attraction by which the revolving globe is maintained in its regular orbit. If a piece of iron be held in front of a powerful magnet, it will rush to the magnet, although there is no visible bond between them. If the same piece of iron be left unsupported in the air, it does not remain suspended, but at once falls to the ground: in other words, it moves towards the earth, just as it moved towards the magnet; though in neither case is there any visible cause of motion. The invisible cause of the motion of the iron towards the magnet is called magnetism; the cause of the motion of the iron towards the earth is called gravitation.¹
 
-太阳不仅是地球光和热的主要来源，更是维系公转中的地球循着规则轨道运行的引力中心。若将一块铁置于强磁铁前，尽管两者间并无任何肉眼可见的纽带，铁块仍会猛地扑向磁铁。若将这同一块铁悬在空中、不加支撑，它不会停留半空，而是立刻落向地面：换言之，它朝
-
-¹ For a detailed account of the constitution of the sun, see Contributions to Solar Physics, by J. Norman Lockyer, F.R.S.; 1874.
-
-¹ 关于太阳构成的详细论述，请参阅英国皇家学会会员 J·诺曼·洛克耶（J. Norman Lockyer, F.R.S.）著《太阳物理学论集》（Contributions to Solar Physics），1874 年。
-
-the earth, just as it moved towards the magnet; though in neither case is there any visible cause of motion. The invisible cause of the motion of the iron towards the magnet is called magnetism; the cause of the motion of the iron towards the earth is called gravitation.¹
-
-XXI.] 太阳 371 地球运动，正如它先前朝磁铁运动一样；不过在这两种情形下，都看不到任何引起运动的原因。铁块朝磁铁运动的无形原因称为磁力；铁块朝地球运动的原因则称为万有引力¹。
+太阳不仅是地球光和热的主要来源，更是维系公转中的地球循着规则轨道运行的引力中心。若将一块铁置于强磁铁前，尽管两者间并无任何肉眼可见的纽带，铁块仍会猛地扑向磁铁。若将这同一块铁悬在空中、不加支撑，它不会停留半空，而是立刻落向地面：换言之，它朝XXI.] 太阳 371 地球运动，正如它先前朝磁铁运动一样；不过在这两种情形下，都看不到任何引起运动的原因。铁块朝磁铁运动的无形原因称为磁力；铁块朝地球运动的原因则称为万有引力¹。
 
 The tendency of bodies to fall towards the earth is called their weight; and, the nearer bodies on the outside of the earth are to the earth's centre, the greater is their weight. In consequence of the earth's spheroidal shape, a body at the equator is more distant from the earth's centre than when at either of the poles. Hence, a given mass of matter which causes the index of a spring weighing-machine to mark one pound in London, will cause it to mark rather more than a pound in the polar regions, and rather less than a pound in the equatorial zone. If the same body could be carried into space, and placed aloof from the influence of all gravitation, its weight would entirely disappear, though the quantity of matter which it contained would remain unaltered.
 
 物体落向地球的趋势称为它们的重量；地球外部的物体距离地心越近，其重量就越大。由于地球呈扁球体，物体在赤道处距地心的距离，比在任一极点处都更远。因此，一定质量的物质若在伦敦令弹簧秤的指针指向 1 磅，在极地地区便会略多于 1 磅，而在赤道地带则会略少于 1 磅。如果能将这同一物体携入太空，置于一切万有引力的影响之外，它的重量就会完全消失，尽管它所含的物质量丝毫不会改变。
 
-Gravitation* is by no means confined to the earth, but is exerted, in greater or less degree, by every mass of matter in the universe. Of two bodies containing different quantities of matter, each tends to move towards the other, but the amount of motion of each will be less in proportion as its mass is greater. This fact is generally expressed by saying that the two bodies attract one another, and that the greater the mass, the greater is the intensity of the attractive force. Now the sun is a gigantic mass of matter, and it attracts all those bodies, including the earth, which circulate around it. At present (October, 1877) astronomers are acquainted with 182 bodies called planets, which revolve in regular orbits round the sun. By far the greater number
+Gravitation* is by no means confined to the earth, but is exerted, in greater or less degree, by every mass of matter in the universe. Of two bodies containing different quantities of matter, each tends to move towards the other, but the amount of motion of each will be less in proportion as its mass is greater. This fact is generally expressed by saying that the two bodies attract one another, and that the greater the mass, the greater is the intensity of the attractive force. Now the sun is a gigantic mass of matter, and it attracts all those bodies, including the earth, which circulate around it. At present (October, 1877) astronomers are acquainted with 182 bodies called planets, which revolve in regular orbits round the sun. By far the greater number of these bodies are comparatively small and unimportant; but eight of them are large planets, of which the earth is one, though by no means the largest. All these planets are retained in their orbits by their gravitation towards the sun, which forms the great centre of the solar system.
 
-万有引力*决不仅限于地球，宇宙间的每一团物质都在或大或小的程度上施展着这种引力。设有两个所含物质多少不同的物体，二者各自都趋向对方运动，但质量越大的物体，其运动幅度便按比例地越小。这一事实通常表述为：两个物体相互吸引，且质量越大，吸引力的强度就越大。太阳正是一团无比庞大的物质，它吸引着包括地球在内的所有绕其运转的天体。截至目前（1877年10月），天文学家已知有 182 颗称为“行星”的天体，沿规则的轨道绕太阳运行。其中绝大多数
-
-* Gravitation, from Lat. gravitas, weight.
-
-* 〔原书脚注〕万有引力（Gravitation），源自拉丁语 gravitas，意为“重量”。
-
-of these bodies are comparatively small and unimportant; but eight of them are large planets, of which the earth is one, though by no means the largest. All these planets are retained in their orbits by their gravitation towards the sun, which forms the great centre of the solar system.
-
-都相对较小，也不甚重要；但其中有八颗是大行星，地球便是其一，虽绝非最大的一颗。所有这些行星都因趋向太阳的万有引力而维持在各自的轨道上，太阳正是整个太阳系的宏大中心。
+万有引力*决不仅限于地球，宇宙间的每一团物质都在或大或小的程度上施展着这种引力。设有两个所含物质多少不同的物体，二者各自都趋向对方运动，但质量越大的物体，其运动幅度便按比例地越小。这一事实通常表述为：两个物体相互吸引，且质量越大，吸引力的强度就越大。太阳正是一团无比庞大的物质，它吸引着包括地球在内的所有绕其运转的天体。截至目前（1877年10月），天文学家已知有 182 颗称为“行星”的天体，沿规则的轨道绕太阳运行。其中绝大多数都相对较小，也不甚重要；但其中有八颗是大行星，地球便是其一，虽绝非最大的一颗。所有这些行星都因趋向太阳的万有引力而维持在各自的轨道上，太阳正是整个太阳系的宏大中心。
 
 Let a ball be tied to a piece of string, and whirled rapidly round; and while revolving in this way, let the string be suddenly cut. The ball does not continue to move in a circle, but darts off in a straight course, until brought to the ground by terrestrial gravity. In like manner, the earth would rush into space in a straight path, if the bond of gravitation, which plays the part of the string, were broken between the sun and the earth. The revolution of the earth in a nearly circular orbit is, therefore, maintained by means of gravitation.
 
@@ -282,33 +192,17 @@ On the other hand, if the moon always came to the meridian six hours sooner or l
 
 另一方面，如果月球总是比太阳早六小时或晚六小时来到当地经线上空，显而易见，两股潮波就会趋于相互抵消：太阴高潮之时恰逢太阳低潮，反之亦然。在前两种情形下，高潮或低潮的幅度便为太阳潮与太阴潮各自高潮或低潮之和（或近似之和）；而在后一种情形下，则为二者之差。
 
-As a matter of fact, the moon, revolving round the earth in a lunar month, comes to the meridian about fifty minutes later every day, and constantly changes its position in relation to the sun. Hence, in the course of every lunar month, there are two periods (new and full moon) when the times of solar and lunar high water coincide, and the vertical movement of the water is greatest; and two periods (first and third quarters) when solar high water coincides with lunar low water, and the converse, and when therefore the vertical movement of the water is least. The former are called spring tides, and the latter neap tides.*
+As a matter of fact, the moon, revolving round the earth in a lunar month, comes to the meridian about fifty minutes later every day, and constantly changes its position in relation to the sun. Hence, in the course of every lunar month, there are two periods (new and full moon) when the times of solar and lunar high water coincide, and the vertical movement of the water is greatest; and two periods (first and third quarters) when solar high water coincides with lunar low water, and the converse, and when therefore the vertical movement of the water is least. The former are called spring tides, and the latter neap tides.* In the open sea, the water is raised by the attraction of the moon, or of the moon and sun combined, and then falls; so that the true tidal wave represents a mere oscillatory movement up and down. The lunar wave rises, in the open ocean, to a height of about 2½ feet, and the solar wave to about one foot. But, in narrow channels, the tidal wave gives rise to a wave of translation, and the water actually moves backwards and forwards (p. 180). This was seen to be the case in the tidal part of the Thames, which was referred to in the opening sentences of the first chapter.
 
-事实上，月球在一个太阴月内绕地球公转一周，每天来到当地经线上空的时间约推迟五十分钟，与太阳的相对位置不断变化。因此，在每一个太阴月中，都有两个时期（新月和满月），太阳潮与太阴潮的高潮时刻重合，海水的垂直升降幅度最大；也有两个时期（上弦和下弦），太阳高潮恰逢太阴低潮，反之亦然，海水的垂直升降幅度因而最小。前者称为大潮，后者称为小潮。*
-
-In the open sea, the water is raised by the attraction of the
-
-在开阔的大洋中，海水因受到
-
-* It will be understood that only a very general notion of the origin of the tides is attempted to be given here. So complicated a subject is beyond the scope of this work.
-
-* 〔原书脚注〕读者当能理解，此处仅拟就潮汐的成因作一极其概括的说明；这一课题过于复杂，已超出本书的探讨范围。
-
-moon, or of the moon and sun combined, and then falls; so that the true tidal wave represents a mere oscillatory movement up and down. The lunar wave rises, in the open ocean, to a height of about 2½ feet, and the solar wave to about one foot. But, in narrow channels, the tidal wave gives rise to a wave of translation, and the water actually moves backwards and forwards (p. 180). This was seen to be the case in the tidal part of the Thames, which was referred to in the opening sentences of the first chapter.
-
-月球（或日月共同）的吸引而隆起，随后回落；因此，真正的潮波只表现为单纯的上下振荡运动。在开阔大洋中，太阴潮波高约两英尺半，太阳潮波高约一英尺。然而，在狭窄的水道里，潮波会引发推移波，海水实际上会前后往复流动（见第 180 页）。第一章开篇几句中提到的泰晤士河感潮河段，正是如此。
+事实上，月球在一个太阴月内绕地球公转一周，每天来到当地经线上空的时间约推迟五十分钟，与太阳的相对位置不断变化。因此，在每一个太阴月中，都有两个时期（新月和满月），太阳潮与太阴潮的高潮时刻重合，海水的垂直升降幅度最大；也有两个时期（上弦和下弦），太阳高潮恰逢太阴低潮，反之亦然，海水的垂直升降幅度因而最小。前者称为大潮，后者称为小潮。*在开阔的大洋中，海水因受到月球（或日月共同）的吸引而隆起，随后回落；因此，真正的潮波只表现为单纯的上下振荡运动。在开阔大洋中，太阴潮波高约两英尺半，太阳潮波高约一英尺。然而，在狭窄的水道里，潮波会引发推移波，海水实际上会前后往复流动（见第 180 页）。第一章开篇几句中提到的泰晤士河感潮河段，正是如此。
 
 The movement of the water of the Thames at London Bridge, in fact, formed the starting-point of the studies which have gradually expanded into these one-and-twenty chapters. "What is the source of the Thames?" was the question first proposed for discussion; but, simple as this question seemed, it could not be answered, even in outline, until this last chapter had been reached; and something had been said about that vast body, more than ninety millions of miles away, around which the earth is constantly circling.
 
 事实上，伦敦桥下泰晤士河水的运动，正是这一系列研究的起点；它们步步拓展，最终成就了这二十一章的内容。“泰晤士河的源头在哪里？”是我们最初提出的问题。这个问题看似简单，却直到抵达这最后一章，谈及那颗远在九千多万英里（逾 1.45 亿公里）之外、地球始终绕之公转的庞大天体之后，才能哪怕粗略地作答。
 
-The Thames is fed, directly or indirectly, by rain; and the rain is condensed from vapour, which has been raised into the atmosphere by means of solar heat.* Without the sun, therefore, there could neither be rain nor rivers; and hence it is not too much to say that the origin of the Thames is ultimately to be traced to the sun. Rain is dependent for its distribution upon currents in the atmosphere, but these currents are due to disturbances of equilibrium which are brought about by means of solar heat. Without the sun, then, there could be no winds. The currents of the sea engaged attention in another part of our work; but here again the sun is the prime mover. Whatever view be taken of the origin of such currents — whether they are due to the immediate action of winds, or to variations
+The Thames is fed, directly or indirectly, by rain; and the rain is condensed from vapour, which has been raised into the atmosphere by means of solar heat.* Without the sun, therefore, there could neither be rain nor rivers; and hence it is not too much to say that the origin of the Thames is ultimately to be traced to the sun. Rain is dependent for its distribution upon currents in the atmosphere, but these currents are due to disturbances of equilibrium which are brought about by means of solar heat. Without the sun, then, there could be no winds. The currents of the sea engaged attention in another part of our work; but here again the sun is the prime mover. Whatever view be taken of the origin of such currents — whether they are due to the immediate action of winds, or to variations of temperature in the water, or to the excess of evaporation in one place, over that of another — it is clear that the sun is the real agent in the formation of ocean-currents.
 
-泰晤士河直接或间接地由雨水补给；雨水由水汽凝结而成，而水汽正是借太阳热量蒸发升入大气的。*因此，没有太阳，就不会有雨，也不会有河流；说泰晤士河的源头归根结底要追溯到太阳，绝非言过其实。雨水的分布有赖于大气中的气流，而大气气流又源于太阳热量所引起的大气平衡扰动。由此可见，没有太阳，就不会有风。本书另一部分也曾专门探讨过洋流；而在这里，太阳同样是原动力。无论对这类洋流的成因持何种观点——无论认为它们源于风的直接作用，还是源于海水
-
-of temperature in the water, or to the excess of evaporation in one place, over that of another — it is clear that the sun is the real agent in the formation of ocean-currents.
-
-温度的差异，或是源于一地的蒸发量超过另一地——显然，太阳才是形成洋流的真正动因。
+泰晤士河直接或间接地由雨水补给；雨水由水汽凝结而成，而水汽正是借太阳热量蒸发升入大气的。*因此，没有太阳，就不会有雨，也不会有河流；说泰晤士河的源头归根结底要追溯到太阳，绝非言过其实。雨水的分布有赖于大气中的气流，而大气气流又源于太阳热量所引起的大气平衡扰动。由此可见，没有太阳，就不会有风。本书另一部分也曾专门探讨过洋流；而在这里，太阳同样是原动力。无论对这类洋流的成因持何种观点——无论认为它们源于风的直接作用，还是源于海水温度的差异，或是源于一地的蒸发量超过另一地——显然，太阳才是形成洋流的真正动因。
 
 In another chapter, attention was directed to the phenomena which are presented by cold, and especially to the formation of glaciers; here, if anywhere, it might have been supposed that the sun certainly had no part to play. Yet it must be remembered that the ice of a glacier is water which has been distilled by the sun's heat, and that the descent of snow in one place connotes the evaporation of water in another locality. Without the sun, therefore, there could be no glaciers.
 
@@ -318,18 +212,35 @@ Considerable attention was given, in several chapters, to the phenomena of life,
 
 本书还有好几章都用了不少篇幅探讨与本课题相关的生命现象。然而人人都知道，光和热是生命得以显现的必要条件；倘若没有阳光，地球就会沦为毫无生机的世界。没有来自太阳的热量，地球的温度将降至远低于维持生命所必需的温度下限。绿色植物只有在阳光照射下，才能分解碳酸气（二氧化碳），从中获取所需的碳；人们常说，我们所蕴藏的煤炭，恰恰代表着石炭纪的阳光。这绝非无端的幻想，因为没有太阳，就决然不会有煤炭。
 
-In studying the geological structure of the Thames basin, it was shown that the country had experienced great changes of climate at different periods of its history; and such changes depend entirely upon our varying relations with the sun. In fact, without the sun, the Thames could have had no geological history; for the upper beds, out of which its basin is shaped, are almost exclusively made up of fragments
+In studying the geological structure of the Thames basin, it was shown that the country had experienced great changes of climate at different periods of its history; and such changes depend entirely upon our varying relations with the sun. In fact, without the sun, the Thames could have had no geological history; for the upper beds, out of which its basin is shaped, are almost exclusively made up of fragments which have been worn from pre-existing land by means of running water; and the flow of water must be connected, directly or indirectly, with the action of the sun.
 
-在研究泰晤士河盆地的地质构造时，我们已经看到，这一带在历史上不同时期曾经历过巨大的气候变迁；而这类变迁完全取决于我们与太阳之间不断变化的关系。事实上，没有太阳，泰晤士河根本不可能拥有任何地质历史；因为塑造出其盆地的上部岩层，几乎全是由
-
-which have been worn from pre-existing land by means of running water; and the flow of water must be connected, directly or indirectly, with the action of the sun.
-
-流水从原有陆地上磨蚀下来的碎屑所组成；而水的流动，又必定直接或间接地系于太阳的作用。
+在研究泰晤士河盆地的地质构造时，我们已经看到，这一带在历史上不同时期曾经历过巨大的气候变迁；而这类变迁完全取决于我们与太阳之间不断变化的关系。事实上，没有太阳，泰晤士河根本不可能拥有任何地质历史；因为塑造出其盆地的上部岩层，几乎全是由流水从原有陆地上磨蚀下来的碎屑所组成；而水的流动，又必定直接或间接地系于太阳的作用。
 
 And thus we reach, at last, the goal of our inquiry. At the furthest point to which we have pushed our analysis of the causes of the phenomena presented to us, the sun is revealed as the grand prime mover in all that circulation of matter which goes on, and has gone on for untold ages, within the basin of the Thames; and the spectacle of the ebb and flow of the tide, under London Bridge, from which we started, proves to be a symbol of the working of forces which extend from planet to planet, and from star to star, throughout the universe.
 
 就这样，我们终于抵达了此番探索的终点。当我们把对眼前种种现象成因的剖析推至尽头，太阳便显露为那伟大的原动力，驱动着泰晤士河盆地中绵延至今、且已持续无数岁月的一切物质循环；而作为本书起点的伦敦桥下潮涨潮落的景象，最终也证明正是种种力量运作的象征——这些力量从行星延伸至行星，从恒星延伸至恒星，贯通整个宇宙。
 
+
+## 原著脚注
+
+- ¹ 之所以说“通常”，是因为日面的形状有时会因大气折射而扭曲变形，均匀一致的盘面偶尔（尽管罕见）也会被肉眼足以看见的暗斑所打破。  
+  *¹ "Usually," because the shape of the disc is sometimes distorted by atmospheric refraction, while its uniformity is occasionally, though rarely, broken by dark spots large enough to be seen by the unassisted eye.*
+- ¹ 不难理解，此处引入这一粗略的方法，只是为了说明这类测量所依据的原理。  
+  *¹ It will be understood that this rough method is simply introduced to illustrate the principle on which such measurements are made.*
+- ² 由于地球在不同季节离太阳远近不一（第 354 页），这里可以取其均值，即平均距离。太阳距地球最远为 92,963,000 英里（约 1.496 亿千米），最近为 89,897,000 英里（约 1.447 亿千米）；故平均距离为 91,430,000 英里（约 1.471 亿千米），约合太阳自身直径的 107 倍。  
+  *² As the earth is nearer to the sun at one season than at another (p. 354), the mean, or average distance, may be taken. The sun's greatest distance from the earth is 92,963,000 miles, and its least distance 89,897,000 miles; hence the mean is 91,430,000 miles, or about 107 diameters of the sun.*
+- ¹ 这一周期与上文所述同一黑子从日面同一边缘出现至再次出现的间隔（约 28 天）有所不同，其差异源于地球的公转。  
+  *¹ This time differs from the time given above as that at which a spot appears and reappears at the same edge of the disc (about 28 days). The difference is due to the earth's revolution.*
+- ¹ 半影（Penumbra），源自拉丁语 pæne（意为“几乎”）与 umbra（意为“影子”）。  
+  *¹ Penumbra, from pæne, almost; umbra, a shadow.*
+- ² 光球层（Photosphere），源自希腊语 φῶς（phos，意为“光”），即发光的球层。  
+  *² Photosphere, from φῶς, phos, light; the light-giving sphere.*
+- ¹ 关于太阳构成的详细论述，请参阅英国皇家学会会员 J·诺曼·洛克耶（J. Norman Lockyer, F.R.S.）著《太阳物理学论集》（Contributions to Solar Physics），1874 年。  
+  *¹ For a detailed account of the constitution of the sun, see Contributions to Solar Physics, by J. Norman Lockyer, F.R.S.; 1874.*
+- * 〔原书脚注〕万有引力（Gravitation），源自拉丁语 gravitas，意为“重量”。  
+  ** Gravitation, from Lat. gravitas, weight.*
+- * 〔原书脚注〕读者当能理解，此处仅拟就潮汐的成因作一极其概括的说明；这一课题过于复杂，已超出本书的探讨范围。  
+  ** It will be understood that only a very general notion of the origin of the tides is attempted to be given here. So complicated a subject is beyond the scope of this work.*
 
 ## 历史地名与现代视角译注
 
