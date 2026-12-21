@@ -18,7 +18,7 @@ This operation of the formation of new land by animal agents is manifested in th
 
 这种由动物营力造就新陆地的作用，表现得最为显著、
 
-CH. XV.] CORAL LAND. 247 manner and on a gigantic scale, by the coral reefs and islands of which we hear so much in accounts of voyages in tropical seas.
+manner and on a gigantic scale, by the coral reefs and islands of which we hear so much in accounts of voyages in tropical seas.
 
 〔第 15 章 · 珊瑚岛礁 · 第 247 页〕规模也最为宏大的，正是热带海域航海记中屡屡提及的珊瑚礁与珊瑚岛。
 
@@ -46,7 +46,7 @@ The food which is taken into the inner sac undergoes digestion; its nutritive pa
 
 进入内囊的食物在此消化；其中的营养成分溶解后，扩散到充盈体内的液体之中——这液体便起着血液的作用；而无法消化的硬质部分，则再经由口排出体外。至于
 
-XV.] CORAL LAND. 249 a true insect is divided into segments; it has a digestive canal which does not open into the cavity of the body; it has distinct organs of circulation and respiration, and a peculiarly formed nervous system. None of these features are to be met with in the sea-anemone; which, therefore, is an animal of much lower grade than an insect. Indeed, it is much more nearly allied to the jelly-fishes, which float in the sea, and to the fresh-water polypes of our ponds. The general name of "polype"¹ is, in fact, applied to the sea-anemones no less than to the latter.
+a true insect is divided into segments; it has a digestive canal which does not open into the cavity of the body; it has distinct organs of circulation and respiration, and a peculiarly formed nervous system. None of these features are to be met with in the sea-anemone; which, therefore, is an animal of much lower grade than an insect. Indeed, it is much more nearly allied to the jelly-fishes, which float in the sea, and to the fresh-water polypes of our ponds. The general name of "polype"¹ is, in fact, applied to the sea-anemones no less than to the latter.
 
 〔第 15 章 · 珊瑚岛礁 · 第 249 页〕真正的昆虫，身体分节；它有一条不与体腔相通的消化道，有明确的循环器官和呼吸器官，还有构造独特的神经系统。这些特征在海葵身上无一具备，因此海葵远比昆虫低等。实际上，它与海中漂浮的水母以及我们池塘里的淡水水螅亲缘关系要近得多。事实上，“水螅体”¹这一统称既用于淡水水螅，也同样适用于海葵。
 
@@ -122,7 +122,7 @@ Such land is popularly said to be "built" by the coral-animals, but it should be
 
 人们常说，这样的陆地是由珊瑚动物“建造”起来的；但应当明白，这并不是像鸟儿筑巢、蜜蜂造房那样的营造之作。这种陆地不过是珊瑚虫钙质遗骸——也就是骨骼——的堆积。事实上，这种陆地的形成过程，非常类似于
 
-XV.] CORAL LAND. 253 peat-bog, described in the last chapter. It was there shown that the bog-moss dies below, while it continues to grow above; and, in like manner, the coral-polypes die below, leaving their calcareous skeletons, while they continue budding and growing above: hence, a coral-island can be said to be "built" by the polypes only in the same sense that a peat moss can be said to be "built" by the plants of the remains of which it consists.
+peat-bog, described in the last chapter. It was there shown that the bog-moss dies below, while it continues to grow above; and, in like manner, the coral-polypes die below, leaving their calcareous skeletons, while they continue budding and growing above: hence, a coral-island can be said to be "built" by the polypes only in the same sense that a peat moss can be said to be "built" by the plants of the remains of which it consists.
 
 〔第十五章 · 珊瑚岛礁 · 253〕上一章所讲的泥炭沼泽。那一章已经阐明，泥炭藓在下方死去，上方却不断生长；珊瑚虫也是如此——它们在下方死去，留下钙质骨骼，上方则继续出芽生长。因此，说珊瑚岛是由珊瑚虫“建造”而成的，只能在同样的意义上去理解——恰如我们说泥炭沼泽是由那些以自身遗骸构成沼泽的植物“建造”而成的一样。
 
@@ -146,7 +146,7 @@ In explaining the formation of coral-land, it should be remembered that the cora
 
 在解释珊瑚陆地的形成时，必须牢记：珊瑚本身无力将陆地抬升到低潮线以上，因为珊瑚虫一旦露出水面便会死亡。不过，干陆仍然能通过机械作用形成：海浪把死珊瑚岩块从礁体的一处击断，再堆积到另一处；这些松散的岩块，则借由珊瑚岩在风浪磨蚀中产生的珊瑚沙和珊瑚泥胶结起来，凝成致密的块体。就岸礁而言，其向海一侧；就环礁而言，其迎风一侧——
 
-XV.] CORAL LAND. 255 of the mass of coral is usually the highest, for it is here that the coral-polypes flourish most luxuriantly; while the dash of the breakers, during storms, tears off fragments of the coral rock, and heaps them up on this side. It should be borne in mind that the land is not entirely formed of corals, since other creatures living in the lagoon, and on the banks of the reef, contribute their remains to swell the mass. Vegetable life too is not without its effect on the formation of the new land; and, indeed, the outer edge of a reef is often formed, in large measure, of nullipores, a kind of seaweed, the tissues of which are strongly impregnated with carbonate of lime.
+of the mass of coral is usually the highest, for it is here that the coral-polypes flourish most luxuriantly; while the dash of the breakers, during storms, tears off fragments of the coral rock, and heaps them up on this side. It should be borne in mind that the land is not entirely formed of corals, since other creatures living in the lagoon, and on the banks of the reef, contribute their remains to swell the mass. Vegetable life too is not without its effect on the formation of the new land; and, indeed, the outer edge of a reef is often formed, in large measure, of nullipores, a kind of seaweed, the tissues of which are strongly impregnated with carbonate of lime.
 
 〔第十五章 · 珊瑚岛礁 · 255〕珊瑚岩体往往在这一侧最高，因为这里正是珊瑚虫生长最为繁盛的地方；同时，风暴期间奔腾拍击的巨浪会撕扯下珊瑚岩碎块，并将其堆垒在这一侧。还应当记住，这种陆地并非完全由珊瑚构成，因为生活在潟湖中以及礁堤上的其他生物，也会贡献出自己的遗骸，使岩体不断增厚。植物生命对新陆地的形成同样并非毫无作用；事实上，珊瑚礁的外缘往往在很大程度上由“无孔藻”构成——那是一种组织中富含碳酸钙的海藻。
 
@@ -166,7 +166,7 @@ According to Mr. Darwin's view, the coral-rock has, in all cases, been originall
 
 依照达尔文先生的观点，珊瑚岩最初无一例外都是在不超过约 20 浔（约 37 米）深的水中形成的；倘若在更深之处发现它，那它必定是随着岩石基底的下沉而被一同带下去的——
 
-XV.] CORAL LAND. 257 on which the polypes lived and died. The details of so simple, yet complete an explanation, deserve closer examination.
+on which the polypes lived and died. The details of so simple, yet complete an explanation, deserve closer examination.
 
 〔第十五章 · 珊瑚岛礁 · 257〕珊瑚虫曾经生息、死去的，正是那片岩石基底。如此简明而又完备的解释，其细节值得我们进一步细察。
 
@@ -194,7 +194,7 @@ Fig. 74. — Diagrammatic section of an island surrounded by a barrier-reef, wit
 >
 > 图 75：中央带潟湖的珊瑚岛（即环礁）剖面示意图。
 
-XV.] CORAL LAND. 259 great depth of water, varying according to the extent to which subsidence has gone on. By continued subsidence of an island encircled by a barrier, the lagoon, C C, becomes wider and wider. At length, only a few rocks may stand up in the centre of the lake; even these may at last disappear, leaving nothing but a sheet of water surrounded by the reef, and the barrier in this way becomes converted into an atoll, as shown in Fig. 75. Here the original land, A, has entirely disappeared beneath the growth of coral, B B, which surrounds the lagoon, C.
+great depth of water, varying according to the extent to which subsidence has gone on. By continued subsidence of an island encircled by a barrier, the lagoon, C C, becomes wider and wider. At length, only a few rocks may stand up in the centre of the lake; even these may at last disappear, leaving nothing but a sheet of water surrounded by the reef, and the barrier in this way becomes converted into an atoll, as shown in Fig. 75. Here the original land, A, has entirely disappeared beneath the growth of coral, B B, which surrounds the lagoon, C.
 
 〔第十五章 · 珊瑚岛礁 · 259〕极深的海水，其深度视下沉幅度而异。随着堡礁环绕的岛屿持续下沉，潟湖 C C 会变得越来越宽阔。最终，湖中央或许只剩几块岩石挺立着；就连这些岩石到最后也可能消失不见，只留下一片被珊瑚礁围拢的水域——就这样，堡礁转变成了环礁，如图 75 所示。在这里，原先的陆地 A 已完全隐没在环绕潟湖 C 生长的珊瑚岩体 B B 之下。
 

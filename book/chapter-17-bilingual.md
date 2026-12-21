@@ -6,7 +6,7 @@ In the preceding chapters, the general character of the River Thames and the for
 
 在前面各章中，我们考察了泰晤士河的总体特征及其流域的地表形态；追踪着它的河水奔流入海，又经由大气重返这片地表；同时，也将大气以及陆地和海洋的水体追溯到了构成它们的化学元素。随后，我们把河流以及补给它的雨水视作一套研磨与溶解的机器，正是这套机器在不知不觉间磨蚀着泰晤士河盆地的地表，并将磨蚀下来的物质搬运到大洋之中；至于海洋，在它冲刷河口及邻近海岸的岸坡与浅滩之处，我们也看到它同样是陆地坚持不懈的破坏者。进而，既然一切河流与大洋都在进行剥蚀作用与溶解作用，那么探寻究竟有哪些自然过程（如果存在的话）能够补偿陆地这种持续不断的损耗，便成了一件值得探究的事。我们发现，这些起补偿作用的营力包括：促使沉没陆地重新抬升的力量；将流体物质输送到地表并使其在那里
 
-CH. XVII.] GEOLOGY OF THE THAMES BASIN. 273 solidify; and lastly in living matter; which, on the whole, tends constantly to increase the solids of the globe, at the expense of its fluid and gaseous components.
+solidify; and lastly in living matter; which, on the whole, tends constantly to increase the solids of the globe, at the expense of its fluid and gaseous components.
 
 ［第 17 章｜泰晤士河盆地的地质｜273］凝固的火山；最后还有生命物质——从总体上看，它总是以消耗地球的流体和气体组分为代价，不断增加地球的固体物质。
 
@@ -86,7 +86,7 @@ If the relics in the layers E and C, were unlike anything known, the conclusions
 
 假如 E 层与 C 层中的遗物与任何已知器物都不相像，那么考古学家至此所得出的结论虽然完全站得住脚，却也就难以再往前推进多少了。然而事实上，当我们把 E 层中的遗物同凭独立证据已知为古罗马的钱币和陶器相比较时，便能认出它们确属古罗马遗物；而那层镶嵌路面同样具有典型的古罗马特征。另一方面，C 层中的钱币及其他器物，则完全具备英格兰在某一时期所产器物的一切特征（这一点同样凭独立证据可知）；这一时期
 
-XVII.] GEOLOGY OF THE THAMES BASIN. 277 which ranges from the Norman conquest to the sixteenth century. Hence it might be concluded that the pavement B, was put down, at least as late as the sixteenth century; and this inference is confirmed by the fact, that such a pavement was known to exist in the locality, before the great fire of 1666.
+which ranges from the Norman conquest to the sixteenth century. Hence it might be concluded that the pavement B, was put down, at least as late as the sixteenth century; and this inference is confirmed by the fact, that such a pavement was known to exist in the locality, before the great fire of 1666.
 
 ［17 章｜泰晤士河盆地的地质｜277］起自诺曼征服，止于十六世纪。由此便可推断，路面 B 的铺设时间至少不早于十六世纪；而已知在 1666 年伦敦大火之前此地确实存在过这样一层路面，这一事实也印证了上述推论。
 
@@ -146,9 +146,9 @@ In many places around London, the sheet of gravel is overlaid by a thin deposit 
 
 ² 壤土是砂质黏土；泥灰土（泥灰岩）是钙质黏土。
 
-XVII.] GEOLOGY OF THE THAMES BASIN. 281 time when the river spread out, at certain parts of its course, into wide lake-like areas, and quietly deposited mud and sand at the bottom of these sheets of water. The strips of alluvium (p. 142) deposited by the river along its margins, in comparatively modern times, are also indicated on the map, Fig. 81. This marshy land, bordering the Thames and its tributaries, spreads out below London into wide flats; and it occasionally contains shells, bones and other organic remains. Of the vegetable relics, which are found in some of the marshes, and indicate the site of an ancient forest, no mention need be made here, since they have already been noticed at p. 212.
+time when the river spread out, at certain parts of its course, into wide lake-like areas, and quietly deposited mud and sand at the bottom of these sheets of water. The strips of alluvium (p. 142) deposited by the river along its margins, in comparatively modern times, are also indicated on the map, Fig. 81. This marshy land, bordering the Thames and its tributaries, spreads out below London into wide flats; and it occasionally contains shells, bones and other organic remains. Of the vegetable relics, which are found in some of the marshes, and indicate the site of an ancient forest, no mention need be made here, since they have already been noticed at p. 212.
 
-十七章] 泰晤士河盆地的地质构造 281 时期，河流在某些河段漫展成宽阔如湖的水域，在这些水域底部静静沉积下泥与砂。图 81 上还标出了泰晤士河在相对晚近的时期沿河岸沉积而成的条带状冲积层（见第 142 页）。这些紧邻泰晤士河及其支流的沼泽地带，在伦敦下游铺展为宽阔的平滩，其中偶有贝壳、骨骼及其他生物遗骸。至于某些沼泽中所发现的、标示古代森林遗址的植物遗存，因第 212 页已经提及，此处无须赘述。
+时期，河流在某些河段漫展成宽阔如湖的水域，在这些水域底部静静沉积下泥与砂。图 81 上还标出了泰晤士河在相对晚近的时期沿河岸沉积而成的条带状冲积层（见第 142 页）。这些紧邻泰晤士河及其支流的沼泽地带，在伦敦下游铺展为宽阔的平滩，其中偶有贝壳、骨骼及其他生物遗骸。至于某些沼泽中所发现的、标示古代森林遗址的植物遗存，因第 212 页已经提及，此处无须赘述。
 
 Fossils are not confined, however, to the comparatively
 
@@ -206,7 +206,7 @@ It becomes an extremely interesting question to determine
 
 于是，一个极其引人入胜的问题便摆在我们面前，那便是查明
 
-XVII.] GEOLOGY OF THE THAMES BASIN. 285 whether man shared possession of the Thames valley with the group of animals, the remains of which are found in the old fluviatile deposits of gravel and brick-earth. In the British Museum, there has been, for many years, a rude spear-shaped weapon in black flint, represented in Fig. 85. This was found, associated with an elephant's tooth, in an excavation near Gray's Inn Lane, London; and a description of it was published as far back as 1715. It is indeed the earliest recorded relic of human workmanship which has been found
+whether man shared possession of the Thames valley with the group of animals, the remains of which are found in the old fluviatile deposits of gravel and brick-earth. In the British Museum, there has been, for many years, a rude spear-shaped weapon in black flint, represented in Fig. 85. This was found, associated with an elephant's tooth, in an excavation near Gray's Inn Lane, London; and a description of it was published as far back as 1715. It is indeed the earliest recorded relic of human workmanship which has been found
 
 〔第十七章｜泰晤士河盆地的地质构造｜第 285 页〕人类是否曾与这群动物一同占据着泰晤士河谷——其遗骸见于古老的河流砾石与砖土沉积之中。在大英博物馆里，多年来一直陈列着一件以黑色燧石制成的粗糙矛形武器，如图 85 所示。这件器物是在伦敦格雷律师学院巷附近的一次挖掘中，与一颗大象牙齿伴生出土的；早在 1715 年，就有人发表过关于它的记述。事实上，它确是最早见诸记载的人类手工遗物，发现时
 
@@ -242,7 +242,7 @@ Flint implements, such as that represented in Fig. 85, are the oldest known reli
 
 ² 图 85 与图 86 均缩绘自约翰·埃文斯（John Evans，英国皇家学会会员等）所著《大不列颠古石器、武器与饰物》（1872 年）中的插图。
 
-XVII.] GEOLOGY OF THE THAMES BASIN. 287 or along with the extinct mammalia; but are confined to the most superficial deposits, and to the present level of the river. That period in which man was in the habit of using implements exclusively of stone is known to antiquaries as the stone age; and Sir John Lubbock has distinguished the early part of this period, in which unpolished stone was in use, as the palæolithic¹ age, and the later period, when man had advanced to the stage of grinding and polishing his weapons, as the neolithic² age. Fig. 85 represents therefore a palaeolithic, and Fig. 86 a neolithic implement.
+or along with the extinct mammalia; but are confined to the most superficial deposits, and to the present level of the river. That period in which man was in the habit of using implements exclusively of stone is known to antiquaries as the stone age; and Sir John Lubbock has distinguished the early part of this period, in which unpolished stone was in use, as the palæolithic¹ age, and the later period, when man had advanced to the stage of grinding and polishing his weapons, as the neolithic² age. Fig. 85 represents therefore a palaeolithic, and Fig. 86 a neolithic implement.
 
 〔第十七章｜泰晤士河盆地的地质构造｜第 287 页〕也不与已灭绝的哺乳动物伴生；它们仅限于最表层的沉积物之中，以及河流现今所在的高度。古物学家把人类惯常只用石器的那个时期称为“石器时代”；约翰·卢伯克爵士则进一步将这一时期划分为二：使用未经抛光石器的早期阶段称为“旧石器时代”（palæolithic）¹，而人类发展到磨制与抛光武器的晚期阶段称为“新石器时代”（neolithic）²。因此，图 85 所示为一件旧石器时代石器，图 86 所示为一件新石器时代石器。
 
@@ -354,7 +354,7 @@ Stanford's Geographical Estabt. — Macmillan & Co.
 
 斯坦福德地理制图所制版 · 麦克米伦公司出版
 
-XVII.] GEOLOGY OF THE THAMES BASIN. 289 confined at the present day to warmer seas; Fig. 87, for example, is a fossil Nautilus, a genus which is represented by several species in the London clay. When it is remembered that, beneath London, this clay is about 400 feet thick, it will be readily admitted that such a deposit of fine muddy matter must have required an enormous period of time for its deposition. Moreover, it must be borne in mind, that, in the case of this clay, as of so many other sedimentary deposits, the present thickness does not necessarily indicate its original thickness, for much may have been removed by denudation.
+confined at the present day to warmer seas; Fig. 87, for example, is a fossil Nautilus, a genus which is represented by several species in the London clay. When it is remembered that, beneath London, this clay is about 400 feet thick, it will be readily admitted that such a deposit of fine muddy matter must have required an enormous period of time for its deposition. Moreover, it must be borne in mind, that, in the case of this clay, as of so many other sedimentary deposits, the present thickness does not necessarily indicate its original thickness, for much may have been removed by denudation.
 
 〔第十七章｜泰晤士河盆地的地质构造｜第 289 页〕如今仅限于较为温暖海域的种类；例如，图 87 便是一件鹦鹉螺属（Nautilus）的化石，该属在伦敦黏土层中有数个种。只要想到在伦敦地下，这层黏土厚约 400 英尺（约 122 米），我们便不难承认，要沉积出如此巨量的细泥物质，必定耗费了极其漫长的岁月。此外还必须牢记，正如其他许多沉积层一样，这层黏土如今的厚度未必等于其原始厚度，因为其中很大一部分可能已被剥蚀作用削去了。
 
@@ -418,9 +418,9 @@ With regard to the second difference, it may be remarked, that there is no reaso
 
 至于第二个差别，我们大可指出：没有任何理由怀疑，昔日沉积白垩层的那片海洋，曾拥有与今日大西洋同样丰富的带硅质外壳和骨骼的生物。因此，结论便是这类硅质遗骸原本存在于白垩之中，后来却被溶解掉了。以下事实恰可佐证这一结论：就连白垩层中大量留存的海绵遗骸，也已失去了硅质骨针，
 
-XVII.] GEOLOGY OF THE THAMES BASIN. 293 which existing sponges of similar kinds always contain. On the other hand, the chalk contains flints, of which no trace is found in the ooze. On the whole, it is probable, that these flints represent the siliceous organisms which were contained in the Cretaceous ooze, when it was deposited, but which have been dissolved up by percolating water, and re-deposited in the shape of amorphous silex; just as the diatoms in the Bilin beds have been dissolved and re-deposited as opal.
+which existing sponges of similar kinds always contain. On the other hand, the chalk contains flints, of which no trace is found in the ooze. On the whole, it is probable, that these flints represent the siliceous organisms which were contained in the Cretaceous ooze, when it was deposited, but which have been dissolved up by percolating water, and re-deposited in the shape of amorphous silex; just as the diatoms in the Bilin beds have been dissolved and re-deposited as opal.
 
-十七章] 泰晤士河盆地的地质 293 而现今同类海绵体内始终含有这种骨针。另一方面，白垩层中含有燧石，大西洋软泥中却全无踪影。总的看来，这些燧石很可能正代表着白垩纪软泥当初沉积时所含的硅质生物：它们被渗滤水溶解，又以无定形二氧化硅的形式重新沉淀下来，正如比林地层中的硅藻被溶解后又重新沉淀为蛋白石一样。
+而现今同类海绵体内始终含有这种骨针。另一方面，白垩层中含有燧石，大西洋软泥中却全无踪影。总的看来，这些燧石很可能正代表着白垩纪软泥当初沉积时所含的硅质生物：它们被渗滤水溶解，又以无定形二氧化硅的形式重新沉淀下来，正如比林地层中的硅藻被溶解后又重新沉淀为蛋白石一样。
 
 The lowermost beds of the chalk rest upon sandy deposits, which are termed the Upper Greensand. Some of these sandy beds are not the mere mechanical detritus of siliceous rocks, but contain numerous greenish grains of definite and well-marked forms. They are, in fact, the casts of the internal cavities of foraminiferal shells in a compound of silica, iron, and clay, which is known as silicate of iron and aluminium. This substance has been deposited in the cavities of the shells, the calcareous matter of which has been subsequently dissolved away, and has left the hard cast behind. A similar sandy deposit is taking place off the eastern coast of the United States, upon the Agulhas bank, near the Cape of Good Hope, and elsewhere, at the present time, in depths varying from 100 to 700 fathoms. A tolerably deep sea, therefore, covered the area now occupied by the chalk, not only during the time which was occupied by the deposition of the chalk, but antecedently to that period.
 
@@ -430,7 +430,7 @@ But we can carry the evidence of the existence of a sea covering the western par
 
 不过，关于泰晤士河盆地西部曾被海洋覆盖的证据，我们还可以追溯到更为遥远的时代。白垩层之下并在这一带出露的下白垩统地层、鲕粒灰岩层和里阿斯层中，所含生物遗骸仍以海洋动物为主。在
 
-294 PHYSIOGRAPHY. [CHAP. neighbourhood of Oxford, beds of the oolitic series are exposed, which are so rich in fossil corals that they go by the name of the Coral-rag. These corals resemble those which are now forming reefs, and the coral-rag itself is altogether similar to modern coral-limestone; so that there can be no reasonable doubt that the coral-rag is the product of the reefs of a sea, which covered this region long before the chalk began to be deposited.
+neighbourhood of Oxford, beds of the oolitic series are exposed, which are so rich in fossil corals that they go by the name of the Coral-rag. These corals resemble those which are now forming reefs, and the coral-rag itself is altogether similar to modern coral-limestone; so that there can be no reasonable doubt that the coral-rag is the product of the reefs of a sea, which covered this region long before the chalk began to be deposited.
 
 294 自然地理学 [第 牛津附近出露着一套鲕粒灰岩系地层，其中珊瑚化石极其丰富，故得名珊瑚粗灰岩（Coral-rag）。这些珊瑚与现今的造礁珊瑚颇为相似，珊瑚粗灰岩本身也与现代珊瑚石灰岩如出一辙；因此毫无疑问，早在白垩层开始沉积很久以前，这片区域便为海洋所覆盖，珊瑚粗灰岩正是那片海中珊瑚礁的产物。
 

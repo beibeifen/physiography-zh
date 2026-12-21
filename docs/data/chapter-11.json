@@ -2,8 +2,8 @@
   "number": 11,
   "en_title": "The Sea and Its Work",
   "zh_title": "海洋及其作用",
-  "paragraph_count": 73,
-  "zh_chars": 8055,
+  "paragraph_count": 61,
+  "zh_chars": 7752,
   "paragraphs": [
     {
       "id": "c11-p001",
@@ -92,7 +92,7 @@
     {
       "id": "c11-p016",
       "kind": "p",
-      "en": "170 PHYSIOGRAPHY. [CHAP. has pointed out that the Isle of Sheppey has suffered considerably by the inroads of the sea, fifty acres of land having been lost within the short space of twenty years, though the cliffs there are from sixty to eighty feet in height. Herne Bay, on the Kentish coast, has lost land to such an extent that it no longer retains its shape as a bay. Going yet further out into the estuary of the Thames, we find a notable illustration of marine destruction at Reculver. This was the old Roman station of Regulbium. Not only has the sea entirely destroyed the military wall, but the church, which in the time of Henry VIII. was nearly a mile inland, is now on the very brink of the cliff; and, indeed, it has only been saved from actual destruction by artificial means. As the two towers of the church form a well-known landmark to mariners, a causeway has been constructed on the beach to arrest the progress of the sea.",
+      "en": "has pointed out that the Isle of Sheppey has suffered considerably by the inroads of the sea, fifty acres of land having been lost within the short space of twenty years, though the cliffs there are from sixty to eighty feet in height. Herne Bay, on the Kentish coast, has lost land to such an extent that it no longer retains its shape as a bay. Going yet further out into the estuary of the Thames, we find a notable illustration of marine destruction at Reculver. This was the old Roman station of Regulbium. Not only has the sea entirely destroyed the military wall, but the church, which in the time of Henry VIII. was nearly a mile inland, is now on the very brink of the cliff; and, indeed, it has only been saved from actual destruction by artificial means. As the two towers of the church form a well-known landmark to mariners, a causeway has been constructed on the beach to arrest the progress of the sea.",
       "zh": "〔170 · 《自然地理学》〕指出，谢佩岛因海水侵袭而蒙受了巨大损失：尽管当地悬崖高达六十至八十英尺（约 18 至 24 米），但在短短二十年内，便已损失了五十英亩（约 20 公顷）土地。肯特郡海岸的赫恩湾，更因丧失土地过多，连海湾的形状都已不复存在。再往泰晤士河口外缘走去，我们还能在雷卡尔弗看到海洋破坏作用的一个显著例证。这里原是古罗马驻军据点雷古尔比乌姆（Regulbium）。海水不仅彻底摧毁了昔日的军营围墙，连那座在亨利八世时期尚距海岸近一英里（约 1.6 公里）的教堂，如今也已矗立在崖壁的最边缘；事实上，它全靠人工防护措施，才免遭彻底毁坏。由于教堂的两座塔楼是航海者熟知的地标，人们便在海滩上筑起了一道堤道，以阻挡海水继续进逼。"
     },
     {
@@ -104,7 +104,7 @@
     {
       "id": "c11-p018",
       "kind": "p",
-      "en": "XI.] THE SEA AND ITS WORK. 171 wave may be propagated across a broad expanse of water. Drop a stone into a pond, and the same kind of action will be seen: the water all round the spot where the stone falls is first depressed in a little cup, and then rises again, the motion being taken up by the neighbouring water; and a succession of circles, each wider than the last, spreads over the pond, until the ripples at length die away upon the shore. If any light object, such as a cork, happens to be floating on the surface, it will serve to indicate the motion of the water below. As the waves reach it, the cork rises and falls, but it is not carried forward by the movement of the water. Exactly the same kind of action may be witnessed at sea. If a gull, for example, is seated on a wave it is simply rocked up and down, and not moved onwards.",
+      "en": "wave may be propagated across a broad expanse of water. Drop a stone into a pond, and the same kind of action will be seen: the water all round the spot where the stone falls is first depressed in a little cup, and then rises again, the motion being taken up by the neighbouring water; and a succession of circles, each wider than the last, spreads over the pond, until the ripples at length die away upon the shore. If any light object, such as a cork, happens to be floating on the surface, it will serve to indicate the motion of the water below. As the waves reach it, the cork rises and falls, but it is not carried forward by the movement of the water. Exactly the same kind of action may be witnessed at sea. If a gull, for example, is seated on a wave it is simply rocked up and down, and not moved onwards.",
       "zh": "〔第 11 章 · 海洋及其作用 · 171〕波浪的运动便得以传遍广阔的水面。往池塘里扔一颗石子，也能看到同样的现象：石子落水处四周的水先是凹陷成一个小杯窝，随后重新鼓起，这一运动又被相邻的水体接续过去；于是一圈圈越来越大的圆环向整个池塘扩散开来，直到涟漪最终消散在岸边。如果水面上恰好漂着一个软木塞之类的轻物体，它便能显示下方水体的运动方式：波浪传来时，软木塞随之一起一伏，却不会被水的运动推着向前飘移。在海上也能目睹完全相同的现象。例如，若有一只海鸥浮歇在海浪上，它也只是随波上下摇荡，而不会被推着前行。"
     },
     {
@@ -128,8 +128,8 @@
     {
       "id": "c11-p023",
       "kind": "p",
-      "en": "XI.] THE SEA AND ITS WORK. 173 it is probably very feeble at depths much less than this; and, in most cases, on our own shores, it is not very marked below the limit of the lowest tide.",
-      "zh": "十一章］海洋及其作用 173 在远浅于此的深度上，它多半便已微弱得很；而且就多数情况而言，在我们本国的海岸一带，一旦低于最低潮位线，这种作用便不再十分显著。"
+      "en": "it is probably very feeble at depths much less than this; and, in most cases, on our own shores, it is not very marked below the limit of the lowest tide.",
+      "zh": "在远浅于此的深度上，它多半便已微弱得很；而且就多数情况而言，在我们本国的海岸一带，一旦低于最低潮位线，这种作用便不再十分显著。"
     },
     {
       "id": "c11-p024",
@@ -352,78 +352,6 @@
       "kind": "p",
       "en": "Putting together what has been said in this chapter with reference to the action of the sea upon the land, it may be concluded that its work, on the whole, is a work of destruction, yet not exactly like that of rain and rivers. To observe this difference, it must be borne in mind that marine denudation is not equally active at all depths of the sea. The waves, as explained above, indicate only superficial agitation, and have no effect on deep water. Most of the destruction wrought by the sea is consequently confined",
       "zh": "综观本章所述海洋对陆地的作用，可以得出结论：总体而言，海洋的作用属于破坏作用，却又与雨水和河流的作用不尽相同。要看清这一区别，必须牢记：海洋剥蚀作用并非在所有深度上都同样活跃。如前所述，波浪只表明表层水体的搅动，对深水并无影响。因此，海洋造成的绝大部分破坏，仅限于"
-    },
-    {
-      "id": "c11-p068",
-      "kind": "p",
-      "en": "u o",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p069",
-      "kind": "p",
-      "en": "•cf",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p070",
-      "kind": "p",
-      "en": "■■\"■ \\:^'': '••",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p071",
-      "kind": "p",
-      "en": "'■^,-■",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p072",
-      "kind": "p",
-      "en": "Q",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p073",
-      "kind": "p",
-      "en": "Z <",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p074",
-      "kind": "p",
-      "en": "1% to ■,, O",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p075",
-      "kind": "p",
-      "en": "Q. <",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p076",
-      "kind": "p",
-      "en": "Q",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p077",
-      "kind": "p",
-      "en": "Z < uiii",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p078",
-      "kind": "p",
-      "en": "CO",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
-    },
-    {
-      "id": "c11-p079",
-      "kind": "p",
-      "en": "^r'll",
-      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
     },
     {
       "id": "c11-p082",

@@ -54,9 +54,9 @@ Delicate white fleecy clouds may often be seen floating in the upper regions of 
 
 ² Cirrus（拉丁语），意为“一缕鬈发”。
 
-III.] RAIN AND DEW. 43 a direction opposite to that of the wind which happens to be blowing over the surface. It is these clouds that are supposed to be made up of minute ice-particles (p. 41), since they produce, when they come between us and the sun or moon, those coloured circles which are known as halos.
+a direction opposite to that of the wind which happens to be blowing over the surface. It is these clouds that are supposed to be made up of minute ice-particles (p. 41), since they produce, when they come between us and the sun or moon, those coloured circles which are known as halos.
 
-［原书页眉：三 · 雨与露 43］与地面当时风向相反的方向移动。人们认为正是这类云由微小的冰粒构成（见第 41 页），因为当它们飘至我们与太阳或月亮之间时，会产生那些被称为“晕”的彩色光环。
+与地面当时风向相反的方向移动。人们认为正是这类云由微小的冰粒构成（见第 41 页），因为当它们飘至我们与太阳或月亮之间时，会产生那些被称为“晕”的彩色光环。
 
 Very different from the cirrus is the well-known cumulus,³ a dense cloud which forms towering heaps of convex or concave form resting on a nearly horizontal base. Different again are the continuous sheets of cloud which are often to be seen extending widely in a horizontal direction, and are known consequently as the stratus.⁴
 
@@ -122,7 +122,7 @@ A general view of the rainfall throughout England and Wales is presented by the 
 
 所附雨量图（图版四）展示了英格兰与威尔士全境降雨量的大致分布，此图系根据
 
-III.] RAIN AND DEW. 47 sixth report of the Rivers Pollution Commission, for which it was prepared by Mr. G. J. Symons. Such maps are generally called Hyetographical¹ or Hyetological maps. In the one given here, the differences of rainfall are indicated by differences of tint, which are sufficiently explained by the accompanying index.
+sixth report of the Rivers Pollution Commission, for which it was prepared by Mr. G. J. Symons. Such maps are generally called Hyetographical¹ or Hyetological maps. In the one given here, the differences of rainfall are indicated by differences of tint, which are sufficiently explained by the accompanying index.
 
 第三章］ 雨与露。47 《河流污染委员会第六次报告》所载地图缩绘而成，原图由 G·J·西蒙斯先生绘制。这类地图通常称为雨量分布图（Hyetographical）¹或雨量学图（Hyetological）。在这张图上，降雨量的差异用不同的色调表示，旁附的图例已将其交代得十分清楚。
 
@@ -258,9 +258,9 @@ Of the rain which falls in any given district, such as the basin of the Thames, 
 
 ¹ 根据上文关于泉水成因的论述，显而易见，即便不考虑蒸发的影响，最终流入某条河流的水量，也可能少于以雨水形式降落在其集水盆地内的水量，因为其中一部分雨水可能会流去补给其他集水盆地的泉水。反过来，倘若某个盆地的地质构造恰好能把盆地界限以外的雨水引入该河的泉水中，那么这条河流所输送的水量，也可能远远超过降落在其集水盆地内的雨水量，且超出多少并无定限。
 
-III.] RAIN AND DEW. 51 falls upon the surface, the greater therefore will be the yield of the river. "Rivers," said Captain Maury, "are the rain-gauges of Nature."
+falls upon the surface, the greater therefore will be the yield of the river. "Rivers," said Captain Maury, "are the rain-gauges of Nature."
 
-〔原书页眉：第三章］雨与露 51〕地表的雨水越多，河流的出水量也就越大。莫里船长曾说：“河流是大自然的雨量计。”
+雨与露 51〕地表的雨水越多，河流的出水量也就越大。莫里船长曾说：“河流是大自然的雨量计。”
 
 Atmospheric moisture is frequently condensed in other forms than that of rain. If a glass of water recently drawn from a cold spring be brought into a warm room, it will be found that the outer surface of the glass gradually loses its brightness; a dimness soon creeps over the surface that was previously clean and bright, and, before long, drops of water may be seen trickling down the sides of the vessel. It is true that certain kinds of glass, such as some of the old Venetian, constantly exude moisture, or "sweat," so that after the surface has been dried it soon becomes moist again — an effect probably due to an excess of soda in the glass. But the moisture which appears on ordinary glass, under the circumstances indicated above, is clearly due to an entirely different cause, since it is produced with equal readiness on glass of any chemical constitution, or indeed upon a vessel of polished metal. It is evident then that the moisture is not derived from the substance of the vessel itself; neither is it obtained by percolation through the walls of the vessel, for the metal has no sensible pores. The only remaining source of moisture is the surrounding medium, or the atmosphere. That medium always contains more or less watery vapour ready to be deposited upon any object when sufficiently chilled, and the necessary refrigeration is brought about by the cold water in the glass or the metal vessel. Moisture which is thus deposited upon any cold surface, without production of mist, is termed dew.
 
@@ -282,9 +282,9 @@ ment designed by the late Prof. Daniell, and represented in Fig. 13, consists of
 
 已故丹尼尔教授（Prof. Daniell）设计的这件仪器（见图 13），由一根两次弯成直角的玻璃管组成，管的两端各连有一个球泡：其中一个球泡 A 里装着乙醚，另一个球泡 B 是空的，外面包着一层细棉布。如果在细棉布上滴几滴乙醚，管内的乙醚蒸气就会凝结，球泡 A 中的液体便迅速蒸发；而这一蒸发过程会伴随温度下降，
 
-III.] RAIN AND DEW. 53 consequently the bulb A is rapidly cooled. When the temperature of the surrounding air is sufficiently lowered, the dew-point is reached, and a film of moisture is then deposited on the outside of the bulb A. The temperature at which this takes place is indicated approximately by the thermometer inside the bulb, while the temperature of the air outside is given by the thermometer placed on the upright stand. In another form of the instrument, devised by M. Regnault, the moisture is precipitated upon the surface of a small vessel of polished silver. It will be seen, however, that both instruments are but refined modifications of our familiar experiment with the tumbler of cold water.
+consequently the bulb A is rapidly cooled. When the temperature of the surrounding air is sufficiently lowered, the dew-point is reached, and a film of moisture is then deposited on the outside of the bulb A. The temperature at which this takes place is indicated approximately by the thermometer inside the bulb, while the temperature of the air outside is given by the thermometer placed on the upright stand. In another form of the instrument, devised by M. Regnault, the moisture is precipitated upon the surface of a small vessel of polished silver. It will be seen, however, that both instruments are but refined modifications of our familiar experiment with the tumbler of cold water.
 
-〔原书页眉：第三章］雨与露 53〕球泡 A 于是迅速冷却下来。当周围空气的温度降到足够低时，就达到了露点，一层薄薄的水膜便会凝结在球泡 A 的外壁上。这一现象发生时的温度，可由球泡内部的温度计大致指示出来，而外部空气的温度，则由直立支架上的另一支温度计读出。在勒尼奥先生（M. Regnault）设计的另一种仪器中，水汽凝结在一只抛光的银质小容器表面上。不过可以看出，这两种仪器归根结底都只是我们熟悉的冷水玻璃杯实验的精致改良而已。
+雨与露 53〕球泡 A 于是迅速冷却下来。当周围空气的温度降到足够低时，就达到了露点，一层薄薄的水膜便会凝结在球泡 A 的外壁上。这一现象发生时的温度，可由球泡内部的温度计大致指示出来，而外部空气的温度，则由直立支架上的另一支温度计读出。在勒尼奥先生（M. Regnault）设计的另一种仪器中，水汽凝结在一只抛光的银质小容器表面上。不过可以看出，这两种仪器归根结底都只是我们熟悉的冷水玻璃杯实验的精致改良而已。
 
 After sunset, on a clear night, the grass and other objects on the surface of the earth give off the heat which they have absorbed during the day, while the sun has been shining upon them, and their temperature is thus gradually lowered. The air in contact with these objects is also cooled; and, as it gets cool, it grows less able to retain its moisture, until at length the dew-point is reached, when drops of liquid are deposited on the blades of grass. Some bodies throw out, or radiate, their heat much more freely than others, and dew is therefore precipitated copiously upon such good radiators. Thus it may sometimes be seen in a garden that every blade of grass is bedecked with sparkling dew-drops, while the neighbouring gravel path remains almost dry. The grass has parted with its heat, and consequently become chilled, more readily than the gravel has cooled; and the dew is therefore distilled more abundantly upon the grass than upon the gravel.
 

@@ -34,7 +34,7 @@ It is easy to see from such a diagram as Fig. 117, how the actual size of the su
 
 从图 117 这样的示意图不难看出，太阳的实际大小可以如何测算。不妨用硬纸板剪一个圆盘，比如直径 1 英寸（2.54 厘米）；或者直接拿前面提到的半便士硬币，因为它的直径恰巧就是
 
-XXI.] THE SUN. 361 the diameter of one inch. Hold the disc, or the coin, at such a distance from the eye that it just covers the solar disc; keeping the object, of course, square to the line of sight. It will be found that the required distance is about nine feet. Now on reference to Fig. 117 it will be seen that the object A B has exactly twice the height of the object C D, and that it is also placed at exactly twice the distance; under these circumstances the two objects appear to the eye at O to have precisely the same height. To speak generally, the actual heights of two bodies which have the same apparent height, are directly proportional to their distances. Hence, the distance of the halfpenny bears to the distance of the sun just the same proportion that the actual diameter of the halfpenny bears to the actual diameter of the sun. The actual diameter of the sun is therefore found by a simple rule-of-three sum;¹ provided, of course, that the sun's distance be known. Astronomers have measured this distance, by methods too complicated to be described here, and have found it to be rather more than ninety-one million miles.² Hence, it follows, that the diameter of the sun — that is to say, the distance measured from side to side through the centre of the sun — is about 852,900 miles. The sun's diameter is therefore more than 107 times as great as the earth's diameter.
+the diameter of one inch. Hold the disc, or the coin, at such a distance from the eye that it just covers the solar disc; keeping the object, of course, square to the line of sight. It will be found that the required distance is about nine feet. Now on reference to Fig. 117 it will be seen that the object A B has exactly twice the height of the object C D, and that it is also placed at exactly twice the distance; under these circumstances the two objects appear to the eye at O to have precisely the same height. To speak generally, the actual heights of two bodies which have the same apparent height, are directly proportional to their distances. Hence, the distance of the halfpenny bears to the distance of the sun just the same proportion that the actual diameter of the halfpenny bears to the actual diameter of the sun. The actual diameter of the sun is therefore found by a simple rule-of-three sum;¹ provided, of course, that the sun's distance be known. Astronomers have measured this distance, by methods too complicated to be described here, and have found it to be rather more than ninety-one million miles.² Hence, it follows, that the diameter of the sun — that is to say, the distance measured from side to side through the centre of the sun — is about 852,900 miles. The sun's diameter is therefore more than 107 times as great as the earth's diameter.
 
 ［第二十一章 太阳 · 第 361 页］1 英寸。将圆盘或硬币举到眼前恰当的距离处，使它正好遮住日面——当然，其盘面须与视线保持垂直。你会发现，所需的距离大约是 9 英尺（约 2.74 米）。此时再看图 117，便知物体 AB 的高度恰好是物体 CD 的两倍，它距眼睛的距离也恰好是 CD 的两倍；在这种情况下，从 O 处的眼睛望去，两物体的高度完全相等。一般而言，凡视高度相同的两个物体，其实际高度与距离成正比。因此，半便士到眼睛的距离与太阳到地球的距离之比，正等于半便士的实际直径与太阳实际直径之比。于是，只要已知日地距离，用一个简单的比例算法（三率法）便可求出太阳的实际直径。¹ 天文学家已凭借若干极为复杂、不便在此详述的方法测得这一距离，结果略高于 9100 万英里（逾 1.46 亿千米）。² 由此推知，太阳的直径——即穿过太阳中心、从一侧量至另一侧的距离——约为 852,900 英里（约 137.3 万千米）。因此，太阳的直径是地球直径的 107 倍多。
 
@@ -66,7 +66,7 @@ Soon after the discovery of the telescope, it was directed to the examination of
 
 望远镜问世不久，人们便将它对准日面加以观测。于是，在十七世纪初，人们发现太阳表面并非处处均匀明亮，而是通常散布着一些斑块；它们之所以看上去发暗，是因为其亮度不及周围极其炽亮的日面。稍加观测便不难看出，这些黑子无论形状还是位置，都并非恒定不变：
 
-XXI.] THE SUN. 363 sometimes indeed, though but rarely, they are altogether absent, and the face of the sun then seems perfectly pure. If the spots are watched day after day, they may be seen to march slowly across the disc, all moving in the same
+sometimes indeed, though but rarely, they are altogether absent, and the face of the sun then seems perfectly pure. If the spots are watched day after day, they may be seen to march slowly across the disc, all moving in the same
 
 ［第二十一章 太阳 · 第 363 页］有时（尽管极为罕见），它们甚至会完全绝迹，那时的日面便显得纯净无瑕。倘若日复一日地观测这些黑子，就会看见它们缓缓横越日面，并且全部沿着同一
 
@@ -106,7 +106,7 @@ If the spots always travelled across the disc in straight lines parallel to the 
 
 ¹ 这一周期与上文所述同一黑子从日面同一边缘出现至再次出现的间隔（约 28 天）有所不同，其差异源于地球的公转。
 
-XXI.] THE SUN 365 its axis perpendicular to the plane of the earth's orbit. But, as a matter of fact, the spots travel in this direction only at certain seasons, and, at other times of the year, they may be seen moving in curved lines; the direction of the curve being sometimes towards the north, and sometimes towards the south. This change of direction is represented, though very much exaggerated, in Fig. 120; where the first figure indicates the apparent direction of movement in March, the second in June, the third in September, and the fourth in December. These varying directions of the paths of the spots at different periods are easily explained by supposing that the sun's axis is not perpendicular, but is oblique to the plane of the ecliptic; so that, sometimes, the sun's axis is inclined towards us, and, at other times, is directed from us. The rotation of the sun therefore takes place, like the rotation of the earth, around an inclined axis. The inclination of the sun's axis, however, is very much less than that of the earth's axis; being, in fact, only about 7½° from the vertical.
+its axis perpendicular to the plane of the earth's orbit. But, as a matter of fact, the spots travel in this direction only at certain seasons, and, at other times of the year, they may be seen moving in curved lines; the direction of the curve being sometimes towards the north, and sometimes towards the south. This change of direction is represented, though very much exaggerated, in Fig. 120; where the first figure indicates the apparent direction of movement in March, the second in June, the third in September, and the fourth in December. These varying directions of the paths of the spots at different periods are easily explained by supposing that the sun's axis is not perpendicular, but is oblique to the plane of the ecliptic; so that, sometimes, the sun's axis is inclined towards us, and, at other times, is directed from us. The rotation of the sun therefore takes place, like the rotation of the earth, around an inclined axis. The inclination of the sun's axis, however, is very much less than that of the earth's axis; being, in fact, only about 7½° from the vertical.
 
 ［第二十一章 太阳 · 第 365 页］其自转轴垂直于地球轨道面。然而事实上，黑子只在一年中的某些时节如此沿直线行进，其余时间则可见它们沿曲线移动，曲线时而向北弯曲，时而向南弯曲。图 120 以极为夸张的画法展示了这种方向变化：第一幅示出三月的视运动方向，第二幅为六月，第三幅为九月，第四幅为十二月。黑子轨迹在不同时期呈现不同方向，这一点不难解释——只需假定太阳的自转轴并不垂直于黄道面，而是与之斜交，于是太阳自转轴有时朝我们倾斜，有时背离我们倾斜。可见，太阳与地球一样，是围绕一根倾斜的轴线自转的；只不过，太阳自转轴的倾角比地球小得多，偏离垂直方向仅约 7.5°。
 
@@ -146,7 +146,7 @@ Viewed through a powerful telescope, the whole surface of the sun seems to be co
 
 ² 光球层（Photosphere），源自希腊语 φῶς（phos，意为“光”），即发光的球层。
 
-XXI.] THE SUN. 367 high: such brilliant patches generally appear as streaks near the margin of the solar disc, and are termed faculæ.¹
+high: such brilliant patches generally appear as streaks near the margin of the solar disc, and are termed faculæ.¹
 
 XXI.] 太阳 367 高耸：这类明亮的斑块通常呈条纹状出现在日面边缘附近，称为光斑¹。
 
@@ -222,7 +222,7 @@ The sun is not only the principal source of heat and light to our earth, but it 
 
 ¹ 关于太阳构成的详细论述，请参阅英国皇家学会会员 J·诺曼·洛克耶（J. Norman Lockyer, F.R.S.）著《太阳物理学论集》（Contributions to Solar Physics），1874 年。
 
-XXI.] THE SUN. 371 the earth, just as it moved towards the magnet; though in neither case is there any visible cause of motion. The invisible cause of the motion of the iron towards the magnet is called magnetism; the cause of the motion of the iron towards the earth is called gravitation.¹
+the earth, just as it moved towards the magnet; though in neither case is there any visible cause of motion. The invisible cause of the motion of the iron towards the magnet is called magnetism; the cause of the motion of the iron towards the earth is called gravitation.¹
 
 XXI.] 太阳 371 地球运动，正如它先前朝磁铁运动一样；不过在这两种情形下，都看不到任何引起运动的原因。铁块朝磁铁运动的无形原因称为磁力；铁块朝地球运动的原因则称为万有引力¹。
 
@@ -254,9 +254,9 @@ In any parallel of latitude, which traverses nothing but
 
 在任何一条只横贯
 
-XXI.] THE SUN. 373 sea, the contour of the latter, if left to the attraction of the earth alone, will be, sensibly, a circle. Now suppose the sun or the moon to come to any meridian of that parallel, then the attraction of these bodies will convert the contour of the ocean into an ellipse, of which the long diameter will pass through the meridian in question, and that 180° from it; while the short diameter will traverse meridians at 90° from these two.
+sea, the contour of the latter, if left to the attraction of the earth alone, will be, sensibly, a circle. Now suppose the sun or the moon to come to any meridian of that parallel, then the attraction of these bodies will convert the contour of the ocean into an ellipse, of which the long diameter will pass through the meridian in question, and that 180° from it; while the short diameter will traverse meridians at 90° from these two.
 
-〔原书页眉：第 373 页 · 第二十一章 太阳〕海洋的纬线圈上，倘若仅受地球自身引力作用，海面轮廓在可察觉的程度上便是圆形。现在假设太阳或月球来到这条纬线的某一条经线上空，那么其引力就会把海洋的轮廓拉成一个椭圆：椭圆的长径会穿过该条经线以及与之相距 180° 的那条经线，而短径则会穿过与这两条经线各相距 90° 的经线。
+海洋的纬线圈上，倘若仅受地球自身引力作用，海面轮廓在可察觉的程度上便是圆形。现在假设太阳或月球来到这条纬线的某一条经线上空，那么其引力就会把海洋的轮廓拉成一个椭圆：椭圆的长径会穿过该条经线以及与之相距 180° 的那条经线，而短径则会穿过与这两条经线各相距 90° 的经线。
 
 If, before the intervention of the sun or moon, the water were everywhere of the same depth, it would now be deepest at the two meridians, 0° and 180°; and shallowest at 90° and 270°. In other words, it would be high water at the former, and low water at the latter meridians.
 
@@ -294,9 +294,9 @@ In the open sea, the water is raised by the attraction of the
 
 * 〔原书脚注〕读者当能理解，此处仅拟就潮汐的成因作一极其概括的说明；这一课题过于复杂，已超出本书的探讨范围。
 
-XXI.] THE SUN. 375 moon, or of the moon and sun combined, and then falls; so that the true tidal wave represents a mere oscillatory movement up and down. The lunar wave rises, in the open ocean, to a height of about 2½ feet, and the solar wave to about one foot. But, in narrow channels, the tidal wave gives rise to a wave of translation, and the water actually moves backwards and forwards (p. 180). This was seen to be the case in the tidal part of the Thames, which was referred to in the opening sentences of the first chapter.
+moon, or of the moon and sun combined, and then falls; so that the true tidal wave represents a mere oscillatory movement up and down. The lunar wave rises, in the open ocean, to a height of about 2½ feet, and the solar wave to about one foot. But, in narrow channels, the tidal wave gives rise to a wave of translation, and the water actually moves backwards and forwards (p. 180). This was seen to be the case in the tidal part of the Thames, which was referred to in the opening sentences of the first chapter.
 
-〔原书页眉：第 375 页 · 第二十一章 太阳〕月球（或日月共同）的吸引而隆起，随后回落；因此，真正的潮波只表现为单纯的上下振荡运动。在开阔大洋中，太阴潮波高约两英尺半，太阳潮波高约一英尺。然而，在狭窄的水道里，潮波会引发推移波，海水实际上会前后往复流动（见第 180 页）。第一章开篇几句中提到的泰晤士河感潮河段，正是如此。
+月球（或日月共同）的吸引而隆起，随后回落；因此，真正的潮波只表现为单纯的上下振荡运动。在开阔大洋中，太阴潮波高约两英尺半，太阳潮波高约一英尺。然而，在狭窄的水道里，潮波会引发推移波，海水实际上会前后往复流动（见第 180 页）。第一章开篇几句中提到的泰晤士河感潮河段，正是如此。
 
 The movement of the water of the Thames at London Bridge, in fact, formed the starting-point of the studies which have gradually expanded into these one-and-twenty chapters. "What is the source of the Thames?" was the question first proposed for discussion; but, simple as this question seemed, it could not be answered, even in outline, until this last chapter had been reached; and something had been said about that vast body, more than ninety millions of miles away, around which the earth is constantly circling.
 
@@ -322,9 +322,9 @@ In studying the geological structure of the Thames basin, it was shown that the 
 
 在研究泰晤士河盆地的地质构造时，我们已经看到，这一带在历史上不同时期曾经历过巨大的气候变迁；而这类变迁完全取决于我们与太阳之间不断变化的关系。事实上，没有太阳，泰晤士河根本不可能拥有任何地质历史；因为塑造出其盆地的上部岩层，几乎全是由
 
-XXI.] THE SUN. 377 which have been worn from pre-existing land by means of running water; and the flow of water must be connected, directly or indirectly, with the action of the sun.
+which have been worn from pre-existing land by means of running water; and the flow of water must be connected, directly or indirectly, with the action of the sun.
 
-〔原书页眉：第 377 页 · 第二十一章 太阳〕流水从原有陆地上磨蚀下来的碎屑所组成；而水的流动，又必定直接或间接地系于太阳的作用。
+流水从原有陆地上磨蚀下来的碎屑所组成；而水的流动，又必定直接或间接地系于太阳的作用。
 
 And thus we reach, at last, the goal of our inquiry. At the furthest point to which we have pushed our analysis of the causes of the phenomena presented to us, the sun is revealed as the grand prime mover in all that circulation of matter which goes on, and has gone on for untold ages, within the basin of the Thames; and the spectacle of the ebb and flow of the tide, under London Bridge, from which we started, proves to be a symbol of the working of forces which extend from planet to planet, and from star to star, throughout the universe.
 

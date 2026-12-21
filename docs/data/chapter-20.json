@@ -3,7 +3,7 @@
   "en_title": "The Movements of the Earth",
   "zh_title": "地球的运动",
   "paragraph_count": 81,
-  "zh_chars": 9915,
+  "zh_chars": 9881,
   "paragraphs": [
     {
       "id": "c20-p001",
@@ -86,8 +86,8 @@
     {
       "id": "c20-p018",
       "kind": "p",
-      "en": "XX.] THE MOVEMENTS OF THE EARTH. 341 what is termed a second. Consequently, the shadow would return to the same place night after night, in just 86,164 seconds. If an accurate clock, beating seconds, had a dial, the circle of which was divided into 86,164 parts, and a single hand, which should move over one of these divisions at every beat, the motion of the hand would exactly keep pace with that of the star-shadow. And, if any point of the dial were marked twelve, when the star-shadow was at any point of its course; whenever the star-shadow returned to that place, the hand of the clock would again mark twelve.",
-      "zh": "〔原书第 341 页页眉：第二十章·地球的运动〕所谓的“秒”。因此，夜复一夜，这道影子恰好每隔 86,164 秒便会回到原处。假如有一座走时精准、每秒滴答一次的钟表，它的表盘圆周均分为 86,164 等份，而且只有一根指针，每滴答一次就走过其中一格，那么指针的运行便会与星影的移动完全同步。并且，如果在星影行至轨迹上任意一点时，把表盘上相应的一点标为十二点，那么每当星影重返该处，钟表指针就会再次指向十二点。"
+      "en": "what is termed a second. Consequently, the shadow would return to the same place night after night, in just 86,164 seconds. If an accurate clock, beating seconds, had a dial, the circle of which was divided into 86,164 parts, and a single hand, which should move over one of these divisions at every beat, the motion of the hand would exactly keep pace with that of the star-shadow. And, if any point of the dial were marked twelve, when the star-shadow was at any point of its course; whenever the star-shadow returned to that place, the hand of the clock would again mark twelve.",
+      "zh": "所谓的“秒”。因此，夜复一夜，这道影子恰好每隔 86,164 秒便会回到原处。假如有一座走时精准、每秒滴答一次的钟表，它的表盘圆周均分为 86,164 等份，而且只有一根指针，每滴答一次就走过其中一格，那么指针的运行便会与星影的移动完全同步。并且，如果在星影行至轨迹上任意一点时，把表盘上相应的一点标为十二点，那么每当星影重返该处，钟表指针就会再次指向十二点。"
     },
     {
       "id": "c20-p019",
@@ -122,7 +122,7 @@
     {
       "id": "c20-p025",
       "kind": "p",
-      "en": "XX.] THE MOVEMENTS OF THE EARTH. 343 something like 1,000 miles an hour. But, on going either north or south from the equator, the circle which is described by any point on the rotating sphere will be smaller, as is shown by the diminution in the diameter of the circles of latitude. Yet every point of the surface takes the same time to turn once round; and, therefore, the velocity, or rate of motion, must become less and less, as the circles get smaller and smaller. In fact, at the poles, the velocity is reduced to nothing. The pole represents simply the end of the imaginary line on which the earth turns, and is itself stationary.",
+      "en": "something like 1,000 miles an hour. But, on going either north or south from the equator, the circle which is described by any point on the rotating sphere will be smaller, as is shown by the diminution in the diameter of the circles of latitude. Yet every point of the surface takes the same time to turn once round; and, therefore, the velocity, or rate of motion, must become less and less, as the circles get smaller and smaller. In fact, at the poles, the velocity is reduced to nothing. The pole represents simply the end of the imaginary line on which the earth turns, and is itself stationary.",
       "zh": "〔第二十章 · 地球的运动 · 343〕大约是每小时 1,000 英里。但是，从赤道向北或向南移动，自转球面上任意一点所画出的圆都会变小，纬线圈直径的逐渐缩短正说明了这一点。然而，地表每一点转完一圈所花的时间都是相同的；因此，随着圆圈越来越小，运动速度（即速率）也必然越来越慢。事实上，到了两极，速度便降为零。极点只不过是地球绕转的那条假想轴线的端点，它本身是静止不动的。"
     },
     {
@@ -170,7 +170,7 @@
     {
       "id": "c20-p035",
       "kind": "p",
-      "en": "346 PHYSIOGRAPHY. [CHAP. rises from the heated equatorial belt? This air, on reaching the higher regions of the atmosphere, flows over the currents which are sweeping across the surface below, and thus produces currents which drift towards the north in the northern, and towards the south in the southern hemisphere. But these upper currents are blowing from regions of high velocity, to regions of lower velocity, of rotation; they therefore move more rapidly than the earth immediately beneath them, and, as it were, outrun the earth in its rotation. Hence they are deflected from a simple north-and-south course, but in an opposite direction to that of the trades; so that, in the northern hemisphere, they blow from the S.W., and, in the southern hemisphere, from the N.W. Such upper currents, moving directly counter to the surface winds, may be recognised by their effects on high clouds. In the higher regions of the atmosphere, they become chilled; and, at about the thirty-fifth parallel of latitude, they are sufficiently dense to descend to the surface. Part of this air then returns as an undercurrent to the equatorial belt, where it becomes heated afresh, and once more rises, thus completing the circulation in this part of the atmosphere; while another part of the descending air continues its course as a south-west wind, in the northern hemisphere; and, as a north-west wind, in the southern hemisphere; but these winds are not so constant as the trades. The prevalent S.W. winds of this country may have, in part, such an origin. These winds are the chief rain-bearers to the British Isles; and hence the rotation of the earth is not without its effect upon the water-supply of the Thames basin.",
+      "en": "rises from the heated equatorial belt? This air, on reaching the higher regions of the atmosphere, flows over the currents which are sweeping across the surface below, and thus produces currents which drift towards the north in the northern, and towards the south in the southern hemisphere. But these upper currents are blowing from regions of high velocity, to regions of lower velocity, of rotation; they therefore move more rapidly than the earth immediately beneath them, and, as it were, outrun the earth in its rotation. Hence they are deflected from a simple north-and-south course, but in an opposite direction to that of the trades; so that, in the northern hemisphere, they blow from the S.W., and, in the southern hemisphere, from the N.W. Such upper currents, moving directly counter to the surface winds, may be recognised by their effects on high clouds. In the higher regions of the atmosphere, they become chilled; and, at about the thirty-fifth parallel of latitude, they are sufficiently dense to descend to the surface. Part of this air then returns as an undercurrent to the equatorial belt, where it becomes heated afresh, and once more rises, thus completing the circulation in this part of the atmosphere; while another part of the descending air continues its course as a south-west wind, in the northern hemisphere; and, as a north-west wind, in the southern hemisphere; but these winds are not so constant as the trades. The prevalent S.W. winds of this country may have, in part, such an origin. These winds are the chief rain-bearers to the British Isles; and hence the rotation of the earth is not without its effect upon the water-supply of the Thames basin.",
       "zh": "〔346 · 自然地理学〕从受热的赤道带升起的空气，究竟去了哪里呢？这股空气到达大气高层后，便从掠过下方地表的气流之上流过，从而在北半球形成向北推移的气流，在南半球形成向南推移的气流。不过，这些高空气流是从自转速度高的地区吹向自转速度低的地区；因此，它们比正下方的地面运动得更快，仿佛在地球自转中跑到了前面。于是，它们也偏离了单纯的正南正北方向，但偏转方向与信风正好相反：在北半球吹西南风，在南半球吹西北风。这些与地面风逆向而行的高空气流，可以通过它们对高云的作用辨认出来。在大气高层，它们逐渐冷却；大约到了三十五度纬线附近，其密度已足够大，便下沉到地面。随后，其中一部分空气作为下层气流返回赤道带，在那里重新受热并再次上升，从而完成了这一部分大气的环流；另一部分下沉的空气则继续前行，在北半球成为西南风，在南半球成为西北风，只是这些风不如信风那般恒定。本国盛行的西南风，或许部分便源于此。正是这些风为不列颠群岛带来了主要的降水；因此，地球的自转对泰晤士河盆地的供水也并非毫无影响。"
     },
     {
@@ -182,7 +182,7 @@
     {
       "id": "c20-p037",
       "kind": "p",
-      "en": "XX.] THE MOVEMENTS OF THE EARTH. 347 east, and, after marching across the sky in a curved path, to set towards the west. Every night, too, some of the stars appear, in like manner, to rise and set; and this is what they must certainly do, if, as we know to be the case, on independent grounds, the earth turns round upon its axis from west to east.",
+      "en": "east, and, after marching across the sky in a curved path, to set towards the west. Every night, too, some of the stars appear, in like manner, to rise and set; and this is what they must certainly do, if, as we know to be the case, on independent grounds, the earth turns round upon its axis from west to east.",
       "zh": "〔第二十章 · 地球的运动 · 347〕东方升起，沿着弧形轨迹横越天空，随后在西方落下。每天夜里，也有一些恒星看起来同样升起又落下；倘若我们已凭独立证据确知地球是绕地轴自西向东旋转的，那么它们就必然会呈现出如此升落的景象。"
     },
     {
@@ -218,7 +218,7 @@
     {
       "id": "c20-p044",
       "kind": "p",
-      "en": "XX.] THE MOVEMENTS OF THE EARTH. 349 the sun appears to move backwards among them. The stars are so extremely far off that their apparent position is not sensibly affected by our yearly march round the sun; but the sun is so much nearer, that its apparent position is materially affected, and the sun, consequently, seems to lag behind every day. As a complete revolution is effected in the course of a year, 1/365th part of the journey will be accomplished in a day. But a circle is divided into 360 degrees: therefore nearly one degree will be travelled over every day. Now the 360th part of 24 hours is 4 minutes; hence the change of position, due to one day's apparent annual motion of the sun, is equal to the change of position due to about four minutes' apparent daily motion.",
+      "en": "the sun appears to move backwards among them. The stars are so extremely far off that their apparent position is not sensibly affected by our yearly march round the sun; but the sun is so much nearer, that its apparent position is materially affected, and the sun, consequently, seems to lag behind every day. As a complete revolution is effected in the course of a year, 1/365th part of the journey will be accomplished in a day. But a circle is divided into 360 degrees: therefore nearly one degree will be travelled over every day. Now the 360th part of 24 hours is 4 minutes; hence the change of position, due to one day's apparent annual motion of the sun, is equal to the change of position due to about four minutes' apparent daily motion.",
       "zh": "［第二十章］地球的运动 349　太阳在群星之间显得是在倒退。恒星距离极其遥远，地球每年绕太阳行进一周，几乎不会使它们的视位置产生可以察觉的变化；但太阳要近得多，它的视位置会受到显著影响，因此每天似乎都会落后一点。既然公转一周在一年之内完成，那么一天里便走完全程的 1/365。一个圆周划分为 360 度，所以每天走过的角度接近一度。而 24 小时的 1/360 恰好是 4 分钟；可见，太阳一日的周年视运动所引起的位置变化，就相当于它约四分钟周日视运动所引起的位置变化。"
     },
     {
@@ -302,7 +302,7 @@
     {
       "id": "c20-p059",
       "kind": "p",
-      "en": "XX.] THE MOVEMENTS OF THE EARTH. 351 which she occupies on June 21, represented at No. 1 in the figure. Here it is seen, that the inclination of the axis causes the north pole to be fully exposed to the sun; and the sun-lit half of the earth includes much more of the northern, than of the southern, hemisphere. As the earth turns round this sloping axis, the north pole and the surrounding parts will continue in sunshine, during the entire rotation. Within a circle measuring 23½° from the north pole, the sun will not set; and, within a similar circle around the south pole, the sun will not rise. Anywhere, outside the polar regions, there will be an alternation of day and night during the 24 hours; but the day and night will not be equal, except at the equator. Thus, a place in the northern hemisphere, like London, will have the day much longer than the night; for the figure shows that it will be kept, during rotation, longer in sunshine than in shade. In fact, when the earth is in this position, it is midsummer in the northern hemisphere; and, as the figure shows, it is midwinter in the southern hemisphere. These facts are more clearly indicated in Fig. 113, which is an enlarged figure of the earth in the same position as that of the small globe at No. 1 in Fig. 112.",
+      "en": "which she occupies on June 21, represented at No. 1 in the figure. Here it is seen, that the inclination of the axis causes the north pole to be fully exposed to the sun; and the sun-lit half of the earth includes much more of the northern, than of the southern, hemisphere. As the earth turns round this sloping axis, the north pole and the surrounding parts will continue in sunshine, during the entire rotation. Within a circle measuring 23½° from the north pole, the sun will not set; and, within a similar circle around the south pole, the sun will not rise. Anywhere, outside the polar regions, there will be an alternation of day and night during the 24 hours; but the day and night will not be equal, except at the equator. Thus, a place in the northern hemisphere, like London, will have the day much longer than the night; for the figure shows that it will be kept, during rotation, longer in sunshine than in shade. In fact, when the earth is in this position, it is midsummer in the northern hemisphere; and, as the figure shows, it is midwinter in the southern hemisphere. These facts are more clearly indicated in Fig. 113, which is an enlarged figure of the earth in the same position as that of the small globe at No. 1 in Fig. 112.",
       "zh": "［第二十章］地球的运动 351　6 月 21 日所在的位置（即图中编号 1 处）。由此可见，地轴的倾斜使北极完全朝向太阳，地球被照亮的一半包含的北半球面积远大于南半球。地球绕这根倾斜的地轴旋转时，北极及其周边地区在整个自转一周内都始终处于阳光之下。在距北极 23½° 的圆圈以内，太阳不会落下；在南极周围同样大小的圆圈以内，太阳不会升起。极地以外的任何地方，在 24 小时内都会经历昼夜交替；但除赤道外，昼夜并不等长。因此，像伦敦这样位于北半球的地方，白昼远长于黑夜；从图中可以看出，它在自转过程中停留在阳光下的时间比处于阴影中的时间更长。事实上，地球处在这一位置时，北半球正值仲夏；如图所示，南半球则正值仲冬。图 113 把这些情形展示得更加清楚，它是图 112 中编号 1 处那个小地球在同一位置上的放大图。"
     },
     {
@@ -416,8 +416,8 @@
     {
       "id": "c20-p128",
       "kind": "p",
-      "en": "XX.] THE MOVEMENTS OF THE EARTH. 355 fore, that, when the earth is at A, it must be nearer to the sun than when at B. The nearest distance is called the perihelion,¹ and the greatest distance the aphelion.²",
-      "zh": "〔原书页眉：20］　地球的运动　第 355 页〕当地球位于 A 点时，必然比位于 B 点时离太阳更近。这一最近距离称为近日点¹，最远距离则称为远日点²。"
+      "en": "fore, that, when the earth is at A, it must be nearer to the sun than when at B. The nearest distance is called the perihelion,¹ and the greatest distance the aphelion.²",
+      "zh": "地球的运动　第 355 页〕当地球位于 A 点时，必然比位于 B 点时离太阳更近。这一最近距离称为近日点¹，最远距离则称为远日点²。"
     },
     {
       "id": "c20-p129",

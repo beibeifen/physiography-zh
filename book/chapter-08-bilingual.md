@@ -66,7 +66,7 @@ Waters flowing through limestone districts are generally charged with this salt;
 
 ¹ 透石膏（Selenite），源自希腊语 σελήνη（selene），意为“月亮”。
 
-VIII.] COMPOSITION OF NATURAL WATERS. 121 vert them into mineral matter. Thus, at Matlock, in Derbyshire, the water flowing through the Carboniferous Limestone is caused to deposit its carbonate of lime upon various objects exposed to its action, and in this way the so-called petrified bird's nests and other curiosities are produced. Thick deposits of carbonate of lime are frequently formed
+vert them into mineral matter. Thus, at Matlock, in Derbyshire, the water flowing through the Carboniferous Limestone is caused to deposit its carbonate of lime upon various objects exposed to its action, and in this way the so-called petrified bird's nests and other curiosities are produced. Thick deposits of carbonate of lime are frequently formed
 
 〔第八章〕《天然水的化学组成》 121 转化为矿物质。例如，在德比郡的马特洛克，人们让流经石炭纪石灰岩的泉水把碳酸钙沉积在置于水流中的各种物体上，由此制成所谓的“石化鸟巢”及其他奇物。厚厚的碳酸钙沉积层，也常常——
 
@@ -110,7 +110,7 @@ and crannies of the solid rock, it first eats away the limestone so as to form t
 
 ¹ W. 博伊德·道金斯（文学硕士、英国皇家学会会员）著：《洞穴探秘》（Cave Hunting），1874 年，第 64 页。
 
-124 PHYSIOGRAPHY. [CHAP. caverns, examples of these stalactites may readily be seen. In fact, it is by no means uncommon to see small stalactites hanging down, like icicles, from the roof of the arches of a railway bridge, where they are produced by the rain-water dissolving the calcareous matter contained in the roadway, or in the materials of which the arch is composed.
+caverns, examples of these stalactites may readily be seen. In fact, it is by no means uncommon to see small stalactites hanging down, like icicles, from the roof of the arches of a railway bridge, where they are produced by the rain-water dissolving the calcareous matter contained in the roadway, or in the materials of which the arch is composed.
 
 124 《自然地理学》〔第八章〕 洞穴，也很容易看到这类钟乳石的例子。事实上，在铁路桥拱内顶常能见到如冰柱般垂挂的小钟乳石；它们是雨水溶解了路面或拱桥建材中的钙质后沉积而成的。
 
@@ -122,7 +122,7 @@ Springs, such as have been referred to above, are of course exceptional; but, it
 
 上述那类泉水当然属于特例；但必须记住，所有泉水都或多或少溶有矿物质。若将河水与泉水的成分加以比较，一般会发现河水所含的盐类较少。事实上，由泉水注入河流的水，会因雨水的直接汇入而被稀释，这种稀释作用超过了蒸发造成的水分损耗，因此从总体上看，盐类的比例会随之降低。此外，栖息在河中的生物
 
-VIII.] COMPOSITION OF NATURAL WATERS. 125 derive their needful supply of mineral matter, directly or indirectly, from the surrounding medium, and thus the fresh-water shell-fish and crustaceans appropriate a large quantity of carbonate of lime, to form their shells, from the river in which they live. Much of this, however, must be returned to the river by the decay of the shells after the death of the animals. In these and other ways, it is easy to account for the proportion of saline constituents being less in river than in spring-water. If the river drain a country composed of hard and almost insoluble rocks, the water will contain but little mineral impurity. Thus the water of the Dee, of Aberdeen, which draws its supply from a granite district, contains only about three grains of saline matter in the gallon. It is a very different case, however, with a river like the Thames, which collects its water from the drainage of comparatively soft and soluble rocks. The composition of the Thames water may be seen by the following analysis: —¹
+derive their needful supply of mineral matter, directly or indirectly, from the surrounding medium, and thus the fresh-water shell-fish and crustaceans appropriate a large quantity of carbonate of lime, to form their shells, from the river in which they live. Much of this, however, must be returned to the river by the decay of the shells after the death of the animals. In these and other ways, it is easy to account for the proportion of saline constituents being less in river than in spring-water. If the river drain a country composed of hard and almost insoluble rocks, the water will contain but little mineral impurity. Thus the water of the Dee, of Aberdeen, which draws its supply from a granite district, contains only about three grains of saline matter in the gallon. It is a very different case, however, with a river like the Thames, which collects its water from the drainage of comparatively soft and soluble rocks. The composition of the Thames water may be seen by the following analysis: —¹
 
 〔第八章〕《天然水的化学组成》 125 会直接或间接地从周围水体中汲取所需的矿物质；因此，淡水贝类和甲壳动物会从所栖息的河流中摄取大量碳酸钙，用以构筑外壳。不过，这些动物死后，随着外壳分解，其中大部分碳酸钙想必又会重返河水。基于上述原因以及其他途径，我们不难理解为何河水中的盐类成分比例低于泉水。如果一条河流的汇水区由坚硬且几乎不溶的岩石构成，河水所含的矿物杂质便会很少。例如阿伯丁的迪伊河，其水源来自花岗岩地区，每加仑河水中仅含约 3 格令盐类。然而，对于泰晤士河这样汇集了较松软、易溶岩层径流的河流来说，情况就截然不同了。泰晤士河水的组成，可从下列分析结果中看出：¹
 

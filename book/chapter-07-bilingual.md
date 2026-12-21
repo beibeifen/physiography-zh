@@ -62,7 +62,7 @@ This experiment gives a clear insight into the essential constitution of water. 
 
 这个实验让我们清楚地认识到水的本质构成。前面各章所述的种种变化，均未丝毫改变这种构成。例如，水可以冻结成固态的冰，但冰中的氧和氢仍与液态水中的比例完全相同；水也可以煮沸，化为肉眼看不见的气体——水蒸气，但水蒸气中的氧和氢仍与液态水或冰中的比例完全相同。由此便不难理解，物质的物理性质可以发生改变，却不影响其更深层的化学构成。固态、液态和气态这三种形态——分别以冰、水和水蒸气为代表——都是主要取决于温度的物理状态；即便温度远高于沸点，水蒸气的化学构成也依然如故，而任何已知的低温同样无法改变冰的化学构成。不过，加热往往并不只是引起物理变化，还会使物质发生化学改变。大家想必还记得上一章（第 77 页）提到的红色氧化汞：它受热时既没有熔化，也没有熔融或液化，而是立刻分解成了它的组成成分——汞和氧。同样地，在某些
 
-VII.] COMPOSITION OF PURE WATER. 105 conditions, water may be resolved into its elements by the application of heat alone, just as it may be decomposed by means of electricity. This interesting fact was discovered by Sir W. R. Grove, more than thirty years ago. He found that if a piece of the metal platinum, such as a small solid ball, be made white hot, as may be done by the intense heat of the oxy-hydrogen blowpipe, and then be suddenly plunged into water, the liquid is at once decomposed into its constituent gases. But although this process is of great theoretical interest, it is not one which in the present state of science can be advantageously applied to the decomposition of water.
+conditions, water may be resolved into its elements by the application of heat alone, just as it may be decomposed by means of electricity. This interesting fact was discovered by Sir W. R. Grove, more than thirty years ago. He found that if a piece of the metal platinum, such as a small solid ball, be made white hot, as may be done by the intense heat of the oxy-hydrogen blowpipe, and then be suddenly plunged into water, the liquid is at once decomposed into its constituent gases. But although this process is of great theoretical interest, it is not one which in the present state of science can be advantageously applied to the decomposition of water.
 
 ［七章］纯水的组成。［105］条件下，单靠加热也能将水分解为组成元素，一如电流能分解水一样。这一有趣的事实，是 W·R·格罗夫爵士在三十多年前发现的。他发现，若将一块金属铂（例如一颗小小的实心球）用氢氧吹管的炽热高温烧至白炽，再骤然投入水中，水便会立刻分解成组成它的气体。不过，尽管这一过程在理论上极富意义，但就目前的科学水平而言，它还无法有效地用于分解水。
 
@@ -118,7 +118,7 @@ In these experiments the hydrogen only has been set free;
 
 在这些实验中，释放出来的只有氢；
 
-VII.] COMPOSITION OF PURE WATER. 109 and, in order to complete the demonstration of the chemical decomposition of water, it is necessary to explain how the oxygen may be liberated. To obtain the oxygen in a free form, it is clearly necessary to present to the water some substance which has a strong attraction for hydrogen. Such a substance is found in the gaseous element known to chemists as chlorine. This body exists largely in common salt, and in the well known substances "spirit of salt" and "chloride of lime." When set free it is an extremely poisonous gas, differing from all the gases to which we have hitherto referred, in that it possesses a very marked greenish-yellow colour, whence its name (χλωρός, chloros, green).
+and, in order to complete the demonstration of the chemical decomposition of water, it is necessary to explain how the oxygen may be liberated. To obtain the oxygen in a free form, it is clearly necessary to present to the water some substance which has a strong attraction for hydrogen. Such a substance is found in the gaseous element known to chemists as chlorine. This body exists largely in common salt, and in the well known substances "spirit of salt" and "chloride of lime." When set free it is an extremely poisonous gas, differing from all the gases to which we have hitherto referred, in that it possesses a very marked greenish-yellow colour, whence its name (χλωρός, chloros, green).
 
 〔第七章 · 纯水的组成 · 109〕为了完整演示水的化学分解，我们还必须说明怎样才能将氧释放出来。要想获得游离态的氧，显然需要让一种对氢具有极强吸引力的物质与水接触。化学家称为“氯”的气态元素，正是这样一种物质。它大量存在于食盐以及众所周知的“盐精”（盐酸）和“氯化石灰”（漂白粉）之中。氯一旦游离出来，便是一种剧毒气体；与前文提及的所有气体不同，它呈现非常显眼的黄绿色，其名称正由此而来（源自希腊语 χλωρός，chloros，意为“绿色”）。
 
@@ -134,7 +134,7 @@ action of chemical agencies, on one or other of its components, is now complete.
 
 化学手段作用于水中任一组分来证明水的组成，这一论证至此已告完备。一方面，我们已经看到某些金属能夺去氧而释放出氢；另一方面，氯能夺去氢而释放出氧。若进行这些实验时格外严谨，每一步都用天平称量，我们原本就能测定氧和氢在水中所占的精确比例。事实上，铁管实验确实为法国化学家拉瓦锡提供了首次通过分析法证明水的组成的手段。假设将一定重量的水蒸气通入灼热的铁管，然后称量所生成的氧化铁，以确定从中获得了多少氧；这样便很容易算出一定重量的水中含有多少氧，余下的部分自然就是氢。用这种方法，人们测得按重量计，100 份水中含有 88.89 份氧和 11.11 份氢；换句话说，水的重量有 8/9 是氧，1/9 是氢，因此每 9 磅水中就含有 8 磅氧和 1 磅氢。这就是水的重量组成，它与我们在第一个电解实验中推论出的水的体积组成完全吻合。当时我们从体积入手，发现从水中得到的氢的体积是氧的两倍。而按同等体积比较，氧比氢重 16 倍；因此，倘若我们从一定量的水中得到了重 16 格令的一份氧，那么同等体积的氢便重 1 格令；然而事实上，我们在实验中得到的氢是氧体积的两倍，所以这些氢的重量并非 1 格令，而必定——
 
-VII.] COMPOSITION OF PURE WATER. 111 weigh 2 grains. The proportion by weight is therefore 16 grains of oxygen to 2 of hydrogen; or 8 to 1, as was expressed above. Chemists are thus led to the conclusion that water consists of a combination of hydrogen and oxygen in the definite proportions of 2 volumes of hydrogen to 1 volume of oxygen, or of 2 parts by weight of hydrogen to 16 parts by weight of oxygen.
+weigh 2 grains. The proportion by weight is therefore 16 grains of oxygen to 2 of hydrogen; or 8 to 1, as was expressed above. Chemists are thus led to the conclusion that water consists of a combination of hydrogen and oxygen in the definite proportions of 2 volumes of hydrogen to 1 volume of oxygen, or of 2 parts by weight of hydrogen to 16 parts by weight of oxygen.
 
 〔第七章 · 纯水的组成 · 111〕是 2 格令。因此，两者的重量比为 16 格令氧对 2 格令氢，即前文所说的 8 比 1。化学家由此得出结论：水是由氢和氧按固定比例化合而成的，按体积计为 2 体积氢比 1 体积氧，按重量计为 2 份氢比 16 份氧。
 
@@ -166,7 +166,7 @@ would then be found that every three volumes of mixed oxygen and hydrogen produc
 
 人们便会发现，每三体积的氧氢混合气体只生成两体积的水蒸气，即气态水；换言之，气体体积收缩了原来的三分之一。因此，一品脱水蒸气是由一品脱氢气和半品脱氧气化合而成的；在这一过程中，一品脱半的混合气体凝缩成了一品脱气态水。不过，在常温下，水蒸气会迅速凝结为液体，一立方英尺水蒸气大约凝结为一立方英寸的水。如果将氧气和氢气混合引爆，
 
-VII.] COMPOSITION OF PURE WATER. 113 in a dry vessel, its interior becomes bedewed with the condensed moisture.
+in a dry vessel, its interior becomes bedewed with the condensed moisture.
 
 〔原书第 113 页 · 第 7 章：纯水的化学组成〕只要是在干燥的容器中，容器内壁便会蒙上一层凝结的水露。
 

@@ -38,10 +38,6 @@ This apparatus consists of a metal tube a, mostly of iron, five and-a-half feet 
 
 ¹ 关于这些仪器的说明与插图，可参阅 C·怀维尔·汤姆森爵士（Sir C. Wyville Thomson）所著《深海》（The Depths of the Sea）。该测深装置实物在南肯辛顿博物馆有陈列。
 
-ii'l.X'S
-
-（原图刻字扫描残损）
-
 Fig.
 
 图（原书图号漏识）
@@ -65,26 +61,6 @@ The careful soundings made during these surveys revealed the remarkable configur
 ¹ In the diagram this descent looks like a steep cliff. But this is a deception arising from the exaggeration of the vertical height. Drawn to a true scale as in D, Fig. 78, the inclination of the slope is seen to be not more than 1 in 25, or that of a hill of moderate steepness. If it were a mere question of gradients, a waggon could be driven along the sea-bottom from Ireland to Newfoundland without any difficulty.
 
 ¹ 在示意图中，这段下降看似悬崖峭壁，但这其实是垂直比例尺被夸大所造成的错觉。若像图 78 的 D 那样按真实比例绘制，便能看出这段斜坡的坡度不过 1 比 25，相当于一座坡度适中的小山。单就坡度而言，赶一辆四轮马车沿海底从爱尔兰一路驶向纽芬兰，也毫不费力。
-
->l
-
-（图 78 标注扫描残损）
-
-OS u d c o O
-
-（图 78 标注扫描残损）
-
-N^
-
-（图 78 标注扫描残损）
-
-CJ-S o
-
-（图 78 标注扫描残损）
-
-CQ OS C u
-
-（图 78 标注扫描残损）
 
 FORAMINIFERAL LAND.
 
@@ -114,7 +90,7 @@ The bodies thus described are the skeletons of animals of a very simple characte
 
 上述这些小体，是一种构造极为简单的动物的骨骼，这种动物称为泡抱球虫（Globigerina bulloides），隶属于有孔虫类（Foraminifera）¹——之所以如此命名，是因为它们的硬质部分上通常可见许多细孔。长期以来，学界一直存疑：抱球虫究竟是在发现其骨骼的海底生存和死去，还是生活在海面，而软泥中的壳体只是它们死在海面后沉落海底的遗骸？“挑战者”号的调查如今已确凿无误地证明：无论海底是否确有抱球虫生存，它们在海面及海面以下数浔深处必定成群结队、数量惊人。人们用拖网在各纬度都捕捞到了它们，分布区域从赤道向南北两侧各延伸 50° 至 60°；尽管它们在温暖与温带气候的海域最为繁盛，却也并非完全〔¹ 原注：Foraminifera（有孔虫）源自拉丁语 foramen（孔口）与 fero（携带、具有）。〕
 
-XVI.] FORAMINIFERAL LAND. 267 absent towards the northern or the southern limits of this range.
+absent towards the northern or the southern limits of this range.
 
 16 章］有孔虫造陆　267　绝迹于这一分布区的北缘或南缘附近。
 
@@ -158,9 +134,9 @@ The difficulty is to understand, not why the Globigerinæ should disappear from 
 
 真正难以理解的，并不是抱球虫何以会从大洋极深处的海底消失，而是溶解过程何以会
 
-270 PHYSIOGRAPHY. [chap. much hastened, at depths between 2,500 and 3,000 fathoms, that an abundant residuum of undissolved shells is left at the former depth, and none at all at the latter. Here is a question which cannot as yet be answered.
+[chap. much hastened, at depths between 2,500 and 3,000 fathoms, that an abundant residuum of undissolved shells is left at the former depth, and none at all at the latter. Here is a question which cannot as yet be answered.
 
-〔原书第 270 页页眉：自然地理学 [章〕在 2,500 浔至 3,000 浔（约 4,572 至 5,486 米）的深度之间加快得如此显著，以致在前一深度尚有大量未溶解的介壳残留，到了后一深度却已荡然无存。这个问题，迄今仍无法解答。
+在 2,500 浔至 3,000 浔（约 4,572 至 5,486 米）的深度之间加快得如此显著，以致在前一深度尚有大量未溶解的介壳残留，到了后一深度却已荡然无存。这个问题，迄今仍无法解答。
 
 Again, what is the "red clay" which takes the place of the Globigerina ooze? It has been suggested that it is the residuum left after the Globigerinæ have been dissolved; but there is no sufficient evidence that pure and clean Globigerina shells contain any appreciable proportion of such mineral matter.
 

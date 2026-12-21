@@ -28,6 +28,29 @@ ARTIFACT_EN_RE = re.compile(
 )
 
 
+INLINE_ZH_HEADER_RE = re.compile(
+    r"^(?:"
+    r"[〔［\[\(（][^〕］\]\)）]{0,40}(?:页眉|页码|印张|书帖|图书馆|扫描)[^〕］\]\)）]{0,40}[〕］\]\)）]\s*|"
+    r"[一二三四五六七八九十百\d]+章[］\]\.]\s*[^\d\n]{1,30}\s*\d{1,3}\s*|"
+    r"\d{1,3}\s*自然地理学[^\n]{0,25}[］\]]\s*"
+    r")+"
+)
+INLINE_EN_HEADER_RE = re.compile(
+    r"^(?:"
+    r"\[?(?:CHAP|CH)\.?\s*[IVXLCDM0-9l]+\.?\]?\s*[A-Z][A-Z\s\.\,\-\—\'\"\(\)]{1,50}\s+\d{1,3}\s+|"
+    r"[IVXLCDM]{1,5}\.?\]\s*[A-Z][A-Z\s\.\,\-\—\'\"\(\)]{1,50}\s+\d{1,3}\s+|"
+    r"\d{1,3}\s+PHYSIOGRAPHY\.?\s*(?:\[?(?:CHAP|CH)\.?\s*[IVXLCDM0-9l]*\.?\]?)?\s+"
+    r")+"
+)
+
+
+def clean_inline_headers(p: dict) -> dict:
+    p = dict(p)
+    p["zh"] = INLINE_ZH_HEADER_RE.sub("", p["zh"]).strip()
+    p["en"] = INLINE_EN_HEADER_RE.sub("", p["en"]).strip()
+    return p
+
+
 def is_scan_artifact(p: dict) -> bool:
     en = p.get("en", "").strip()
     zh = p.get("zh", "").strip()
@@ -63,6 +86,10 @@ def assemble_chapter(ch_meta: dict):
         c = json.loads(cf.read_text(encoding="utf-8"))
         for p in c["paragraphs"]:
             if is_scan_artifact(p):
+                dropped += 1
+                continue
+            p = clean_inline_headers(p)
+            if not p["zh"]:
                 dropped += 1
                 continue
             paragraphs.append(p)

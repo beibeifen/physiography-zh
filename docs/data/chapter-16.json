@@ -2,8 +2,8 @@
   "number": 16,
   "en_title": "The Formation of Land by Animal Agencies — Foraminiferal Land",
   "zh_title": "动物营力造陆：有孔虫与白垩岩",
-  "paragraph_count": 44,
-  "zh_chars": 5417,
+  "paragraph_count": 38,
+  "zh_chars": 5320,
   "paragraphs": [
     {
       "id": "c16-p001",
@@ -60,12 +60,6 @@
       "zh": "¹ 关于这些仪器的说明与插图，可参阅 C·怀维尔·汤姆森爵士（Sir C. Wyville Thomson）所著《深海》（The Depths of the Sea）。该测深装置实物在南肯辛顿博物馆有陈列。"
     },
     {
-      "id": "c16-p011",
-      "kind": "p",
-      "en": "ii'l.X'S",
-      "zh": "（原图刻字扫描残损）"
-    },
-    {
       "id": "c16-p012",
       "kind": "p",
       "en": "Fig.",
@@ -100,36 +94,6 @@
       "kind": "p",
       "en": "¹ In the diagram this descent looks like a steep cliff. But this is a deception arising from the exaggeration of the vertical height. Drawn to a true scale as in D, Fig. 78, the inclination of the slope is seen to be not more than 1 in 25, or that of a hill of moderate steepness. If it were a mere question of gradients, a waggon could be driven along the sea-bottom from Ireland to Newfoundland without any difficulty.",
       "zh": "¹ 在示意图中，这段下降看似悬崖峭壁，但这其实是垂直比例尺被夸大所造成的错觉。若像图 78 的 D 那样按真实比例绘制，便能看出这段斜坡的坡度不过 1 比 25，相当于一座坡度适中的小山。单就坡度而言，赶一辆四轮马车沿海底从爱尔兰一路驶向纽芬兰，也毫不费力。"
-    },
-    {
-      "id": "c16-p019",
-      "kind": "p",
-      "en": ">l",
-      "zh": "（图 78 标注扫描残损）"
-    },
-    {
-      "id": "c16-p020",
-      "kind": "p",
-      "en": "OS u d c o O",
-      "zh": "（图 78 标注扫描残损）"
-    },
-    {
-      "id": "c16-p021",
-      "kind": "p",
-      "en": "N^",
-      "zh": "（图 78 标注扫描残损）"
-    },
-    {
-      "id": "c16-p022",
-      "kind": "p",
-      "en": "CJ-S o",
-      "zh": "（图 78 标注扫描残损）"
-    },
-    {
-      "id": "c16-p023",
-      "kind": "p",
-      "en": "CQ OS C u",
-      "zh": "（图 78 标注扫描残损）"
     },
     {
       "id": "c16-p025",
@@ -176,7 +140,7 @@
     {
       "id": "c16-p033",
       "kind": "p",
-      "en": "XVI.] FORAMINIFERAL LAND. 267 absent towards the northern or the southern limits of this range.",
+      "en": "absent towards the northern or the southern limits of this range.",
       "zh": "16 章］有孔虫造陆　267　绝迹于这一分布区的北缘或南缘附近。"
     },
     {
@@ -242,8 +206,8 @@
     {
       "id": "c16-p046",
       "kind": "p",
-      "en": "270 PHYSIOGRAPHY. [chap. much hastened, at depths between 2,500 and 3,000 fathoms, that an abundant residuum of undissolved shells is left at the former depth, and none at all at the latter. Here is a question which cannot as yet be answered.",
-      "zh": "〔原书第 270 页页眉：自然地理学 [章〕在 2,500 浔至 3,000 浔（约 4,572 至 5,486 米）的深度之间加快得如此显著，以致在前一深度尚有大量未溶解的介壳残留，到了后一深度却已荡然无存。这个问题，迄今仍无法解答。"
+      "en": "[chap. much hastened, at depths between 2,500 and 3,000 fathoms, that an abundant residuum of undissolved shells is left at the former depth, and none at all at the latter. Here is a question which cannot as yet be answered.",
+      "zh": "在 2,500 浔至 3,000 浔（约 4,572 至 5,486 米）的深度之间加快得如此显著，以致在前一深度尚有大量未溶解的介壳残留，到了后一深度却已荡然无存。这个问题，迄今仍无法解答。"
     },
     {
       "id": "c16-p047",

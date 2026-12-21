@@ -122,7 +122,7 @@ Engineers and surveyors are in the habit of taking the earth's sphericity into a
 
 工程师和测量员在计算时向来都会把地球的球形曲率考虑进去。例如，
 
-XIX.] THE FIGURE OF THE EARTH. 325 example, a canal has to be cut, an allowance must be made for curvature in order that the depth of water in the canal may be the same throughout. A convincing experiment to prove the rotundity of the earth was made by Mr. Wallace, in 1870, in the Bedford Level. Three signals, each thirteen feet four inches above water-level, were erected at distances of three miles apart. On looking through a telescope, adjusted, in such a manner, that the line of sight touched the tops of the first and last poles, it was found that the middle signal was upwards of five feet above the line. This rise was of course due to the convexity of the earth's surface.
+example, a canal has to be cut, an allowance must be made for curvature in order that the depth of water in the canal may be the same throughout. A convincing experiment to prove the rotundity of the earth was made by Mr. Wallace, in 1870, in the Bedford Level. Three signals, each thirteen feet four inches above water-level, were erected at distances of three miles apart. On looking through a telescope, adjusted, in such a manner, that the line of sight touched the tops of the first and last poles, it was found that the middle signal was upwards of five feet above the line. This rise was of course due to the convexity of the earth's surface.
 
 第十九章] 地球的形状。325 如果要开凿一条运河，就必须对地球曲率作出修正，才能使运河全线的水深保持一致。1870 年，华莱士先生在贝德福德水平渠做过一项极具说服力的实验，用以证明地球是浑圆的。他在运河沿线竖立了三根标杆，各高出水面 13 英尺 4 英寸（约 4.06 米），相邻两根相距 3 英里（约 4.8 公里）。然后调整望远镜，使视线恰好掠过第一根和最后一根标杆的顶端；从望远镜中望去，人们发现中间那根标杆竟高出这条视线 5 英尺（约 1.5 米）以上。中间标杆之所以高出视线，当然正是由地球表面向外凸起所致。
 
@@ -158,7 +158,7 @@ E P
 
 E P
 
-XIX.] THE FIGURE OF THE EARTH. 327 is desired to fix the position of the point P, in Fig. 103; let any two straight lines be drawn at right angles to each other, such as OA and OB, and then measure how far the point P is from one of them, say OB. Let P be three inches from OB, then it is known that the point must be somewhere in the course of the dotted line CD, which is supposed to be three inches from OB. Some clue has thus been obtained to the position of the point, but it is not yet definitely determined. To fix the point, it is necessary to measure its distance also from the other line OA; let this distance be two inches: it is clear that the position of the point must be somewhere in the line EF, which is everywhere two inches from OA. But as it has also been shown to be in the line CD, it is evident that its position is fixed at P, for this is the only point at which the two lines cross. The distances three and two, referred to these lines OB, OA respectively, will accurately mark the position of P, and they are called by mathematicians the co-ordinates of the point. Fig. 103. — Co-ordinates of a point.
+is desired to fix the position of the point P, in Fig. 103; let any two straight lines be drawn at right angles to each other, such as OA and OB, and then measure how far the point P is from one of them, say OB. Let P be three inches from OB, then it is known that the point must be somewhere in the course of the dotted line CD, which is supposed to be three inches from OB. Some clue has thus been obtained to the position of the point, but it is not yet definitely determined. To fix the point, it is necessary to measure its distance also from the other line OA; let this distance be two inches: it is clear that the position of the point must be somewhere in the line EF, which is everywhere two inches from OA. But as it has also been shown to be in the line CD, it is evident that its position is fixed at P, for this is the only point at which the two lines cross. The distances three and two, referred to these lines OB, OA respectively, will accurately mark the position of P, and they are called by mathematicians the co-ordinates of the point. Fig. 103. — Co-ordinates of a point.
 
 第十九章] 地球的形状。327 要确定图 103 中 P 点的位置，可以先任意画出两条相互垂直的直线（如 OA 和 OB），然后量出 P 点到其中一条直线（譬如 OB）的距离。假设 P 点距离 OB 为 3 英寸（约 7.6 厘米），我们就知道该点一定落在虚线 CD 上的某处——这条虚线处处距离 OB 都是 3 英寸。这样一来，我们便有了确定该点位置的一些线索，但还没有把它最终定下来。要最终确定这个点，还必须再量出它到另一条直线 OA 的距离；假设这段距离为 2 英寸（约 5.1 厘米），那么它必然位于处处距离 OA 为 2 英寸的直线 EF 上。不过，既然前文已经表明它同时也在直线 CD 上，它的位置显然就被定在 P 点，因为这两条直线仅在这一点相交。相对于 OB 和 OA 这两条直线而言，3 和 2 这两个距离能精确标记 P 点的位置，数学家称之为该点的“坐标”。图 103：一点的坐标。
 
@@ -210,7 +210,7 @@ While latitude is always measured from the equator, longitude has no natural sta
 
 纬度总是从赤道算起，而经度却没有天然的起始线。诚然，经度可以从任意一条子午线算起，各国实际上也确实各自采用了不同的起始线。作为计算起点的子午线称为“第一子午线”或“本初子午线”；在英国，它就是穿过格林尼治天文台的那条子午线。因此，格林尼治本身没有经度；同理，所有位于格林尼治正北或正南的地点也都没有经度，因为它们处于同一条子午线上。至于这条本初子午线以东或以西的所有地点，则各有其经度，用若干度、分、秒来表示，并依其位于格林尼治之东或之西，标明为东经或西经。例如，伦敦桥的经度为西经 5′10″（5′10″W）。由于赤道被分为 360 度，我们可以设想这 360 个等分点上各有一条子午线穿过。因此，在赤道上量得的一度经度，便是地球周长的 1/360。可是，由赤道向北或向南延伸，各条子午线便靠得越来越近，直至在两极交会，如图 105 所示。每一条纬线，无论大小，都像赤道一样被分为 360°；因此，从赤道走向任一极点，一度经度的长度都会不断缩短：在赤道处长 60 地理英里（约 111 公里），到了两极便完全归零。经度自本初子午线起分别向东、向西推算，直至数值达到 180°；纬度则自赤道起向北和向
 
-XIX.] THE FIGURE OF THE EARTH. 331 south, until the figures reach 90°. Hence no place can have a greater latitude than 90°, or a greater longitude than 180°.
+south, until the figures reach 90°. Hence no place can have a greater latitude than 90°, or a greater longitude than 180°.
 
 19 章] 地球的形状 331 南推算，直至数值达到 90°。因此，任何地点的纬度都不可能超过 90°，经度也不可能超过 180°。
 

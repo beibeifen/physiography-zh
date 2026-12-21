@@ -26,7 +26,7 @@ Supposing that no agents were at work upon the earth's crust except volcanoes (w
 
 假定除了火山（以及伴随的隆起与沉降运动）之外，再无其他营力作用于地壳，那么海洋中的水量将基本保持不变；然而，地表陆地面积与水域面积之比，却几乎可以无限制地增大或减小。例如，我们可以设想，目前约占地球表面五分之三的整片大洋，最终可能会被容纳进寥寥几个极深的湖泊之中；这乃是由于
 
-XIV.] LIVING MATTER AND ITS EFFECTS. 219 existing sea-valleys, and the elevation of the intermediate land areas. Or the contrary result might be brought about, by the depression of the existing land areas, and the raising of the sea-bottom by matter ejected from submarine volcanoes.
+existing sea-valleys, and the elevation of the intermediate land areas. Or the contrary result might be brought about, by the depression of the existing land areas, and the raising of the sea-bottom by matter ejected from submarine volcanoes.
 
 〔第十四章 · 生命物质及其作用 · 第 219 页〕现有的海谷不断加深，其间的陆地区域不断隆起所致。相反的结果同样可能发生：现有的陆地区域沉降，同时海底火山喷出的物质又将洋底抬升。
 
@@ -46,7 +46,7 @@ The surface of the valley of the Thames is covered with prodigious multitudes, a
 
 ¹ 之所以说不够准确，是因为严格来讲，并非所有形式的生命物质都具有器官构造（即“有机的”一词的本义）。所谓器官，是指生物体的某个部分，其结构适于执行某种特定活动，这种活动叫作它的功能。最低等的生命形态并不具备在此意义上可称为器官的任何部位。
 
-220 PHYSIOGRAPHY. [CHAP. characters of all plants and of all animals. Every one has seen a field of peas, thronged with pigeons. The peas will serve very well as examples of plants, and the pigeons as types of animals.
+characters of all plants and of all animals. Every one has seen a field of peas, thronged with pigeons. The peas will serve very well as examples of plants, and the pigeons as types of animals.
 
 〔原书第 220 页 · 《自然地理学》〕所有植物和所有动物的本质特征。人人都见过聚满鸽子的豌豆地。豌豆恰可作为植物的例证，鸽子则可作为动物的典型。
 
@@ -66,7 +66,7 @@ Examined with the naked eye, the soft substance of the young plant appears to be
 
 ¹ 蛋白质（Protein）源自希腊语 πρωτεύω（proteuo），意为“居于首位”。 ² 原生质（Protoplasm）源自希腊语 πρῶτος（protos，意为“第一”）与 πλάσμα（plasma，意为“成形物质”）。
 
-XIV.] LIVING MATTER AND ITS EFFECTS. 221 it is called a nucleated cell. The protoplasm contains the protein compounds, and the larger proportion of the saline and watery constituents of the plant. The cell-wall is mainly cellulose and water. Saccharine and fatty matters probably exist, diffused through the protoplasm, in all the cells; starch, in the form of granules, is to be found in most.
+it is called a nucleated cell. The protoplasm contains the protein compounds, and the larger proportion of the saline and watery constituents of the plant. The cell-wall is mainly cellulose and water. Saccharine and fatty matters probably exist, diffused through the protoplasm, in all the cells; starch, in the form of granules, is to be found in most.
 
 〔第十四章 · 生命物质及其作用 · 第 221 页〕它就被称为有核细胞。原生质中含有蛋白质化合物，以及植物体内占较大比例的盐类与水分。细胞壁主要由纤维素和水构成。糖类和脂肪类物质很可能弥散在所有细胞的原生质中；淀粉则呈颗粒状存在于大多数细胞里。
 
@@ -78,7 +78,7 @@ Thus, the plant under consideration goes through a series of changes, the starti
 
 就这样，我们所考察的这株植物经历了一系列变化：其起点是简单的有核
 
-222 PHYSIOGRAPHY. [CHAP. cell (the embryo cell) contained within the ovule, while its conclusion is the production of new embryo cells, every one of which may become competent to repeat the whole series. Each term of the series is a stage of what is called the development of the plant; and, if successive stages of this development are compared, it will be found that the plant becomes more complex the further its development advances. The embryo plant, in the pea, is a more complex structure than the embryo cell in the ovule; the blossoming plant is more complex than the young plant before flowering; and this increase of complexity is true, not only of the outwardly visible parts, but of the inward structure, of the growing plant. Nevertheless, it is to be observed, that the full-grown plant is as much an aggregate of nucleated cells, more or less modified, as is the embryo; and every change in the form and size of the growing plant is, simply, the expression of the mode of growth and multiplication of the individual cells of which the body of the plant is made up.
+cell (the embryo cell) contained within the ovule, while its conclusion is the production of new embryo cells, every one of which may become competent to repeat the whole series. Each term of the series is a stage of what is called the development of the plant; and, if successive stages of this development are compared, it will be found that the plant becomes more complex the further its development advances. The embryo plant, in the pea, is a more complex structure than the embryo cell in the ovule; the blossoming plant is more complex than the young plant before flowering; and this increase of complexity is true, not only of the outwardly visible parts, but of the inward structure, of the growing plant. Nevertheless, it is to be observed, that the full-grown plant is as much an aggregate of nucleated cells, more or less modified, as is the embryo; and every change in the form and size of the growing plant is, simply, the expression of the mode of growth and multiplication of the individual cells of which the body of the plant is made up.
 
 〔原书第 222 页 · 《自然地理学》〕细胞（即胚细胞），位于胚珠之中；其终点则是产生新的胚细胞，每一个新胚细胞都足以重复这一整套变化序列。这个序列中的每一环，都是所谓植物“发育”过程中的一个阶段；若将发育的各个连续阶段加以比较，便会发现发育推进得越深，植物就变得越复杂。豌豆中的胚植物，结构比胚珠里的胚细胞更为复杂；开花的植株，又比开花前的幼株更为复杂；而且这种复杂性的递增，不仅体现在外观可见的部位上，也体现在生长着的植物内部构造之中。尽管如此，仍须注意到：长成的植株与胚胎一样，同样是由或多或少有所改变的有核细胞构成的集合体；生长着的植物在形态与大小上的每一种变化，说到底，都不过是构成其躯体的各个细胞在生长和增殖方式上的体现。
 
@@ -194,9 +194,9 @@ when a little of this tripoli is sufficiently magnified, it is seen to be made u
 
 将少量的黎波里土放大到足够倍数，就会看到构成它的既非无定形的矿物微粒，也非细小的二氧化硅晶体，而是如图 64 所示那些形态精美的物体。早在多年前，柏林已故的埃伦贝格教授便已证明，的黎波里土里的这些精巧物体，与一类叫做“硅藻”的微小生物所特有的硅质外壳完全相同。硅藻在咸水与淡水中都能生存，但的黎波里土中通常保存下来的种类却是淡水环境的特征类型，因此可以推断，
 
-XIV.] LIVING MATTER AND ITS EFFECTS. 231 that the material was probably deposited at the bottom of lakes or in marshes.
+that the material was probably deposited at the bottom of lakes or in marshes.
 
-（原书页眉：第十四章 · 生命物质及其作用，第 231 页）这种物质很可能是在湖底或沼泽中沉积而成的。
+这种物质很可能是在湖底或沼泽中沉积而成的。
 
 When a living diatom is examined, it is seen that the siliceous case incloses a particle of protoplasm. A diatom is, in fact, a simple vegetable cell, but its peculiarity lies in the fact that the cell is able to separate, or secrete, from the surrounding water, that chemical combination which is called "silica," and which exists, in minute proportion, dissolved in most natural waters. The silica thus appropriated by the diatom forms a solid case, which incloses the protoplasm, and often exhibits a beautifully-sculptured surface.
 
@@ -242,9 +242,9 @@ Coal occurs in the shape of beds, or seams, of variable thickness, associated wi
 
 煤以厚薄不一的层状（即煤层）产出，与页岩、砂岩及其他沉积岩伴生。煤矿采掘所穿透的那套岩层序列（亦称“煤系”），大体与图 65 所示相仿，不过整套序列可能包含数百个独立的岩层。煤层的“顶板”，即紧邻
 
-XIV.] LIVING MATTER AND ITS EFFECTS. 235 above the seam, is commonly a shale, which when split into layers is very frequently found to inclose impressions of plants. Perhaps the commonest of these remains are the graceful leaves or fronds¹ of ferns, which are often strikingly similar to those living at the present day. Although, in these islands, ferns never attain to the size of trees, yet, in countries where the climate is very warm and moist, as in New Zealand, they form trees fifty or sixty feet in height.
+above the seam, is commonly a shale, which when split into layers is very frequently found to inclose impressions of plants. Perhaps the commonest of these remains are the graceful leaves or fronds¹ of ferns, which are often strikingly similar to those living at the present day. Although, in these islands, ferns never attain to the size of trees, yet, in countries where the climate is very warm and moist, as in New Zealand, they form trees fifty or sixty feet in height.
 
-十四章］生命物质及其效应 235 煤层上方的岩石，通常是一种页岩；沿层面将其劈开后，常常会发现其中包藏着植物的印痕。在这些遗迹之中，最常见的或许要算蕨类植物优美的叶片，即蕨叶¹，它们往往与现今生长的蕨类惊人相似。尽管在这些岛屿上，蕨类植物从未长到乔木般高大，但在新西兰等气候十分湿热的地区，它们却能长成五六十英尺高的乔木。
+煤层上方的岩石，通常是一种页岩；沿层面将其劈开后，常常会发现其中包藏着植物的印痕。在这些遗迹之中，最常见的或许要算蕨类植物优美的叶片，即蕨叶¹，它们往往与现今生长的蕨类惊人相似。尽管在这些岛屿上，蕨类植物从未长到乔木般高大，但在新西兰等气候十分湿热的地区，它们却能长成五六十英尺高的乔木。
 
 > Fig. 65. — Section of coal measures.
 >
@@ -282,9 +282,9 @@ scars left by the rootlets.
 
 细根留下的瘢痕。
 
-XIV.] LIVING MATTER AND ITS EFFECTS. 237 commonly found in the coal and the shales, and are known as sigillariæ (Fig. 67).¹ There is consequently no doubt that the stigmaria is nothing but the root of the sigillaria, and that the under-clay represents the soil of an ancient forest in which these and other trees flourished.
+commonly found in the coal and the shales, and are known as sigillariæ (Fig. 67).¹ There is consequently no doubt that the stigmaria is nothing but the root of the sigillaria, and that the under-clay represents the soil of an ancient forest in which these and other trees flourished.
 
-十四章］生命物质及其效应 237 煤层和页岩中并不少见，称为“封印木”（sigillariæ，见图 67）¹。因此毫无疑问，根座不过是封印木的根，而底黏土则代表着一片古老森林的土壤，当年这些树木及其他乔木曾在那里繁茂生长。
+煤层和页岩中并不少见，称为“封印木”（sigillariæ，见图 67）¹。因此毫无疑问，根座不过是封印木的根，而底黏土则代表着一片古老森林的土壤，当年这些树木及其他乔木曾在那里繁茂生长。
 
 In examining one of these sigillaria-stems, it will probably be found that the bulk of the trunk consists of stony matter, but that this is coated by a thin layer of
 
@@ -322,9 +322,9 @@ The dull black substance running along the planes of stratification or bedding o
 
 沿煤块层理面分布的暗黑色物质，因其形似木炭，有时被称为“矿物木炭”，亦称“煤母”（mother of coal）。这种物质
 
-XIV.] LIVING MATTER AND ITS EFFECTS. 239 is often fibrous, and is made up to a large extent of the remains of stems and leaves. But the constitution of the mass of the coal is very different from that of the mineral charcoal, which indeed forms only thin layers spread out between the laminae of the coal. If a slice of coal, cut so thin as to be partially transparent, is examined under the microscope by light passing through its substance, it will usually present some such appearance as that shown in Fig. 69.¹ This section, which has been taken parallel to the
+is often fibrous, and is made up to a large extent of the remains of stems and leaves. But the constitution of the mass of the coal is very different from that of the mineral charcoal, which indeed forms only thin layers spread out between the laminae of the coal. If a slice of coal, cut so thin as to be partially transparent, is examined under the microscope by light passing through its substance, it will usually present some such appearance as that shown in Fig. 69.¹ This section, which has been taken parallel to the
 
-十四章］生命物质及其效应 239 往往呈纤维状，很大程度上由茎叶残骸构成。然而，煤块主体的构成却与矿物木炭截然不同——后者其实只是夹在煤的纹层之间的一层层薄片。如果将煤切成半透明的薄片，置于显微镜下用透射光观察，通常便会呈现如图 69¹ 所示的景象。这张切片平行于煤的
+往往呈纤维状，很大程度上由茎叶残骸构成。然而，煤块主体的构成却与矿物木炭截然不同——后者其实只是夹在煤的纹层之间的一层层薄片。如果将煤切成半透明的薄片，置于显微镜下用透射光观察，通常便会呈现如图 69¹ 所示的景象。这张切片平行于煤的
 
 > Fig. 69. — Microscopic section of Better Bed coal, Yorkshire. Magnified 25
 >
@@ -370,11 +370,7 @@ At first sight, it no doubt seems surprising that objects so minute as the spore
 
 ¹ 某些现存石松类植物会产生两种孢子，其中一种远大于另一种：较大的称为大孢子（macrospores），较小的称为小孢子（microspores）。曼彻斯特的威廉姆森教授潜心研究成煤植物的结构，曾提出一项重要见解：正文中被称为“孢子囊”（sporangia）的那些较大微体，实际上是大孢子。
 
-R
-
-〔印张记号 R〕
-
-242 PHYSIOGRAPHY. [CHAP. in lycopodium spores; and, by thus coating them with a resinous powder, enables them to roll over the tongue without direct contact with its moist surface. And, before the days of the electric light, the stage-manager was in the habit of using this highly combustible resinous material, under the name of "vegetable brimstone," to produce a blaze of mimic lightning.
+in lycopodium spores; and, by thus coating them with a resinous powder, enables them to roll over the tongue without direct contact with its moist surface. And, before the days of the electric light, the stage-manager was in the habit of using this highly combustible resinous material, under the name of "vegetable brimstone," to produce a blaze of mimic lightning.
 
 〔242 · 自然地理学 · 第十四章〕石松孢子之中；借助这层树脂质粉末的包裹，药丸滚过舌头时不致直接触及湿润的舌面。而且在电灯问世之前，舞台监督还常把这种极易燃烧的树脂质材料当作“植物硫黄”使用，制造出耀眼的火光以模拟闪电。
 
@@ -386,7 +382,7 @@ When a layer of vegetable soil had thus accumulated to a considerable thickness,
 
 当这样一层植物土堆积到相当厚度后，陆地便缓缓下沉，古老的森林随之被泥沙沉积物掩埋；这些泥沙日后硬结成了页岩与砂岩。在这些沉积层的重压之下，植物质经历了特殊的变化，最终形成煤炭。后来，这些沉积层终究会重新隆起，新的陆地上又生长起另一片森林，从而形成第二层煤。因此，每一层煤都表明地面曾发生过一次新的
 
-XIV.] LIVING MATTER AND ITS EFFECTS. 243 of the ground; and, when it is remembered that, in the South Wales coal-field, as many as eighty distinct beds of coal may be recognized, it will be seen that the coal-measures offer striking evidence of oscillations of the level of the land. Between each elevation and depression, there must have been time enough for the formation of a thick vegetable soil, and, in some cases, this must have taken vast periods of time; thus, in South Staffordshire, there is, or rather was, a famous bed of coal measuring as much as thirty feet in thickness. Remembering, then, the slow growth of a forest, the great thickness of some of our coal seams, and the number of separate beds in the coal-measures, it will be readily conceded that these strata represent a lapse of time which is probably to be counted by hundreds of thousands of years.
+of the ground; and, when it is remembered that, in the South Wales coal-field, as many as eighty distinct beds of coal may be recognized, it will be seen that the coal-measures offer striking evidence of oscillations of the level of the land. Between each elevation and depression, there must have been time enough for the formation of a thick vegetable soil, and, in some cases, this must have taken vast periods of time; thus, in South Staffordshire, there is, or rather was, a famous bed of coal measuring as much as thirty feet in thickness. Remembering, then, the slow growth of a forest, the great thickness of some of our coal seams, and the number of separate beds in the coal-measures, it will be readily conceded that these strata represent a lapse of time which is probably to be counted by hundreds of thousands of years.
 
 〔第十四章 · 生命物质及其作用 · 243〕变动；倘若想到在南威尔士煤田中，竟然可以辨认出多达八十层各自独立的煤层，就不难看出，煤系地层为陆地高程的反复升降提供了惊人的证据。在每一次隆起与沉降之间，必然经过了足够漫长的时间，足以形成厚实的植物土；某些情形下，这一过程必定耗费了极为浩瀚的岁月。例如，在南斯塔福德郡，有一层——或者不如说曾有一层——著名的煤层，厚度竟达三十英尺（约 9 米）。只要想想森林生长之缓慢、部分煤层之厚大，以及煤系地层中独立煤层数目之众多，人们便不难承认：这些岩层所代表的时间跨度，恐怕要以数十万年计。
 
@@ -398,7 +394,7 @@ There is, however, a kind of imperfect coal which shows by its texture that it h
 
 不过，确实有一种发育尚不完全的煤，其纹理分明显示出它是由木材演变而来的。它的木质纹理如此显著，以致人们通常称之为褐煤（lignite，字面即“木质煤”）。在我国，这类煤炭数量
 
-244 PHYSIOGRAPHY. [CHAP. insignificant quantity at Bovey Tracey in Devonshire, but in many countries, which are poor in true coal, the lignite occurs in large deposits and is an important fuel. A few years ago, some old timbering in a mine in the Hartz, known to date back about four hundred years, was found to be converted into this lignite or "brown coal." Hence, there can be no doubt that, under certain conditions of decay, wood may be transformed into a coal-like material. Lignite may be regarded as vegetable matter not completely mineralized. Even the ordinary coal of our own country is subject to further alteration, and may become still more removed in characters from its original condition. Thus, in the coal-field of South Wales, a curious change may be traced in passing from one end of the field to the other. In the eastern part, the coal is of the ordinary kind, such as is seen in our scuttles, and is called bituminous coal; towards the middle of the field this passes into semi-bituminous coal, which is a kind of fuel that does not burn with a bright gassy flame, but is valued for feeding the engines of steamers, since it emits but little smoke; finally, in the western part of the coal-field, this steam-coal passes into a substance called anthracite,¹ which is still less inflammable and still more removed from the original form of vegetable matter. Such changes in the character of the coal appear to be closely connected with the disturbance and fracture of the coal seams. Most deposits of coal have been thrown into basin-like shapes, and the beds are often broken up and otherwise disturbed by the injection of igneous rocks and by lateral pressure. In these disturbed regions, the coal has been altered into an anthracitic material. The alteration which has been effected appears to be much like that which takes place when coal is artificially distilled, for the
+insignificant quantity at Bovey Tracey in Devonshire, but in many countries, which are poor in true coal, the lignite occurs in large deposits and is an important fuel. A few years ago, some old timbering in a mine in the Hartz, known to date back about four hundred years, was found to be converted into this lignite or "brown coal." Hence, there can be no doubt that, under certain conditions of decay, wood may be transformed into a coal-like material. Lignite may be regarded as vegetable matter not completely mineralized. Even the ordinary coal of our own country is subject to further alteration, and may become still more removed in characters from its original condition. Thus, in the coal-field of South Wales, a curious change may be traced in passing from one end of the field to the other. In the eastern part, the coal is of the ordinary kind, such as is seen in our scuttles, and is called bituminous coal; towards the middle of the field this passes into semi-bituminous coal, which is a kind of fuel that does not burn with a bright gassy flame, but is valued for feeding the engines of steamers, since it emits but little smoke; finally, in the western part of the coal-field, this steam-coal passes into a substance called anthracite,¹ which is still less inflammable and still more removed from the original form of vegetable matter. Such changes in the character of the coal appear to be closely connected with the disturbance and fracture of the coal seams. Most deposits of coal have been thrown into basin-like shapes, and the beds are often broken up and otherwise disturbed by the injection of igneous rocks and by lateral pressure. In these disturbed regions, the coal has been altered into an anthracitic material. The alteration which has been effected appears to be much like that which takes place when coal is artificially distilled, for the
 
 〔244 · 自然地理学 · 第十四章〕微不足道，仅见于德文郡的博维特雷西；但在许多缺乏真正煤炭的国家，褐煤却储量丰厚，是一种重要的燃料。几年前，人们在哈尔茨山区的某座矿井中发现，一批已知已有约四百年历史的旧木支架竟已转化为这种褐煤，即所谓“棕煤”。由此可见，在特定的腐变条件下，木材无疑能够转变成类煤物质。褐煤可视为尚未完全矿化的植物质。即便是我国常见的普通煤炭，也仍会经历进一步的变化，其性质与原始状态相去更远。比如在南威尔士煤田，若从一端穿行至另一端，便能察觉一种耐人寻味的渐变：在东段，是我们煤斗里常见的普通煤炭，称为烟煤；行至中段，它过渡为半烟煤——这种燃料燃烧时不会发出如煤气般明亮的火焰，却因冒烟极少而备受轮船蒸汽机青睐；到了煤田西段，这种蒸汽煤又转变为名为无烟煤（anthracite）¹的物质，它愈发不易点燃，与植物最初的形态也相去最远。煤质的此类变化，似乎与煤层所受的扰动和断裂密切相关。大多数煤层都被褶曲成盆地状，并且常因火成岩的侵入和侧向挤压而破碎、变形。在这些受扰动的区域里，煤炭便变质成了无烟煤类物质。这一变化过程，颇似为了
 
@@ -406,7 +402,7 @@ There is, however, a kind of imperfect coal which shows by its texture that it h
 
 ¹ 无烟煤（anthracite）一词源自希腊语 ἄνθραξ（anthrax，意为“煤炭”或“木炭”）。
 
-XIV.] LIVING MATTER AND ITS EFFECTS. 245 manufacture of ordinary illuminating gas. That part of the coal which contributes to the blaze of a fire is removed, while the coke-like portion is left behind.
+manufacture of ordinary illuminating gas. That part of the coal which contributes to the blaze of a fire is removed, while the coke-like portion is left behind.
 
 〔第十四章 · 生命物质及其作用 · 245〕制造普通照明煤气而人工干馏煤炭时的情形：煤炭中令火焰明亮燃烧的那部分成分被驱除出去，余下的则是类似焦炭的部分。
 

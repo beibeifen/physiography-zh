@@ -18,9 +18,9 @@ As we go up the river, we find the effect of the tide gradually diminishing, unt
 
 溯流而上，我们会发现潮汐的影响逐渐减弱，直到最终完全察觉不到。事实上，伦敦桥上游约 19 英里（约 30.6 公里）处的特丁顿堰以外，便不再受到潮汐运动的影响。据说，“特丁顿”（Teddington）这个地名本身就是“Tide-end-ton”（意为“潮汐止境之镇”）的讹变。因此，直到特丁顿为止，泰晤士河都是一条感潮河流：河水按固定的时间间隔起伏涨落，先朝一个方向流动，再转向相反的方向。涨潮自诺尔沙洲涌至伦敦，全程约 40 英里（约 64 公里），耗时约两个小时；也就是说，伦敦桥迎来高潮的时刻要比诺尔沙洲晚两个小时。此后，还需要再花两个小时，
 
-I.] THE THAMES. 3 more for the gradual rise of the water to its highest level, to travel onwards from London to Teddington, though the distance between these two points is less than twenty miles. The rise of the surface of the Thames, which thus passes with great rapidity from the Nore towards Teddington, is accompanied by a much slower general motion of the water in the same direction, which constitutes the upward current of the tide; while a downward current in the opposite direction attends the fall of the water during the ebb.
+more for the gradual rise of the water to its highest level, to travel onwards from London to Teddington, though the distance between these two points is less than twenty miles. The rise of the surface of the Thames, which thus passes with great rapidity from the Nore towards Teddington, is accompanied by a much slower general motion of the water in the same direction, which constitutes the upward current of the tide; while a downward current in the opposite direction attends the fall of the water during the ebb.
 
-一章］　泰晤士河　3　河水渐涨至最高水位的过程才能从伦敦继续推进至特丁顿——尽管这两地相距还不到 20 英里（约 32 公里）。泰晤士河水面的这种抬升，就这样以极快的速度从诺尔沙洲向特丁顿传播；与此同时，水体自身也朝同一方向作速度慢得多的整体移动，从而构成了涨潮的上行水流；而在落潮期间，伴随水位下降的，则是朝相反方向流动的下行水流。
+河水渐涨至最高水位的过程才能从伦敦继续推进至特丁顿——尽管这两地相距还不到 20 英里（约 32 公里）。泰晤士河水面的这种抬升，就这样以极快的速度从诺尔沙洲向特丁顿传播；与此同时，水体自身也朝同一方向作速度慢得多的整体移动，从而构成了涨潮的上行水流；而在落潮期间，伴随水位下降的，则是朝相反方向流动的下行水流。
 
 Floating bodies are therefore carried towards Teddington, during the flood, and towards the Nore, during the ebb. It is almost needless to add that this tidal action is of vast service to the port of London, since barges, lighters, and other boats are thus enabled at certain periods of the day to float up or down the river with little or no expenditure of power on the part of the boatmen.
 
@@ -42,9 +42,9 @@ Although the spring at Thames Head is thus popularly called the "source" of the 
 
 尽管泰晤士河源的那眼泉水俗称这条河的“源头”，但应当记住：与沿途各处汇入泰晤士河的众多溪流相比，这眼泉水所供给的水量其实微不足道。每一条支流都将自己的水注入干流，使河水的总量不断增大；然而，这并不
 
-I.] THE THAMES. 5 follow that the river is necessarily increased in width by the influx of this water, for it often happens that the additional supply is carried off by increased rapidity of flow. As the Thames rolls along, it receives a number of these feeders, or affluents,¹ which empty themselves into the river, some on one side and some on the other.
+follow that the river is necessarily increased in width by the influx of this water, for it often happens that the additional supply is carried off by increased rapidity of flow. As the Thames rolls along, it receives a number of these feeders, or affluents,¹ which empty themselves into the river, some on one side and some on the other.
 
-一章］　泰晤士河　5　意味着河道一定会因这些河水的汇入而变宽，因为新增的水量往往会随流速加快而排走。泰晤士河滚滚向前，沿途接纳了许多这样的补给溪流，即所谓支流（affluent）¹，它们分别从河道两侧注入干流。
+意味着河道一定会因这些河水的汇入而变宽，因为新增的水量往往会随流速加快而排走。泰晤士河滚滚向前，沿途接纳了许多这样的补给溪流，即所谓支流（affluent）¹，它们分别从河道两侧注入干流。
 
 It is obviously convenient to have some ready means of distinguishing the two banks of a river. For this purpose, geographers have agreed to call that bank which lies upon your right side as you go down towards the sea the right bank, and to call the opposite side the left bank. All that you have to do then, in order to distinguish the two sides, is to stand so that your face is in the direction of the mouth of the river, and your back consequently towards its source, when the right bank will be upon your right hand and the left bank upon your left hand. At Gravesend, for example, the right bank is that which forms the Kentish shore, while the left bank is on the Essex side. With reference therefore to the rivers tributary to the Thames, it is said that the Churn, the Colne, the Leach, the Windrush, the Evenlode, the Cherwell, the Thame, the Coln, the Brent, and the Lea empty themselves into the Thames on the left bank; and the Rey, the Cole, the Ock, the Kennet, the Loddon, the Wey, the Mole, and the Darent, open into the river on its right bank. The relative positions of these affluents, and their relation to the Thames, may be seen in the map given in Plate I.
 
@@ -174,9 +174,9 @@ each at a distance of 100 feet from the next one below, just as though the flood
 
 每一条都比下方相邻一条高出 100 英尺，宛如洪水在河谷中不断上涨，每升高 100 英尺便稍作停顿，在四周水边留下一道印记。显而易见，相较于普通的地形阴影法，这样一组线条能使我们对地形特征形成清晰得多的认识。地势极为陡峭之处，等高线排列紧密；极为平坦之处，等高线则彼此疏远。图 4 清楚地展示了等高线与地形形态之间的关系。该图上半部的一座小山，是以等高
 
-I.] THE THAMES. 15 lines; and supposing this hill were cut through, along the line A B, it would give such an outline as that drawn in the lower part of the figure, the corresponding points in the plan and the section being connected by broken lines.
+lines; and supposing this hill were cut through, along the line A B, it would give such an outline as that drawn in the lower part of the figure, the corresponding points in the plan and the section being connected by broken lines.
 
-（原书页眉：I.] 泰晤士河 · 15）线绘出的；倘若沿直线 A B 将此山剖开，便会得到该图下半部所绘的那种轮廓，平面图与剖面图上的对应各点之间以虚线相连。
+泰晤士河 · 15）线绘出的；倘若沿直线 A B 将此山剖开，便会得到该图下半部所绘的那种轮廓，平面图与剖面图上的对应各点之间以虚线相连。
 
 Inspection of the map in Plate I. shows, as might have been expected, that the river there represented flows from high ground to low ground. In fact, if the reader were to travel up the Thames, by walking along its banks, he would find himself continually going up-hill. Between Thames Head and London Bridge, a distance of about 170 miles, as measured along the winding course of the river, there is a difference of level of 370 feet. We have seen that the head of the navigation is at Lechlade, about 146 miles from London; between Lechlade and London the river has a total fall of about 250 feet; and as the descent is tolerably uniform, it may be taken at an average of 21 inches per mile. At Teddington, where the river ceases to be tidal, the ordinary summer-level of low water is 16½ feet above low-water level at London Bridge; and the fall of the bed of the river below Teddington is nearly a foot in every mile. The rapidity with which a river flows will of course depend upon the amount of slope in its bed; where the fall is great, the stream is rapid; where small, the stream is slow. The bed of the Thames, fortunately, is tolerably uniform in its descent, so that the stream is free from rapids.
 

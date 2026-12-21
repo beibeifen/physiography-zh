@@ -58,7 +58,7 @@ In the estuary of the Thames, the rocks are comparatively soft, consisting for t
 
 在泰晤士河口，岩层相对松软，主要由砂层、黏土层和白垩层组成。因此，要在泰晤士河盆地内找到海水侵蚀损耗的证据，想来并不困难。查尔斯·莱尔爵士便曾——
 
-170 PHYSIOGRAPHY. [CHAP. has pointed out that the Isle of Sheppey has suffered considerably by the inroads of the sea, fifty acres of land having been lost within the short space of twenty years, though the cliffs there are from sixty to eighty feet in height. Herne Bay, on the Kentish coast, has lost land to such an extent that it no longer retains its shape as a bay. Going yet further out into the estuary of the Thames, we find a notable illustration of marine destruction at Reculver. This was the old Roman station of Regulbium. Not only has the sea entirely destroyed the military wall, but the church, which in the time of Henry VIII. was nearly a mile inland, is now on the very brink of the cliff; and, indeed, it has only been saved from actual destruction by artificial means. As the two towers of the church form a well-known landmark to mariners, a causeway has been constructed on the beach to arrest the progress of the sea.
+has pointed out that the Isle of Sheppey has suffered considerably by the inroads of the sea, fifty acres of land having been lost within the short space of twenty years, though the cliffs there are from sixty to eighty feet in height. Herne Bay, on the Kentish coast, has lost land to such an extent that it no longer retains its shape as a bay. Going yet further out into the estuary of the Thames, we find a notable illustration of marine destruction at Reculver. This was the old Roman station of Regulbium. Not only has the sea entirely destroyed the military wall, but the church, which in the time of Henry VIII. was nearly a mile inland, is now on the very brink of the cliff; and, indeed, it has only been saved from actual destruction by artificial means. As the two towers of the church form a well-known landmark to mariners, a causeway has been constructed on the beach to arrest the progress of the sea.
 
 〔170 · 《自然地理学》〕指出，谢佩岛因海水侵袭而蒙受了巨大损失：尽管当地悬崖高达六十至八十英尺（约 18 至 24 米），但在短短二十年内，便已损失了五十英亩（约 20 公顷）土地。肯特郡海岸的赫恩湾，更因丧失土地过多，连海湾的形状都已不复存在。再往泰晤士河口外缘走去，我们还能在雷卡尔弗看到海洋破坏作用的一个显著例证。这里原是古罗马驻军据点雷古尔比乌姆（Regulbium）。海水不仅彻底摧毁了昔日的军营围墙，连那座在亨利八世时期尚距海岸近一英里（约 1.6 公里）的教堂，如今也已矗立在崖壁的最边缘；事实上，它全靠人工防护措施，才免遭彻底毁坏。由于教堂的两座塔楼是航海者熟知的地标，人们便在海滩上筑起了一道堤道，以阻挡海水继续进逼。
 
@@ -66,7 +66,7 @@ If the sea were a body of water in perfect repose, it would be utterly incapable
 
 倘若海洋是一片完全静止的水体，它便绝不可能产生机械侵蚀作用。然而人人都知道，大海从未真正静止过；哪怕在最风平浪静的天气里，海面通常也多少会漾起波澜。这些波浪是如何形成的，其实不难理解。只要你对着一盆水的水面吹一口气，空气受到的机械扰动便会立刻传递给液体，水面随之泛起一连串涟漪。同样，大气中的每一次扰动，都会映现在天然水体的表面上。每一阵微风都会抓住水体，把它推涌成一座朝向背风侧的小水丘；接着波峰跌落，水体又凹陷成一道波谷，它低于平均水面的深度，恰与先前水丘高出平均水面的高度相当；然而紧邻的下一柱水体随即被顶起，却又会被拉落下来，如此这般——
 
-XI.] THE SEA AND ITS WORK. 171 wave may be propagated across a broad expanse of water. Drop a stone into a pond, and the same kind of action will be seen: the water all round the spot where the stone falls is first depressed in a little cup, and then rises again, the motion being taken up by the neighbouring water; and a succession of circles, each wider than the last, spreads over the pond, until the ripples at length die away upon the shore. If any light object, such as a cork, happens to be floating on the surface, it will serve to indicate the motion of the water below. As the waves reach it, the cork rises and falls, but it is not carried forward by the movement of the water. Exactly the same kind of action may be witnessed at sea. If a gull, for example, is seated on a wave it is simply rocked up and down, and not moved onwards.
+wave may be propagated across a broad expanse of water. Drop a stone into a pond, and the same kind of action will be seen: the water all round the spot where the stone falls is first depressed in a little cup, and then rises again, the motion being taken up by the neighbouring water; and a succession of circles, each wider than the last, spreads over the pond, until the ripples at length die away upon the shore. If any light object, such as a cork, happens to be floating on the surface, it will serve to indicate the motion of the water below. As the waves reach it, the cork rises and falls, but it is not carried forward by the movement of the water. Exactly the same kind of action may be witnessed at sea. If a gull, for example, is seated on a wave it is simply rocked up and down, and not moved onwards.
 
 〔第 11 章 · 海洋及其作用 · 171〕波浪的运动便得以传遍广阔的水面。往池塘里扔一颗石子，也能看到同样的现象：石子落水处四周的水先是凹陷成一个小杯窝，随后重新鼓起，这一运动又被相邻的水体接续过去；于是一圈圈越来越大的圆环向整个池塘扩散开来，直到涟漪最终消散在岸边。如果水面上恰好漂着一个软木塞之类的轻物体，它便能显示下方水体的运动方式：波浪传来时，软木塞随之一起一伏，却不会被水的运动推着向前飘移。在海上也能目睹完全相同的现象。例如，若有一只海鸥浮歇在海浪上，它也只是随波上下摇荡，而不会被推着前行。
 
@@ -82,9 +82,9 @@ However agitated the surface of the sea may be, there is reason to believe that 
 
 无论海面如何翻腾，我们都有理由相信，这种扰动绝不会向深处延伸太远。风力越猛烈，所能掀起的波涛自然越汹涌；然而即便在风暴之中，海浪的高度也远未达到人们平日里常说的那般惊人。“浪高如山”之说并不鲜见；可实际上，在开阔大洋的烈风中，从波峰到波谷的浪高很少超过 40 英尺。而在我们这些岛屿周围的浅海中，海浪更远达不到这样的规模；即便遇上风暴，最大的浪也不过 8 至 10 英尺高。此类波浪引起的扰动，向下延伸的深度相对有限。事实上，即便是最大的海浪，其运动在约 300 浔（即 1,800 英尺）的深处也几乎无法察觉；而普通海浪所引起的搅动，在这一深度的三分之一处必然已经微不足道了。因此，海水借此类波浪的机械作用破坏陆地，到了约 100 浔深处便必定停止。事实上，
 
-XI.] THE SEA AND ITS WORK. 173 it is probably very feeble at depths much less than this; and, in most cases, on our own shores, it is not very marked below the limit of the lowest tide.
+it is probably very feeble at depths much less than this; and, in most cases, on our own shores, it is not very marked below the limit of the lowest tide.
 
-十一章］海洋及其作用 173 在远浅于此的深度上，它多半便已微弱得很；而且就多数情况而言，在我们本国的海岸一带，一旦低于最低潮位线，这种作用便不再十分显著。
+在远浅于此的深度上，它多半便已微弱得很；而且就多数情况而言，在我们本国的海岸一带，一旦低于最低潮位线，这种作用便不再十分显著。
 
 Winds not only agitate the sea and produce irregular waves, but where they are constantly blowing over the ocean in a definite direction they cause the surface-water to take a similar course, and thus produce steady drifts or currents. Dr. Croll has shown that the direction of the great ocean currents agrees very closely with that of the prevailing winds. Bottles thrown overboard from ships in the open ocean may be carried by these currents for hundreds of miles, and ultimately cast upon distant shores. Pieces of wood, and nuts and seeds, known to be native to the West Indies and tropical America, are occasionally drifted across the Atlantic, and are washed on to the western shores of England, Scotland and Ireland, and even across to Norway. In like manner, the Portuguese men-of-war (Physalia, Velella) and those oceanic snails with violet shells called Janthinas, are now and then brought as visitors to our coasts, though usually confined to warmer seas far to the south and west.
 
@@ -233,54 +233,6 @@ The sediment which the tidal water carries away from the mouth of a river at one
 Putting together what has been said in this chapter with reference to the action of the sea upon the land, it may be concluded that its work, on the whole, is a work of destruction, yet not exactly like that of rain and rivers. To observe this difference, it must be borne in mind that marine denudation is not equally active at all depths of the sea. The waves, as explained above, indicate only superficial agitation, and have no effect on deep water. Most of the destruction wrought by the sea is consequently confined
 
 综观本章所述海洋对陆地的作用，可以得出结论：总体而言，海洋的作用属于破坏作用，却又与雨水和河流的作用不尽相同。要看清这一区别，必须牢记：海洋剥蚀作用并非在所有深度上都同样活跃。如前所述，波浪只表明表层水体的搅动，对深水并无影响。因此，海洋造成的绝大部分破坏，仅限于
-
-u o
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-•cf
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-■■"■ \:^'': '••
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-'■^,-■
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-Q
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-Z <
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-1% to ■,, O
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-Q. <
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-Q
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-Z < uiii
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-CO
-
-［图 48 地图插图扫描 OCR 残片，无正文］
-
-^r'll
-
-［图 48 地图插图扫描 OCR 残片，无正文］
 
 within narrow limits, not extending deeper than a few hundred feet, and being for the most part restricted to the zone of coast between high and low water-marks. At great depths, the abrasion by slow under-currents must be extremely small, for dredgings have shown that, in deep seas, there are no large fragments of rock to assist in the work of demolition; and, even if there were, the force of the current would probably be insufficient to move them. The great business of the sea is therefore confined to eating away the margin of the coast, and planing it down to a depth of perhaps a hundred fathoms. If this action went on for a sufficient time, the entire coast would be nibbled away, and Britain reduced to a great plain
 

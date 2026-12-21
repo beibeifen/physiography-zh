@@ -50,9 +50,9 @@ Lavoisier took a weighed quantity of mercury and exposed it to strong heat in a 
 
 * “氧”（Oxygen）源自希腊语 ὀξύς（oxus，意为“酸”）与 γεννάω（gennao，意为“产生”）；这一命名源于当时的一种假定，即物质在氧中燃烧后总会生成酸性化合物。
 
-VI.] THE ATMOSPHERE. 79 mercury had taken oxygen from the air, and combined with it to form the red oxide, from which, by stronger heating, the oxygen gas could easily be recovered in a state of purity. It remained, however, to inquire what was the character of the air left in the vessel which had been thus robbed of its oxygen. On plunging a taper into the residual air it was at once extinguished; and on introducing a living animal into the air, the creature was suffocated. The latter property suggested to Lavoisier the propriety of giving to this foul kind of air the name of Azote;¹ — a name which it still retains in France, but which has been superseded elsewhere by the term Nitrogen.²
+mercury had taken oxygen from the air, and combined with it to form the red oxide, from which, by stronger heating, the oxygen gas could easily be recovered in a state of purity. It remained, however, to inquire what was the character of the air left in the vessel which had been thus robbed of its oxygen. On plunging a taper into the residual air it was at once extinguished; and on introducing a living animal into the air, the creature was suffocated. The latter property suggested to Lavoisier the propriety of giving to this foul kind of air the name of Azote;¹ — a name which it still retains in France, but which has been superseded elsewhere by the term Nitrogen.²
 
-〔原书第 79 页页眉：第六章 大气层〕水银从空气中夺取了氧，与之化合成红色氧化物；若再经更强烈的加热，便能轻易从中重新回收纯净的氧气。然而，尚待追问的是：容器里被夺去氧之后余下的空气，究竟有何性质？把燃着的细蜡烛伸入这剩余的空气中，火焰顿时熄灭；若将活生生的动物放进去，动物便会窒息而死。正是后一性质，促使拉瓦锡将这种浊劣的空气命名为“阿佐特”（Azote）¹——法国至今仍沿用此名，但在其他地方，它已被“氮”（Nitrogen）²一词取代。
+水银从空气中夺取了氧，与之化合成红色氧化物；若再经更强烈的加热，便能轻易从中重新回收纯净的氧气。然而，尚待追问的是：容器里被夺去氧之后余下的空气，究竟有何性质？把燃着的细蜡烛伸入这剩余的空气中，火焰顿时熄灭；若将活生生的动物放进去，动物便会窒息而死。正是后一性质，促使拉瓦锡将这种浊劣的空气命名为“阿佐特”（Azote）¹——法国至今仍沿用此名，但在其他地方，它已被“氮”（Nitrogen）²一词取代。
 
 On accurately examining a given measure of atmospheric air, it was found that it contained about one-fifth its bulk of the gas oxygen and four-fifths of nitrogen. To speak with more accuracy, 100 volumes of pure air contain 20.8 vols. of oxygen and 79.2 vols. of nitrogen. If instead of a given volume, or measure, a given weight of air is examined, it will be found that 100 parts by weight — whether grains, ounces, or pounds — contain 23 of these parts of oxygen and 77 of nitrogen.
 
@@ -206,9 +206,9 @@ closing the open end with the thumb, as shown in the right-hand figure of Fig. 2
 >
 > 图 21：托里拆利实验。
 
-VI.] THE ATMOSPHERE. 91 of a column of air standing on a similar base and extending upwards to the extreme limit of the atmosphere. Now a column of mercury 30 inches long, in a tube of one square inch in sectional area, weighs about 15 lbs.; hence it is found, as before stated, that the weight or pressure of the atmosphere is about 15 lbs. on every square inch.
+of a column of air standing on a similar base and extending upwards to the extreme limit of the atmosphere. Now a column of mercury 30 inches long, in a tube of one square inch in sectional area, weighs about 15 lbs.; hence it is found, as before stated, that the weight or pressure of the atmosphere is about 15 lbs. on every square inch.
 
-〔原书页眉：第六章　大气层　91〕那根底面积相同、一直向上延伸至大气层最外缘的空气柱的重量。而在截面积为 1 平方英寸的管中，一段长 30 英寸的水银柱，其重量约为 15 磅（约 6.8 千克）；因此，正如前文所述，大气的重量——或者说压力——约为每平方英寸 15 磅（每平方厘米约 1.05 千克力）。
+那根底面积相同、一直向上延伸至大气层最外缘的空气柱的重量。而在截面积为 1 平方英寸的管中，一段长 30 英寸的水银柱，其重量约为 15 磅（约 6.8 千克）；因此，正如前文所述，大气的重量——或者说压力——约为每平方英寸 15 磅（每平方厘米约 1.05 千克力）。
 
 If instead of using a dense liquid, like mercury, the experimentalist took a lighter one, such as water, he would naturally expect that the column required to balance the weight of the external atmosphere would be proportionally longer. As a matter of fact it is found that, when water is used, the suspended column is something like 33 feet in length: in other words, as water is about 13½ times lighter than mercury, bulk for bulk, the column of water will be about 13½ times longer than the mercurial column. It was indeed, by observing a body of water raised in the suction-pipe of a pump at Florence, that Torricelli was led to his experiment with quicksilver. In working a common pump, air is sucked out of the tube communicating with the source of water below, and the pressure of the atmosphere then forces the water up the pipe in order to supply the place of the air which has been removed. But, when the pipe reaches a length of more than about 30 feet, the column of water which it contains balances the atmospheric pressure, and consequently if the tube be longer than this no more water rises, and the pump ceases to act. In seeking to find out why water cannot rise higher, Torricelli was led to make the experiment to which reference has been made, and to construct the instrument which is represented on the left-hand side of Fig. 21. It is called a Barometer.¹
 
@@ -316,7 +316,7 @@ The barometer chart published by the Daily Telegraph
 
 THE ATMOSPHERE. for the same day is given in Fig. 24. This shows, by a graphic method, the movements of the barometer for four days, ending at midnight of March 30–31. The thick curved line, running across the diagram, represents the variations of the mercurial column, and it is seen, as before, that the barometer has been slowly rising; the line taking, in fact, a steady upward course from 29.15 to 30.06 inches. It should be explained that, in all these charts, the actual reading of the barometer has been reduced to certain standards, in order to secure the requisite uniformity for
 
-（原书页眉：大气层）同日所绘见图 24。该图以图示法呈现了截至 3 月 30 日至 31 日午夜的四日内气压计的变动情况。横贯图表的粗曲线代表水银柱的升降；与前图一样，可见气压计一直在缓慢上升，事实上，这条曲线自 29.15 英寸稳步升至 30.06 英寸。需要说明的是，所有这些图表中的气压计实际读数，都已按特定标准加以换算，以便保持必要的统一口径，从而
+同日所绘见图 24。该图以图示法呈现了截至 3 月 30 日至 31 日午夜的四日内气压计的变动情况。横贯图表的粗曲线代表水银柱的升降；与前图一样，可见气压计一直在缓慢上升，事实上，这条曲线自 29.15 英寸稳步升至 30.06 英寸。需要说明的是，所有这些图表中的气压计实际读数，都已按特定标准加以换算，以便保持必要的统一口径，从而
 
 THURS. 29
 
@@ -336,7 +336,7 @@ comparison. These corrections refer to the height at which the instrument is pla
 
 [CHAP. cannot therefore be compared together until we know at what elevations the instruments are situated; one observer may live on high ground and another on low, one may have his barometer up stairs and another down stairs. Hence it has come to be understood that all barometric readings shall be reduced to what they would be if the instrument were at the sea-level, which gives, of course, a fixed datum line. Then, again, the barometer needs correction for temperature. Mercury, in common with other liquids, expands by heat, and expands much more than the glass tube which holds it; hence the barometer will rise on a hot day and fall on a cold day, although the atmospheric pressure may not have changed. It is essential therefore that all barometric readings should be reduced to the same temperature, and the standard taken for this purpose is the freezing-point of water, or 32° of Fahrenheit's thermometer. All the figures given in the newspaper charts are consequently reduced to sea-level and to 32°.
 
-（原书页眉：[CHAP.）因此，若不清楚各台仪器所处的海拔，这些读数便无法相互比较；一位观测者可能居于高处，另一位则居于低处，一人可能把气压计放在楼上，另一人则放在楼下。由此便形成了一种约定：所有气压计读数都须换算成仪器位于海平面时应有的读数，这当然就提供了一个固定的基准线。此外，气压计还需要进行温度订正。水银与其他液体一样，受热会膨胀，且膨胀幅度远大于盛装它的玻璃管；因此，即便大气压强毫无变化，气压计在热天也会上升，在冷天则会下降。所以，所有气压计读数都必须换算到同一温度，为此选定的标准便是水的冰点，即华氏温度计的 32°（0°C）。故而，报纸图表上列出的所有数字，均已订正至海平面并换算至 32°。
+因此，若不清楚各台仪器所处的海拔，这些读数便无法相互比较；一位观测者可能居于高处，另一位则居于低处，一人可能把气压计放在楼上，另一人则放在楼下。由此便形成了一种约定：所有气压计读数都须换算成仪器位于海平面时应有的读数，这当然就提供了一个固定的基准线。此外，气压计还需要进行温度订正。水银与其他液体一样，受热会膨胀，且膨胀幅度远大于盛装它的玻璃管；因此，即便大气压强毫无变化，气压计在热天也会上升，在冷天则会下降。所以，所有气压计读数都必须换算到同一温度，为此选定的标准便是水的冰点，即华氏温度计的 32°（0°C）。故而，报纸图表上列出的所有数字，均已订正至海平面并换算至 32°。
 
 The Standard, instead of giving diagrams or charts, publishes reports which, in addition to barometric readings, convey to the reader a good deal of useful information relating to the weather. This will be seen in the following example extracted from to-day's issue (March 31st, 1877);—
 
