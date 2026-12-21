@@ -22,7 +22,7 @@ Suppose that an object is situated at A B (Fig. 117); its apparent height will b
 
 It is easy to see from such a diagram as Fig. 117, how the actual size of the sun may be measured. Let a circular disc, say one inch in diameter, be cut out of cardboard; or take the halfpenny mentioned above, for this has exactly the diameter of one inch. Hold the disc, or the coin, at such a distance from the eye that it just covers the solar disc; keeping the object, of course, square to the line of sight. It will be found that the required distance is about nine feet. Now on reference to Fig. 117 it will be seen that the object A B has exactly twice the height of the object C D, and that it is also placed at exactly twice the distance; under these circumstances the two objects appear to the eye at O to have precisely the same height. To speak generally, the actual heights of two bodies which have the same apparent height, are directly proportional to their distances. Hence, the distance of the halfpenny bears to the distance of the sun just the same proportion that the actual diameter of the halfpenny bears to the actual diameter of the sun. The actual diameter of the sun is therefore found by a simple rule-of-three sum;¹ provided, of course, that the sun's distance be known. Astronomers have measured this distance, by methods too complicated to be described here, and have found it to be rather more than ninety-one million miles.² Hence, it follows, that the diameter of the sun — that is to say, the distance measured from side to side through the centre of the sun — is about 852,900 miles. The sun's diameter is therefore more than 107 times as great as the earth's diameter.
 
-从图 117 这样的示意图不难看出，太阳的实际大小可以如何测算。不妨用硬纸板剪一个圆盘，比如直径 1 英寸（2.54 厘米）；或者直接拿前面提到的半便士硬币，因为它的直径恰巧就是［第二十一章 太阳 · 第 361 页］1 英寸。将圆盘或硬币举到眼前恰当的距离处，使它正好遮住日面——当然，其盘面须与视线保持垂直。你会发现，所需的距离大约是 9 英尺（约 2.74 米）。此时再看图 117，便知物体 AB 的高度恰好是物体 CD 的两倍，它距眼睛的距离也恰好是 CD 的两倍；在这种情况下，从 O 处的眼睛望去，两物体的高度完全相等。一般而言，凡视高度相同的两个物体，其实际高度与距离成正比。因此，半便士到眼睛的距离与太阳到地球的距离之比，正等于半便士的实际直径与太阳实际直径之比。于是，只要已知日地距离，用一个简单的比例算法（三率法）便可求出太阳的实际直径。[原2] 天文学家已凭借若干极为复杂、不便在此详述的方法测得这一距离，结果略高于 9100 万英里（逾 1.46 亿千米）。[原3] 由此推知，太阳的直径——即穿过太阳中心、从一侧量至另一侧的距离——约为 852,900 英里（约 137.3 万千米）。因此，太阳的直径是地球直径的 107 倍多。
+从图 117 这样的示意图不难看出，太阳的实际大小可以如何测算。不妨用硬纸板剪一个圆盘，比如直径 1 英寸（2.54 厘米）；或者直接拿前面提到的半便士硬币，因为它的直径恰巧就是1 英寸。将圆盘或硬币举到眼前恰当的距离处，使它正好遮住日面——当然，其盘面须与视线保持垂直。你会发现，所需的距离大约是 9 英尺（约 2.74 米）。此时再看图 117，便知物体 AB 的高度恰好是物体 CD 的两倍，它距眼睛的距离也恰好是 CD 的两倍；在这种情况下，从 O 处的眼睛望去，两物体的高度完全相等。一般而言，凡视高度相同的两个物体，其实际高度与距离成正比。因此，半便士到眼睛的距离与太阳到地球的距离之比，正等于半便士的实际直径与太阳实际直径之比。于是，只要已知日地距离，用一个简单的比例算法（三率法）便可求出太阳的实际直径。[原2] 天文学家已凭借若干极为复杂、不便在此详述的方法测得这一距离，结果略高于 9100 万英里（逾 1.46 亿千米）。[原3] 由此推知，太阳的直径——即穿过太阳中心、从一侧量至另一侧的距离——约为 852,900 英里（约 137.3 万千米）。因此，太阳的直径是地球直径的 107 倍多。
 
 This comparison refers only to diameters. If sections of the sun and of the earth were made exactly through the centre of each, the area of the sun's section would be 107 times 107 times as great as the earth's section. And if the volumes, or bulks, of the two bodies were compared, it would be found that the sun's bulk is 107 × 107 × 107 times greater than the earth's bulk. In other words, it would require more than a million and a quarter of bodies, having the same bulk as the earth, to be rolled together, in order to form a globe equal in size to the sun.
 
@@ -42,7 +42,7 @@ Soon after the discovery of the telescope, it was directed to the examination of
 
 sometimes indeed, though but rarely, they are altogether absent, and the face of the sun then seems perfectly pure. If the spots are watched day after day, they may be seen to march slowly across the disc, all moving in the same EARTH
 
-［第二十一章 太阳 · 第 363 页］有时（尽管极为罕见），它们甚至会完全绝迹，那时的日面便显得纯净无瑕。倘若日复一日地观测这些黑子，就会看见它们缓缓横越日面，并且全部沿着同一地球（图 118 标注）
+有时（尽管极为罕见），它们甚至会完全绝迹，那时的日面便显得纯净无瑕。倘若日复一日地观测这些黑子，就会看见它们缓缓横越日面，并且全部沿着同一地球（图 118 标注）
 
 ![图 118：太阳与地球的大小对比。制版雕刻时，代表地球的小圆圈刻得略大了些。若要按比例表现真实的日地距离，这两个图形应相距约 27 英尺（约 8.2 米）。](../docs/images/figures/fig-118.jpg)
 
@@ -62,7 +62,7 @@ direction from the eastern edge or limb, towards the western side, and completin
 
 If the spots always travelled across the disc in straight lines parallel to the sun's equator, it would obviously indicate that the sun revolved in an upright position; that is, with its axis perpendicular to the plane of the earth's orbit. But, as a matter of fact, the spots travel in this direction only at certain seasons, and, at other times of the year, they may be seen moving in curved lines; the direction of the curve being sometimes towards the north, and sometimes towards the south. This change of direction is represented, though very much exaggerated, in Fig. 120; where the first figure indicates the apparent direction of movement in March, the second in June, the third in September, and the fourth in December. These varying directions of the paths of the spots at different periods are easily explained by supposing that the sun's axis is not perpendicular, but is oblique to the plane of the ecliptic; so that, sometimes, the sun's axis is inclined towards us, and, at other times, is directed from us. The rotation of the sun therefore takes place, like the rotation of the earth, around an inclined axis. The inclination of the sun's axis, however, is very much less than that of the earth's axis; being, in fact, only about 7½° from the vertical.
 
-倘若黑子始终沿平行于太阳赤道的直线横越日面，那显然表明太阳是直立着自转的，也就是说，［第二十一章 太阳 · 第 365 页］其自转轴垂直于地球轨道面。然而事实上，黑子只在一年中的某些时节如此沿直线行进，其余时间则可见它们沿曲线移动，曲线时而向北弯曲，时而向南弯曲。图 120 以极为夸张的画法展示了这种方向变化：第一幅示出三月的视运动方向，第二幅为六月，第三幅为九月，第四幅为十二月。黑子轨迹在不同时期呈现不同方向，这一点不难解释——只需假定太阳的自转轴并不垂直于黄道面，而是与之斜交，于是太阳自转轴有时朝我们倾斜，有时背离我们倾斜。可见，太阳与地球一样，是围绕一根倾斜的轴线自转的；只不过，太阳自转轴的倾角比地球小得多，偏离垂直方向仅约 7.5°。
+倘若黑子始终沿平行于太阳赤道的直线横越日面，那显然表明太阳是直立着自转的，也就是说，其自转轴垂直于地球轨道面。然而事实上，黑子只在一年中的某些时节如此沿直线行进，其余时间则可见它们沿曲线移动，曲线时而向北弯曲，时而向南弯曲。图 120 以极为夸张的画法展示了这种方向变化：第一幅示出三月的视运动方向，第二幅为六月，第三幅为九月，第四幅为十二月。黑子轨迹在不同时期呈现不同方向，这一点不难解释——只需假定太阳的自转轴并不垂直于黄道面，而是与之斜交，于是太阳自转轴有时朝我们倾斜，有时背离我们倾斜。可见，太阳与地球一样，是围绕一根倾斜的轴线自转的；只不过，太阳自转轴的倾角比地球小得多，偏离垂直方向仅约 7.5°。
 
 Observations on the motion of the sun-spots have also established the fact that the sun is not strictly a fixed body, around which the earth revolves, but that it has a motion of its own through space. The earth, indeed, not only revolves in a nearly circular path round the sun, but, as it travels, it is carried along with the sun at an enormous speed. Hence, the actual path which the earth describes in the heavens must be compounded of these two motions, and will probably be a spiral.
 
@@ -223,9 +223,9 @@ And thus we reach, at last, the goal of our inquiry. At the furthest point to wh
   *Photosphere, from φῶς, phos, light; the light-giving sphere.*
 - **[原7]** 关于太阳构成的详细论述，请参阅英国皇家学会会员 J·诺曼·洛克耶（J. Norman Lockyer, F.R.S.）著《太阳物理学论集》（Contributions to Solar Physics），1874 年。  
   *For a detailed account of the constitution of the sun, see Contributions to Solar Physics, by J. Norman Lockyer, F.R.S.; 1874.*
-- **[原8]** 〔原书脚注〕万有引力（Gravitation），源自拉丁语 gravitas，意为“重量”。  
+- **[原8]** 万有引力（Gravitation），源自拉丁语 gravitas，意为“重量”。  
   *Gravitation, from Lat. gravitas, weight.*
-- **[原9]** 〔原书脚注〕读者当能理解，此处仅拟就潮汐的成因作一极其概括的说明；这一课题过于复杂，已超出本书的探讨范围。  
+- **[原9]** 读者当能理解，此处仅拟就潮汐的成因作一极其概括的说明；这一课题过于复杂，已超出本书的探讨范围。  
   *It will be understood that only a very general notion of the origin of the tides is attempted to be given here. So complicated a subject is beyond the scope of this work.*
 
 ## 历史地名与现代视角译注
@@ -233,8 +233,8 @@ And thus we reach, at last, the goal of our inquiry. At the furthest point to wh
 1. **半便士硬币与阿姆斯特朗炮**：维多利亚时期英国铜质半便士硬币（halfpenny）直径约为 1 英寸（2.54 厘米），文中以此作为测算太阳视大小的直观教具。100 磅阿姆斯特朗炮（Armstrong 100-pounder）为 19 世纪中叶英国研制的重型后膛线膛炮，因发射重约 100 磅（约 45.4 千克）的炮弹而得名。
 2. **日地距离与太阳尺度**：现代视角：书中引用的 19 世纪晚期测定值（日地平均距离 91,430,000 英里 ≈ 1.471 亿千米，太阳直径约 852,900 英里 ≈ 137.3 万千米，约为地球直径的 107 倍多、体积的 125 万余倍）略偏小。现代精确测定日地平均距离（1 天文单位）为 149,597,870.7 千米（约 9296 万英里），太阳直径约 139.27 万千米（约 86.54 万英里），约为地球直径的 109 倍，体积约为地球的 130 万倍。
 3. **英里换算与日地距离**：1 英里 ≈ 1.609 千米，故 70,000 英里 ≈ 11.3 万千米，9,100 万英里 ≈ 1.46 亿千米。现代视角：受限于 19 世纪 70 年代的太阳视差测量值，本书日地距离偏小；现代精确测定为 1 天文单位 = 149,597,870.7 千米（约 9,296 万英里）。
-4. **太阳自转周期与自转轴倾角**：现代视角：书中所述约 26 天为恒星自转周期，约 28 天为受地球公转影响的会合自转周期；现代观测表明，太阳并非刚体，而是呈“较差自转”——赤道附近恒星周期约 25 天（会合周期约 27 天），随纬度升高而变慢，高纬度地区可达 34 天以上。另太阳自转轴偏离黄道面法线的倾角，现代测定约为 7.25°（书中作约 7.5°）。
-5. **赤道与两极的重量差异**：1 磅 ≈ 0.454 千克。现代视角：物体在赤道所测视重较两极减小约 0.5%，除地球扁球体形状使赤道距地心较远外，更主要的贡献其实来自地球自转产生的离心效应（约占三分之二）。
+4. **赤道与两极的重量差异**：1 磅 ≈ 0.454 千克。现代视角：物体在赤道所测视重较两极减小约 0.5%，除地球扁球体形状使赤道距地心较远外，更主要的贡献其实来自地球自转产生的离心效应（约占三分之二）。
+5. **太阳自转周期与自转轴倾角**：现代视角：书中所述约 26 天为恒星自转周期，约 28 天为受地球公转影响的会合自转周期；现代观测表明，太阳并非刚体，而是呈“较差自转”——赤道附近恒星周期约 25 天（会合周期约 27 天），随纬度升高而变慢，高纬度地区可达 34 天以上。另太阳自转轴偏离黄道面法线的倾角，现代测定约为 7.25°（书中作约 7.5°）。
 6. **太阳黑子与太阳大气结构**：现代视角：太阳黑子并非白炽云层中的凹穴，而是强磁场抑制对流形成的低温暗区（约 3,500—4,500 K，低于光球层约 5,800 K），表面“斑驳纹理”实为对流米粒组织；色球层上方的日冕温度高达百万开尔文以上，远高于光球层，并非较冷的氢气包层。此外，黑子观测直接证实的是太阳自转，而太阳在空间中的自行运动需借恒星自行与视向速度测定。
 7. **已知有 182 颗称为“行星”的天体**：现代视角：1877年10月所计的 182 颗天体，包括当时已知的八颗大行星（水星、金星、地球、火星、木星、土星、天王星、海王星）及 174 颗小行星（minor planets，当时亦统称行星）。按国际天文学联合会 2006年定义，太阳系现有八颗行星、若干矮行星及逾百万颗已编目小行星与小天体。
 8. **太阴潮波高约两英尺半、太阳潮波高约一英尺**：单位换算：1 英尺 ≈ 0.305 米；2.5 英尺 ≈ 0.76 米。现代视角：依静态平衡潮理论（忽略地球弹性形变与海水自引力）计算，开阔大洋中太阴潮高低差约为 0.54 米（约 1.8 英尺），太阳潮约为 0.25 米（约 0.8 英尺）；实际大洋潮汐受海底地形、科里奥利力与海盆共振支配，各地潮差悬殊。

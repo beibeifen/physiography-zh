@@ -86,9 +86,13 @@ In temperate regions, the number of rainy days varies greatly in different local
 
 在温带地区，不同地点、不同季节的雨日多少相差甚远。然而，“雨日”这个说法颇为含糊，很难确切界定其含义。为了统一各地观测者的标准，西蒙斯先生提议，气象学家应把日降雨量不少于百分之一英寸的每一天都算作一个“雨日”。
 
-It is matter of common observation that the rainfall varies not only in different localities, but in the same locality at different times. One year may be much wetter than another. A remarkable instance of this was presented by the exceptional rainfall of 1872, a fall which, in most Plate IV. HYETOGRAPHICAL MAP ENGLAND AND WALES REFERENCE Annual Rainfall under 25 inches " from 25 to 30 " " 30 to 40 " " 40 to 50 "; over 50 [map OCR: ^m y N o] [map OCR: S E ^] [map OCR: J ) SS^^uanpton, over] [map OCR: JiA ^] [map OCR: 7 y E L] Lizard [map OCR: s^ £ y; G] [map OCR: L I] Stanford's Geographl. Estabt. RAIN AND DEW.
+It is matter of common observation that the rainfall varies not only in different localities, but in the same locality at different times. One year may be much wetter than another. A remarkable instance of this was presented by the exceptional rainfall of 1872, a fall which, in most Plate IV. HYETOGRAPHICAL MAP ENGLAND AND WALES REFERENCE Annual Rainfall under 25 inches " from 25 to 30 " " 30 to 40 " " 40 to 50 "; over 50 [map OCR: ^m y N o] Lizard [map OCR: s^ £ y; G]
 
-日常观察即可发现，降雨量不仅因地而异，同一地点在不同时期也各不相同。这一年可能比那一年多雨得多。1872 年的反常多雨便是显著一例；那一年的降雨量在大多数图版四雨量分布图英格兰与威尔士图例年降雨量低于 25 英寸25 至 30 英寸30 至 40 英寸40 至 50 英寸；50 英寸以上［原图另含模糊字符］［原图注记残文：S E ^］［原图注记残文：疑含南安普敦（Southampton）、多佛（Dover）等字样，扫描件模糊残缺］［原图注记残文：JiA ^］［原图注记残文：7 y E L］利泽德角（Lizard）［原图另含模糊字符］［原图注记残文：L I］斯坦福德地理制图所雨与露。
+日常观察即可发现，降雨量不仅因地而异，同一地点在不同时期也各不相同。这一年可能比那一年多雨得多。1872 年的反常多雨便是显著一例；那一年的降雨量在大多数图版四雨量分布图英格兰与威尔士图例年降雨量低于 25 英寸25 至 30 英寸30 至 40 英寸40 至 50 英寸；50 英寸以上利泽德角（Lizard）
+
+Stanford's Geographl. Estabt. RAIN AND DEW.
+
+斯坦福德地理制图所雨与露。
 
 districts, was excessive, and in some was unprecedented. It is believed that no such fall has been recorded since observations were first instituted, now two centuries ago.
 

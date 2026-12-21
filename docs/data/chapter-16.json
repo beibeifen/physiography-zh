@@ -3,7 +3,7 @@
   "en_title": "The Formation of Land by Animal Agencies — Foraminiferal Land",
   "zh_title": "动物营力造陆：有孔虫与白垩岩",
   "paragraph_count": 26,
-  "zh_chars": 5036,
+  "zh_chars": 4981,
   "paragraphs": [
     {
       "id": "c16-p001",
@@ -77,7 +77,7 @@
       "id": "c16-p032",
       "kind": "p",
       "en": "The bodies thus described are the skeletons of animals of a very simple character, known as Globigerina bulloides, belonging to the group which has been named the Foraminifera,¹ in consequence of the numerous perforations usually visible in their hard parts. It has been a question whether the Globigerinæ live and die at the bottom of the sea, where their skeletons are found; or, whether they live at the surface, and the shells in the ooze are therefore merely the skeletons of those which have died at the surface, and have thence fallen to the bottom. The investigations of the Challenger have now placed it beyond doubt that, whether any of them live at the bottom or not, they certainly swarm in prodigious numbers at, and a few fathoms below, the surface. They were taken by the tow-net, in all latitudes, over an area extending for between 50° and 60° on both sides of the equator; and though they abounded most in warm and temperate climates, they were not entirely ¹ Foraminifera, Lat. foramen, an aperture; and fero, I carry. absent towards the northern or the southern limits of this range.",
-      "zh": "上述这些小体，是一种构造极为简单的动物的骨骼，这种动物称为泡抱球虫（Globigerina bulloides），隶属于有孔虫类（Foraminifera）¹——之所以如此命名，是因为它们的硬质部分上通常可见许多细孔。长期以来，学界一直存疑：抱球虫究竟是在发现其骨骼的海底生存和死去，还是生活在海面，而软泥中的壳体只是它们死在海面后沉落海底的遗骸？“挑战者”号的调查如今已确凿无误地证明：无论海底是否确有抱球虫生存，它们在海面及海面以下数浔深处必定成群结队、数量惊人。人们用拖网在各纬度都捕捞到了它们，分布区域从赤道向南北两侧各延伸 50° 至 60°；尽管它们在温暖与温带气候的海域最为繁盛，却也并非完全〔¹ 原注：Foraminifera（有孔虫）源自拉丁语 foramen（孔口）与 fero（携带、具有）。〕16 章］有孔虫造陆　267　绝迹于这一分布区的北缘或南缘附近。"
+      "zh": "上述这些小体，是一种构造极为简单的动物的骨骼，这种动物称为泡抱球虫（Globigerina bulloides），隶属于有孔虫类（Foraminifera）¹——之所以如此命名，是因为它们的硬质部分上通常可见许多细孔。长期以来，学界一直存疑：抱球虫究竟是在发现其骨骼的海底生存和死去，还是生活在海面，而软泥中的壳体只是它们死在海面后沉落海底的遗骸？“挑战者”号的调查如今已确凿无误地证明：无论海底是否确有抱球虫生存，它们在海面及海面以下数浔深处必定成群结队、数量惊人。人们用拖网在各纬度都捕捞到了它们，分布区域从赤道向南北两侧各延伸 50° 至 60°；尽管它们在温暖与温带气候的海域最为繁盛，却也并非完全{{FN:4}}16 章］有孔虫造陆　267　绝迹于这一分布区的北缘或南缘附近。"
     },
     {
       "id": "c16-p034",
@@ -185,6 +185,13 @@
       "anchor_pid": "c16-p016",
       "en": "In the diagram this descent looks like a steep cliff. But this is a deception arising from the exaggeration of the vertical height. Drawn to a true scale as in D, Fig. 78, the inclination of the slope is seen to be not more than 1 in 25, or that of a hill of moderate steepness. If it were a mere question of gradients, a waggon could be driven along the sea-bottom from Ireland to Newfoundland without any difficulty.",
       "zh": "在示意图中，这段下降看似悬崖峭壁，但这其实是垂直比例尺被夸大所造成的错觉。若像图 78 的 D 那样按真实比例绘制，便能看出这段斜坡的坡度不过 1 比 25，相当于一座坡度适中的小山。单就坡度而言，赶一辆四轮马车沿海底从爱尔兰一路驶向纽芬兰，也毫不费力。"
+    },
+    {
+      "num": 4,
+      "id": "c16-p032-ifn4",
+      "anchor_pid": "c16-p032",
+      "en": "",
+      "zh": "Foraminifera（有孔虫）源自拉丁语 foramen（孔口）与 fero（携带、具有）。"
     }
   ],
   "notes": [

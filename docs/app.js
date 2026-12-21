@@ -185,16 +185,26 @@ async function loadChapter(num) {
     htmlStr = htmlStr.replace(/\{\{FN:(\d+)\}\}/g, (_, n) => {
       return `<sup class="fn-ref" data-note-target="fn-${n}" title="查看原著脚注 ${n}">原${n}</sup>`;
     });
-    // 2. Inject clickable [注N] badges for bound modern/historical notes
+    // 2. Inject clickable [注N] badges for bound modern/historical notes (in strict ascending order)
     const bound = notesByPid[pid] || [];
+    // Group badges sharing the same match phrase so [注1][注2] always appear in ascending order
+    const byMatch = new Map();
+    const tailBadges = [];
     for (const b of bound) {
       const badge = `<sup class="note-ref" data-note-target="note-${b.num}" title="${escapeHtml(b.term)}">注${b.num}</sup>`;
       const escMatch = b.match ? escapeHtml(b.match) : "";
       if (escMatch && htmlStr.includes(escMatch)) {
-        htmlStr = htmlStr.replace(escMatch, `${escMatch}${badge}`);
+        if (!byMatch.has(escMatch)) byMatch.set(escMatch, []);
+        byMatch.get(escMatch).push(badge);
       } else {
-        htmlStr = `${htmlStr}${badge}`;
+        tailBadges.push(badge);
       }
+    }
+    for (const [escMatch, badges] of byMatch.entries()) {
+      htmlStr = htmlStr.replace(escMatch, `${escMatch}${badges.join("")}`);
+    }
+    if (tailBadges.length) {
+      htmlStr = `${htmlStr}${tailBadges.join("")}`;
     }
     return htmlStr;
   }

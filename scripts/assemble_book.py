@@ -46,8 +46,14 @@ INLINE_ZH_HEADER_RE = re.compile(
     r")+"
 )
 MID_ZH_HEADER_RE = re.compile(
-    r"[〔［\[（\(][^〕］\]）\)]{0,45}(?:原书页眉|原书第\s*\d+\s*页|自然地理学\s*[·・]|原书页脚|印张号)[^〕］\]）\)]{0,45}[〕］\]）\)]"
+    r"[〔［][^〕］]{0,95}(?:"
+    r"原书页眉|原书第\s*\d+\s*页|自然地理学|原书页脚|印张号|原图另含|原图注记|"
+    r"图\s*\d+\s*(?:图内文字|标注)|底本分数模糊|承上段|续前页注|注\{\{FN:\d+\}\}续|注[¹²³⁴]续|"
+    r"第[一二三四五六七八九十百\d]+章|^[一二三四五六七八九十]+章|\|\s*\d+|｜\s*\d+|·\s*\d+|^\d{2,3}$"
+    r")[^〕］]{0,95}[〕］]"
 )
+PURE_NUM_BRACKET_RE = re.compile(r"[〔［]\s*(?:\d{1,3}|[一二三四五六七八九十]{1,3}章|第\s*[一二三四五六七八九十\d]+\s*章[^\〕］]{0,40})\s*[〕］]")
+INLINE_FOOTNOTE_BRACKET_RE = re.compile(r"[〔［]\s*(?:原书脚注[：:]?|[\*¹²³⁴]\s*原注[：:]?|原注\s*\d*[：:]?|注[¹²³⁴][：:]?)\s*([^〕］]{3,160})[〕］]")
 INLINE_EN_HEADER_RE = re.compile(
     r"^(?:"
     r"\[?(?:CHAP|CH)\.?\s*[IVXLCDM0-9l]+\.?\]?\s*[A-Z][A-Z\s\.\,\-\—\'\"\(\)]{1,50}\s+\d{1,3}\s+|"
@@ -67,6 +73,16 @@ def clean_inline_headers(p: dict) -> dict:
     p = dict(p)
     zh = INLINE_ZH_HEADER_RE.sub("", p["zh"]).strip()
     zh = MID_ZH_HEADER_RE.sub("", zh)
+    zh = PURE_NUM_BRACKET_RE.sub("", zh)
+    # Restore Trafalgar Square well depth obscured by 1892 library stamp (verified from 1883 Macmillan ed.)
+    if "特拉法加广场" in zh and "图书馆印章遮盖" in zh:
+        zh = re.sub(r"深达地表〔原书此处受图书馆印章遮盖〕[^。；]*", "深达地表以下约 390 英尺（约 119 米）", zh)
+        zh = zh.replace("〔原书此处受图书馆印章遮盖〕", "")
+    zh = zh.replace("〔Seismology〕", "（Seismology）").replace("〔seismos〕", "（seismos）")
+    zh = re.sub(r"[〔［]图\s*\d+[：:][^〕］]{2,60}[〕］]", "", zh)
+    zh = re.sub(r"[〔［]原书脚注[〕］]", "", zh)
+    zh = re.sub(r"[〔［]原表末行[^〕］]{2,60}[〕］]", "", zh)
+    zh = re.sub(r"\s{2,}", " ", zh)
     p["zh"] = zh.strip()
     p["en"] = INLINE_EN_HEADER_RE.sub("", p["en"]).strip()
     return p
@@ -266,6 +282,19 @@ def assemble_chapter(ch_meta: dict, fig_manifest: dict):
                 "zh": clean_fn_zh,
             })
             continue
+        # Extract any inline bracketed footnote 〔* 原注：...〕 into footnotes list
+        def _hoist_inline_fn(m):
+            fn_num = len(footnotes) + 1
+            footnotes.append({
+                "num": fn_num,
+                "id": f"{p['id']}-ifn{fn_num}",
+                "anchor_pid": p["id"],
+                "en": "",
+                "zh": m.group(1).strip(),
+            })
+            return f"{{{{FN:{fn_num}}}}}"
+        if INLINE_FOOTNOTE_BRACKET_RE.search(p["zh"]):
+            p["zh"] = INLINE_FOOTNOTE_BRACKET_RE.sub(_hoist_inline_fn, p["zh"])
         fnum = is_caption_para(p)
         if fnum:
             if fnum in seen_figs:

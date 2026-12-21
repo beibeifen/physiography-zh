@@ -2,8 +2,8 @@
   "number": 20,
   "en_title": "The Movements of the Earth",
   "zh_title": "地球的运动",
-  "paragraph_count": 47,
-  "zh_chars": 9167,
+  "paragraph_count": 46,
+  "zh_chars": 9049,
   "paragraphs": [
     {
       "id": "c20-p001",
@@ -89,7 +89,7 @@
       "id": "c20-p024",
       "kind": "p",
       "en": "Since the earth's figure is nearly spherical, it follows, that different points on the earth's surface must move, during the daily rotation, with different velocities. Any point on the line of the equator will describe a circle equal to the circumference of the earth. The earth's circumference is about 24,000 miles; and, as the rotation is effected in nearly twenty-four hours, the velocity of its equatorial region must be something like 1,000 miles an hour. But, on going either north or south from the equator, the circle which is described by any point on the rotating sphere will be smaller, as is shown by the diminution in the diameter of the circles of latitude. Yet every point of the surface takes the same time to turn once round; and, therefore, the velocity, or rate of motion, must become less and less, as the circles get smaller and smaller. In fact, at the poles, the velocity is reduced to nothing. The pole represents simply the end of the imaginary line on which the earth turns, and is itself stationary.",
-      "zh": "由于地球的形状接近球体，因此在每日自转过程中，地球表面各点的运动速度必然不尽相同。赤道线上的任意一点，都会画出一个与地球周长相等的圆。地球周长约为 24,000 英里；由于完成一次自转的时间接近二十四小时，赤道地区的运动速度必然〔第二十章 · 地球的运动 · 343〕大约是每小时 1,000 英里。但是，从赤道向北或向南移动，自转球面上任意一点所画出的圆都会变小，纬线圈直径的逐渐缩短正说明了这一点。然而，地表每一点转完一圈所花的时间都是相同的；因此，随着圆圈越来越小，运动速度（即速率）也必然越来越慢。事实上，到了两极，速度便降为零。极点只不过是地球绕转的那条假想轴线的端点，它本身是静止不动的。"
+      "zh": "由于地球的形状接近球体，因此在每日自转过程中，地球表面各点的运动速度必然不尽相同。赤道线上的任意一点，都会画出一个与地球周长相等的圆。地球周长约为 24,000 英里；由于完成一次自转的时间接近二十四小时，赤道地区的运动速度必然大约是每小时 1,000 英里。但是，从赤道向北或向南移动，自转球面上任意一点所画出的圆都会变小，纬线圈直径的逐渐缩短正说明了这一点。然而，地表每一点转完一圈所花的时间都是相同的；因此，随着圆圈越来越小，运动速度（即速率）也必然越来越慢。事实上，到了两极，速度便降为零。极点只不过是地球绕转的那条假想轴线的端点，它本身是静止不动的。"
     },
     {
       "id": "c20-p026",
@@ -113,13 +113,13 @@
       "id": "c20-p034",
       "kind": "p",
       "en": "It may be inquired, what becomes of the air which named after the point towards which they set. Hence a N.E. wind blows from the N.E.; but a N.E. current flows to the N.E. rises from the heated equatorial belt? This air, on reaching the higher regions of the atmosphere, flows over the currents which are sweeping across the surface below, and thus produces currents which drift towards the north in the northern, and towards the south in the southern hemisphere. But these upper currents are blowing from regions of high velocity, to regions of lower velocity, of rotation; they therefore move more rapidly than the earth immediately beneath them, and, as it were, outrun the earth in its rotation. Hence they are deflected from a simple north-and-south course, but in an opposite direction to that of the trades; so that, in the northern hemisphere, they blow from the S.W., and, in the southern hemisphere, from the N.W. Such upper currents, moving directly counter to the surface winds, may be recognised by their effects on high clouds. In the higher regions of the atmosphere, they become chilled; and, at about the thirty-fifth parallel of latitude, they are sufficiently dense to descend to the surface. Part of this air then returns as an undercurrent to the equatorial belt, where it becomes heated afresh, and once more rises, thus completing the circulation in this part of the atmosphere; while another part of the descending air continues its course as a south-west wind, in the northern hemisphere; and, as a north-west wind, in the southern hemisphere; but these winds are not so constant as the trades. The prevalent S.W. winds of this country may have, in part, such an origin. These winds are the chief rain-bearers to the British Isles; and hence the rotation of the earth is not without its effect upon the water-supply of the Thames basin.",
-      "zh": "人们也许会问，那些〔续前页注¹：是按其流向的方位命名的。因此，东北风吹自东北方，而东北洋流则流向东北方。〕〔346 · 自然地理学〕从受热的赤道带升起的空气，究竟去了哪里呢？这股空气到达大气高层后，便从掠过下方地表的气流之上流过，从而在北半球形成向北推移的气流，在南半球形成向南推移的气流。不过，这些高空气流是从自转速度高的地区吹向自转速度低的地区；因此，它们比正下方的地面运动得更快，仿佛在地球自转中跑到了前面。于是，它们也偏离了单纯的正南正北方向，但偏转方向与信风正好相反：在北半球吹西南风，在南半球吹西北风。这些与地面风逆向而行的高空气流，可以通过它们对高云的作用辨认出来。在大气高层，它们逐渐冷却；大约到了三十五度纬线附近，其密度已足够大，便下沉到地面。随后，其中一部分空气作为下层气流返回赤道带，在那里重新受热并再次上升，从而完成了这一部分大气的环流；另一部分下沉的空气则继续前行，在北半球成为西南风，在南半球成为西北风，只是这些风不如信风那般恒定。本国盛行的西南风，或许部分便源于此。正是这些风为不列颠群岛带来了主要的降水；因此，地球的自转对泰晤士河盆地的供水也并非毫无影响。"
+      "zh": "人们也许会问，那些从受热的赤道带升起的空气，究竟去了哪里呢？这股空气到达大气高层后，便从掠过下方地表的气流之上流过，从而在北半球形成向北推移的气流，在南半球形成向南推移的气流。不过，这些高空气流是从自转速度高的地区吹向自转速度低的地区；因此，它们比正下方的地面运动得更快，仿佛在地球自转中跑到了前面。于是，它们也偏离了单纯的正南正北方向，但偏转方向与信风正好相反：在北半球吹西南风，在南半球吹西北风。这些与地面风逆向而行的高空气流，可以通过它们对高云的作用辨认出来。在大气高层，它们逐渐冷却；大约到了三十五度纬线附近，其密度已足够大，便下沉到地面。随后，其中一部分空气作为下层气流返回赤道带，在那里重新受热并再次上升，从而完成了这一部分大气的环流；另一部分下沉的空气则继续前行，在北半球成为西南风，在南半球成为西北风，只是这些风不如信风那般恒定。本国盛行的西南风，或许部分便源于此。正是这些风为不列颠群岛带来了主要的降水；因此，地球的自转对泰晤士河盆地的供水也并非毫无影响。"
     },
     {
       "id": "c20-p036",
       "kind": "p",
       "en": "The diurnal rotation of the earth sufficiently explains a good many of the apparent movements of the heavenly bodies. Thus, every day, the sun appears to rise towards the east, and, after marching across the sky in a curved path, to set towards the west. Every night, too, some of the stars appear, in like manner, to rise and set; and this is what they must certainly do, if, as we know to be the case, on independent grounds, the earth turns round upon its axis from west to east.",
-      "zh": "地球的周日自转，足以解释天体的许多视运动。例如，太阳每天看起来都在〔第二十章 · 地球的运动 · 347〕东方升起，沿着弧形轨迹横越天空，随后在西方落下。每天夜里，也有一些恒星看起来同样升起又落下；倘若我们已凭独立证据确知地球是绕地轴自西向东旋转的，那么它们就必然会呈现出如此升落的景象。"
+      "zh": "地球的周日自转，足以解释天体的许多视运动。例如，太阳每天看起来都在东方升起，沿着弧形轨迹横越天空，随后在西方落下。每天夜里，也有一些恒星看起来同样升起又落下；倘若我们已凭独立证据确知地球是绕地轴自西向东旋转的，那么它们就必然会呈现出如此升落的景象。"
     },
     {
       "id": "c20-p038",
@@ -143,7 +143,7 @@
       "id": "c20-p044",
       "kind": "p",
       "en": "the sun appears to move backwards among them. The stars are so extremely far off that their apparent position is not sensibly affected by our yearly march round the sun; but the sun is so much nearer, that its apparent position is materially affected, and the sun, consequently, seems to lag behind every day. As a complete revolution is effected in the course of a year, 1/365th part of the journey will be accomplished in a day. But a circle is divided into 360 degrees: therefore nearly one degree will be travelled over every day. Now the 360th part of 24 hours is 4 minutes; hence the change of position, due to one day's apparent annual motion of the sun, is equal to the change of position due to about four minutes' apparent daily motion.",
-      "zh": "［第二十章］地球的运动 349　太阳在群星之间显得是在倒退。恒星距离极其遥远，地球每年绕太阳行进一周，几乎不会使它们的视位置产生可以察觉的变化；但太阳要近得多，它的视位置会受到显著影响，因此每天似乎都会落后一点。既然公转一周在一年之内完成，那么一天里便走完全程的 1/365。一个圆周划分为 360 度，所以每天走过的角度接近一度。而 24 小时的 1/360 恰好是 4 分钟；可见，太阳一日的周年视运动所引起的位置变化，就相当于它约四分钟周日视运动所引起的位置变化。"
+      "zh": "地球的运动 349　太阳在群星之间显得是在倒退。恒星距离极其遥远，地球每年绕太阳行进一周，几乎不会使它们的视位置产生可以察觉的变化；但太阳要近得多，它的视位置会受到显著影响，因此每天似乎都会落后一点。既然公转一周在一年之内完成，那么一天里便走完全程的 1/365。一个圆周划分为 360 度，所以每天走过的角度接近一度。而 24 小时的 1/360 恰好是 4 分钟；可见，太阳一日的周年视运动所引起的位置变化，就相当于它约四分钟周日视运动所引起的位置变化。"
     },
     {
       "id": "c20-p045",
@@ -168,14 +168,8 @@
     {
       "id": "c20-p057",
       "kind": "p",
-      "en": "light and heat which the globe receives from the sun at different seasons. Suppose that the earth is in the position a slow change of position, so that it does not always point to exactly the same spot in the heavens. But this movement is so slow that it would take 25,868 years for the pole to make a complete revolution.",
-      "zh": "地球在不同季节从太阳接收到的光和热的总量。设想地球正处于……　［注{{FN:5}}续］一种缓慢的位置变化，因此它并不总是精确指向天空中的同一点。不过这一运动极其缓慢，地极需历时 25,868 年方能绕行一周。"
-    },
-    {
-      "id": "c20-p059",
-      "kind": "p",
-      "en": "which she occupies on June 21, represented at No. 1 in the figure. Here it is seen, that the inclination of the axis causes the north pole to be fully exposed to the sun; and the sun-lit half of the earth includes much more of the northern, than of the southern, hemisphere. As the earth turns round this sloping axis, the north pole and the surrounding parts will continue in sunshine, during the entire rotation. Within a circle measuring 23½° from the north pole, the sun will not set; and, within a similar circle around the south pole, the sun will not rise. Anywhere, outside the polar regions, there will be an alternation of day and night during the 24 hours; but the day and night will not be equal, except at the equator. Thus, a place in the northern hemisphere, like London, will have the day much longer than the night; for the figure shows that it will be kept, during rotation, longer in sunshine than in shade. In fact, when the earth is in this position, it is midsummer in the northern hemisphere; and, as the figure shows, it is midwinter in the southern hemisphere. These facts are more clearly indicated in Fig. 113, which is an enlarged figure of the earth in the same position as that of the small globe at No. 1 in Fig. 112.",
-      "zh": "［第二十章］地球的运动 351　6 月 21 日所在的位置（即图中编号 1 处）。由此可见，地轴的倾斜使北极完全朝向太阳，地球被照亮的一半包含的北半球面积远大于南半球。地球绕这根倾斜的地轴旋转时，北极及其周边地区在整个自转一周内都始终处于阳光之下。在距北极 23½° 的圆圈以内，太阳不会落下；在南极周围同样大小的圆圈以内，太阳不会升起。极地以外的任何地方，在 24 小时内都会经历昼夜交替；但除赤道外，昼夜并不等长。因此，像伦敦这样位于北半球的地方，白昼远长于黑夜；从图中可以看出，它在自转过程中停留在阳光下的时间比处于阴影中的时间更长。事实上，地球处在这一位置时，北半球正值仲夏；如图所示，南半球则正值仲冬。图 113 把这些情形展示得更加清楚，它是图 112 中编号 1 处那个小地球在同一位置上的放大图。"
+      "en": "light and heat which the globe receives from the sun at different seasons. Suppose that the earth is in the position a slow change of position, so that it does not always point to exactly the same spot in the heavens. But this movement is so slow that it would take 25,868 years for the pole to make a complete revolution. which she occupies on June 21, represented at No. 1 in the figure. Here it is seen, that the inclination of the axis causes the north pole to be fully exposed to the sun; and the sun-lit half of the earth includes much more of the northern, than of the southern, hemisphere. As the earth turns round this sloping axis, the north pole and the surrounding parts will continue in sunshine, during the entire rotation. Within a circle measuring 23½° from the north pole, the sun will not set; and, within a similar circle around the south pole, the sun will not rise. Anywhere, outside the polar regions, there will be an alternation of day and night during the 24 hours; but the day and night will not be equal, except at the equator. Thus, a place in the northern hemisphere, like London, will have the day much longer than the night; for the figure shows that it will be kept, during rotation, longer in sunshine than in shade. In fact, when the earth is in this position, it is midsummer in the northern hemisphere; and, as the figure shows, it is midwinter in the southern hemisphere. These facts are more clearly indicated in Fig. 113, which is an enlarged figure of the earth in the same position as that of the small globe at No. 1 in Fig. 112.",
+      "zh": "地球在不同季节从太阳接收到的光和热的总量。设想地球正处于……　一种缓慢的位置变化，因此它并不总是精确指向天空中的同一点。不过这一运动极其缓慢，地极需历时 25,868 年方能绕行一周。{{FN:5}}地球的运动 351　6 月 21 日所在的位置（即图中编号 1 处）。由此可见，地轴的倾斜使北极完全朝向太阳，地球被照亮的一半包含的北半球面积远大于南半球。地球绕这根倾斜的地轴旋转时，北极及其周边地区在整个自转一周内都始终处于阳光之下。在距北极 23½° 的圆圈以内，太阳不会落下；在南极周围同样大小的圆圈以内，太阳不会升起。极地以外的任何地方，在 24 小时内都会经历昼夜交替；但除赤道外，昼夜并不等长。因此，像伦敦这样位于北半球的地方，白昼远长于黑夜；从图中可以看出，它在自转过程中停留在阳光下的时间比处于阴影中的时间更长。事实上，地球处在这一位置时，北半球正值仲夏；如图所示，南半球则正值仲冬。图 113 把这些情形展示得更加清楚，它是图 112 中编号 1 处那个小地球在同一位置上的放大图。"
     },
     {
       "id": "c20-p060",
@@ -201,7 +195,7 @@
       "id": "c20-p065",
       "kind": "p",
       "en": "In passing from No. 2 to No. 3 in Fig. 112, the nights in northern latitudes get longer, and the days shorter. When the earth is in the position of No. 3, which is about December line drawn from the earth to the sun is supposed to lie in the plane of the paper. A plane drawn through both poles coincides with the plane of the paper in Fig. 113; while, as the earth has moved through a quarter of a circle in order to get into the position represented in Fig. 114, the plane of the poles is now at right angles to that of the paper; and the north circumpolar region is seen, foreshortened, in the upper part of the figure.",
-      "zh": "地球从图 112 中编号 2 运行到编号 3 的过程中，北纬地区的黑夜渐长，白昼渐短。当它到达编号 3 的位置，即大约 12 月……　［注¹续］从地球引向太阳的直线设定在纸面之内。在图 113 中，过两极的平面与纸面重合；而在图 114 所示的位置上，地球已绕行了四分之一圆周，故过两极的平面此时与纸面垂直，环北极地区在图的上部呈透视缩短状。"
+      "zh": "地球从图 112 中编号 2 运行到编号 3 的过程中，北纬地区的黑夜渐长，白昼渐短。当它到达编号 3 的位置，即大约 12 月……　从地球引向太阳的直线设定在纸面之内。在图 113 中，过两极的平面与纸面重合；而在图 114 所示的位置上，地球已绕行了四分之一圆周，故过两极的平面此时与纸面垂直，环北极地区在图的上部呈透视缩短状。"
     },
     {
       "id": "c20-p067",
@@ -377,7 +371,7 @@
       "term": "风向偏转机制与大气环流",
       "note": "现代视角：赫胥黎沿用经典的哈德莱（Hadley）定性解释，仅从不同纬度地表自转线速度之差推演风向偏转；现代地球物理流体力学则以地球自转效应产生的科里奥利力（地转偏向力，北半球向右偏、南半球向左偏）及角动量守恒予以严密描述。此外，实际大气并非直接自两极流向赤道，而是组成由哈德莱环流、费雷尔环流与极地环流构成的“三圈环流”，信风主要发源于副热带高压带（约南北纬 30° 附近）。",
       "anchor_pid": "c20-p006",
-      "anchor_match": "风向",
+      "anchor_match": "地表",
       "num": 1
     },
     {
@@ -395,38 +389,38 @@
       "num": 3
     },
     {
-      "term": "回归年与恒星年（p. 348 注¹）",
-      "note": "现代视角：赫胥黎在正文注¹中给出的“365 天 6 小时 9 分 10.75 秒”实为地球相对遥远恒星公转一周的恒星年（现代测定值约为 365 天 6 小时 9 分 9.76 秒）；而决定四季循环的回归年（相邻两次春分点的间隔）因岁差影响略短约 20 分钟，现代测定值约为 365 天 5 小时 48 分 45 秒。正因如此，现行格里高利历除每四年设一闰年外，还规定整百年份须能被 400 整除方为闰年。",
-      "anchor_pid": "c20-p034",
-      "anchor_match": "注¹",
-      "num": 4
-    },
-    {
-      "term": "码（yard，p. 350 注¹）",
-      "note": "英制长度单位，1 码 = 0.9144 米。文中“十码”约合 9.1 米，“五十码”约合 45.7 米。",
-      "anchor_pid": "c20-p034",
-      "anchor_match": "注¹",
-      "num": 5
-    },
-    {
       "term": "傅科实验",
       "note": "指法国物理学家莱昂·傅科（Léon Foucault）于 1851 年在巴黎先贤祠公开演示的傅科摆实验，以及 1852 年利用陀螺仪进行的实验；二者首次在不依赖天体观测的情况下直接证实了地球的自转。",
       "anchor_pid": "c20-p038",
       "anchor_match": "傅科",
-      "num": 6
+      "num": 4
     },
     {
       "term": "均时差与钟晷四次重合",
       "note": "真太阳时与平太阳时之差称为“均时差”，主要源于地球公转轨道为椭圆（公转角速度随距离变化）以及地轴相对黄道面倾斜（约 23.4°）。二者在每年约 4 月 15 日、6 月 14 日、9 月 1 日和 12 月 25 日前后四次归零，钟表与日晷恰好重合；其余时段内，日晷全年最大超前平太阳钟约 16 分钟（11 月初），最大滞后约 14 分钟（2 月中旬）。",
       "anchor_pid": "c20-p041",
-      "anchor_match": "公转",
-      "num": 7
+      "anchor_match": "变化",
+      "num": 5
+    },
+    {
+      "term": "回归年与恒星年（p. 348 注¹）",
+      "note": "现代视角：赫胥黎在正文注¹中给出的“365 天 6 小时 9 分 10.75 秒”实为地球相对遥远恒星公转一周的恒星年（现代测定值约为 365 天 6 小时 9 分 9.76 秒）；而决定四季循环的回归年（相邻两次春分点的间隔）因岁差影响略短约 20 分钟，现代测定值约为 365 天 5 小时 48 分 45 秒。正因如此，现行格里高利历除每四年设一闰年外，还规定整百年份须能被 400 整除方为闰年。",
+      "anchor_pid": "c20-p044",
+      "anchor_match": "遥远",
+      "num": 6
     },
     {
       "term": "地轴夹角与岁差周期（p. 349–350）",
       "note": "现代视角：赫胥黎给出的地轴与黄道面夹角 66° 32′ 对应的黄赤交角为 23° 28′；现代精密测定的黄赤交角约为 23° 26′（对应地轴与黄道面夹角约 66° 34′），且受天体引力摄动影响缓慢变化（每世纪约 47″）。此外，文中注²所述地极岁差周期 25,868 年，现代测定值约为 25,772 年（常取约 25,800 年）。",
       "anchor_pid": "c20-p046",
-      "anchor_match": "夹角",
+      "anchor_match": "角为",
+      "num": 7
+    },
+    {
+      "term": "码（yard，p. 350 注¹）",
+      "note": "英制长度单位，1 码 = 0.9144 米。文中“十码”约合 9.1 米，“五十码”约合 45.7 米。",
+      "anchor_pid": "c20-p125",
+      "anchor_match": "长度",
       "num": 8
     },
     {

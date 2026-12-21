@@ -2,8 +2,8 @@
   "number": 3,
   "en_title": "Rain and Dew",
   "zh_title": "雨与露",
-  "paragraph_count": 35,
-  "zh_chars": 7704,
+  "paragraph_count": 36,
+  "zh_chars": 7579,
   "paragraphs": [
     {
       "id": "c03-p001",
@@ -134,8 +134,14 @@
     {
       "id": "c03-p045",
       "kind": "p",
-      "en": "It is matter of common observation that the rainfall varies not only in different localities, but in the same locality at different times. One year may be much wetter than another. A remarkable instance of this was presented by the exceptional rainfall of 1872, a fall which, in most Plate IV. HYETOGRAPHICAL MAP ENGLAND AND WALES REFERENCE Annual Rainfall under 25 inches \" from 25 to 30 \" \" 30 to 40 \" \" 40 to 50 \"; over 50 [map OCR: ^m y N o] [map OCR: S E ^] [map OCR: J ) SS^^uanpton, over] [map OCR: JiA ^] [map OCR: 7 y E L] Lizard [map OCR: s^ £ y; G] [map OCR: L I] Stanford's Geographl. Estabt. RAIN AND DEW.",
-      "zh": "日常观察即可发现，降雨量不仅因地而异，同一地点在不同时期也各不相同。这一年可能比那一年多雨得多。1872 年的反常多雨便是显著一例；那一年的降雨量在大多数图版四雨量分布图英格兰与威尔士图例年降雨量低于 25 英寸25 至 30 英寸30 至 40 英寸40 至 50 英寸；50 英寸以上［原图另含模糊字符］［原图注记残文：S E ^］［原图注记残文：疑含南安普敦（Southampton）、多佛（Dover）等字样，扫描件模糊残缺］［原图注记残文：JiA ^］［原图注记残文：7 y E L］利泽德角（Lizard）［原图另含模糊字符］［原图注记残文：L I］斯坦福德地理制图所雨与露。"
+      "en": "It is matter of common observation that the rainfall varies not only in different localities, but in the same locality at different times. One year may be much wetter than another. A remarkable instance of this was presented by the exceptional rainfall of 1872, a fall which, in most Plate IV. HYETOGRAPHICAL MAP ENGLAND AND WALES REFERENCE Annual Rainfall under 25 inches \" from 25 to 30 \" \" 30 to 40 \" \" 40 to 50 \"; over 50 [map OCR: ^m y N o] Lizard [map OCR: s^ £ y; G]",
+      "zh": "日常观察即可发现，降雨量不仅因地而异，同一地点在不同时期也各不相同。这一年可能比那一年多雨得多。1872 年的反常多雨便是显著一例；那一年的降雨量在大多数图版四雨量分布图英格兰与威尔士图例年降雨量低于 25 英寸25 至 30 英寸30 至 40 英寸40 至 50 英寸；50 英寸以上利泽德角（Lizard）"
+    },
+    {
+      "id": "c03-p061",
+      "kind": "p",
+      "en": "Stanford's Geographl. Estabt. RAIN AND DEW.",
+      "zh": "斯坦福德地理制图所雨与露。"
     },
     {
       "id": "c03-p065",
@@ -332,7 +338,7 @@
       "term": "不同高度的雨量计读数差异",
       "note": "现代视角：现代气象学表明，高处雨量计读数偏低，主要源于风力效应（风吹误差）——离地越高风速越大，气流绕过漏斗口时产生的涡流会将部分雨滴（尤其是雪花）吹偏，使实际捕获量偏少。",
       "anchor_pid": "c03-p071",
-      "anchor_match": "高度",
+      "anchor_match": "雨量",
       "num": 9
     }
   ]

@@ -30,7 +30,7 @@ FIGURE OF THE EARTH.
 
 After the hull has passed out of sight, the lower sails, in like manner, are lost to view; then, the upper sails appear to dip beneath the water; and, at last, only the tops of the masts are to be seen peeping above sea-level (Fig. 98¹). A telescope may make so much as is to be seen of the ship more distinct; but, it will not bring the lower part again into view, after it has once been lost. There seems to be no way of explaining this gradual disappearance of a vessel beneath the surface of the sea, on the supposition that the earth is a flat plane; but the explanation becomes easy enough, if it be admitted that the surface is slightly convex. Fig. 99 may be taken to represent a section of the sea, showing the successive positions of a ship as she rides over the Fig. 99. — Ship approaching shore. Curvature of sea. curved surface. If the observer is stationed on the tower, on the left of the figure, his line of vision might be represented by the straight line which runs across the diagram. When a ship is at a distant point on the right hand of this figure, the observer sees only the top of the masts; because the surface of the water rises, like a flat dome, which comes in the way of his seeing the lower parts of the vessel. But, as the ship approaches the shore, the upper sails come into view; then the lower sails are seen; and, last of all, the hull itself.
 
-船体消失在视线之外后，下帆也同样看不见了；接着，上帆仿佛浸入水中；到最后，只剩下桅杆顶端还探出海平面上方（图 98[原1]）。借助望远镜，或许能让船只仍可见的部分显得更清晰，可一旦下部隐没不见，望远镜也无法再让它重现眼前。若假定地球是一个平坦的平面，船只这样逐渐沉没在海面之下的现象似乎无从解释；但只要承认海面略微向外隆凸，解释起来便轻而易举了。图 99 可视作海面的一个剖面图，展示了一艘船依次经过各处、驶过［图 99：驶近海岸的船只。海面的曲率。］弯曲海面时的情景。倘若观察者站在图左侧的塔楼上，他的视线便可用横贯图中的那条直线表示。当船只位于图右侧较远处时，观察者只能看到桅杆顶端，因为水面像一座平缓的穹顶般隆起，挡住了他望向船身下部的视线。然而，随着船只驶近海岸，上帆率先映入眼帘，接着是下帆，最后才是船体本身。
+船体消失在视线之外后，下帆也同样看不见了；接着，上帆仿佛浸入水中；到最后，只剩下桅杆顶端还探出海平面上方（图 98[原1]）。借助望远镜，或许能让船只仍可见的部分显得更清晰，可一旦下部隐没不见，望远镜也无法再让它重现眼前。若假定地球是一个平坦的平面，船只这样逐渐沉没在海面之下的现象似乎无从解释；但只要承认海面略微向外隆凸，解释起来便轻而易举了。图 99 可视作海面的一个剖面图，展示了一艘船依次经过各处、驶过弯曲海面时的情景。倘若观察者站在图左侧的塔楼上，他的视线便可用横贯图中的那条直线表示。当船只位于图右侧较远处时，观察者只能看到桅杆顶端，因为水面像一座平缓的穹顶般隆起，挡住了他望向船身下部的视线。然而，随着船只驶近海岸，上帆率先映入眼帘，接着是下帆，最后才是船体本身。
 
 To the sailor who is approaching land, similar appearances are presented; the first points which are visible to him are the peaks of hills, or the tops of buildings. He is prevented from seeing the bases of these objects by the bulge of water, which rises between him and the shore. Now, as these appearances are not confined to any one locality, but are seen in every part of the world, it follows that the earth must have a general curvature. In fact, it can be shown that the convexity is everywhere very nearly the same; and it is, therefore, clear that the earth is a globe-shaped body.
 
@@ -190,17 +190,21 @@ on blowing more air into the bladder it will stretch in all directions, and it m
 
 The parallels of latitude then touch the glass, and form circles round the cylinder, while the meridians stretch out, and Mercator was a native of Flanders, born in 1512. His real name was Gerard Kauffman, but, according to the custom of the times, his surname, which means a merchant, was translated into Latin as Mercator.
 
-此时，各条纬线便触及玻璃，绕着圆筒形成一个个圆圈；各条经线则随之拉长，并〔原书脚注〕墨卡托是佛兰德人，生于 1512 年。他的本名是杰拉德·考夫曼，但依当时的习俗，他那意为“商人”的姓氏被译作拉丁文“墨卡托”（Mercator）。
+此时，各条纬线便触及玻璃，绕着圆筒形成一个个圆圈；各条经线则随之拉长，并墨卡托是佛兰德人，生于 1512 年。他的本名是杰拉德·考夫曼，但依当时的习俗，他那意为“商人”的姓氏被译作拉丁文“墨卡托”（Mercator）。
 
-form lines which run up and down the length of the cylinder. If, when the bladder touches the inside, it could be ripped up, and spread out flat, it would form Mercator's projection. (Fig. 109.) All the lines of longitude are straight lines at equal distances apart; and all the lines of latitude are also straight lines, but not at equal distances. On a globe, the meridians run together near the poles, but on this projection they are equidistant: hence the high latitudes are evidently too much spread out to the east and west, and to counteract this distortion, the parallels of latitude are also stretched north and south. By thus increasing the distances between the parallels of latitude, as they advance from the equator, the shape of the land is preserved, but its size is grossly The polar regions are not brought within exaggerated. Mercator's projection, for the poles are supposed, by the cylindrical development, to be indefinitely distant. Such a map is therefore not used in the navigation of arctic seas, but is otherwise universally employed by mariners.
+form lines which run up and down the length of the cylinder. If, when the bladder touches the inside, it could be ripped up, and spread out flat, it would form Mercator's projection. (Fig. 109.) All the lines of longitude are straight lines at equal distances apart; and all the lines of latitude are also straight lines, but not at equal distances. On a globe, the meridians run together near the poles, but on this projection they are equidistant: hence the high latitudes are evidently too much spread out to the east and west, and to counteract this distortion, the parallels of latitude are also stretched north and south. By thus increasing the distances between the parallels of latitude, as they advance from the equator, the shape of the land is preserved, but its size is grossly The polar regions are not brought within exaggerated.
 
-形成沿圆筒纵向上下延伸的线条。倘若在膀胱紧贴内壁时，能将它剖开摊平，所得便是墨卡托投影（图 109）。所有经线都是彼此等距的直线；所有纬线也都是直线，但间距并不相等。在地球仪上，经线会在两极附近彼此汇合，而在这种投影上它们却彼此等距：因此，高纬度地区在东西方向上显然被拉得过宽；为了抵消这种变形，各条纬线在南北方向上也随之拉开。随着纬线自赤道向两极推移，如此不断增大彼此间距，陆地的形状便得以保留，面积却被严重……极地地区并未纳入夸大了。〔承上段“面积却被严重……”〕墨卡托投影之中，因为在这种圆柱展开方式下，两极被假定远在无穷之处。因此，这类地图不用于北极海域的航行，但在其他海域却为航海家所普遍采用。
+形成沿圆筒纵向上下延伸的线条。倘若在膀胱紧贴内壁时，能将它剖开摊平，所得便是墨卡托投影（图 109）。所有经线都是彼此等距的直线；所有纬线也都是直线，但间距并不相等。在地球仪上，经线会在两极附近彼此汇合，而在这种投影上它们却彼此等距：因此，高纬度地区在东西方向上显然被拉得过宽；为了抵消这种变形，各条纬线在南北方向上也随之拉开。随着纬线自赤道向两极推移，如此不断增大彼此间距，陆地的形状便得以保留，面积却被严重……极地地区并未纳入夸大了。
 
 ![图 109：墨卡托投影](../docs/images/figures/fig-109.jpg)
 
 > Fig. 109. — Mercator's projection.
 >
 > 图 109：墨卡托投影
+
+Mercator's projection, for the poles are supposed, by the cylindrical development, to be indefinitely distant. Such a map is therefore not used in the navigation of arctic seas, but is otherwise universally employed by mariners.
+
+墨卡托投影之中，因为在这种圆柱展开方式下，两极被假定远在无穷之处。因此，这类地图不用于北极海域的航行，但在其他海域却为航海家所普遍采用。
 
 For arctic charts the polar projection represented in Fig. 110, is commonly used. Here the parallels of latitude are concentric circles around the pole, and the meridians take the form of radiating straight lines. The map-maker is supposed to have his eye at the centre of the globe, and to depict what he sees upon a plane which is at the end of the axis, and perpendicular to it. (See the map of the Arctic regions, p. 314.)
 
