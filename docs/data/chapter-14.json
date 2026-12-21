@@ -2,8 +2,8 @@
   "number": 14,
   "en_title": "Living Matter and Deposits Formed by Plants",
   "zh_title": "生命物质与植物沉积",
-  "paragraph_count": 74,
-  "zh_chars": 13470,
+  "paragraph_count": 67,
+  "zh_chars": 13388,
   "paragraphs": [
     {
       "id": "c14-p001",
@@ -20,14 +20,8 @@
     {
       "id": "c14-p003",
       "kind": "p",
-      "en": "Supposing that no influences were at work upon the earth's",
-      "zh": "假设没有任何力量作用于地球的"
-    },
-    {
-      "id": "c14-p005",
-      "kind": "p",
-      "en": "crust, except those of rain and rivers, and of the sea; then, as has been pointed out in Chap. XI., the ultimate result of their action would be the reduction of the solid land to a submarine plain. The waters covering this plain would be more or less completely saturated with the soluble materials extracted from the denuded rocks. Denudation, therefore, on the whole, not only diminishes the quantity of dry land, but also lessens the proportion of the solid to the fluid constituents of the globe.",
-      "zh": "地壳，除了雨水、河流与海洋的作用之外；那么，正如第十一章所指出的，它们作用的最终结果，便是将坚实的陆地削夷为一片水下平原。覆盖这片平原的水体，将会因溶入从受剥蚀岩石中浸出的可溶物质而不同程度地饱和，乃至趋于完全饱和。因此，从总体上看，剥蚀作用不仅减少了陆地的总量，也降低了地球上固体成分与流体成分之比。"
+      "en": "Supposing that no influences were at work upon the earth's crust, except those of rain and rivers, and of the sea; then, as has been pointed out in Chap. XI., the ultimate result of their action would be the reduction of the solid land to a submarine plain. The waters covering this plain would be more or less completely saturated with the soluble materials extracted from the denuded rocks. Denudation, therefore, on the whole, not only diminishes the quantity of dry land, but also lessens the proportion of the solid to the fluid constituents of the globe.",
+      "zh": "假设没有任何力量作用于地球的地壳，除了雨水、河流与海洋的作用之外；那么，正如第十一章所指出的，它们作用的最终结果，便是将坚实的陆地削夷为一片水下平原。覆盖这片平原的水体，将会因溶入从受剥蚀岩石中浸出的可溶物质而不同程度地饱和，乃至趋于完全饱和。因此，从总体上看，剥蚀作用不仅减少了陆地的总量，也降低了地球上固体成分与流体成分之比。"
     },
     {
       "id": "c14-p006",
@@ -51,7 +45,7 @@
       "id": "c14-p010",
       "kind": "p",
       "en": "Nevertheless, an agent, by which some of the gaseous and liquid constituents of the earth are, temporarily or permanently, reduced to the state of solids, is at work upon a prodigious scale. This agent is what is termed living matter; or, less accurately, organic matter.¹ The surface of the valley of the Thames is covered with prodigious multitudes, and seeming endless varieties, of the forms of this living matter, some of which we call plants, and others animals. But, notwithstanding their obvious differences, there are so many deep-seated points of agreement among the diversified forms of life that any plant or any animal will serve to illustrate the essential characters of all plants and of all animals. Every one has seen a field of peas, thronged with pigeons. The peas will serve very well as examples of plants, and the pigeons as types of animals.",
-      "zh": "然而，确有一种规模极为宏大的营力正在运作，它能够将地球上的一部分气态和液态成分暂时或永久地转化为固态。这一营力就是所谓的生命物质，或者——说得不够准确一些——有机物质。¹泰晤士河谷的地表覆盖着数量惊人、种类看似无穷无尽的各类生命物质形态，其中一些我们称之为植物，另一些称之为动物。然而，尽管它们彼此间差异显著，这些千差万别的生命形态却共有如此众多的深层一致之处，以至于无论哪一种植物或动物，都足以阐明〔原书第 220 页 · 《自然地理学》〕所有植物和所有动物的本质特征。人人都见过聚满鸽子的豌豆地。豌豆恰可作为植物的例证，鸽子则可作为动物的典型。"
+      "zh": "然而，确有一种规模极为宏大的营力正在运作，它能够将地球上的一部分气态和液态成分暂时或永久地转化为固态。这一营力就是所谓的生命物质，或者——说得不够准确一些——有机物质。¹泰晤士河谷的地表覆盖着数量惊人、种类看似无穷无尽的各类生命物质形态，其中一些我们称之为植物，另一些称之为动物。然而，尽管它们彼此间差异显著，这些千差万别的生命形态却共有如此众多的深层一致之处，以至于无论哪一种植物或动物，都足以阐明所有植物和所有动物的本质特征。人人都见过聚满鸽子的豌豆地。豌豆恰可作为植物的例证，鸽子则可作为动物的典型。"
     },
     {
       "id": "c14-p014",
@@ -81,7 +75,7 @@
       "id": "c14-p020",
       "kind": "p",
       "en": "Thus, the plant under consideration goes through a series of changes, the starting-point of which is the simple nucleated cell (the embryo cell) contained within the ovule, while its conclusion is the production of new embryo cells, every one of which may become competent to repeat the whole series. Each term of the series is a stage of what is called the development of the plant; and, if successive stages of this development are compared, it will be found that the plant becomes more complex the further its development advances. The embryo plant, in the pea, is a more complex structure than the embryo cell in the ovule; the blossoming plant is more complex than the young plant before flowering; and this increase of complexity is true, not only of the outwardly visible parts, but of the inward structure, of the growing plant. Nevertheless, it is to be observed, that the full-grown plant is as much an aggregate of nucleated cells, more or less modified, as is the embryo; and every change in the form and size of the growing plant is, simply, the expression of the mode of growth and multiplication of the individual cells of which the body of the plant is made up.",
-      "zh": "就这样，我们所考察的这株植物经历了一系列变化：其起点是简单的有核〔原书第 222 页 · 《自然地理学》〕细胞（即胚细胞），位于胚珠之中；其终点则是产生新的胚细胞，每一个新胚细胞都足以重复这一整套变化序列。这个序列中的每一环，都是所谓植物“发育”过程中的一个阶段；若将发育的各个连续阶段加以比较，便会发现发育推进得越深，植物就变得越复杂。豌豆中的胚植物，结构比胚珠里的胚细胞更为复杂；开花的植株，又比开花前的幼株更为复杂；而且这种复杂性的递增，不仅体现在外观可见的部位上，也体现在生长着的植物内部构造之中。尽管如此，仍须注意到：长成的植株与胚胎一样，同样是由或多或少有所改变的有核细胞构成的集合体；生长着的植物在形态与大小上的每一种变化，说到底，都不过是构成其躯体的各个细胞在生长和增殖方式上的体现。"
+      "zh": "就这样，我们所考察的这株植物经历了一系列变化：其起点是简单的有核细胞（即胚细胞），位于胚珠之中；其终点则是产生新的胚细胞，每一个新胚细胞都足以重复这一整套变化序列。这个序列中的每一环，都是所谓植物“发育”过程中的一个阶段；若将发育的各个连续阶段加以比较，便会发现发育推进得越深，植物就变得越复杂。豌豆中的胚植物，结构比胚珠里的胚细胞更为复杂；开花的植株，又比开花前的幼株更为复杂；而且这种复杂性的递增，不仅体现在外观可见的部位上，也体现在生长着的植物内部构造之中。尽管如此，仍须注意到：长成的植株与胚胎一样，同样是由或多或少有所改变的有核细胞构成的集合体；生长着的植物在形态与大小上的每一种变化，说到底，都不过是构成其躯体的各个细胞在生长和增殖方式上的体现。"
     },
     {
       "id": "c14-p022",
@@ -128,14 +122,8 @@
     {
       "id": "c14-p033",
       "kind": "p",
-      "en": "The cicatricula exhibits no more signs of life than the",
-      "zh": "胚盘所显露出的生命迹象，并不比"
-    },
-    {
-      "id": "c14-p038",
-      "kind": "p",
-      "en": "young plant within the pea. It is in a quiescent state, and its activity must be roused by an external influence. This, in the case of the egg, is simply a certain amount of heat (which is ordinarily furnished by the warmth of the body of the parent), the supply of nourishment being yielded by the matter stored up within the egg itself, in the yolk and white. Under these circumstances, the cicatricula enlarges by the growth and multiplication of its cells, and rapidly extends over the surface of the yolk. Part of it rises up and becomes fashioned into a rude resemblance of the body of a vertebrated animal, in which the head, trunk, and tail gradually become more and more recognizable; while the limbs grow out like buds, at first without much likeness to either legs or wings.",
-      "zh": "豌豆里的幼小植株更多。它处于静息状态，必须由外界因素来唤醒其生命活动。对鸽蛋来说，这一外界因素不过是一定的热量（通常由亲鸟的体温提供），至于营养，则由储存在蛋内蛋黄和蛋白中的物质供给。在这种条件下，胚盘随着细胞的生长和增殖而扩大，并迅速铺展到蛋黄表面。它的一部分隆起，逐渐塑造成脊椎动物躯体的粗略雏形，头部、躯干和尾部愈发清晰可辨；四肢则像嫩芽一样向外萌出，起初既不太像腿，也不太像翅膀。"
+      "en": "The cicatricula exhibits no more signs of life than the young plant within the pea. It is in a quiescent state, and its activity must be roused by an external influence. This, in the case of the egg, is simply a certain amount of heat (which is ordinarily furnished by the warmth of the body of the parent), the supply of nourishment being yielded by the matter stored up within the egg itself, in the yolk and white. Under these circumstances, the cicatricula enlarges by the growth and multiplication of its cells, and rapidly extends over the surface of the yolk. Part of it rises up and becomes fashioned into a rude resemblance of the body of a vertebrated animal, in which the head, trunk, and tail gradually become more and more recognizable; while the limbs grow out like buds, at first without much likeness to either legs or wings.",
+      "zh": "胚盘所显露出的生命迹象，并不比豌豆里的幼小植株更多。它处于静息状态，必须由外界因素来唤醒其生命活动。对鸽蛋来说，这一外界因素不过是一定的热量（通常由亲鸟的体温提供），至于营养，则由储存在蛋内蛋黄和蛋白中的物质供给。在这种条件下，胚盘随着细胞的生长和增殖而扩大，并迅速铺展到蛋黄表面。它的一部分隆起，逐渐塑造成脊椎动物躯体的粗略雏形，头部、躯干和尾部愈发清晰可辨；四肢则像嫩芽一样向外萌出，起初既不太像腿，也不太像翅膀。"
     },
     {
       "id": "c14-p039",
@@ -270,8 +258,8 @@
     {
       "id": "c14-p078",
       "kind": "p",
-      "en": "when examining the great coal-field of South Wales, that each bed of coal is supported by a layer of shale known as under-clay or seat-earth, as shown in Fig. 65. Whatever the number of seams of coal — and in some cases they are very numerous — there is always just the same number of underclays. Moreover these underclays usually contain such bodies as that figured in Fig. 66, which are never found in the roof of the coal. Such objects had long been known to geologists under the name of stigmariæ, but though it was clear they represented some part of a plant, their precise nature long remained an enigma. At length a railway cutting through the Lancashire coal-field exposed half a dozen trees resting upon a seam of coal, but sending their strong roots downwards into the under-clay, where they ramified in all directions and gave off rootlets. It was found by Mr. Binney that these roots were nothing but the well-known stigmariæ, and that the characteristic stigmata, or pits, were not leaf-scars, as had been suggested, but points from which rootlets had been given off. The stigmariæ¹ passed upwards into fluted tree-stems, which are not un-",
-      "zh": "在考察南威尔士大煤田时，每一层煤底下都有一层称为“底黏土”或“座土”的页岩承托着，如图 65 所示。无论煤层有多少——有时层数极多——底黏土的层数总与煤层完全相等。此外，这些底黏土中通常含有图 66 所示的那类构造，而在煤层顶板中却从未见过。地质学家早就将这类东西称为“根座”（stigmariæ）；尽管明知它们代表植物的某一部分，但其确切性质却长期成谜。直到后来，一条穿过兰开夏煤田的铁路路堑，显露出六棵立于煤层之上的古树，它们粗壮的根系向下扎入底黏土，在其中向四面八方分枝，并生出细根。宾尼先生（Mr. Binney）发现，这些根正是人们熟知的根座（stigmariæ），而那些标志性的点痕（stigmata）或凹坑，并非先前有人推测的叶痕，而是细根生出之处。这些根座¹向上过渡为带有纵沟槽的树干，这类树干在"
+      "en": "when examining the great coal-field of South Wales, that each bed of coal is supported by a layer of shale known as under-clay or seat-earth, as shown in Fig. 65. Whatever the number of seams of coal — and in some cases they are very numerous — there is always just the same number of underclays. Moreover these underclays usually contain such bodies as that figured in Fig. 66, which are never found in the roof of the coal. Such objects had long been known to geologists under the name of stigmariæ, but though it was clear they represented some part of a plant, their precise nature long remained an enigma. At length a railway cutting through the Lancashire coal-field exposed half a dozen trees resting upon a seam of coal, but sending their strong roots downwards into the under-clay, where they ramified in all directions and gave off rootlets. It was found by Mr. Binney that these roots were nothing but the well-known stigmariæ, and that the characteristic stigmata, or pits, were not leaf-scars, as had been suggested, but points from which rootlets had been given off. The stigmariæ¹ passed upwards into fluted tree-stems, which are not un- 1 Stigmaria, from στίγμα, stigma, a mark; in allusion to the scars left by the rootlets.",
+      "zh": "在考察南威尔士大煤田时，每一层煤底下都有一层称为“底黏土”或“座土”的页岩承托着，如图 65 所示。无论煤层有多少——有时层数极多——底黏土的层数总与煤层完全相等。此外，这些底黏土中通常含有图 66 所示的那类构造，而在煤层顶板中却从未见过。地质学家早就将这类东西称为“根座”（stigmariæ）；尽管明知它们代表植物的某一部分，但其确切性质却长期成谜。直到后来，一条穿过兰开夏煤田的铁路路堑，显露出六棵立于煤层之上的古树，它们粗壮的根系向下扎入底黏土，在其中向四面八方分枝，并生出细根。宾尼先生（Mr. Binney）发现，这些根正是人们熟知的根座（stigmariæ），而那些标志性的点痕（stigmata）或凹坑，并非先前有人推测的叶痕，而是细根生出之处。这些根座¹向上过渡为带有纵沟槽的树干，这类树干在1 根座（Stigmaria），源自希腊语 στίγμα（stigma），意为“印记”，指细根留下的瘢痕。"
     },
     {
       "id": "c14-p079",
@@ -280,12 +268,6 @@
       "zh": "图 66：似无花果根座（Stigmaria ficoides），一种煤系化石。",
       "fig_num": 66,
       "fig": "images/figures/fig-066.jpg"
-    },
-    {
-      "id": "c14-p081",
-      "kind": "p",
-      "en": "1 Stigmaria, from στίγμα, stigma, a mark; in allusion to the scars left by the rootlets.",
-      "zh": "1 根座（Stigmaria），源自希腊语 στίγμα（stigma），意为“印记”，指细根留下的瘢痕。"
     },
     {
       "id": "c14-p083",
@@ -310,14 +292,8 @@
     {
       "id": "c14-p087",
       "kind": "p",
-      "en": "On attempting to break a mass of coal, it will generally be found that it splits much more readily in certain",
-      "zh": "试着敲开一块煤时，通常会发现它在某些"
-    },
-    {
-      "id": "c14-p088",
-      "kind": "p",
-      "en": "1 Sigillaria, from Lat. sigillum, a seal; the leaf scars resembling the impressions of a seal.",
-      "zh": "1 封印木（Sigillaria），源自拉丁语 sigillum，意为“印章”，因叶痕宛如印章盖出的印记而得名。"
+      "en": "On attempting to break a mass of coal, it will generally be found that it splits much more readily in certain 1 Sigillaria, from Lat. sigillum, a seal; the leaf scars resembling the impressions of a seal.",
+      "zh": "试着敲开一块煤时，通常会发现它在某些1 封印木（Sigillaria），源自拉丁语 sigillum，意为“印章”，因叶痕宛如印章盖出的印记而得名。"
     },
     {
       "id": "c14-p090",
@@ -336,8 +312,8 @@
     {
       "id": "c14-p093",
       "kind": "p",
-      "en": "The dull black substance running along the planes of stratification or bedding of a piece of coal is sometimes called, from its resemblance to charcoal, mineral charcoal, and it is likewise known as mother of coal. This substance is often fibrous, and is made up to a large extent of the remains of stems and leaves. But the constitution of the mass of the coal is very different from that of the mineral charcoal, which indeed forms only thin layers spread out between the laminae of the coal. If a slice of coal, cut so thin as to be partially transparent, is examined under the microscope by light passing through its substance, it will usually present some such appearance as that shown in Fig. 69.¹ This section, which has been taken parallel to the",
-      "zh": "沿煤块层理面分布的暗黑色物质，因其形似木炭，有时被称为“矿物木炭”，亦称“煤母”（mother of coal）。这种物质往往呈纤维状，很大程度上由茎叶残骸构成。然而，煤块主体的构成却与矿物木炭截然不同——后者其实只是夹在煤的纹层之间的一层层薄片。如果将煤切成半透明的薄片，置于显微镜下用透射光观察，通常便会呈现如图 69¹ 所示的景象。这张切片平行于煤的"
+      "en": "The dull black substance running along the planes of stratification or bedding of a piece of coal is sometimes called, from its resemblance to charcoal, mineral charcoal, and it is likewise known as mother of coal. This substance is often fibrous, and is made up to a large extent of the remains of stems and leaves. But the constitution of the mass of the coal is very different from that of the mineral charcoal, which indeed forms only thin layers spread out between the laminae of the coal. If a slice of coal, cut so thin as to be partially transparent, is examined under the microscope by light passing through its substance, it will usually present some such appearance as that shown in Fig. 69.¹ This section, which has been taken parallel to the diameters.",
+      "zh": "沿煤块层理面分布的暗黑色物质，因其形似木炭，有时被称为“矿物木炭”，亦称“煤母”（mother of coal）。这种物质往往呈纤维状，很大程度上由茎叶残骸构成。然而，煤块主体的构成却与矿物木炭截然不同——后者其实只是夹在煤的纹层之间的一层层薄片。如果将煤切成半透明的薄片，置于显微镜下用透射光观察，通常便会呈现如图 69¹ 所示的景象。这张切片平行于煤的倍。"
     },
     {
       "id": "c14-p095",
@@ -346,12 +322,6 @@
       "zh": "图 69：约克郡“贝特贝德”煤层（Better Bed coal）显微切片。放大 25",
       "fig_num": 69,
       "fig": "images/figures/fig-069.jpg"
-    },
-    {
-      "id": "c14-p096",
-      "kind": "p",
-      "en": "diameters.",
-      "zh": "倍。"
     },
     {
       "id": "c14-p097",
@@ -375,7 +345,7 @@
       "id": "c14-p105",
       "kind": "p",
       "en": "But what kind of trees were these ancient inhabitants of the coal-forests, and to what existing plants could they claim kinship? To answer this question it is necessary to turn not to our forest trees, but to such lowly plants as the club-moss or Lycopodium. It may seem almost absurd to compare such different objects as these; for the club-moss is a weak herb, and even in the most favourable conditions does not rise to a height of more than two or three feet, while the lepidodendron must have been a gigantic tree, certainly reaching, in some cases, to a height of a hundred feet. Yet, in the form of their stems, and in the character of their fructification, the resemblance between the two is so striking, that the student is forced to admit that the club-moss is but a miniature edition of the old lepidodendron. But, though the ancient and the modern plants thus differ so much in size, it is curious to note that their spores are of nearly the same dimensions.¹ At first sight, it no doubt seems surprising that objects so minute as the spores and spore-cases of extinct plants allied to the club-moss should form any considerable proportion of those vast masses of coal which occur in beds several feet in thickness, and extend over areas measured in miles. Yet in this case, as in that of the diatoms, the enormous numbers compensate for want of size in the individuals. Clouds of yellow dust, consisting of spores, may be shaken from a branch of club-moss; and the spores of the diminutive species still living are so abundant that they form an article of commerce. The druggist rolls his pills in lycopodium spores; and, by thus coating them with a resinous powder, enables them to roll over the tongue without direct contact with its moist surface. And, before the days of the electric light, the stage-manager was in the habit of using this highly combustible resinous material, under the name of \"vegetable brimstone,\" to produce a blaze of mimic lightning.",
-      "zh": "那么，这些栖息在古代煤炭森林里的树木究竟是什么模样，又可算作现今哪些植物的近亲呢？要回答这个问题，我们不必在如今的森林乔木中寻找答案，而要把目光转向石松（Lycopodium）这样低矮的植物。把两者放在一起比较，乍看之下似乎荒诞不经：石松只是柔弱的草本植物，即便在最适宜的环境里，也长不过两三英尺（不足 1 米）高；而鳞木却曾是参天巨木，某些个体无疑可达百英尺（约 30 米）之高。然而，就茎干的形态与生殖构造的特征而言，两者竟如此相似，令研究者不得不承认：今日的石松不过是远古鳞木的微缩本。尽管古今这两种植物体型如此悬殊，有趣的是，它们的孢子大小却几乎不相上下。¹乍看之下，与石松近缘的灭绝植物所留下的孢子和孢子囊如此微小，竟能在厚达数英尺、范围以英里计的庞大煤层中占到相当可观的比重，这无疑令人惊奇。然而，正如硅藻的情形一样，数量上的浩繁弥补了个体的渺小。轻摇一枝石松，便能抖落阵阵由孢子构成的黄色尘雾；即便现存物种体型如此微小，其孢子之多仍足以成为商品。药剂师常把药丸滚入〔242 · 自然地理学 · 第十四章〕石松孢子之中；借助这层树脂质粉末的包裹，药丸滚过舌头时不致直接触及湿润的舌面。而且在电灯问世之前，舞台监督还常把这种极易燃烧的树脂质材料当作“植物硫黄”使用，制造出耀眼的火光以模拟闪电。"
+      "zh": "那么，这些栖息在古代煤炭森林里的树木究竟是什么模样，又可算作现今哪些植物的近亲呢？要回答这个问题，我们不必在如今的森林乔木中寻找答案，而要把目光转向石松（Lycopodium）这样低矮的植物。把两者放在一起比较，乍看之下似乎荒诞不经：石松只是柔弱的草本植物，即便在最适宜的环境里，也长不过两三英尺（不足 1 米）高；而鳞木却曾是参天巨木，某些个体无疑可达百英尺（约 30 米）之高。然而，就茎干的形态与生殖构造的特征而言，两者竟如此相似，令研究者不得不承认：今日的石松不过是远古鳞木的微缩本。尽管古今这两种植物体型如此悬殊，有趣的是，它们的孢子大小却几乎不相上下。¹乍看之下，与石松近缘的灭绝植物所留下的孢子和孢子囊如此微小，竟能在厚达数英尺、范围以英里计的庞大煤层中占到相当可观的比重，这无疑令人惊奇。然而，正如硅藻的情形一样，数量上的浩繁弥补了个体的渺小。轻摇一枝石松，便能抖落阵阵由孢子构成的黄色尘雾；即便现存物种体型如此微小，其孢子之多仍足以成为商品。药剂师常把药丸滚入石松孢子之中；借助这层树脂质粉末的包裹，药丸滚过舌头时不致直接触及湿润的舌面。而且在电灯问世之前，舞台监督还常把这种极易燃烧的树脂质材料当作“植物硫黄”使用，制造出耀眼的火光以模拟闪电。"
     },
     {
       "id": "c14-p110",
@@ -399,7 +369,7 @@
       "id": "c14-p114",
       "kind": "p",
       "en": "There is, however, a kind of imperfect coal which shows by its texture that it has been formed from wood. So ligneous indeed is its texture that the coal is commonly called lignite. In this country, such coal is found only in insignificant quantity at Bovey Tracey in Devonshire, but in many countries, which are poor in true coal, the lignite occurs in large deposits and is an important fuel. A few years ago, some old timbering in a mine in the Hartz, known to date back about four hundred years, was found to be converted into this lignite or \"brown coal.\" Hence, there can be no doubt that, under certain conditions of decay, wood may be transformed into a coal-like material. Lignite may be regarded as vegetable matter not completely mineralized. Even the ordinary coal of our own country is subject to further alteration, and may become still more removed in characters from its original condition. Thus, in the coal-field of South Wales, a curious change may be traced in passing from one end of the field to the other. In the eastern part, the coal is of the ordinary kind, such as is seen in our scuttles, and is called bituminous coal; towards the middle of the field this passes into semi-bituminous coal, which is a kind of fuel that does not burn with a bright gassy flame, but is valued for feeding the engines of steamers, since it emits but little smoke; finally, in the western part of the coal-field, this steam-coal passes into a substance called anthracite,¹ which is still less inflammable and still more removed from the original form of vegetable matter. Such changes in the character of the coal appear to be closely connected with the disturbance and fracture of the coal seams. Most deposits of coal have been thrown into basin-like shapes, and the beds are often broken up and otherwise disturbed by the injection of igneous rocks and by lateral pressure. In these disturbed regions, the coal has been altered into an anthracitic material. The alteration which has been effected appears to be much like that which takes place when coal is artificially distilled, for the manufacture of ordinary illuminating gas. That part of the coal which contributes to the blaze of a fire is removed, while the coke-like portion is left behind.",
-      "zh": "不过，确实有一种发育尚不完全的煤，其纹理分明显示出它是由木材演变而来的。它的木质纹理如此显著，以致人们通常称之为褐煤（lignite，字面即“木质煤”）。在我国，这类煤炭数量〔244 · 自然地理学 · 第十四章〕微不足道，仅见于德文郡的博维特雷西；但在许多缺乏真正煤炭的国家，褐煤却储量丰厚，是一种重要的燃料。几年前，人们在哈尔茨山区的某座矿井中发现，一批已知已有约四百年历史的旧木支架竟已转化为这种褐煤，即所谓“棕煤”。由此可见，在特定的腐变条件下，木材无疑能够转变成类煤物质。褐煤可视为尚未完全矿化的植物质。即便是我国常见的普通煤炭，也仍会经历进一步的变化，其性质与原始状态相去更远。比如在南威尔士煤田，若从一端穿行至另一端，便能察觉一种耐人寻味的渐变：在东段，是我们煤斗里常见的普通煤炭，称为烟煤；行至中段，它过渡为半烟煤——这种燃料燃烧时不会发出如煤气般明亮的火焰，却因冒烟极少而备受轮船蒸汽机青睐；到了煤田西段，这种蒸汽煤又转变为名为无烟煤（anthracite）¹的物质，它愈发不易点燃，与植物最初的形态也相去最远。煤质的此类变化，似乎与煤层所受的扰动和断裂密切相关。大多数煤层都被褶曲成盆地状，并且常因火成岩的侵入和侧向挤压而破碎、变形。在这些受扰动的区域里，煤炭便变质成了无烟煤类物质。这一变化过程，颇似为了〔第十四章 · 生命物质及其作用 · 245〕制造普通照明煤气而人工干馏煤炭时的情形：煤炭中令火焰明亮燃烧的那部分成分被驱除出去，余下的则是类似焦炭的部分。"
+      "zh": "不过，确实有一种发育尚不完全的煤，其纹理分明显示出它是由木材演变而来的。它的木质纹理如此显著，以致人们通常称之为褐煤（lignite，字面即“木质煤”）。在我国，这类煤炭数量微不足道，仅见于德文郡的博维特雷西；但在许多缺乏真正煤炭的国家，褐煤却储量丰厚，是一种重要的燃料。几年前，人们在哈尔茨山区的某座矿井中发现，一批已知已有约四百年历史的旧木支架竟已转化为这种褐煤，即所谓“棕煤”。由此可见，在特定的腐变条件下，木材无疑能够转变成类煤物质。褐煤可视为尚未完全矿化的植物质。即便是我国常见的普通煤炭，也仍会经历进一步的变化，其性质与原始状态相去更远。比如在南威尔士煤田，若从一端穿行至另一端，便能察觉一种耐人寻味的渐变：在东段，是我们煤斗里常见的普通煤炭，称为烟煤；行至中段，它过渡为半烟煤——这种燃料燃烧时不会发出如煤气般明亮的火焰，却因冒烟极少而备受轮船蒸汽机青睐；到了煤田西段，这种蒸汽煤又转变为名为无烟煤（anthracite）¹的物质，它愈发不易点燃，与植物最初的形态也相去最远。煤质的此类变化，似乎与煤层所受的扰动和断裂密切相关。大多数煤层都被褶曲成盆地状，并且常因火成岩的侵入和侧向挤压而破碎、变形。在这些受扰动的区域里，煤炭便变质成了无烟煤类物质。这一变化过程，颇似为了〔第十四章 · 生命物质及其作用 · 245〕制造普通照明煤气而人工干馏煤炭时的情形：煤炭中令火焰明亮燃烧的那部分成分被驱除出去，余下的则是类似焦炭的部分。"
     },
     {
       "id": "c14-p119",
@@ -440,20 +410,8 @@
     {
       "id": "c14-p126",
       "kind": "p",
-      "en": "Oxygen and",
-      "zh": "氧与"
-    },
-    {
-      "id": "c14-p127",
-      "kind": "p",
-      "en": "Nitrogen.*",
-      "zh": "氮（%）*"
-    },
-    {
-      "id": "c14-p133",
-      "kind": "p",
-      "en": "24.11²",
-      "zh": "24.11²（氧：博维特雷西褐煤，不含氮）"
+      "en": "Oxygen and Nitrogen.* 24.11²",
+      "zh": "氧与氮（%）*24.11²（氧：博维特雷西褐煤，不含氮）"
     },
     {
       "id": "c14-p139",
@@ -522,59 +480,101 @@
   "notes": [
     {
       "term": "约占地球表面五分之三的大洋（第 218 页）",
-      "note": "现代视角：按现代大地测量数据，海洋面积约占地球表面的 71%（约十分之七），高于赫胥黎此处所举的“五分之三”（60%）。"
+      "note": "现代视角：按现代大地测量数据，海洋面积约占地球表面的 71%（约十分之七），高于赫胥黎此处所举的“五分之三”（60%）。",
+      "num": 1,
+      "anchor_pid": "c14-p007",
+      "anchor_match": "海洋"
     },
     {
       "term": "剥蚀溶解与火山排气的补偿（第 219 页）",
-      "note": "现代视角：除下文即将论及的生命固碳与生物沉积外，现代地球科学还揭示了无机循环的补偿机制——在地质时间尺度上，硅酸盐风化与碳酸盐沉淀消耗大气二氧化碳，板块俯冲则将海洋沉积物及挥发性组分重新带回地幔。"
+      "note": "现代视角：除下文即将论及的生命固碳与生物沉积外，现代地球科学还揭示了无机循环的补偿机制——在地质时间尺度上，硅酸盐风化与碳酸盐沉淀消耗大气二氧化碳，板块俯冲则将海洋沉积物及挥发性组分重新带回地幔。",
+      "num": 2,
+      "anchor_pid": "c14-p007",
+      "anchor_match": "219"
     },
     {
       "term": "豌豆种叶“升至地表”（第 221 页）",
-      "note": "现代视角：严格按植物学观察，常见豌豆（Pisum sativum）属于子叶留土型萌发植物，发芽时两片子叶通常留在土下提供养分，仅上胚轴伸长将幼芽顶出地面（菜豆等植物才属子叶出土型）。"
+      "note": "现代视角：严格按植物学观察，常见豌豆（Pisum sativum）属于子叶留土型萌发植物，发芽时两片子叶通常留在土下提供养分，仅上胚轴伸长将幼芽顶出地面（菜豆等植物才属子叶出土型）。",
+      "num": 3,
+      "anchor_pid": "c14-p019",
+      "anchor_match": "升至地表"
     },
     {
       "term": "碳酸气（carbonic acid）",
-      "note": "现代视角：赫胥黎沿用 19 世纪化学习惯，将二氧化碳（CO₂）称为“碳酸气”或“气态碳酸”；现代化学中“碳酸”则专指 CO₂ 溶于水形成的 H₂CO₃。"
+      "note": "现代视角：赫胥黎沿用 19 世纪化学习惯，将二氧化碳（CO₂）称为“碳酸气”或“气态碳酸”；现代化学中“碳酸”则专指 CO₂ 溶于水形成的 H₂CO₃。",
+      "num": 4,
+      "anchor_pid": "c14-p028",
+      "anchor_match": "碳酸气"
     },
     {
       "term": "绿色植物分解碳酸气放出氧气",
-      "note": "现代视角：本段将光合作用简述为“分解碳酸气并释放氧气”。20 世纪中叶的同位素示踪实验证实，光合作用释放的氧气实际上源自水（H₂O）的光解，而非直接来自二氧化碳（CO₂）的分解。"
+      "note": "现代视角：本段将光合作用简述为“分解碳酸气并释放氧气”。20 世纪中叶的同位素示踪实验证实，光合作用释放的氧气实际上源自水（H₂O）的光解，而非直接来自二氧化碳（CO₂）的分解。",
+      "num": 5,
+      "anchor_pid": "c14-p028",
+      "anchor_match": "分解"
     },
     {
       "term": "的黎波里土与比林",
-      "note": "波希米亚的比林今为捷克比利纳（Bílina）。文中所称“的黎波里土”（Tripoli）原指产自北非的黎波里一带的硅质抛光土，而比林等地由硅藻外壳堆积而成的同类沉积物，现代地质学通常称为硅藻土（diatomite）。"
+      "note": "波希米亚的比林今为捷克比利纳（Bílina）。文中所称“的黎波里土”（Tripoli）原指产自北非的黎波里一带的硅质抛光土，而比林等地由硅藻外壳堆积而成的同类沉积物，现代地质学通常称为硅藻土（diatomite）。",
+      "num": 6,
+      "anchor_pid": "c14-p055",
+      "anchor_match": "的黎波里土"
     },
     {
       "term": "维多利亚冰障",
-      "note": "今称罗斯冰架（Ross Ice Shelf），位于南极洲，1841 年由詹姆斯·克拉克·罗斯率领的探险队发现。文中的“挑战者”号远航指英国皇家海军“挑战者”号于 1872—1876 年开展的全球海洋科学考察。"
+      "note": "今称罗斯冰架（Ross Ice Shelf），位于南极洲，1841 年由詹姆斯·克拉克·罗斯率领的探险队发现。文中的“挑战者”号远航指英国皇家海军“挑战者”号于 1872—1876 年开展的全球海洋科学考察。",
+      "num": 7,
+      "anchor_pid": "c14-p060",
+      "anchor_match": "维多利亚冰障"
     },
     {
       "term": "现代视角：硅藻与“细胞膜”",
-      "note": "现代生物学中，硅藻因含叶绿素 a、c 及硅质细胞壁而归入不等鞭毛类（硅藻门），已不再视作狭义的植物。此外，19 世纪文献常将植物细胞外层的纤维素壁称为“细胞膜”（cell-membrane），此处所指实为细胞壁，而非现代意义上由磷脂双分子层构成的质膜。"
+      "note": "现代生物学中，硅藻因含叶绿素 a、c 及硅质细胞壁而归入不等鞭毛类（硅藻门），已不再视作狭义的植物。此外，19 世纪文献常将植物细胞外层的纤维素壁称为“细胞膜”（cell-membrane），此处所指实为细胞壁，而非现代意义上由磷脂双分子层构成的质膜。",
+      "num": 8,
+      "anchor_pid": "c14-p055",
+      "anchor_match": "硅藻"
     },
     {
       "term": "英制长度单位",
-      "note": "本书英制换算：1 英寸 = 2.54 厘米；1 英尺 ≈ 0.305 米；1 英里 ≈ 1.61 公里（如 8 英尺 ≈ 2.4 米，40 英尺 ≈ 12.2 米，50—60 英尺 ≈ 15—18 米）。"
+      "note": "本书英制换算：1 英寸 = 2.54 厘米；1 英尺 ≈ 0.305 米；1 英里 ≈ 1.61 公里（如 8 英尺 ≈ 2.4 米，40 英尺 ≈ 12.2 米，50—60 英尺 ≈ 15—18 米）。",
+      "num": 9,
+      "anchor_pid": "c14-p060",
+      "anchor_match": "英里"
     },
     {
       "term": "“面”（face）与“端”（end）",
-      "note": "对应现代煤岩学中的“面割理”（face cleat，发育较完善、层面平直光亮的主裂面）与“端割理”（butt cleat，又称“副割理”，发育较差、断口较不规则）。"
+      "note": "对应现代煤岩学中的“面割理”（face cleat，发育较完善、层面平直光亮的主裂面）与“端割理”（butt cleat，又称“副割理”，发育较差、断口较不规则）。",
+      "num": 10,
+      "anchor_pid": "c14-p090",
+      "anchor_match": "face"
     },
     {
       "term": "孢子囊（sporangia）与大孢子",
-      "note": "现代视角：现代煤岩学与古植物学研究表明，“贝特贝德”等石炭纪煤层显微切片中的较大黄色圆盘，多为石松类等古植物的厚壁大孢子（压扁的孢子外壁，属大孢子体），而非包裹小孢子的完整孢子囊；其中的微细颗粒则多为小孢子。"
+      "note": "现代视角：现代煤岩学与古植物学研究表明，“贝特贝德”等石炭纪煤层显微切片中的较大黄色圆盘，多为石松类等古植物的厚壁大孢子（压扁的孢子外壁，属大孢子体），而非包裹小孢子的完整孢子囊；其中的微细颗粒则多为小孢子。",
+      "num": 11,
+      "anchor_pid": "c14-p100",
+      "anchor_match": "孢子囊"
     },
     {
       "term": "数十万年（煤系地层年代）",
-      "note": "现代视角：放射性同位素定年法问世之前，赫胥黎仅凭植物堆积速率保守估算煤系地层跨越“数十万年”。现代地质年代测定表明，石炭纪晚期主要成煤期（距今约 3.23 亿至 2.99 亿年）延续两千余万年，仅南威尔士煤系地层本身的沉积跨度便长达数百万至千万年以上。"
+      "note": "现代视角：放射性同位素定年法问世之前，赫胥黎仅凭植物堆积速率保守估算煤系地层跨越“数十万年”。现代地质年代测定表明，石炭纪晚期主要成煤期（距今约 3.23 亿至 2.99 亿年）延续两千余万年，仅南威尔士煤系地层本身的沉积跨度便长达数百万至千万年以上。",
+      "num": 12,
+      "anchor_pid": "c14-p111",
+      "anchor_match": "数十万年"
     },
     {
       "term": "孢子成煤说",
-      "note": "现代视角：赫胥黎据当时对富含孢子的约克郡煤层之观察，推论绝大多数煤主要由孢子与孢子囊构成；现代煤岩学则表明，大多数普通腐植煤的主体实为木质与树皮组织转化而成的镜质组，孢子等壳质组通常仅在烛煤或部分暗煤夹层中占优势。"
+      "note": "现代视角：赫胥黎据当时对富含孢子的约克郡煤层之观察，推论绝大多数煤主要由孢子与孢子囊构成；现代煤岩学则表明，大多数普通腐植煤的主体实为木质与树皮组织转化而成的镜质组，孢子等壳质组通常仅在烛煤或部分暗煤夹层中占优势。",
+      "num": 13,
+      "anchor_pid": "c14-p101",
+      "anchor_match": "绝大"
     },
     {
       "term": "植物与煤炭化学成分表（底本脱漏说明）",
-      "note": "原表（第 245 页）前五行的碳、氢、氧（及氮）含量之和均恰好为 100.00%；末行“南威尔士无烟煤”的碳含量与氧、氮合量在扫描底本中脱漏，仅存氢含量 3.38%，谨依底本阙疑，未予臆补。"
+      "note": "原表（第 245 页）前五行的碳、氢、氧（及氮）含量之和均恰好为 100.00%；末行“南威尔士无烟煤”的碳含量与氧、氮合量在扫描底本中脱漏，仅存氢含量 3.38%，谨依底本阙疑，未予臆补。",
+      "num": 14,
+      "anchor_pid": "c14-p010",
+      "anchor_match": "植物"
     }
   ]
 }

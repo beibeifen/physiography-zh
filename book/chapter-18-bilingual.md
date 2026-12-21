@@ -30,6 +30,8 @@ almost due south, until he again met the sea at the Cape of Good Hope, nearly 6,
 
 几乎一路向正南行进，直到在好望角再次遇见大海；此地距他的出发点直线距离将近 6,000 英里。中国、缅甸、印度、波斯、阿拉伯、阿尔及利亚、摩洛哥以及黄金海岸，全都可以从这片广袤陆地的任何一点出发徒步抵达；而这片陆地最长的跨度——从非洲西海岸至白令海峡——大约有 15,000 英里（约 24,140 公里）。
 
+![图 90：不列颠群岛周围海底隆起 100 浔后的示意图。浅阴影部分表示届时将露为陆地的区域；同一比例尺下，这个小方框 □ 代表 1,000 平方英里，借此可推知这片区域的范围。](../docs/images/figures/fig-090.jpg)
+
 > Fig. 90. — Map showing the effect of an upheaval of the sea-bottom around the British Isles, to the extent of 100 fathoms. The half-shade represents the area which would then become dry land; the extent of this area is indicated by the fact that 1,000 square miles on the same scale is represented by this square □
 >
 > 图 90：不列颠群岛周围海底隆起 100 浔后的示意图。浅阴影部分表示届时将露为陆地的区域；同一比例尺下，这个小方框 □ 代表 1,000 平方英里，借此可推知这片区域的范围。
@@ -50,19 +52,15 @@ At the western end, this highland zone is narrow and not very high, and, as the 
 
 在西端，这条高地带狭窄而不甚高峻，即比利牛斯山脉，将法国与西班牙分隔开来；紧随其后的是更为宽阔高耸的阿尔卑斯山系，它在此分叉，将匈牙利平原环抱其中；随后继续向东延伸，依次为巴尔干山脉、小亚细亚群山，以及亚美尼亚和高加索诸山。波斯和俾路支的高地将后者与兴都库什山脉衔接起来；越过兴都库什山脉后，高地向四周铺展开来，形成一片巨大的半月形高地，其南缘与东缘的陡崖由喜马拉雅山脉及其延入中国境内的诸山脉构成，北缘与西缘的陡崖则由天山山脉和阿尔泰山脉组成。两缘之间是地势略低、但海拔依然颇高的高原；这片亚洲东部高地的面积，大概不下于大不列颠的二十五倍。
 
-To the north of this great mountain system, there is an enormous plain, which stretches through northern Eurasia to the Arctic Ocean. It commences in Europe, in what are called the Netherlands, or the Low Countries; or rather, its beginning may be traced in the flat districts of our eastern counties, for Britain, as already explained, is but an extension of north-western Europe. Thence it is continued by the great North-German plain, which stretches across Europe to Russia, where its continuity is broken by the low range of the Ural mountains; but only to be renewed, on their eastern side, by the vast plains of Siberia. To the south of the east-and-west mountain-system of Eurasia, there is no similar plain; and the mountains come down much nearer to the sea on the south, than on the north, side. In fact, the great line of elevation does not traverse the middle of the continent, so as to divide it into two equal halves, one lying on the north and the other on the south; but it runs very much nearer to the southern than to the northern shores, of the continent. As a consequence of this arrangement, a section taken across Eurasia from south to north would show — first a short slope rising rather abruptly from the sea to the top of the mountains; and then, on the other side of the ridge, a very long slope, running gradually down to the sea-level in the north. This kind of relief is illustrated, though exaggerated, in the contour given in Fig. 92, where a represents a section across India culminating in the Himalayas, b; at d, the section runs across another range called the Kuenlun, which has a general direction parallel to the Himalayas. Between these two mountain-chains is the elevated plateau or table-land of Tibet c; at e the Altai mountains are crossed, the land between the two ridges d, e, representing the plains of S
+To the north of this great mountain system, there is an enormous plain, which stretches through northern Eurasia to the Arctic Ocean. It commences in Europe, in what are called the Netherlands, or the Low Countries; or rather, its beginning may be traced in the flat districts of our eastern counties, for Britain, as already explained, is but an extension of north-western Europe. Thence it is continued by the great North-German plain, which stretches across Europe to Russia, where its continuity is broken by the low range of the Ural mountains; but only to be renewed, on their eastern side, by the vast plains of Siberia. To the south of the east-and-west mountain-system of Eurasia, there is no similar plain; and the mountains come down much nearer to the sea on the south, than on the north, side. In fact, the great line of elevation does not traverse the middle of the continent, so as to divide it into two equal halves, one lying on the north and the other on the south; but it runs very much nearer to the southern than to the northern shores, of the continent. As a consequence of this arrangement, a section taken across Eurasia from south to north would show — first a short slope rising rather abruptly from the sea to the top of the mountains; and then, on the other side of the ridge, a very long slope, running gradually down to the sea-level in the north. This kind of relief is illustrated, though exaggerated, in the contour given in Fig. 92, where a represents a section across India culminating in the Himalayas, b; at d, the section runs across another range called the Kuenlun, which has a general direction parallel to the Himalayas. Between these two mountain-chains is the elevated plateau or table-land of Tibet c; at e the Altai mountains are crossed, the land between the two ridges d, e, representing the plains of Mongolia and the desert of Gobi; and then, from the Altai range, the section is continued across the vast Siberian plains to the northern sea.
 
-在这个宏大山系的北侧，铺展着一片辽阔无垠的大平原，纵贯欧亚大陆北部，直抵北冰洋。它起自欧洲的尼德兰（又称低地国家）；或者更确切地说，其发端还可追溯至我国东部各郡的平坦地带——因为正如前文所言，大不列颠不过是欧洲西北部的延伸。由此向东，它延展为宽广的北德平原，横越欧洲直达俄罗斯；在那里，低矮的乌拉尔山脉虽打断了它的连续性，但到了山脉以东，它又重现为辽阔的西伯利亚平原。然而，在欧亚大陆这一东西向山系的南侧，却并无类似的平原；南侧的山脉远比北侧更逼近海岸。事实上，这条宏伟的隆起轴线并非横贯大陆正中，将欧亚大陆平分为南北两半；相反，它的走向远更贴近南部较之大陆北岸更为接近。正因如此，自南向北横切欧亚大陆作一剖面，便会呈现出：先是一段较短的斜坡，自海面相当陡峭地抬升至山巅；随后越过山脊，另一侧则是一段极为漫长的斜坡，缓缓降至北方的海平面。图 92 所绘的轮廓线虽有所夸张，却清晰地展现了这种地势起伏：其中 a 代表横贯印度、直抵喜马拉雅山脉（b）巅顶的剖面；在 d 处，剖面穿过另一条名为昆仑的山脉，其大体走向与喜马拉雅山脉平行。夹在这两条山链之间的，是高耸的西藏高原（或称台地）c；在 e 处，剖面跨越阿尔泰山脉；两条山脊 d 与 e 之间的地带，则代表着S（南）
+在这个宏大山系的北侧，铺展着一片辽阔无垠的大平原，纵贯欧亚大陆北部，直抵北冰洋。它起自欧洲的尼德兰（又称低地国家）；或者更确切地说，其发端还可追溯至我国东部各郡的平坦地带——因为正如前文所言，大不列颠不过是欧洲西北部的延伸。由此向东，它延展为宽广的北德平原，横越欧洲直达俄罗斯；在那里，低矮的乌拉尔山脉虽打断了它的连续性，但到了山脉以东，它又重现为辽阔的西伯利亚平原。然而，在欧亚大陆这一东西向山系的南侧，却并无类似的平原；南侧的山脉远比北侧更逼近海岸。事实上，这条宏伟的隆起轴线并非横贯大陆正中，将欧亚大陆平分为南北两半；相反，它的走向远更贴近南部较之大陆北岸更为接近。正因如此，自南向北横切欧亚大陆作一剖面，便会呈现出：先是一段较短的斜坡，自海面相当陡峭地抬升至山巅；随后越过山脊，另一侧则是一段极为漫长的斜坡，缓缓降至北方的海平面。图 92 所绘的轮廓线虽有所夸张，却清晰地展现了这种地势起伏：其中 a 代表横贯印度、直抵喜马拉雅山脉（b）巅顶的剖面；在 d 处，剖面穿过另一条名为昆仑的山脉，其大体走向与喜马拉雅山脉平行。夹在这两条山链之间的，是高耸的西藏高原（或称台地）c；在 e 处，剖面跨越阿尔泰山脉；两条山脊 d 与 e 之间的地带，则代表着蒙古平原与戈壁沙漠；此后，剖面自阿尔泰山脉继续延伸，横穿广袤的西伯利亚平原，直抵北方的海洋。
 
 ![图 92：欧亚大陆示意剖面图](../docs/images/figures/fig-092.jpg)
 
 > Fig. 92. — Diagrammatic section across Eurasia
 >
 > 图 92：欧亚大陆示意剖面图
-
-Mongolia and the desert of Gobi; and then, from the Altai range, the section is continued across the vast Siberian plains to the northern sea.
-
-蒙古平原与戈壁沙漠；此后，剖面自阿尔泰山脉继续延伸，横穿广袤的西伯利亚平原，直抵北方的海洋。
 
 It is in Eurasia that the highest land in the world is to be found. The loftiest known peak is that of Mount Everest, in the Himalayas, which rises to a height of 29,000 feet, or about 5½ miles above sea-level. And several other mountains in the same range attain to nearly as great altitudes; thus Kanchinjanga reaches the height of 28,178 feet, and Doulagiri that of about 27,000 feet.
 
@@ -176,7 +174,7 @@ It has been calculated that of the entire surface of the earth, 144,500,000 squa
 
 Again, it may be observed that the land and water are not uniformly distributed, so as to preserve the same proportions in all parts of the world. The northern parts evidently contain much more land than water, while the southern parts contain much more water than land. There is, in fact, about three times as much land in the northern half of the world as in the southern half. Fig. 96 represents that half of the world which contains the greatest amount of land, and Fig. 97 the other half, which contains the greatest proportion of water.
 
-此外还可以看出，海陆分布并不均匀，并非世界各地都保持着相同的比例。地球北半部的陆地显然远多于水域，而〔316 自然地理学 · 第十八章〕南半部则水域远多于陆地。事实上，北半球的陆地面积约为南半球的三倍。图 96 绘出陆地面积最大的那一半地球，图 97 则绘出另一半，即水域占比最大的那一半。
+此外还可以看出，海陆分布并不均匀，并非世界各地都保持着相同的比例。地球北半部的陆地显然远多于水域，而南半部则水域远多于陆地。事实上，北半球的陆地面积约为南半球的三倍。图 96 绘出陆地面积最大的那一半地球，图 97 则绘出另一半，即水域占比最大的那一半。
 
 
 ## 原著脚注

@@ -44,23 +44,21 @@ sometimes indeed, though but rarely, they are altogether absent, and the face of
 
 ［第二十一章 太阳 · 第 363 页］有时（尽管极为罕见），它们甚至会完全绝迹，那时的日面便显得纯净无瑕。倘若日复一日地观测这些黑子，就会看见它们缓缓横越日面，并且全部沿着同一地球（图 118 标注）
 
+![图 118：太阳与地球的大小对比。制版雕刻时，代表地球的小圆圈刻得略大了些。若要按比例表现真实的日地距离，这两个图形应相距约 27 英尺（约 8.2 米）。](../docs/images/figures/fig-118.jpg)
+
 > Fig. 118.— Comparative sizes of the sun and the earth. In the course of engraving, the circle representing the earth has become a little too large. In order to represent the true distance of the earth from the sun, the two figures ought to be about twenty-seven feet apart.
 >
 > 图 118：太阳与地球的大小对比。制版雕刻时，代表地球的小圆圈刻得略大了些。若要按比例表现真实的日地距离，这两个图形应相距约 27 英尺（约 8.2 米）。
 
-direction from the eastern edge or limb, towards the western side, and completing the march in about fourteen days. A fortnight afterwards, some of the very same spots which were lost may possibly reappear on the eastern edge, though altered in shape. This regular movement of the spots teaches us that the sun rotates on its axis, and thus resembles the earth. One rotation of the sun is accomplished in about twenty-six of our days.¹ From the different forms which the same spot appears to assume, in passing across the disc, it may be inferred that the shape of the sun is spherical; an inference which has been abundantly corroborated by other observations. A given spot, when near to the margin of the disc, is fore-
+direction from the eastern edge or limb, towards the western side, and completing the march in about fourteen days. A fortnight afterwards, some of the very same spots which were lost may possibly reappear on the eastern edge, though altered in shape. This regular movement of the spots teaches us that the sun rotates on its axis, and thus resembles the earth. One rotation of the sun is accomplished in about twenty-six of our days.¹ From the different forms which the same spot appears to assume, in passing across the disc, it may be inferred that the shape of the sun is spherical; an inference which has been abundantly corroborated by other observations. A given spot, when near to the margin of the disc, is fore- shortened, and presents quite a different appearance from that which it shows when in full view near the centre of the disc. Fig. 119 is a central view of a great sun-spot which appeared in 1865.
 
-方向，自东侧边缘（即日轮东缘）向西侧移动，大约历时十四天走完全程。再过两星期，先前消失的那批黑子中，有些或许还会重新出现在东侧边缘，只是形状已有所改变。黑子的这种规律性运动表明，太阳像地球一样绕自身的轴线自转。太阳自转一周，约需二十六个地球日。¹从同一颗黑子在横越日面过程中所呈现的种种形态，还可推断太阳是一个球体；这一推论也已得到其他大量观测的充分印证。任何一颗黑子靠近盘面边缘时，都会因透视而显得
+方向，自东侧边缘（即日轮东缘）向西侧移动，大约历时十四天走完全程。再过两星期，先前消失的那批黑子中，有些或许还会重新出现在东侧边缘，只是形状已有所改变。黑子的这种规律性运动表明，太阳像地球一样绕自身的轴线自转。太阳自转一周，约需二十六个地球日。¹从同一颗黑子在横越日面过程中所呈现的种种形态，还可推断太阳是一个球体；这一推论也已得到其他大量观测的充分印证。任何一颗黑子靠近盘面边缘时，都会因透视而显得缩短，其外观与位于日面中央、显露全貌时所呈现的模样截然不同。图 119 展示的正是 1865 年出现的一颗大黑子位于日面中央时的形态。
 
 ![图 119：1865 年大黑子于 10 月 14 日呈现的形态（豪利特）。](../docs/images/figures/fig-119.jpg)
 
 > Fig. 119.— The great sun-spot of 1865 as it appeared on Oct. 14. (Howlett).
 >
 > 图 119：1865 年大黑子于 10 月 14 日呈现的形态（豪利特）。
-
-shortened, and presents quite a different appearance from that which it shows when in full view near the centre of the disc. Fig. 119 is a central view of a great sun-spot which appeared in 1865.
-
-缩短，其外观与位于日面中央、显露全貌时所呈现的模样截然不同。图 119 展示的正是 1865 年出现的一颗大黑子位于日面中央时的形态。
 
 If the spots always travelled across the disc in straight lines parallel to the sun's equator, it would obviously indicate that the sun revolved in an upright position; that is, with its axis perpendicular to the plane of the earth's orbit. But, as a matter of fact, the spots travel in this direction only at certain seasons, and, at other times of the year, they may be seen moving in curved lines; the direction of the curve being sometimes towards the north, and sometimes towards the south. This change of direction is represented, though very much exaggerated, in Fig. 120; where the first figure indicates the apparent direction of movement in March, the second in June, the third in September, and the fourth in December. These varying directions of the paths of the spots at different periods are easily explained by supposing that the sun's axis is not perpendicular, but is oblique to the plane of the ecliptic; so that, sometimes, the sun's axis is inclined towards us, and, at other times, is directed from us. The rotation of the sun therefore takes place, like the rotation of the earth, around an inclined axis. The inclination of the sun's axis, however, is very much less than that of the earth's axis; being, in fact, only about 7½° from the vertical.
 
@@ -114,23 +112,15 @@ Without entering into a close description of this method, which has been applied
 
 这一方法在太阳观测中已取得如此卓著的成效；此处无需细述其原理，只需指出：让一束阳光穿过暗室墙壁上的小孔，再穿过一块三棱玻璃棱镜——形似枝形吊灯上的玻璃垂饰——这束光便不会仍作一斑白光投落，而是偏离原有路径，散展成一条宽阔的色带，呈现出彩虹的全部色彩。这条彩色光带称为光谱。图 122 展示了这样一束光的路径，其中 A 为供光线射入的狭缝，C 为棱镜的横截面：光束并未化作白光落在 B 处，而是偏离原有路径，展宽成一条色彩纷呈的光带 DE，一端为红，另一端为紫。
 
-On closely examining the spectrum of the sun, which has thus been formed through a narrow slit, it is found to be crossed by a multitude of fine dark lines, which are indeed so many spaces in the bright band. A spectrum obtained from an ordinary gas-flame, or from the electric light, differs from the solar spectrum by being destitute of these dark lines; the light of the flame being unbroken from end to end. But, if certain gases or vapours, such as hydrogen or sodium-vapour, be burnt in the path of the artificial light, lines are immediately produced in the spectrum. If the temperature of the substance which produces the lines be lower than that of the substance which gives the continuous spectrum, the lines will appear dark; if the temperature be higher, the lines appear bright. Lines produced in this way have a definite position in the spectrum, so that the same chemical element, under the same circumstances, always gives the same set of lines. It is plain, therefore, that, by observing the position of the lines in the solar spectrum,
+On closely examining the spectrum of the sun, which has thus been formed through a narrow slit, it is found to be crossed by a multitude of fine dark lines, which are indeed so many spaces in the bright band. A spectrum obtained from an ordinary gas-flame, or from the electric light, differs from the solar spectrum by being destitute of these dark lines; the light of the flame being unbroken from end to end. But, if certain gases or vapours, such as hydrogen or sodium-vapour, be burnt in the path of the artificial light, lines are immediately produced in the spectrum. If the temperature of the substance which produces the lines be lower than that of the substance which gives the continuous spectrum, the lines will appear dark; if the temperature be higher, the lines appear bright. Lines produced in this way have a definite position in the spectrum, so that the same chemical element, under the same circumstances, always gives the same set of lines. It is plain, therefore, that, by observing the position of the lines in the solar spectrum, and comparing them with the lines which are produced by the combustion of various terrestrial elements, the presence or absence of such elements in the sun may be inferred. For the examination of the spectrum, special instruments, called spectroscopes, are employed; and the method of research itself, which was suggested and worked out by Profs. Bunsen and Kirchhoff, is known as spectrum analysis.
 
-仔细观察这样穿过狭缝形成的太阳光谱，就会发现其中横截着无数纤细的暗线，它们实际上就是明亮光带中的一道道空隙。由寻常煤气火焰或电光所得的光谱，与太阳光谱的不同之处在于并无这些暗线；火焰发出的光从一端到另一端连续不断。但是，倘若在人造光的传播路径上燃烧某些气体或蒸气，例如氢气或钠蒸气，光谱中便会立刻产生谱线。倘若产生谱线的物质温度低于发出连续光谱的物质，谱线便呈暗色；若前者温度更高，谱线便呈亮色。以此法产生的谱线在光谱中各有固定位置，因此同一种化学元素在相同条件下，总是产生同一组谱线。由此显而易见，只要观察太阳光谱中各条谱线的位置，
+仔细观察这样穿过狭缝形成的太阳光谱，就会发现其中横截着无数纤细的暗线，它们实际上就是明亮光带中的一道道空隙。由寻常煤气火焰或电光所得的光谱，与太阳光谱的不同之处在于并无这些暗线；火焰发出的光从一端到另一端连续不断。但是，倘若在人造光的传播路径上燃烧某些气体或蒸气，例如氢气或钠蒸气，光谱中便会立刻产生谱线。倘若产生谱线的物质温度低于发出连续光谱的物质，谱线便呈暗色；若前者温度更高，谱线便呈亮色。以此法产生的谱线在光谱中各有固定位置，因此同一种化学元素在相同条件下，总是产生同一组谱线。由此显而易见，只要观察太阳光谱中各条谱线的位置，并将其与地球上各种元素燃烧所产生的谱线加以对照，便可推断太阳上是否含有这些元素。检验光谱须使用专门的仪器，称为分光镜；而这种由本生教授与基尔霍夫教授提出并完善的研究方法本身，则称为光谱分析。
 
 ![图 122：太阳光谱的形成。](../docs/images/figures/fig-122.jpg)
 
 > Fig. 122. — Formation of the solar spectrum.
 >
 > 图 122：太阳光谱的形成。
-
-B B
-
-B B（原书页脚印张号）
-
-and comparing them with the lines which are produced by the combustion of various terrestrial elements, the presence or absence of such elements in the sun may be inferred. For the examination of the spectrum, special instruments, called spectroscopes, are employed; and the method of research itself, which was suggested and worked out by Profs. Bunsen and Kirchhoff, is known as spectrum analysis.
-
-并将其与地球上各种元素燃烧所产生的谱线加以对照，便可推断太阳上是否含有这些元素。检验光谱须使用专门的仪器，称为分光镜；而这种由本生教授与基尔霍夫教授提出并完善的研究方法本身，则称为光谱分析。
 
 By means of spectrum analysis, it has been found that the sun contains a large number of elements, including hydrogen, sodium, lithium, calcium, barium, magnesium, zinc, iron, manganese, nickel, cobalt, chromium, titanium, aluminium, and copper.¹
 
@@ -160,13 +150,9 @@ Everything upon the earth's surface is subject to terrestrial gravity. Every par
 
 地球表面的一切物体都受地球重力支配。水的每一微粒都趋向于落向地心，海洋之水因此被束缚于地表，形成一层包覆全球的水层。然而，在海水如此附着于地球的同时，它也受到宇宙中所有其他天体的吸引。由于水的微粒可以自由移动，在其他条件相同的情况下，任一给定微粒的位置——进而整个海洋表面的形状——必然取决于所有这些引力的平衡。地球之外的大多数天体距离太过遥远，其影响微乎其微，无从察觉；但太阳与月球则不然。它们各自都会将地球朝向自己一侧的海水拉离固体地球，同时又将固体地球拉离背向自己一侧的海水。
 
-In any parallel of latitude, which traverses nothing but
+In any parallel of latitude, which traverses nothing but sea, the contour of the latter, if left to the attraction of the earth alone, will be, sensibly, a circle. Now suppose the sun or the moon to come to any meridian of that parallel, then the attraction of these bodies will convert the contour of the ocean into an ellipse, of which the long diameter will pass through the meridian in question, and that 180° from it; while the short diameter will traverse meridians at 90° from these two.
 
-在任何一条只横贯
-
-sea, the contour of the latter, if left to the attraction of the earth alone, will be, sensibly, a circle. Now suppose the sun or the moon to come to any meridian of that parallel, then the attraction of these bodies will convert the contour of the ocean into an ellipse, of which the long diameter will pass through the meridian in question, and that 180° from it; while the short diameter will traverse meridians at 90° from these two.
-
-海洋的纬线圈上，倘若仅受地球自身引力作用，海面轮廓在可察觉的程度上便是圆形。现在假设太阳或月球来到这条纬线的某一条经线上空，那么其引力就会把海洋的轮廓拉成一个椭圆：椭圆的长径会穿过该条经线以及与之相距 180° 的那条经线，而短径则会穿过与这两条经线各相距 90° 的经线。
+在任何一条只横贯海洋的纬线圈上，倘若仅受地球自身引力作用，海面轮廓在可察觉的程度上便是圆形。现在假设太阳或月球来到这条纬线的某一条经线上空，那么其引力就会把海洋的轮廓拉成一个椭圆：椭圆的长径会穿过该条经线以及与之相距 180° 的那条经线，而短径则会穿过与这两条经线各相距 90° 的经线。
 
 If, before the intervention of the sun or moon, the water were everywhere of the same depth, it would now be deepest at the two meridians, 0° and 180°; and shallowest at 90° and 270°. In other words, it would be high water at the former, and low water at the latter meridians.
 
@@ -247,9 +233,9 @@ And thus we reach, at last, the goal of our inquiry. At the furthest point to wh
 1. **日地距离与太阳尺度**：现代视角：书中引用的 19 世纪晚期测定值（日地平均距离 91,430,000 英里 ≈ 1.471 亿千米，太阳直径约 852,900 英里 ≈ 137.3 万千米，约为地球直径的 107 倍多、体积的 125 万余倍）略偏小。现代精确测定日地平均距离（1 天文单位）为 149,597,870.7 千米（约 9296 万英里），太阳直径约 139.27 万千米（约 86.54 万英里），约为地球直径的 109 倍，体积约为地球的 130 万倍。
 2. **太阳自转周期与自转轴倾角**：现代视角：书中所述约 26 天为恒星自转周期，约 28 天为受地球公转影响的会合自转周期；现代观测表明，太阳并非刚体，而是呈“较差自转”——赤道附近恒星周期约 25 天（会合周期约 27 天），随纬度升高而变慢，高纬度地区可达 34 天以上。另太阳自转轴偏离黄道面法线的倾角，现代测定约为 7.25°（书中作约 7.5°）。
 3. **半便士硬币与阿姆斯特朗炮**：维多利亚时期英国铜质半便士硬币（halfpenny）直径约为 1 英寸（2.54 厘米），文中以此作为测算太阳视大小的直观教具。100 磅阿姆斯特朗炮（Armstrong 100-pounder）为 19 世纪中叶英国研制的重型后膛线膛炮，因发射重约 100 磅（约 45.4 千克）的炮弹而得名。
-4. **太阳黑子与太阳大气结构（c21-p039、c21-p042、c21-p046、c21-p055）**：现代视角：太阳黑子并非白炽云层中的凹穴，而是强磁场抑制对流形成的低温暗区（约 3,500—4,500 K，低于光球层约 5,800 K），表面“斑驳纹理”实为对流米粒组织；色球层上方的日冕温度高达百万开尔文以上，远高于光球层，并非较冷的氢气包层。此外，黑子观测直接证实的是太阳自转，而太阳在空间中的自行运动需借恒星自行与视向速度测定。
-5. **英里换算与日地距离（c21-p053、c21-p056）**：1 英里 ≈ 1.609 千米，故 70,000 英里 ≈ 11.3 万千米，9,100 万英里 ≈ 1.46 亿千米。现代视角：受限于 19 世纪 70 年代的太阳视差测量值，本书日地距离偏小；现代精确测定为 1 天文单位 = 149,597,870.7 千米（约 9,296 万英里）。
-6. **赤道与两极的重量差异（c21-p072）**：1 磅 ≈ 0.454 千克。现代视角：物体在赤道所测视重较两极减小约 0.5%，除地球扁球体形状使赤道距地心较远外，更主要的贡献其实来自地球自转产生的离心效应（约占三分之二）。
+4. **太阳黑子与太阳大气结构**：现代视角：太阳黑子并非白炽云层中的凹穴，而是强磁场抑制对流形成的低温暗区（约 3,500—4,500 K，低于光球层约 5,800 K），表面“斑驳纹理”实为对流米粒组织；色球层上方的日冕温度高达百万开尔文以上，远高于光球层，并非较冷的氢气包层。此外，黑子观测直接证实的是太阳自转，而太阳在空间中的自行运动需借恒星自行与视向速度测定。
+5. **英里换算与日地距离**：1 英里 ≈ 1.609 千米，故 70,000 英里 ≈ 11.3 万千米，9,100 万英里 ≈ 1.46 亿千米。现代视角：受限于 19 世纪 70 年代的太阳视差测量值，本书日地距离偏小；现代精确测定为 1 天文单位 = 149,597,870.7 千米（约 9,296 万英里）。
+6. **赤道与两极的重量差异**：1 磅 ≈ 0.454 千克。现代视角：物体在赤道所测视重较两极减小约 0.5%，除地球扁球体形状使赤道距地心较远外，更主要的贡献其实来自地球自转产生的离心效应（约占三分之二）。
 7. **已知有 182 颗称为“行星”的天体**：现代视角：1877年10月所计的 182 颗天体，包括当时已知的八颗大行星（水星、金星、地球、火星、木星、土星、天王星、海王星）及 174 颗小行星（minor planets，当时亦统称行星）。按国际天文学联合会 2006年定义，太阳系现有八颗行星、若干矮行星及逾百万颗已编目小行星与小天体。
 8. **太阴潮波高约两英尺半、太阳潮波高约一英尺**：单位换算：1 英尺 ≈ 0.305 米；2.5 英尺 ≈ 0.76 米。现代视角：依静态平衡潮理论（忽略地球弹性形变与海水自引力）计算，开阔大洋中太阴潮高低差约为 0.54 米（约 1.8 英尺），太阳潮约为 0.25 米（约 0.8 英尺）；实际大洋潮汐受海底地形、科里奥利力与海盆共振支配，各地潮差悬殊。
 9. **气候变迁完全取决于与太阳之间不断变化的关系**：现代视角：地球轨道要素变化（即米兰科维奇旋回，19 世纪末的克罗尔假说为其先声）确实主导了第四纪冰期—间冰期旋回；但在更长地质尺度上，板块构造与洋流通道变迁、大气温室气体（如二氧化碳）浓度波动、冰雪反照率反馈及太阳光度演化等，同样是驱动气候巨变的关键因素。

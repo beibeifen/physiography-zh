@@ -2,7 +2,7 @@
   "number": 20,
   "en_title": "The Movements of the Earth",
   "zh_title": "地球的运动",
-  "paragraph_count": 49,
+  "paragraph_count": 47,
   "zh_chars": 9177,
   "paragraphs": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "c20-p006",
       "kind": "p",
-      "en": "If the earth now began to rotate, what would happen would depend upon the direction of the imaginary line, or axis, round which it turned. The axis coincides with the earth's polar diameter, and the points on the surface which were described in the last chapter as the earth's poles are the extremities of this imaginary line. Suppose, first, that the axis coincided with a prolonged radius of the sun, as in the first diagram in Fig. 111, where the axis is represented by a thick line, and the sun, which must be supposed to be at a very great distance, is represented by a small circle. Then, it is clear, that the same half of the earth would always be turned towards the sun; and the only effect of the twirling round would be to modify the direction of the winds, in a manner which will be explained presently. But now suppose",
-      "zh": "倘若地球此时开始自转，随后会发生什么，就取决于它绕着旋转的那条假想直线——也就是地轴——的方向。地轴与地球的极直径重合，上一章所讲的地表两极，正是这条假想直线的两端。首先，设想地轴与太阳某条延伸出去的半径相重合，如同图 111 的第一幅示意图所示：图中以粗线表示地轴，以一个小圆圈表示太阳——当然，必须设想太阳实际上远在极其遥远之处。这样一来，显然地球始终还是同一半朝向太阳；如此不停打转的唯一作用，不过是改变风向，其具体方式下文便会说明。但是，现在不妨设想"
+      "en": "If the earth now began to rotate, what would happen would depend upon the direction of the imaginary line, or axis, round which it turned. The axis coincides with the earth's polar diameter, and the points on the surface which were described in the last chapter as the earth's poles are the extremities of this imaginary line. Suppose, first, that the axis coincided with a prolonged radius of the sun, as in the first diagram in Fig. 111, where the axis is represented by a thick line, and the sun, which must be supposed to be at a very great distance, is represented by a small circle. Then, it is clear, that the same half of the earth would always be turned towards the sun; and the only effect of the twirling round would be to modify the direction of the winds, in a manner which will be explained presently. But now suppose that the axis were perpendicular to a prolonged radius of the sun, as represented in the second diagram: then the rotation of the earth would bring different parts of the surface, in succession, towards the sun, and they would thus become, in turn, illuminated and warmed. In fact, the rotation would produce the alternation of day and night; and the days and nights would be equal all over the world, and at all times.",
+      "zh": "倘若地球此时开始自转，随后会发生什么，就取决于它绕着旋转的那条假想直线——也就是地轴——的方向。地轴与地球的极直径重合，上一章所讲的地表两极，正是这条假想直线的两端。首先，设想地轴与太阳某条延伸出去的半径相重合，如同图 111 的第一幅示意图所示：图中以粗线表示地轴，以一个小圆圈表示太阳——当然，必须设想太阳实际上远在极其遥远之处。这样一来，显然地球始终还是同一半朝向太阳；如此不停打转的唯一作用，不过是改变风向，其具体方式下文便会说明。但是，现在不妨设想地轴垂直于太阳的一条延伸半径，正如第二幅示意图所示：那么地球自转就会使地表的不同部分依次转向太阳，从而轮流受到光照、获得温暖。事实上，自转会产生昼夜交替；而且无论何时何地，全球的白昼与黑夜都将一样长。"
     },
     {
       "id": "c20-p010",
@@ -42,12 +42,6 @@
       "zh": "图 111：说明地轴相对太阳位置变化所产生影响的示意图。",
       "fig_num": 111,
       "fig": "images/figures/fig-111.jpg"
-    },
-    {
-      "id": "c20-p011",
-      "kind": "p",
-      "en": "that the axis were perpendicular to a prolonged radius of the sun, as represented in the second diagram: then the rotation of the earth would bring different parts of the surface, in succession, towards the sun, and they would thus become, in turn, illuminated and warmed. In fact, the rotation would produce the alternation of day and night; and the days and nights would be equal all over the world, and at all times.",
-      "zh": "地轴垂直于太阳的一条延伸半径，正如第二幅示意图所示：那么地球自转就会使地表的不同部分依次转向太阳，从而轮流受到光照、获得温暖。事实上，自转会产生昼夜交替；而且无论何时何地，全球的白昼与黑夜都将一样长。"
     },
     {
       "id": "c20-p014",
@@ -294,8 +288,8 @@
     {
       "id": "c20-p136",
       "kind": "p",
-      "en": "These zones are distinguished, as has just been explained, by their differences of climate. The principal factor in the formation of climate is, of course, solar heat; the climate of any place depending, primarily, on the lengths of the days and nights, and on the relative duration of the seasons. But climate is also greatly affected by the nature of the surface, whether it be land or water. Water parts with its heat much more slowly than the land does, and it thus retains a store which serves to equalize the temperature. On land again, the climate depends, to a very great extent, on the altitude. In fact, on ascending a high mountain, from a plain in a hot country, the traveller meets with changes in the character of the animal and vegetable life, which are similar to those changes which may be observed in passing from low to high latitudes. Even within the tropical",
-      "zh": "正如方才所解释的，区分这些地带的依据在于其气候差异。决定气候的首要因素当然是太阳热量；任何一地的气候，首先取决于昼夜的长短以及四季相对持续的时间。不过，气候还深受地表性质的影响，即地表究竟是陆地还是水域。水体散热比陆地慢得多，因此能够蓄存一部分热量，从而起到调匀气温的作用。而在陆地上，气候还在很大程度上取决于海拔高度。事实上，旅行者若从炎热地区的平原出发攀登一座高山，便会遇到动植物面貌的一系列变化，这与从低纬度走向高纬度时所观察到的变化十分相似。即便是在热带"
+      "en": "These zones are distinguished, as has just been explained, by their differences of climate. The principal factor in the formation of climate is, of course, solar heat; the climate of any place depending, primarily, on the lengths of the days and nights, and on the relative duration of the seasons. But climate is also greatly affected by the nature of the surface, whether it be land or water. Water parts with its heat much more slowly than the land does, and it thus retains a store which serves to equalize the temperature. On land again, the climate depends, to a very great extent, on the altitude. In fact, on ascending a high mountain, from a plain in a hot country, the traveller meets with changes in the character of the animal and vegetable life, which are similar to those changes which may be observed in passing from low to high latitudes. Even within the tropical zone, the highest points of the existing high lands are covered with perpetual snow. Climate is also modified by winds, which transport heat and moisture from one place to another; and by marine currents, such as the Gulf Stream, the influence of which has already been described (p. 173). Climate determines, to a very large extent, the character of the animal and vegetable population of a country, or its fauna and its flora. In studying the past history of the basin of the Thames, as revealed by the organic remains described in Chapter XVII., it is evident that this area has at different times undergone great vicissitudes of climate; at one time supporting a tropical or sub-tropical vegetation, (p. 288), and at another time offering a congenial feeding-ground to herds of northern mammals, such as the musk-sheep (p. 28[?]). These differences of climate may be partially accounted for by alterations in the relative distribution of the masses of land and water; but some of the climatic changes appear to have been so extreme, that the geologist has been led to seek their explanation in astronomical causes.¹",
+      "zh": "正如方才所解释的，区分这些地带的依据在于其气候差异。决定气候的首要因素当然是太阳热量；任何一地的气候，首先取决于昼夜的长短以及四季相对持续的时间。不过，气候还深受地表性质的影响，即地表究竟是陆地还是水域。水体散热比陆地慢得多，因此能够蓄存一部分热量，从而起到调匀气温的作用。而在陆地上，气候还在很大程度上取决于海拔高度。事实上，旅行者若从炎热地区的平原出发攀登一座高山，便会遇到动植物面貌的一系列变化，这与从低纬度走向高纬度时所观察到的变化十分相似。即便是在热带地带，现存高地的最高峰上也覆盖着终年不化的积雪。气候还受到风的影响——风会把热量和水汽从一处输往另一处；也受到洋流的影响，譬如前文已经述及的墨西哥湾暖流（第 173 页）。气候在很大程度上决定了一个地区动植物群落——即其动物群与植物群——的特征。考察第十七章所记生物遗骸揭示的泰晤士河盆地往史，可以明显看出，这一地区在不同时期经历过剧烈的气候变迁：有时曾滋养着热带或亚热带植被（第 288 页），有时又为成群的北方哺乳动物——例如麝羊（第 28[?] 页）——提供了适宜的觅食之地。这些气候差异有一部分或许可以归因于陆块与水域相对分布的变化；然而，其中某些气候变迁显得如此极端，以致地质学家转而从天文原因¹中寻求解释。"
     },
     {
       "id": "c20-p140",
@@ -304,12 +298,6 @@
       "zh": "图 116：地球表面的气候带。",
       "fig_num": 116,
       "fig": "images/figures/fig-116.jpg"
-    },
-    {
-      "id": "c20-p141",
-      "kind": "p",
-      "en": "zone, the highest points of the existing high lands are covered with perpetual snow. Climate is also modified by winds, which transport heat and moisture from one place to another; and by marine currents, such as the Gulf Stream, the influence of which has already been described (p. 173). Climate determines, to a very large extent, the character of the animal and vegetable population of a country, or its fauna and its flora. In studying the past history of the basin of the Thames, as revealed by the organic remains described in Chapter XVII., it is evident that this area has at different times undergone great vicissitudes of climate; at one time supporting a tropical or sub-tropical vegetation, (p. 288), and at another time offering a congenial feeding-ground to herds of northern mammals, such as the musk-sheep (p. 28[?]). These differences of climate may be partially accounted for by alterations in the relative distribution of the masses of land and water; but some of the climatic changes appear to have been so extreme, that the geologist has been led to seek their explanation in astronomical causes.¹",
-      "zh": "地带，现存高地的最高峰上也覆盖着终年不化的积雪。气候还受到风的影响——风会把热量和水汽从一处输往另一处；也受到洋流的影响，譬如前文已经述及的墨西哥湾暖流（第 173 页）。气候在很大程度上决定了一个地区动植物群落——即其动物群与植物群——的特征。考察第十七章所记生物遗骸揭示的泰晤士河盆地往史，可以明显看出，这一地区在不同时期经历过剧烈的气候变迁：有时曾滋养着热带或亚热带植被（第 288 页），有时又为成群的北方哺乳动物——例如麝羊（第 28[?] 页）——提供了适宜的觅食之地。这些气候差异有一部分或许可以归因于陆块与水域相对分布的变化；然而，其中某些气候变迁显得如此极端，以致地质学家转而从天文原因¹中寻求解释。"
     }
   ],
   "footnotes": [
@@ -367,47 +355,80 @@
   "notes": [
     {
       "term": "恒星日与“秒”的定义",
-      "note": "现代视角：相对于春分点的平恒星日约为 86,164.09 秒，而相对于遥远恒星的恒星自转周期（星日）因岁差影响比之长约 0.0084 秒。现代国际单位制已改用铯-133 原子的跃迁周期定义“秒”，不再依赖地球自转；受潮汐摩擦等因素影响，地球自转速率长期缓慢减慢，故协调世界时（UTC）历来需借助闰秒与基于地球自转的世界时保持协调。"
+      "note": "现代视角：相对于春分点的平恒星日约为 86,164.09 秒，而相对于遥远恒星的恒星自转周期（星日）因岁差影响比之长约 0.0084 秒。现代国际单位制已改用铯-133 原子的跃迁周期定义“秒”，不再依赖地球自转；受潮汐摩擦等因素影响，地球自转速率长期缓慢减慢，故协调世界时（UTC）历来需借助闰秒与基于地球自转的世界时保持协调。",
+      "num": 1,
+      "anchor_pid": "c20-p019",
+      "anchor_match": "恒星日"
     },
     {
       "term": "均时差与钟晷四次重合",
-      "note": "真太阳时与平太阳时之差称为“均时差”，主要源于地球公转轨道为椭圆（公转角速度随距离变化）以及地轴相对黄道面倾斜（约 23.4°）。二者在每年约 4 月 15 日、6 月 14 日、9 月 1 日和 12 月 25 日前后四次归零，钟表与日晷恰好重合；其余时段内，日晷全年最大超前平太阳钟约 16 分钟（11 月初），最大滞后约 14 分钟（2 月中旬）。"
+      "note": "真太阳时与平太阳时之差称为“均时差”，主要源于地球公转轨道为椭圆（公转角速度随距离变化）以及地轴相对黄道面倾斜（约 23.4°）。二者在每年约 4 月 15 日、6 月 14 日、9 月 1 日和 12 月 25 日前后四次归零，钟表与日晷恰好重合；其余时段内，日晷全年最大超前平太阳钟约 16 分钟（11 月初），最大滞后约 14 分钟（2 月中旬）。",
+      "num": 2,
+      "anchor_pid": "c20-p041",
+      "anchor_match": "源于"
     },
     {
       "term": "信风（trade winds）",
-      "note": "英文“trade”一词原义为“固定路径、航道”（“blow trade”意为“沿固定方向吹拂”）。因帆船时代的远洋商贸极大仰赖于这些稳定的风带，其词义后逐渐与“贸易”合流，赫胥黎此处即从商贸之义加以解说。"
+      "note": "英文“trade”一词原义为“固定路径、航道”（“blow trade”意为“沿固定方向吹拂”）。因帆船时代的远洋商贸极大仰赖于这些稳定的风带，其词义后逐渐与“贸易”合流，赫胥黎此处即从商贸之义加以解说。",
+      "num": 3,
+      "anchor_pid": "c20-p029",
+      "anchor_match": "信风"
     },
     {
       "term": "风向偏转机制与大气环流",
-      "note": "现代视角：赫胥黎沿用经典的哈德莱（Hadley）定性解释，仅从不同纬度地表自转线速度之差推演风向偏转；现代地球物理流体力学则以地球自转效应产生的科里奥利力（地转偏向力，北半球向右偏、南半球向左偏）及角动量守恒予以严密描述。此外，实际大气并非直接自两极流向赤道，而是组成由哈德莱环流、费雷尔环流与极地环流构成的“三圈环流”，信风主要发源于副热带高压带（约南北纬 30° 附近）。"
+      "note": "现代视角：赫胥黎沿用经典的哈德莱（Hadley）定性解释，仅从不同纬度地表自转线速度之差推演风向偏转；现代地球物理流体力学则以地球自转效应产生的科里奥利力（地转偏向力，北半球向右偏、南半球向左偏）及角动量守恒予以严密描述。此外，实际大气并非直接自两极流向赤道，而是组成由哈德莱环流、费雷尔环流与极地环流构成的“三圈环流”，信风主要发源于副热带高压带（约南北纬 30° 附近）。",
+      "num": 4,
+      "anchor_pid": "c20-p006",
+      "anchor_match": "自转"
     },
     {
       "term": "傅科实验",
-      "note": "指法国物理学家莱昂·傅科（Léon Foucault）于 1851 年在巴黎先贤祠公开演示的傅科摆实验，以及 1852 年利用陀螺仪进行的实验；二者首次在不依赖天体观测的情况下直接证实了地球的自转。"
+      "note": "指法国物理学家莱昂·傅科（Léon Foucault）于 1851 年在巴黎先贤祠公开演示的傅科摆实验，以及 1852 年利用陀螺仪进行的实验；二者首次在不依赖天体观测的情况下直接证实了地球的自转。",
+      "num": 5,
+      "anchor_pid": "c20-p038",
+      "anchor_match": "傅科"
     },
     {
       "term": "回归年与恒星年（p. 348 注¹）",
-      "note": "现代视角：赫胥黎在正文注¹中给出的“365 天 6 小时 9 分 10.75 秒”实为地球相对遥远恒星公转一周的恒星年（现代测定值约为 365 天 6 小时 9 分 9.76 秒）；而决定四季循环的回归年（相邻两次春分点的间隔）因岁差影响略短约 20 分钟，现代测定值约为 365 天 5 小时 48 分 45 秒。正因如此，现行格里高利历除每四年设一闰年外，还规定整百年份须能被 400 整除方为闰年。"
+      "note": "现代视角：赫胥黎在正文注¹中给出的“365 天 6 小时 9 分 10.75 秒”实为地球相对遥远恒星公转一周的恒星年（现代测定值约为 365 天 6 小时 9 分 9.76 秒）；而决定四季循环的回归年（相邻两次春分点的间隔）因岁差影响略短约 20 分钟，现代测定值约为 365 天 5 小时 48 分 45 秒。正因如此，现行格里高利历除每四年设一闰年外，还规定整百年份须能被 400 整除方为闰年。",
+      "num": 6,
+      "anchor_pid": "c20-p034",
+      "anchor_match": "注¹"
     },
     {
       "term": "地轴夹角与岁差周期（p. 349–350）",
-      "note": "现代视角：赫胥黎给出的地轴与黄道面夹角 66° 32′ 对应的黄赤交角为 23° 28′；现代精密测定的黄赤交角约为 23° 26′（对应地轴与黄道面夹角约 66° 34′），且受天体引力摄动影响缓慢变化（每世纪约 47″）。此外，文中注²所述地极岁差周期 25,868 年，现代测定值约为 25,772 年（常取约 25,800 年）。"
+      "note": "现代视角：赫胥黎给出的地轴与黄道面夹角 66° 32′ 对应的黄赤交角为 23° 28′；现代精密测定的黄赤交角约为 23° 26′（对应地轴与黄道面夹角约 66° 34′），且受天体引力摄动影响缓慢变化（每世纪约 47″）。此外，文中注²所述地极岁差周期 25,868 年，现代测定值约为 25,772 年（常取约 25,800 年）。",
+      "num": 7,
+      "anchor_pid": "c20-p046",
+      "anchor_match": "地轴"
     },
     {
       "term": "码（yard，p. 350 注¹）",
-      "note": "英制长度单位，1 码 = 0.9144 米。文中“十码”约合 9.1 米，“五十码”约合 45.7 米。"
+      "note": "英制长度单位，1 码 = 0.9144 米。文中“十码”约合 9.1 米，“五十码”约合 45.7 米。",
+      "num": 8,
+      "anchor_pid": "c20-p034",
+      "anchor_match": "注¹"
     },
     {
       "term": "近日点、远日点与春分日期",
-      "note": "现代视角：受岁差等天文因素影响，地球过近日点与远日点的公历日期约每 58 年推后 1 天。19 世纪末近日点落在 12 月末至 1 月初，现今已移至 1 月初（约 1 月 2—5 日），远日点在 7 月初（约 7 月 3—7 日）；此外，南半球夏季恰逢近日点，但因海洋面积占比更大、热容量更高，且地球在近日点附近公转较快导致夏季略短，实际增温幅度也受到调节。另：文中春分“3 月 22 日”为赫胥黎原书写法，现代公历春分通常在 3 月 20 日或 21 日。"
+      "note": "现代视角：受岁差等天文因素影响，地球过近日点与远日点的公历日期约每 58 年推后 1 天。19 世纪末近日点落在 12 月末至 1 月初，现今已移至 1 月初（约 1 月 2—5 日），远日点在 7 月初（约 7 月 3—7 日）；此外，南半球夏季恰逢近日点，但因海洋面积占比更大、热容量更高，且地球在近日点附近公转较快导致夏季略短，实际增温幅度也受到调节。另：文中春分“3 月 22 日”为赫胥黎原书写法，现代公历春分通常在 3 月 20 日或 21 日。",
+      "num": 9,
+      "anchor_pid": "c20-p125",
+      "anchor_match": "近日点"
     },
     {
       "term": "麝羊",
-      "note": "原文 musk-sheep，系 19 世纪常用旧称，今通行译名为麝牛（Ovibos moschatus），属牛科，因形态兼有牛、羊特征而得旧名，现为北极圈代表性大型草食哺乳动物。"
+      "note": "原文 musk-sheep，系 19 世纪常用旧称，今通行译名为麝牛（Ovibos moschatus），属牛科，因形态兼有牛、羊特征而得旧名，现为北极圈代表性大型草食哺乳动物。",
+      "num": 10,
+      "anchor_pid": "c20-p136",
+      "anchor_match": "麝羊"
     },
     {
       "term": "天文原因（克罗尔《气候与时间》）",
-      "note": "现代视角：詹姆斯·克罗尔在《气候与时间》（1875）中最早系统提出地球轨道参数变化驱动冰期的假说，但他侧重于冬季日照变化。20 世纪上半叶，米卢廷·米兰科维奇将其修正并发展为“米兰科维奇旋回”理论（综合轨道偏心率、地轴倾角与岁差三大周期，并改以北半球高纬夏季日照为关键），后于 20 世纪 70 年代获深海沉积物氧同位素记录证实。"
+      "note": "现代视角：詹姆斯·克罗尔在《气候与时间》（1875）中最早系统提出地球轨道参数变化驱动冰期的假说，但他侧重于冬季日照变化。20 世纪上半叶，米卢廷·米兰科维奇将其修正并发展为“米兰科维奇旋回”理论（综合轨道偏心率、地轴倾角与岁差三大周期，并改以北半球高纬夏季日照为关键），后于 20 世纪 70 年代获深海沉积物氧同位素记录证实。",
+      "num": 11,
+      "anchor_pid": "c20-p136",
+      "anchor_match": "天文原因"
     }
   ]
 }

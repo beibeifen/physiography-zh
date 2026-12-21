@@ -2,8 +2,8 @@
   "number": 8,
   "en_title": "The Chemical Composition of Natural Waters",
   "zh_title": "天然水的化学组成",
-  "paragraph_count": 35,
-  "zh_chars": 6196,
+  "paragraph_count": 23,
+  "zh_chars": 6195,
   "paragraphs": [
     {
       "id": "c08-p001",
@@ -62,8 +62,8 @@
     {
       "id": "c08-p017",
       "kind": "p",
-      "en": "Waters flowing through limestone districts are generally charged with this salt; in many cases to so great an extent that, if the water be exposed to the air, the carbonate of lime is spontaneously thrown down in a solid form. Such springs are vulgarly called petrifying springs. To \"petrify,\" however, means literally to turn into stone; it should therefore be distinctly understood that all such springs are able to do is to simply cover the objects which receive the water with a crust of carbonate of lime, and not actually to con- vert them into mineral matter. Thus, at Matlock, in Derbyshire, the water flowing through the Carboniferous Limestone is caused to deposit its carbonate of lime upon various objects exposed to its action, and in this way the so-called petrified bird's nests and other curiosities are produced. Thick deposits of carbonate of lime are frequently formed",
-      "zh": "流经石灰岩地区的水通常富含这种盐类；许多时候，其含量之高，只要水一接触空气，碳酸钙便会自发地以固体形式沉淀析出。这类泉水俗称“石化泉”。然而，“石化”按字面意思是“变为石头”；因此必须明确：这类泉水所能做的，仅仅是在承接水流的物体表面覆上一层碳酸钙硬壳，而并非真正将其——〔第八章〕《天然水的化学组成》 121 转化为矿物质。例如，在德比郡的马特洛克，人们让流经石炭纪石灰岩的泉水把碳酸钙沉积在置于水流中的各种物体上，由此制成所谓的“石化鸟巢”及其他奇物。厚厚的碳酸钙沉积层，也常常——"
+      "en": "Waters flowing through limestone districts are generally charged with this salt; in many cases to so great an extent that, if the water be exposed to the air, the carbonate of lime is spontaneously thrown down in a solid form. Such springs are vulgarly called petrifying springs. To \"petrify,\" however, means literally to turn into stone; it should therefore be distinctly understood that all such springs are able to do is to simply cover the objects which receive the water with a crust of carbonate of lime, and not actually to con- vert them into mineral matter. Thus, at Matlock, in Derbyshire, the water flowing through the Carboniferous Limestone is caused to deposit its carbonate of lime upon various objects exposed to its action, and in this way the so-called petrified bird's nests and other curiosities are produced. Thick deposits of carbonate of lime are frequently formed by calcareous springs where they issue into the air. Fig. 30 represents a natural bridge of carbonate of lime formed by calcareous water at Clermont in the Auvergne, described many years ago by the late Mr. Poulett Scrope.¹ Here, the water has formed for itself an aqueduct, 240 feet in length, which terminates in a large arch spanning the stream into which the water at one time flowed. All this solid mass must have existed originally in an invisible state of solution in the water of the spring. Such deposits of carbonate of lime are commonly termed travertine, a word supposed to have been derived from the old name, Lapis Tiburtinus, which was formerly applied to the stone, in consequence of its deposition on a large scale from the calcareous waters of the River Anio at Tivoli, the ancient Tibur, near Rome. At the Falls of the Anio, the travertine has formed bed after bed, to the thickness of four or five hundred feet.",
+      "zh": "流经石灰岩地区的水通常富含这种盐类；许多时候，其含量之高，只要水一接触空气，碳酸钙便会自发地以固体形式沉淀析出。这类泉水俗称“石化泉”。然而，“石化”按字面意思是“变为石头”；因此必须明确：这类泉水所能做的，仅仅是在承接水流的物体表面覆上一层碳酸钙硬壳，而并非真正将其——〔第八章〕《天然水的化学组成》 121 转化为矿物质。例如，在德比郡的马特洛克，人们让流经石炭纪石灰岩的泉水把碳酸钙沉积在置于水流中的各种物体上，由此制成所谓的“石化鸟巢”及其他奇物。厚厚的碳酸钙沉积层，也常常——由含钙泉水在涌出地表、接触空气处沉积而成。图 30 描绘的是一座由含钙泉水在奥弗涅地区克莱蒙构筑的天然碳酸钙桥，已故的波利特·斯克罗普先生多年前曾对此作过记述。¹ 在这里，泉水为自己筑起了一条长 240 英尺（约 73 米）的天然水道，末端形成一座宽大的拱桥，横跨在它当年曾汇入的溪流之上。这整座坚实的岩体，最初想必都是以肉眼不可见的溶解状态存在于泉水之中的。此类碳酸钙沉积物通常称为“钙华”（travertine），据信该词源自拉丁古名“蒂布尔石”（Lapis Tiburtinus）。由于罗马附近的蒂沃利（古称蒂布尔）一带，阿尼奥河的含钙河水大规模沉积出这种石材，它从前便得此名。在阿尼奥河瀑布处，钙华层层堆积，厚度达四五百英尺（约 120—150 米）。"
     },
     {
       "id": "c08-p020",
@@ -74,16 +74,10 @@
       "fig": "images/figures/fig-030.jpg"
     },
     {
-      "id": "c08-p021",
-      "kind": "p",
-      "en": "by calcareous springs where they issue into the air. Fig. 30 represents a natural bridge of carbonate of lime formed by calcareous water at Clermont in the Auvergne, described many years ago by the late Mr. Poulett Scrope.¹ Here, the water has formed for itself an aqueduct, 240 feet in length, which terminates in a large arch spanning the stream into which the water at one time flowed. All this solid mass must have existed originally in an invisible state of solution in the water of the spring. Such deposits of carbonate of lime are commonly termed travertine, a word supposed to have been derived from the old name, Lapis Tiburtinus, which was formerly applied to the stone, in consequence of its deposition on a large scale from the calcareous waters of the River Anio at Tivoli, the ancient Tibur, near Rome. At the Falls of the Anio, the travertine has formed bed after bed, to the thickness of four or five hundred feet.",
-      "zh": "由含钙泉水在涌出地表、接触空气处沉积而成。图 30 描绘的是一座由含钙泉水在奥弗涅地区克莱蒙构筑的天然碳酸钙桥，已故的波利特·斯克罗普先生多年前曾对此作过记述。¹ 在这里，泉水为自己筑起了一条长 240 英尺（约 73 米）的天然水道，末端形成一座宽大的拱桥，横跨在它当年曾汇入的溪流之上。这整座坚实的岩体，最初想必都是以肉眼不可见的溶解状态存在于泉水之中的。此类碳酸钙沉积物通常称为“钙华”（travertine），据信该词源自拉丁古名“蒂布尔石”（Lapis Tiburtinus）。由于罗马附近的蒂沃利（古称蒂布尔）一带，阿尼奥河的含钙河水大规模沉积出这种石材，它从前便得此名。在阿尼奥河瀑布处，钙华层层堆积，厚度达四五百英尺（约 120—150 米）。"
-    },
-    {
       "id": "c08-p025",
       "kind": "p",
-      "en": "In consequence of the comparative ease with which limestone yields to the solvent action of water holding carbonic acid gas in solution, this rock is frequently worn by water into holes and caverns. When calcareous water finds its way into the roof of a cavern it slowly deposits its burden of carbonate of lime, or at least a portion of it, in a solid form; and, by long continuance of this action, ultimately produces a conical or cylindrical body hanging like an icicle from the rocky roof. Pendent rods of this kind are termed stalactites.¹ From the point of the stalactite, water slowly drops down upon the floor, and, as this water likewise contains carbonate of lime, another calcareous deposit is formed as a little conical mass seated on the floor; this mass is termed for distinction sake, a stalagmite.² As the stalagmite grows in height, it approaches the stalactite above, which continues to grow downwards; and, ultimately, the two may meet and thus form a solid pillar stretching from floor to roof. Fig. 31 will give some idea of the common shapes assumed by stalactites and stalagmites. It represents a cavity, described by Professor Boyd Dawkins as the Fairy Chamber, in a limestone cavern on the isle of Caldy opposite to Tenby in Pembrokeshire.¹ In the formation and decoration of such caves, water is the main agent from beginning to end. Finding its way through the cracks",
-      "zh": "石灰岩较易受到溶有碳酸气的水的溶蚀，因此常被水流侵蚀出孔洞和洞穴。当含钙的水渗至洞顶时，它会缓缓将所携带的碳酸钙（至少是其中一部分）以固体形式沉积下来；这一作用经年累月持续下去，最终在岩顶形成圆锥形或圆柱形、宛如冰柱般垂挂的物体。这类悬垂的棒状物称为“钟乳石”（stalactite）。¹ 水滴从钟乳石尖端缓缓滴落到洞底，由于水滴中同样含有碳酸钙，便在洞底另行沉积成一个小圆锥形的钙质堆积体；为示区别，人们称之为“石笋”（stalagmite）。² 随着石笋不断长高，它会逐渐逼近上方继续向下生长的钟乳石；最终二者可能相接，形成一根连接洞底与洞顶的坚实石柱。图 31 可以让人大体了解钟乳石和石笋的常见形态。它描绘的是彭布罗克郡滕比对面卡尔迪岛一座石灰岩洞穴中的洞室，博伊德·道金斯教授称之为“仙女厅”。¹ 在这类洞穴的形成与装点过程中，水自始至终都是主要营力。它循着坚硬岩石的裂缝"
+      "en": "In consequence of the comparative ease with which limestone yields to the solvent action of water holding carbonic acid gas in solution, this rock is frequently worn by water into holes and caverns. When calcareous water finds its way into the roof of a cavern it slowly deposits its burden of carbonate of lime, or at least a portion of it, in a solid form; and, by long continuance of this action, ultimately produces a conical or cylindrical body hanging like an icicle from the rocky roof. Pendent rods of this kind are termed stalactites.¹ From the point of the stalactite, water slowly drops down upon the floor, and, as this water likewise contains carbonate of lime, another calcareous deposit is formed as a little conical mass seated on the floor; this mass is termed for distinction sake, a stalagmite.² As the stalagmite grows in height, it approaches the stalactite above, which continues to grow downwards; and, ultimately, the two may meet and thus form a solid pillar stretching from floor to roof. Fig. 31 will give some idea of the common shapes assumed by stalactites and stalagmites. It represents a cavity, described by Professor Boyd Dawkins as the Fairy Chamber, in a limestone cavern on the isle of Caldy opposite to Tenby in Pembrokeshire.¹ In the formation and decoration of such caves, water is the main agent from beginning to end. Finding its way through the cracks and crannies of the solid rock, it first eats away the limestone so as to form the cavity, and then bedecks the roof, the floor, and the walls, with calcareous deposits of most fantastic shapes. Even without going into a limestone caverns, examples of these stalactites may readily be seen. In fact, it is by no means uncommon to see small stalactites hanging down, like icicles, from the roof of the arches of a railway bridge, where they are produced by the rain-water dissolving the calcareous matter contained in the roadway, or in the materials of which the arch is composed.",
+      "zh": "石灰岩较易受到溶有碳酸气的水的溶蚀，因此常被水流侵蚀出孔洞和洞穴。当含钙的水渗至洞顶时，它会缓缓将所携带的碳酸钙（至少是其中一部分）以固体形式沉积下来；这一作用经年累月持续下去，最终在岩顶形成圆锥形或圆柱形、宛如冰柱般垂挂的物体。这类悬垂的棒状物称为“钟乳石”（stalactite）。¹ 水滴从钟乳石尖端缓缓滴落到洞底，由于水滴中同样含有碳酸钙，便在洞底另行沉积成一个小圆锥形的钙质堆积体；为示区别，人们称之为“石笋”（stalagmite）。² 随着石笋不断长高，它会逐渐逼近上方继续向下生长的钟乳石；最终二者可能相接，形成一根连接洞底与洞顶的坚实石柱。图 31 可以让人大体了解钟乳石和石笋的常见形态。它描绘的是彭布罗克郡滕比对面卡尔迪岛一座石灰岩洞穴中的洞室，博伊德·道金斯教授称之为“仙女厅”。¹ 在这类洞穴的形成与装点过程中，水自始至终都是主要营力。它循着坚硬岩石的裂缝与隙缝渗入内部，先是溶蚀石灰岩，掏出洞腔，继而又以千奇百怪的钙质沉积物装点洞顶、洞底与四壁。即便不走进石灰岩124 《自然地理学》〔第八章〕 洞穴，也很容易看到这类钟乳石的例子。事实上，在铁路桥拱内顶常能见到如冰柱般垂挂的小钟乳石；它们是雨水溶解了路面或拱桥建材中的钙质后沉积而成的。"
     },
     {
       "id": "c08-p029",
@@ -92,12 +86,6 @@
       "zh": "图 31：卡尔迪岛的钟乳石与石笋。",
       "fig_num": 31,
       "fig": "images/figures/fig-031.jpg"
-    },
-    {
-      "id": "c08-p030",
-      "kind": "p",
-      "en": "and crannies of the solid rock, it first eats away the limestone so as to form the cavity, and then bedecks the roof, the floor, and the walls, with calcareous deposits of most fantastic shapes. Even without going into a limestone caverns, examples of these stalactites may readily be seen. In fact, it is by no means uncommon to see small stalactites hanging down, like icicles, from the roof of the arches of a railway bridge, where they are produced by the rain-water dissolving the calcareous matter contained in the roadway, or in the materials of which the arch is composed.",
-      "zh": "与隙缝渗入内部，先是溶蚀石灰岩，掏出洞腔，继而又以千奇百怪的钙质沉积物装点洞顶、洞底与四壁。即便不走进石灰岩124 《自然地理学》〔第八章〕 洞穴，也很容易看到这类钟乳石的例子。事实上，在铁路桥拱内顶常能见到如冰柱般垂挂的小钟乳石；它们是雨水溶解了路面或拱桥建材中的钙质后沉积而成的。"
     },
     {
       "id": "c08-p033",
@@ -144,62 +132,8 @@
     {
       "id": "c08-p060",
       "kind": "p",
-      "en": "Chloride of Sodium",
-      "zh": "氯化钠"
-    },
-    {
-      "id": "c08-p062",
-      "kind": "p",
-      "en": "Chloride of Potassium",
-      "zh": "氯化钾"
-    },
-    {
-      "id": "c08-p064",
-      "kind": "p",
-      "en": "Chloride of Magnesium",
-      "zh": "氯化镁"
-    },
-    {
-      "id": "c08-p066",
-      "kind": "p",
-      "en": "Bromide of Magnesium",
-      "zh": "溴化镁"
-    },
-    {
-      "id": "c08-p068",
-      "kind": "p",
-      "en": "Sulphate of Magnesia",
-      "zh": "硫酸镁"
-    },
-    {
-      "id": "c08-p070",
-      "kind": "p",
-      "en": "Sulphate of Lime",
-      "zh": "硫酸钙"
-    },
-    {
-      "id": "c08-p072",
-      "kind": "p",
-      "en": "Carbonate of Lime",
-      "zh": "碳酸钙"
-    },
-    {
-      "id": "c08-p074",
-      "kind": "p",
-      "en": "Iodine and Ammonia",
-      "zh": "碘与氨"
-    },
-    {
-      "id": "c08-p075",
-      "kind": "p",
-      "en": "traces",
-      "zh": "痕量"
-    },
-    {
-      "id": "c08-p077",
-      "kind": "p",
-      "en": "Every tide brings this sea water into contact with the fresh water of a tidal river, like the Thames, and the two kinds thus become mixed. On going down the Thames from London Bridge, it is found that the water gradually loses its freshness. A little below Gravesend, it begins to acquire a saltish flavour, and this saltness increases until the water becomes decidedly brackish and undrinkable. Going still farther out into the estuary, the saltness becomes more pronounced; and, by the time Whitstable is reached, the water is hardly to be distinguished from that of the sea itself.",
-      "zh": "每次涨潮，都会把这种海水带进来，与泰晤士河等感潮河流的淡水相遇，两种水体于是相互混合。从伦敦桥顺泰晤士河而下，会发现河水渐渐失去了清淡的滋味。在格雷夫森德下游不远处，河水开始带上一丝咸味；此后咸度不断加重，直至成为明显的半咸水，无法饮用。再往河口外去，咸味更加显著；等到抵达惠特斯特布尔一带，这水便几乎与海水无异了。"
+      "en": "Chloride of Sodium Chloride of Potassium Chloride of Magnesium Bromide of Magnesium Sulphate of Magnesia Sulphate of Lime Carbonate of Lime Iodine and Ammonia traces Every tide brings this sea water into contact with the fresh water of a tidal river, like the Thames, and the two kinds thus become mixed. On going down the Thames from London Bridge, it is found that the water gradually loses its freshness. A little below Gravesend, it begins to acquire a saltish flavour, and this saltness increases until the water becomes decidedly brackish and undrinkable. Going still farther out into the estuary, the saltness becomes more pronounced; and, by the time Whitstable is reached, the water is hardly to be distinguished from that of the sea itself.",
+      "zh": "氯化钠氯化钾氯化镁溴化镁硫酸镁硫酸钙碳酸钙碘与氨痕量每次涨潮，都会把这种海水带进来，与泰晤士河等感潮河流的淡水相遇，两种水体于是相互混合。从伦敦桥顺泰晤士河而下，会发现河水渐渐失去了清淡的滋味。在格雷夫森德下游不远处，河水开始带上一丝咸味；此后咸度不断加重，直至成为明显的半咸水，无法饮用。再往河口外去，咸味更加显著；等到抵达惠特斯特布尔一带，这水便几乎与海水无异了。"
     },
     {
       "id": "c08-p078",
@@ -212,12 +146,6 @@
       "kind": "p",
       "en": "From the vast surface exposed by the sea, water is continually being evaporated by the aid of solar heat. But it is practically pure water which is thus drawn up into the atmosphere, the saline constituents of the sea water being left behind. Pure water condenses from this vapour, and falling upon the land as rain, charged to a certain extent with the constituents of the atmosphere, it washes out more or less of the soluble constituents of the rocks, which are ultimately carried down to the sea, where they accumulate. There is consequently, a never-ceasing transference of solid matter from the land to the ocean — a transference, however, which entirely escapes cognizance by the sight, since the matter is carried down in a state of invisible solution. But, as was remarked at the commencement of this chapter, in addition to the dissolved mineral matter which thus eludes observation, the Thames, like other rivers, bears a vast quantity of other solid matter in a state of mechanical suspension, and therefore readily recognized by the eye. This mechanical transport of solid matter from earth to sea will form the subject of the next Chapter.",
       "zh": "在太阳热量的作用下，广阔的海面不断蒸发水分。然而，如此升入大气中的实际上是纯水，海水中的盐类成分则留在了海里。纯水由这些水汽凝结而成，化作雨水降落陆地，途中带着一定量的大气成分，随后从岩石中或多或少地淋溶出可溶性成分；这些物质最终又被携入大海，在那里不断积聚。因此，固体物质便永不停歇地从陆地向海洋转移——然而这种转移完全逃脱了肉眼的察觉，因为它们是以看不见的溶解状态被携运入海的。不过，正如本章开头所指出的，除了这些难以直接观察的溶解矿物质之外，泰晤士河也像其他河流一样，还挟带着大量处于机械悬浮状态的固体物质，因而极易为肉眼所辨识。固体物质从陆地向海洋的这种机械搬运作用，便是下一章的主题。"
-    },
-    {
-      "id": "c08-p080",
-      "kind": "p",
-      "en": "K",
-      "zh": "K"
     }
   ],
   "footnotes": [
@@ -265,39 +193,66 @@
   "notes": [
     {
       "term": "格令与英制加仑（克拉克硬度标度）",
-      "note": "1 格令（grain）≈ 0.0648 克；1 英制加仑（imperial gallon）≈ 4.546 升（标准温度下纯水重约 70,000 格令，即 10 常衡磅）。英国化学家托马斯·克拉克（Thomas Clark，1801—1867，原文拼作 Clarke）于 19 世纪 40 年代提出的硬度标度规定 1 度 = 1 格令碳酸钙 / 英制加仑，约合 14.25 毫克/升，故泰晤士河源井水 23° 约合 328 毫克/升（以 CaCO₃ 计）。"
+      "note": "1 格令（grain）≈ 0.0648 克；1 英制加仑（imperial gallon）≈ 4.546 升（标准温度下纯水重约 70,000 格令，即 10 常衡磅）。英国化学家托马斯·克拉克（Thomas Clark，1801—1867，原文拼作 Clarke）于 19 世纪 40 年代提出的硬度标度规定 1 度 = 1 格令碳酸钙 / 英制加仑，约合 14.25 毫克/升，故泰晤士河源井水 23° 约合 328 毫克/升（以 CaCO₃ 计）。",
+      "num": 1,
+      "anchor_pid": "c08-p010",
+      "anchor_match": "格令"
     },
     {
       "term": "透石膏（Selenite）",
-      "note": "即透明片状晶体的二水合硫酸钙（CaSO₄·2H₂O）。其英文名源自希腊语 selēnē（月亮），因晶体常具柔润如月光的珍珠光泽而得名，故赫胥黎称之为“颇具想象力的名字”。"
+      "note": "即透明片状晶体的二水合硫酸钙（CaSO₄·2H₂O）。其英文名源自希腊语 selēnē（月亮），因晶体常具柔润如月光的珍珠光泽而得名，故赫胥黎称之为“颇具想象力的名字”。",
+      "num": 2,
+      "anchor_pid": "c08-p016",
+      "anchor_match": "透石膏（Selenite）"
     },
     {
       "term": "碳酸气与硬水软化（现代视角）",
-      "note": "现代视角：19 世纪文献常将二氧化碳（CO₂）称为“碳酸气”。CO₂ 溶于水后仅有一小部分水合为碳酸（H₂CO₃），能把难溶的碳酸钙（CaCO₃）转化为可溶的碳酸氢钙（Ca(HCO₃)₂），这正是天然水溶蚀石灰岩的机理。克拉克软化法的化学实质是加入熟石灰（Ca(OH)₂），使碳酸氢钙重新沉淀：Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃↓ + 2H₂O。此外，现代水质标准中总硬度以水中钙离子（Ca²⁺）与镁离子（Mg²⁺）的总量计，并不局限于赫胥黎所讨论的钙盐。"
+      "note": "现代视角：19 世纪文献常将二氧化碳（CO₂）称为“碳酸气”。CO₂ 溶于水后仅有一小部分水合为碳酸（H₂CO₃），能把难溶的碳酸钙（CaCO₃）转化为可溶的碳酸氢钙（Ca(HCO₃)₂），这正是天然水溶蚀石灰岩的机理。克拉克软化法的化学实质是加入熟石灰（Ca(OH)₂），使碳酸氢钙重新沉淀：Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃↓ + 2H₂O。此外，现代水质标准中总硬度以水中钙离子（Ca²⁺）与镁离子（Mg²⁺）的总量计，并不局限于赫胥黎所讨论的钙盐。",
+      "num": 3,
+      "anchor_pid": "c08-p005",
+      "anchor_match": "碳酸气"
     },
     {
       "term": "格令、英制加仑与长吨",
-      "note": "1 格令（grain）= 1/7,000 磅 ≈ 0.0648 克；1 英制加仑（Imperial gallon）= 10 磅水（即 70,000 格令）≈ 4.55 升；1 格令/英制加仑 ≈ 14.3 毫克/升。文中“吨”均指英制长吨（1 长吨 = 2,240 磅 ≈ 1.016 公吨）；据此换算，金斯敦处泰晤士河日均输盐 1,502 长吨约合 1,526 公吨，年输盐 548,230 长吨约合 55.7 万公吨。"
+      "note": "1 格令（grain）= 1/7,000 磅 ≈ 0.0648 克；1 英制加仑（Imperial gallon）= 10 磅水（即 70,000 格令）≈ 4.55 升；1 格令/英制加仑 ≈ 14.3 毫克/升。文中“吨”均指英制长吨（1 长吨 = 2,240 磅 ≈ 1.016 公吨）；据此换算，金斯敦处泰晤士河日均输盐 1,502 长吨约合 1,526 公吨，年输盐 548,230 长吨约合 55.7 万公吨。",
+      "num": 4,
+      "anchor_pid": "c08-p010",
+      "anchor_match": "格令"
     },
     {
       "term": "科罗拉多的间歇泉",
-      "note": "现代视角：赫胥黎原文此处写作“Colorado”（科罗拉多），但北美最著名的大型间歇泉群实为主要位于怀俄明州（兼跨蒙大拿、爱达荷两州）的黄石国家公园间歇泉群（1872 年设立）；科罗拉多州以温泉著称，并无与冰岛齐名的大型间歇泉。"
+      "note": "现代视角：赫胥黎原文此处写作“Colorado”（科罗拉多），但北美最著名的大型间歇泉群实为主要位于怀俄明州（兼跨蒙大拿、爱达荷两州）的黄石国家公园间歇泉群（1872 年设立）；科罗拉多州以温泉著称，并无与冰岛齐名的大型间歇泉。",
+      "num": 5,
+      "anchor_pid": "c08-p033",
+      "anchor_match": "科罗"
     },
     {
       "term": "天然水中的盐类分析（与脚注²）",
-      "note": "现代视角：在 19 世纪 80 年代阿伦尼乌斯电离学说确立前，水化学分析惯常将蒸发残余物按假想方式拼配为“氯化钙”“硫酸钠”等中性盐列出，故脚注²需推测钙与氯究竟如何配对。现代化学表明，稀薄天然水中这些成分主要以游离水合离子（Ca²⁺、Mg²⁺、Na⁺、K⁺、HCO₃⁻、SO₄²⁻、Cl⁻ 等）形式共存，并不固定结成单一盐分子。"
+      "note": "现代视角：在 19 世纪 80 年代阿伦尼乌斯电离学说确立前，水化学分析惯常将蒸发残余物按假想方式拼配为“氯化钙”“硫酸钠”等中性盐列出，故脚注²需推测钙与氯究竟如何配对。现代化学表明，稀薄天然水中这些成分主要以游离水合离子（Ca²⁺、Mg²⁺、Na⁺、K⁺、HCO₃⁻、SO₄²⁻、Cl⁻ 等）形式共存，并不固定结成单一盐分子。",
+      "num": 6,
+      "anchor_pid": "c08-p034",
+      "anchor_match": "天然"
     },
     {
       "term": "加仑、格令与磅",
-      "note": "本文采用英制单位：1 英制加仑（gallon）≈ 4.546 升（等体积纯水重 10 常衡磅，即 70,000 格令）；1 格令（grain）≈ 0.0648 克；1 常衡磅（lb）≈ 0.4536 千克。据此换算，每加仑 21 格令约合 0.30 克/升，每加仑 2,400 格令约合 34.2 克/升。"
+      "note": "本文采用英制单位：1 英制加仑（gallon）≈ 4.546 升（等体积纯水重 10 常衡磅，即 70,000 格令）；1 格令（grain）≈ 0.0648 克；1 常衡磅（lb）≈ 0.4536 千克。据此换算，每加仑 21 格令约合 0.30 克/升，每加仑 2,400 格令约合 34.2 克/升。",
+      "num": 7,
+      "anchor_pid": "c08-p010",
+      "anchor_match": "加仑"
     },
     {
       "term": "英吉利海峡海水分析表",
-      "note": "现代视角：表中所注密度“1027”系以纯水为 1000 计的相对数值（折合相对密度 1.027）。现代海洋学测得开阔大洋平均盐度约为 35‰（每千克海水约含 35 克盐类），其中硫酸镁含量通常高于硫酸钙；原书此表将硫酸镁记为 16.069 格令，明显偏低一个数量级（疑系历史文献转引或换算时小数点移位所致）。因表列各分项之和恰为 2393.290，正文仍依原书保留。"
+      "note": "现代视角：表中所注密度“1027”系以纯水为 1000 计的相对数值（折合相对密度 1.027）。现代海洋学测得开阔大洋平均盐度约为 35‰（每千克海水约含 35 克盐类），其中硫酸镁含量通常高于硫酸钙；原书此表将硫酸镁记为 16.069 格令，明显偏低一个数量级（疑系历史文献转引或换算时小数点移位所致）。因表列各分项之和恰为 2393.290，正文仍依原书保留。",
+      "num": 8,
+      "anchor_pid": "c08-p056",
+      "anchor_match": "峡海"
     },
     {
       "term": "海洋盐类的最终归宿",
-      "note": "现代视角：赫胥黎准确指出了河流输入与蒸发浓缩在海洋成盐中的作用，并注意到海水与河水组成差异显著。现代地球化学进一步揭示，河水中多以碳酸钙等溶解组分占优，而海水中以氯化钠占主导，这是因为钙、碳酸根及硅等不断被海洋生物造壳与沉积作用移除，钠和氯的滞留时间则极长；此外，海底热液活动与火山作用也是海洋盐分收支的重要环节。"
+      "note": "现代视角：赫胥黎准确指出了河流输入与蒸发浓缩在海洋成盐中的作用，并注意到海水与河水组成差异显著。现代地球化学进一步揭示，河水中多以碳酸钙等溶解组分占优，而海水中以氯化钠占主导，这是因为钙、碳酸根及硅等不断被海洋生物造壳与沉积作用移除，钠和氯的滞留时间则极长；此外，海底热液活动与火山作用也是海洋盐分收支的重要环节。",
+      "num": 9,
+      "anchor_pid": "c08-p054",
+      "anchor_match": "河流"
     }
   ]
 }

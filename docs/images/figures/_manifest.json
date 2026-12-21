@@ -918,5 +918,61 @@
       834,
       278
     ]
+  },
+  "77": {
+    "file": "images/figures/fig-077.jpg",
+    "pdf_page": 300,
+    "size": [
+      834,
+      384
+    ]
+  },
+  "88": {
+    "file": "images/figures/fig-088.jpg",
+    "pdf_page": 334,
+    "size": [
+      834,
+      398
+    ]
+  },
+  "90": {
+    "file": "images/figures/fig-090.jpg",
+    "pdf_page": 344,
+    "size": [
+      834,
+      778
+    ]
+  },
+  "100": {
+    "file": "images/figures/fig-100.jpg",
+    "pdf_page": 363,
+    "size": [
+      834,
+      564
+    ]
+  },
+  "101": {
+    "file": "images/figures/fig-101.jpg",
+    "pdf_page": 364,
+    "size": [
+      834,
+      785
+    ]
+  },
+  "110": {
+    "file": "images/figures/fig-110.jpg",
+    "pdf_page": 378,
+    "size": [
+      834,
+      424
+    ]
+  },
+  "118": {
+    "file": "images/figures/fig-118.jpg",
+    "pdf_page": 405,
+    "size": [
+      834,
+      769
+    ]
   }
 }

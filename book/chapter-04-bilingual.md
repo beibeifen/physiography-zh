@@ -30,19 +30,15 @@ It must not be supposed that the compact hard substance which is produced by the
 
 切不可以为，水冻结凝固后生成的这种致密坚硬之物，会像玻璃那样是毫无结构的固体。在结霜的清晨，瞧瞧卧室的窗玻璃，你多半会发现，室内的部分水汽已凝结在玻璃上，冻成了固态的冰；但你一眼便能看出，这些冰并未均匀铺满玻璃表面，而是沿着确定的方向伸展出去，形成许多美丽的分枝状图案，宛如蕨类植物优雅的羽叶。事实上，冰已呈现出本身极其规则而确定的形态，这就是所谓的晶体。
 
-In the rocks of Snowdon, and of many other parts of Britain, there may be found a beautifully transparent substance, of great hardness, which puts on very definite shapes. These shapes, as represented in Fig. 15, usually look like little six-sided towers, shooting in all directions from the rock, and terminated at one end, or sometimes at each end, by a short six-sided spire. The faces are as smooth and bright as though they had been just polished on the lapidary's wheel; whilst the edges are as sharp and straight as though cut by a skilful workman. The ancients, who were familiar with these clear and colourless solid bodies as they occur in the granitic rocks of the Alps, supposed that they were composed of ice: that they
+In the rocks of Snowdon, and of many other parts of Britain, there may be found a beautifully transparent substance, of great hardness, which puts on very definite shapes. These shapes, as represented in Fig. 15, usually look like little six-sided towers, shooting in all directions from the rock, and terminated at one end, or sometimes at each end, by a short six-sided spire. The faces are as smooth and bright as though they had been just polished on the lapidary's wheel; whilst the edges are as sharp and straight as though cut by a skilful workman. The ancients, who were familiar with these clear and colourless solid bodies as they occur in the granitic rocks of the Alps, supposed that they were composed of ice: that they 1 The lines on these crystals indicate shading, and not markings on the natural specimen. The prisms of rock-crystal are often marked by lines, but they run across the prisms, not longitudinally in the direction of the shading in the figure.
 
-在斯诺登山以及不列颠许多其他地区的岩石中，可以找到一种晶莹剔透、质地极为坚硬的物质，呈现出非常确定的形状。如图 15 所示，这些形状通常宛如一座座小巧的六面塔，从岩石上朝四面八方伸出，一端（有时两端）收束为一个短小的六面尖顶。各个晶面光滑明亮，宛如刚刚在宝石匠的磨轮上抛光过一般；各条棱边笔直锐利，宛如经巧匠精心切割而成。古人熟知产于阿尔卑斯山花岗质岩石中的这种清澈无色的固体，以为那是由冰构成的——也就是说，
+在斯诺登山以及不列颠许多其他地区的岩石中，可以找到一种晶莹剔透、质地极为坚硬的物质，呈现出非常确定的形状。如图 15 所示，这些形状通常宛如一座座小巧的六面塔，从岩石上朝四面八方伸出，一端（有时两端）收束为一个短小的六面尖顶。各个晶面光滑明亮，宛如刚刚在宝石匠的磨轮上抛光过一般；各条棱边笔直锐利，宛如经巧匠精心切割而成。古人熟知产于阿尔卑斯山花岗质岩石中的这种清澈无色的固体，以为那是由冰构成的——也就是说，注 1：图中晶体上的线条仅表示阴影，并非天然标本上的纹路。水晶柱面上固然常有条纹，但那些条纹横贯柱面，而不是像图中阴影线那样沿纵向排列。
 
 ![图 15：水晶](../docs/images/figures/fig-015.jpg)
 
 > Fig. 15.—Rock crystal.
 >
 > 图 15：水晶
-
-1 The lines on these crystals indicate shading, and not markings on the natural specimen. The prisms of rock-crystal are often marked by lines, but they run across the prisms, not longitudinally in the direction of the shading in the figure.
-
-注 1：图中晶体上的线条仅表示阴影，并非天然标本上的纹路。水晶柱面上固然常有条纹，但那些条纹横贯柱面，而不是像图中阴影线那样沿纵向排列。
 
 were, in fact, nothing but water which had been congealed by so intense a cold that it was impossible to thaw it. And the Greek word for ice (κρύσταλλος, krustallos), thus suggested our term crystal. Even at the present day many crystallised minerals are vulgarly called "congealed water." The substance which has just been noted as having given rise to the word "crystal" is known as rock-crystal, and must be familiar to most readers, since it is used by the jeweller for working into ornamental objects, and by the optician for the manufacture of those spectacle lenses which are said to be made of "pebbles." The term "crystal" is now applied to all symmetrical solid shapes assumed spontaneously by lifeless matter.
 
@@ -56,19 +52,15 @@ Although it is not every substance that can assume these regular forms, yet by f
 
 虽然并非所有物质都能呈现出这些规则形态，但绝大多数物质——包括水在内——都能够结晶。当水因降温而凝固时，微粒会沿着确定的方向排列组合，从而形成规则的固体，与水晶的形态十分相近。事实上，冰与水晶具有同一种对称性，即每颗晶体都可以划分为六个相似的部分。固态水中这种六方对称性最绝佳的例证，莫过于雪花晶体。
 
-If the air during a snow-storm be still, each flake that falls will be found to exhibit a regular shape. A perfectly- formed snow-flake is, in fact, an exquisite little crystal; but it commonly happens that a flake is made up of several of these crystals grouped together. Some idea of the beauty and variety of snow-crystals may be formed by reference to Fig. 16, which represents a few of the shapes observed by
+If the air during a snow-storm be still, each flake that falls will be found to exhibit a regular shape. A perfectly- formed snow-flake is, in fact, an exquisite little crystal; but it commonly happens that a flake is made up of several of these crystals grouped together. Some idea of the beauty and variety of snow-crystals may be formed by reference to Fig. 16, which represents a few of the shapes observed by Captain Scoresby in the Arctic Regions. More than a thousand different kinds have been described; but various as these are, they are all characterized by the same kind of symmetry. Some of these snow-crystals are simply solid rods or flat scales, each with six sides; others are six-sided pyramids, but the most common form is that of little six-pointed stars variously modified. Each star has an icy centre as a nucleus, from which six little spicules or rods of ice are shot forth at regular angles; and from the sides of these rays, secondary rays, or raylets, may be given off at the same angle, thus producing complex stars of great beauty, but, in spite of their complexity, always true to the hexagonal symmetry of the system to which ice belongs. Each part of the pattern is repeated round the centre six times, as is generally the case with the beautifully-symmetrical shapes seen in a common kaleidoscope.
 
-降雪时若空气平静无风，便会发现飘落的每一片雪花都呈现出规则的形状。一片完全——成形的雪花，实际上就是一颗精巧的小晶体；不过常见的是，一片雪花由好几颗这样的晶体聚拢而成。参看图 16，便能对雪晶的美丽与千姿百态略见一斑；图中所示的几种形状，正是由
+降雪时若空气平静无风，便会发现飘落的每一片雪花都呈现出规则的形状。一片完全——成形的雪花，实际上就是一颗精巧的小晶体；不过常见的是，一片雪花由好几颗这样的晶体聚拢而成。参看图 16，便能对雪晶的美丽与千姿百态略见一斑；图中所示的几种形状，正是由斯科尔斯比船长在北极地区所观察到的。迄今见诸记述的不同雪晶已超过一千种；虽说形态各异，却都具有同一种对称性。其中有些只是实心的六棱小棒或扁平的六角薄片，另一些则是六棱锥，但最常见的形态，还是小巧而变化多端的六角星。每颗星都以一个冰核为中心，从中心按规则的角度向外伸出六根小冰针或小冰棒；在这些主芒的侧面，还可能按同样的角度分生出次级星芒（即小芒），从而结成极其精美的复杂星形。不过，无论它们多么繁复，始终恪守冰所属晶系的六方对称性。图案的每一个局部都围绕中心重复六次，正如普通万花筒里通常呈现的那种优美对称图形一般。
 
 ![图 16：雪晶](../docs/images/figures/fig-016.jpg)
 
 > Fig. 16. — Snow-crystals
 >
 > 图 16：雪晶
-
-Captain Scoresby in the Arctic Regions. More than a thousand different kinds have been described; but various as these are, they are all characterized by the same kind of symmetry. Some of these snow-crystals are simply solid rods or flat scales, each with six sides; others are six-sided pyramids, but the most common form is that of little six-pointed stars variously modified. Each star has an icy centre as a nucleus, from which six little spicules or rods of ice are shot forth at regular angles; and from the sides of these rays, secondary rays, or raylets, may be given off at the same angle, thus producing complex stars of great beauty, but, in spite of their complexity, always true to the hexagonal symmetry of the system to which ice belongs. Each part of the pattern is repeated round the centre six times, as is generally the case with the beautifully-symmetrical shapes seen in a common kaleidoscope.
-
-斯科尔斯比船长在北极地区所观察到的。迄今见诸记述的不同雪晶已超过一千种；虽说形态各异，却都具有同一种对称性。其中有些只是实心的六棱小棒或扁平的六角薄片，另一些则是六棱锥，但最常见的形态，还是小巧而变化多端的六角星。每颗星都以一个冰核为中心，从中心按规则的角度向外伸出六根小冰针或小冰棒；在这些主芒的侧面，还可能按同样的角度分生出次级星芒（即小芒），从而结成极其精美的复杂星形。不过，无论它们多么繁复，始终恪守冰所属晶系的六方对称性。图案的每一个局部都围绕中心重复六次，正如普通万花筒里通常呈现的那种优美对称图形一般。
 
 Although ice does not ordinarily exhibit well-defined crystals, it is nevertheless built up of crystalline particles interlaced together. Prof. Tyndall has shown us how to reveal this beautiful architecture, by submitting a block of ice to the action of a sunbeam, or even to a beam of electric light. Part of the heat enters the solid, and produces internal liquefaction, which proceeds with great regularity. Small shining points first appear in the ice, and around each of these points, as a centre, six rays shoot forth, producing figures such as those represented in Fig. 17.¹ These beautiful forms, which commonly resemble blossoms with six petals or floral leaves, are not solid crystals, like our crystals of snow, but are simply hollow spaces of regular shape filled with water; they may indeed be called "negative" or "inverse" crystals, developed by the breaking-down or "decrystallisation" of the ice. The ice is in fact crystalline, whilst the snow is crystallised.
 
@@ -78,19 +70,15 @@ When there is much wind astir, the snow falls in shapeless masses, or even in sm
 
 若风势颇盛，雪落下来时就会结成没有定形的团块，甚至变成坚硬的小颗粒。要是雪花在下落途中穿过一层暖湿空气而部分融化，便会形成雪与冰。
 
-what is called sleet. The largest snow-flakes fall when the temperature is near the freezing-point, and the smallest when the temperature is very low. It need hardly be said that snow is much lighter than rain; it is usually estimated at about one-tenth the weight of an equal bulk of water, so that if a fall of snow lies on the ground to the depth of ten inches, it may be taken roughly to represent one inch of rain: it is obvious, however, that snow varies much in its state of compactness, and this method is consequently, in many cases, far from accurate. The loose texture of snow renders it an extremely bad conductor of heat, and a fall of snow thus acts like a mantle of fur thrown over the earth. The air entangled
+what is called sleet. The largest snow-flakes fall when the temperature is near the freezing-point, and the smallest when the temperature is very low. It need hardly be said that snow is much lighter than rain; it is usually estimated at about one-tenth the weight of an equal bulk of water, so that if a fall of snow lies on the ground to the depth of ten inches, it may be taken roughly to represent one inch of rain: it is obvious, however, that snow varies much in its state of compactness, and this method is consequently, in many cases, far from accurate. The loose texture of snow renders it an extremely bad conductor of heat, and a fall of snow thus acts like a mantle of fur thrown over the earth. The air entangled in the snow not only confers upon it this valuable property, but it also gives the snow its opaque white appearance, so different from the transparency of common ice. The light, instead of penetrating the snow, is thrown back from the ice-walls of each little air-cell or cavity, and thus becomes scattered, the snow losing its transparency; just as the foam of the sea becomes opaque white, by the light being scattered from the particles of water into which a wave is broken.
 
-所谓的雨夹雪。气温接近冰点时，降下的雪花最大；气温极低时，雪花最小。雪自然比雨轻得多，这一点无须赘言；通常估计，雪的重量大约只有等体积水的十分之一，因此，倘若一场雪铺在地面上的厚度达到十英寸，大致就相当于一英寸的降雨量。不过显而易见，雪的密实程度差别很大，因此这种方法在许多情况下远非准确。雪质疏松，使它成为极差的热导体，因而一场雪就像一件披在大地上的皮裘。滞留
+所谓的雨夹雪。气温接近冰点时，降下的雪花最大；气温极低时，雪花最小。雪自然比雨轻得多，这一点无须赘言；通常估计，雪的重量大约只有等体积水的十分之一，因此，倘若一场雪铺在地面上的厚度达到十英寸，大致就相当于一英寸的降雨量。不过显而易见，雪的密实程度差别很大，因此这种方法在许多情况下远非准确。雪质疏松，使它成为极差的热导体，因而一场雪就像一件披在大地上的皮裘。滞留在雪中的空气，不仅赋予雪这种宝贵的特性，也使雪呈现出不透明的白色外表，与普通冰块的透明截然不同。光线不是穿透雪层，而是从每一个微小气室或空腔的冰壁上反射回来，由此发生散射，雪便失去了透明度；这就好比海浪碎成无数水粒，光线被它们散射，海面泡沫便呈现不透明的白色一样。
 
 ![图 17：冰花](../docs/images/figures/fig-017.jpg)
 
 > Fig. 17. — Ice-flowers.
 >
 > 图 17：冰花
-
-in the snow not only confers upon it this valuable property, but it also gives the snow its opaque white appearance, so different from the transparency of common ice. The light, instead of penetrating the snow, is thrown back from the ice-walls of each little air-cell or cavity, and thus becomes scattered, the snow losing its transparency; just as the foam of the sea becomes opaque white, by the light being scattered from the particles of water into which a wave is broken.
-
-在雪中的空气，不仅赋予雪这种宝贵的特性，也使雪呈现出不透明的白色外表，与普通冰块的透明截然不同。光线不是穿透雪层，而是从每一个微小气室或空腔的冰壁上反射回来，由此发生散射，雪便失去了透明度；这就好比海浪碎成无数水粒，光线被它们散射，海面泡沫便呈现不透明的白色一样。
 
 When snow falls upon a mountain in winter, it may lie there unmelted until the warmth of summer returns to thaw it. But, if the mountain be very high, the summer-heat may never be strong enough to melt all the ice on its top, and the top will therefore be enveloped in perpetual snow. A line drawn at the level above which the snow never melts is called the snow-line. On the north side of the Himalaya Mountains this line is 16,600 feet high; that is to say, all the snow which falls below this height is melted in summer, but all above remains unmelted. In the Andes of Peru the limit of perpetual snow is about 15,500 feet; but in passing northwards or southwards from these hot regions, we expect to find the snow-line descending; in the Swiss Alps, for example, it comes down to about 8,500 feet above the sea. Still farther north it reaches yet lower, and, in the Arctic regions, descends to the very sea-level; the winter's accumulation of snow is never completely melted by the summer-sun, and the snow consequently lies on the ground all the year round.
 

@@ -2,8 +2,8 @@
   "number": 7,
   "en_title": "The Chemical Composition of Pure Water",
   "zh_title": "纯水的化学组成",
-  "paragraph_count": 29,
-  "zh_chars": 6411,
+  "paragraph_count": 27,
+  "zh_chars": 6367,
   "paragraphs": [
     {
       "id": "c07-p001",
@@ -98,8 +98,8 @@
     {
       "id": "c07-p029",
       "kind": "p",
-      "en": "Potassium and sodium are metals but little known outside the chemical laboratory. The decomposition of water may, 108 however, be effected by the aid of some of the common metals of every-day life. Iron, for instance, answers the purpose well enough provided the metal is assisted by heat to overcome the union of the constituents of water. Fig. 28 represents a common method of effecting the decomposition of water by means of iron. a is an iron tube, such as a gun-barrel, strongly heated in a furnace b; water is boiled in the vessel c, and its vapour conducted through the iron tube; in traversing the heated iron the",
-      "zh": "钾和钠这两种金属在化学实验室之外鲜为人知。不过，水的分解也可以〔108〕借助日常生活中某些常见的金属来完成。例如，铁就完全能胜任，只要有热量相助，使它能够克服水中各组分之间的结合力即可。图 28 展示了一种用铁分解水的常用方法。a 是一根铁管（例如枪管），在炉子 b 中强烈加热；水在容器 c 中煮沸，其水蒸气被导入铁管；在穿过这段灼热的铁时，"
+      "en": "Potassium and sodium are metals but little known outside the chemical laboratory. The decomposition of water may, 108 however, be effected by the aid of some of the common metals of every-day life. Iron, for instance, answers the purpose well enough provided the metal is assisted by heat to overcome the union of the constituents of water. Fig. 28 represents a common method of effecting the decomposition of water by means of iron. a is an iron tube, such as a gun-barrel, strongly heated in a furnace b; water is boiled in the vessel c, and its vapour conducted through the iron tube; in traversing the heated iron the steam is broken up, its oxygen combining with the iron to form an oxide, whilst its hydrogen is set free and may either be burnt directly, or collected in d. This experiment shows that steam, or water-gas, has the same chemical composition as liquid water. A gaseous compound of oxygen and hydrogen goes in at a, and free hydrogen comes out at d; the oxygen having been fixed by the iron which forms an oxide, not indeed the same as that which exists in iron-rust, but an oxide identical with that which forms the natural loadstone, whence it is called magnetic oxide of iron.",
+      "zh": "钾和钠这两种金属在化学实验室之外鲜为人知。不过，水的分解也可以〔108〕借助日常生活中某些常见的金属来完成。例如，铁就完全能胜任，只要有热量相助，使它能够克服水中各组分之间的结合力即可。图 28 展示了一种用铁分解水的常用方法。a 是一根铁管（例如枪管），在炉子 b 中强烈加热；水在容器 c 中煮沸，其水蒸气被导入铁管；在穿过这段灼热的铁时，水蒸气便被分解：其中的氧与铁结合生成氧化物，氢则游离出来，既可以直接点燃，也可以收集在 d 中。这个实验表明，水蒸气（即气态水）与液态水具有相同的化学组成。氧和氢的气态化合物从 a 处进入，游离的氢从 d 处出来；氧被铁固定下来，形成一种氧化物——这种氧化物并非铁锈中的那一种，而是与构成天然磁石的氧化物完全相同，因此被称为磁性氧化铁。"
     },
     {
       "id": "c07-p032",
@@ -108,12 +108,6 @@
       "zh": "图 28：用灼热的铁分解水。",
       "fig_num": 28,
       "fig": "images/figures/fig-028.jpg"
-    },
-    {
-      "id": "c07-p033",
-      "kind": "p",
-      "en": "steam is broken up, its oxygen combining with the iron to form an oxide, whilst its hydrogen is set free and may either be burnt directly, or collected in d. This experiment shows that steam, or water-gas, has the same chemical composition as liquid water. A gaseous compound of oxygen and hydrogen goes in at a, and free hydrogen comes out at d; the oxygen having been fixed by the iron which forms an oxide, not indeed the same as that which exists in iron-rust, but an oxide identical with that which forms the natural loadstone, whence it is called magnetic oxide of iron.",
-      "zh": "水蒸气便被分解：其中的氧与铁结合生成氧化物，氢则游离出来，既可以直接点燃，也可以收集在 d 中。这个实验表明，水蒸气（即气态水）与液态水具有相同的化学组成。氧和氢的气态化合物从 a 处进入，游离的氢从 d 处出来；氧被铁固定下来，形成一种氧化物——这种氧化物并非铁锈中的那一种，而是与构成天然磁石的氧化物完全相同，因此被称为磁性氧化铁。"
     },
     {
       "id": "c07-p034",
@@ -137,7 +131,7 @@
       "id": "c07-p037",
       "kind": "p",
       "en": "The proof of the composition of water, derived from the 110 PHYSIOGRAPHY. [CHAP. action of chemical agencies, on one or other of its components, is now complete. On the one hand, it has been seen that certain metals remove the oxygen and set free the hydrogen; on the other hand, chlorine removes the hydrogen and sets free the oxygen. Had these experiments been conducted with great care, the balance being used at each step, it would have been possible to determine the precise proportions in which oxygen and hydrogen exist in water. In fact, the experiment with iron furnished the French chemist, Lavoisier, with the means of proving the composition of water analytically for the first time. Suppose a given weight of water in the form of steam be passed through the hot-iron tube, and that the oxide of iron which is produced be weighed to ascertain how much oxygen has been obtained; it is thus easy to tell how much oxygen exists in a given weight of water, and the rest will of course be hydrogen. In this way it has been found that 100 parts by weight of water contain 88.89 of oxygen and 11.11 of hydrogen; in other words 8/9 by weight of water consists of oxygen, and 1/9 of hydrogen, so that every 9 pounds of water contain 8 pounds of oxygen and 1 of hydrogen. This, therefore, is the composition of water by weight, and it agrees perfectly with what was deduced from our first electrical experiment with reference to the composition of water by volume. It was then found, in dealing with bulks, that twice as much hydrogen as oxygen was obtained from water. Now oxygen is sixteen times heavier than hydrogen, taking bulk for bulk; if therefore we obtained from a given quantity of water a volume of oxygen that weighed 16 grains, then we should find an equal volume of hydrogen weighed 1 grain; but, as a matter of fact, we obtained in our experiment twice the bulk of hydrogen, so that this quantity, instead of weighing 1 grain, must weigh 2 grains. The proportion by weight is therefore 16 grains of oxygen to 2 of hydrogen; or 8 to 1, as was expressed above. Chemists are thus led to the conclusion that water consists of a combination of hydrogen and oxygen in the definite proportions of 2 volumes of hydrogen to 1 volume of oxygen, or of 2 parts by weight of hydrogen to 16 parts by weight of oxygen.",
-      "zh": "通过〔110 · 自然地理学 · 章〕化学手段作用于水中任一组分来证明水的组成，这一论证至此已告完备。一方面，我们已经看到某些金属能夺去氧而释放出氢；另一方面，氯能夺去氢而释放出氧。若进行这些实验时格外严谨，每一步都用天平称量，我们原本就能测定氧和氢在水中所占的精确比例。事实上，铁管实验确实为法国化学家拉瓦锡提供了首次通过分析法证明水的组成的手段。假设将一定重量的水蒸气通入灼热的铁管，然后称量所生成的氧化铁，以确定从中获得了多少氧；这样便很容易算出一定重量的水中含有多少氧，余下的部分自然就是氢。用这种方法，人们测得按重量计，100 份水中含有 88.89 份氧和 11.11 份氢；换句话说，水的重量有 8/9 是氧，1/9 是氢，因此每 9 磅水中就含有 8 磅氧和 1 磅氢。这就是水的重量组成，它与我们在第一个电解实验中推论出的水的体积组成完全吻合。当时我们从体积入手，发现从水中得到的氢的体积是氧的两倍。而按同等体积比较，氧比氢重 16 倍；因此，倘若我们从一定量的水中得到了重 16 格令的一份氧，那么同等体积的氢便重 1 格令；然而事实上，我们在实验中得到的氢是氧体积的两倍，所以这些氢的重量并非 1 格令，而必定——〔第七章 · 纯水的组成 · 111〕是 2 格令。因此，两者的重量比为 16 格令氧对 2 格令氢，即前文所说的 8 比 1。化学家由此得出结论：水是由氢和氧按固定比例化合而成的，按体积计为 2 体积氢比 1 体积氧，按重量计为 2 份氢比 16 份氧。"
+      "zh": "通过化学手段作用于水中任一组分来证明水的组成，这一论证至此已告完备。一方面，我们已经看到某些金属能夺去氧而释放出氢；另一方面，氯能夺去氢而释放出氧。若进行这些实验时格外严谨，每一步都用天平称量，我们原本就能测定氧和氢在水中所占的精确比例。事实上，铁管实验确实为法国化学家拉瓦锡提供了首次通过分析法证明水的组成的手段。假设将一定重量的水蒸气通入灼热的铁管，然后称量所生成的氧化铁，以确定从中获得了多少氧；这样便很容易算出一定重量的水中含有多少氧，余下的部分自然就是氢。用这种方法，人们测得按重量计，100 份水中含有 88.89 份氧和 11.11 份氢；换句话说，水的重量有 8/9 是氧，1/9 是氢，因此每 9 磅水中就含有 8 磅氧和 1 磅氢。这就是水的重量组成，它与我们在第一个电解实验中推论出的水的体积组成完全吻合。当时我们从体积入手，发现从水中得到的氢的体积是氧的两倍。而按同等体积比较，氧比氢重 16 倍；因此，倘若我们从一定量的水中得到了重 16 格令的一份氧，那么同等体积的氢便重 1 格令；然而事实上，我们在实验中得到的氢是氧体积的两倍，所以这些氢的重量并非 1 格令，而必定——〔第七章 · 纯水的组成 · 111〕是 2 格令。因此，两者的重量比为 16 格令氧对 2 格令氢，即前文所说的 8 比 1。化学家由此得出结论：水是由氢和氧按固定比例化合而成的，按体积计为 2 体积氢比 1 体积氧，按重量计为 2 份氢比 16 份氧。"
     },
     {
       "id": "c07-p040",
@@ -154,8 +148,8 @@
     {
       "id": "c07-p042",
       "kind": "p",
-      "en": "Instead of the hydrogen being burnt in air, and thus caused to combine with atmospheric oxygen, let the hydrogen be mixed with pure oxygen in the proper proportions to form water. Such a mixture of gases may remain for any length of time, without combination being effected; they will form merely an intimate mechanical mixture of the gases, but no water will be produced as long as there is no chemical union. The moment, however, that a flame is applied to the gases, a violent explosion occurs; chemical combination is immediately brought about, the gases cease to exist as oxygen and hydrogen, contraction ensues, and water is produced. If the temperature were maintained sufficiently high, this water would retain the condition of steam, and it",
-      "zh": "我们不必让氢在空气中燃烧、与大气中的氧结合，而可以将其与纯氧按恰当比例混合，以生成水。这样的混合气体无论放置多久，都不会化合；它们只是充分混匀的机械混合物，只要没有发生化学结合，就不会生成水。然而，一旦将火焰凑近这些气体，便会发生剧烈爆炸：化合瞬间完成，两种气体不再以氧和氢的形式存在，体积随之收缩，水也就生成了。倘若温度维持得足够高，生成的水就会保持水蒸气的状态，而且它——"
+      "en": "Instead of the hydrogen being burnt in air, and thus caused to combine with atmospheric oxygen, let the hydrogen be mixed with pure oxygen in the proper proportions to form water. Such a mixture of gases may remain for any length of time, without combination being effected; they will form merely an intimate mechanical mixture of the gases, but no water will be produced as long as there is no chemical union. The moment, however, that a flame is applied to the gases, a violent explosion occurs; chemical combination is immediately brought about, the gases cease to exist as oxygen and hydrogen, contraction ensues, and water is produced. If the temperature were maintained sufficiently high, this water would retain the condition of steam, and it would then be found that every three volumes of mixed oxygen and hydrogen produced only two volumes of steam or water-gas; in other words, contraction occurs to the extent of one-third of the original bulk. A pint of steam consists therefore of a pint of hydrogen and half a pint of oxygen in a state of chemical combination, whereby the pint and a half of mixed gases becomes condensed to a pint of water-gas. But, at ordinary temperatures, the steam rapidly condenses to a liquid; a cubic foot of steam condensing to about a cubic inch of water. If oxygen and hydrogen be exploded in a dry vessel, its interior becomes bedewed with the condensed moisture.",
+      "zh": "我们不必让氢在空气中燃烧、与大气中的氧结合，而可以将其与纯氧按恰当比例混合，以生成水。这样的混合气体无论放置多久，都不会化合；它们只是充分混匀的机械混合物，只要没有发生化学结合，就不会生成水。然而，一旦将火焰凑近这些气体，便会发生剧烈爆炸：化合瞬间完成，两种气体不再以氧和氢的形式存在，体积随之收缩，水也就生成了。倘若温度维持得足够高，生成的水就会保持水蒸气的状态，而且它——人们便会发现，每三体积的氧氢混合气体只生成两体积的水蒸气，即气态水；换言之，气体体积收缩了原来的三分之一。因此，一品脱水蒸气是由一品脱氢气和半品脱氧气化合而成的；在这一过程中，一品脱半的混合气体凝缩成了一品脱气态水。不过，在常温下，水蒸气会迅速凝结为液体，一立方英尺水蒸气大约凝结为一立方英寸的水。如果将氧气和氢气混合引爆，只要是在干燥的容器中，容器内壁便会蒙上一层凝结的水露。"
     },
     {
       "id": "c07-p046",
@@ -164,12 +158,6 @@
       "zh": "图 29：干燥氢气燃烧生成水。",
       "fig_num": 29,
       "fig": "images/figures/fig-029.jpg"
-    },
-    {
-      "id": "c07-p047",
-      "kind": "p",
-      "en": "would then be found that every three volumes of mixed oxygen and hydrogen produced only two volumes of steam or water-gas; in other words, contraction occurs to the extent of one-third of the original bulk. A pint of steam consists therefore of a pint of hydrogen and half a pint of oxygen in a state of chemical combination, whereby the pint and a half of mixed gases becomes condensed to a pint of water-gas. But, at ordinary temperatures, the steam rapidly condenses to a liquid; a cubic foot of steam condensing to about a cubic inch of water. If oxygen and hydrogen be exploded in a dry vessel, its interior becomes bedewed with the condensed moisture.",
-      "zh": "人们便会发现，每三体积的氧氢混合气体只生成两体积的水蒸气，即气态水；换言之，气体体积收缩了原来的三分之一。因此，一品脱水蒸气是由一品脱氢气和半品脱氧气化合而成的；在这一过程中，一品脱半的混合气体凝缩成了一品脱气态水。不过，在常温下，水蒸气会迅速凝结为液体，一立方英尺水蒸气大约凝结为一立方英寸的水。如果将氧气和氢气混合引爆，〔原书第 113 页 · 第 7 章：纯水的化学组成〕只要是在干燥的容器中，容器内壁便会蒙上一层凝结的水露。"
     },
     {
       "id": "c07-p049",
@@ -205,39 +193,66 @@
   "notes": [
     {
       "term": "立方英寸",
-      "note": "英制体积单位，1 立方英寸 ≈ 16.39 立方厘米。"
+      "note": "英制体积单位，1 立方英寸 ≈ 16.39 立方厘米。",
+      "num": 1,
+      "anchor_pid": "c07-p017",
+      "anchor_match": "立方英寸"
     },
     {
       "term": "碳酸气",
-      "note": "19 世纪化学文献常将二氧化碳（CO₂）称作“碳酸气”（carbonic acid），因其溶于水可生成碳酸（H₂CO₃）。"
+      "note": "19 世纪化学文献常将二氧化碳（CO₂）称作“碳酸气”（carbonic acid），因其溶于水可生成碳酸（H₂CO₃）。",
+      "num": 2,
+      "anchor_pid": "c07-p020",
+      "anchor_match": "碳酸气"
     },
     {
       "term": "六十四种单质",
-      "note": "现代视角：本书成书时（1877 年）化学界已知元素约 64 种，现代已确认 118 种（其中 94 种自然存在）；此外，氧、氢、氮虽无法通过化学反应再分解，但现代核物理已证实其原子由质子、中子与电子等粒子构成。"
+      "note": "现代视角：本书成书时（1877 年）化学界已知元素约 64 种，现代已确认 118 种（其中 94 种自然存在）；此外，氧、氢、氮虽无法通过化学反应再分解，但现代核物理已证实其原子由质子、中子与电子等粒子构成。",
+      "num": 3,
+      "anchor_pid": "c07-p020",
+      "anchor_match": "单质"
     },
     {
       "term": "气态水（water-gas）",
-      "note": "赫胥黎此处用 water-gas 泛指气态水（水蒸气），与现代化工中由炽热碳与水蒸气反应制得的“水煤气”（主要含一氧化碳与氢气）不同，阅读时须加区分。"
+      "note": "赫胥黎此处用 water-gas 泛指气态水（水蒸气），与现代化工中由炽热碳与水蒸气反应制得的“水煤气”（主要含一氧化碳与氢气）不同，阅读时须加区分。",
+      "num": 4,
+      "anchor_pid": "c07-p029",
+      "anchor_match": "气态水"
     },
     {
       "term": "氯的漂白作用",
-      "note": "现代视角：赫胥黎沿用了 19 世纪以“分解水放出氧”解释潮湿氯气漂白的说法。现代化学表明，常温下氯气与水发生可逆反应（Cl₂ + H₂O ⇌ HCl + HClO），真正起强氧化漂白作用的主要是次氯酸（HClO）；而在灼热管中，氯气与水蒸气确可发生置换反应生成氯化氢和氧气。"
+      "note": "现代视角：赫胥黎沿用了 19 世纪以“分解水放出氧”解释潮湿氯气漂白的说法。现代化学表明，常温下氯气与水发生可逆反应（Cl₂ + H₂O ⇌ HCl + HClO），真正起强氧化漂白作用的主要是次氯酸（HClO）；而在灼热管中，氯气与水蒸气确可发生置换反应生成氯化氢和氧气。",
+      "num": 5,
+      "anchor_pid": "c07-p036",
+      "anchor_match": "分解"
     },
     {
       "term": "磅（pound）与格令（grain）",
-      "note": "正文沿用英制重量单位：1 常衡磅（lb）≈ 0.454 千克；1 格令（gr）≈ 0.0648 克（1 磅 = 7000 格令）。"
+      "note": "正文沿用英制重量单位：1 常衡磅（lb）≈ 0.454 千克；1 格令（gr）≈ 0.0648 克（1 磅 = 7000 格令）。",
+      "num": 6,
+      "anchor_pid": "c07-p037",
+      "anchor_match": "格令"
     },
     {
       "term": "品脱与立方英尺",
-      "note": "1 英制品脱 ≈ 0.568 升；1 立方英尺 = 1,728 立方英寸（≈ 28.32 升），1 立方英寸 ≈ 16.39 毫升。常压沸点（100 ℃）下液态水汽化时体积约膨胀 1,600 倍，故原文“约一立方英寸”大致准确。"
+      "note": "1 英制品脱 ≈ 0.568 升；1 立方英尺 = 1,728 立方英寸（≈ 28.32 升），1 立方英寸 ≈ 16.39 毫升。常压沸点（100 ℃）下液态水汽化时体积约膨胀 1,600 倍，故原文“约一立方英寸”大致准确。",
+      "num": 7,
+      "anchor_pid": "c07-p042",
+      "anchor_match": "品脱"
     },
     {
       "term": "立方英寸与格令（1790 年法国实验）",
-      "note": "富尔克鲁瓦等人的实验早于法国公制确立，原始数据实为法国旧制：1 法国立方英寸（pouce cube）≈ 19.84 毫升，1 法国格令（grain）≈ 0.0531 克。据此折算，实验约消耗 515 升氢气与 249 升氧气，生成约 385 克水；若误按英制换算，生成物重量将与反应气体质量不符。"
+      "note": "富尔克鲁瓦等人的实验早于法国公制确立，原始数据实为法国旧制：1 法国立方英寸（pouce cube）≈ 19.84 毫升，1 法国格令（grain）≈ 0.0531 克。据此折算，实验约消耗 515 升氢气与 249 升氧气，生成约 385 克水；若误按英制换算，生成物重量将与反应气体质量不符。",
+      "num": 8,
+      "anchor_pid": "c07-p017",
+      "anchor_match": "立方英寸"
     },
     {
       "term": "氧与氢的物态",
-      "note": "现代视角：赫胥黎撰著本书时，氧与氢仍被视为难以液化的“永久气体”。1877 年底卡耶泰与皮克泰分别首次将氧液化（1883 年制得稳定液氧），1898 年杜瓦又成功液化氢气；常压下，氧气约在 −183 ℃、氢气约在 −253 ℃ 即可液化。"
+      "note": "现代视角：赫胥黎撰著本书时，氧与氢仍被视为难以液化的“永久气体”。1877 年底卡耶泰与皮克泰分别首次将氧液化（1883 年制得稳定液氧），1898 年杜瓦又成功液化氢气；常压下，氧气约在 −183 ℃、氢气约在 −253 ℃ 即可液化。",
+      "num": 9,
+      "anchor_pid": "c07-p018",
+      "anchor_match": "氢仍"
     }
   ]
 }

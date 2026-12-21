@@ -2,8 +2,8 @@
   "number": 15,
   "en_title": "The Formation of Land by Animal Agencies — Coral Land",
   "zh_title": "动物营力造陆：珊瑚岛礁",
-  "paragraph_count": 36,
-  "zh_chars": 6123,
+  "paragraph_count": 30,
+  "zh_chars": 6018,
   "paragraphs": [
     {
       "id": "c15-p001",
@@ -62,8 +62,8 @@
     {
       "id": "c15-p017",
       "kind": "p",
-      "en": "extracted from the sea-water in which the animal lives; just as the calcareous salts of the bones are extracted from the milk, and deposited in those parts of the body which are becoming bone, in a growing infant. The deposit converts the base of the polype into a solid cement, which fixes the animal to the surface to which it is attached; and, if the polype goes on growing not merely in height, but in breadth, while the process of calcification extends as it grows, the coral will necessarily assume the conical form exhibited in Fig. 71. It will be understood that the deposit of calcareous matter does not extend into the region of the feelers, or into the inner sac, so that the formation of the coral skeleton no more interferes with the performance of the functions of the body in the polype, than",
-      "zh": "这些碳酸钙提取自它赖以生存的海水之中，正如生长中的婴儿从乳汁中汲取钙盐，并将其沉积在正在骨化的身体部位一样。这种沉积使水螅体的基部化为坚固的胶结物，将它牢牢固定在附着面上；而倘若水螅体不仅不断增高，也不断增宽，并且钙化过程随着它的生长而不断扩展，珊瑚就必然呈现出图 71 所示的圆锥形。不难理解，钙质沉积并不会延伸到触手区或内囊之中，因此，珊瑚骨骼的形成并不妨碍水螅体行使正常的生理机能，一如"
+      "en": "extracted from the sea-water in which the animal lives; just as the calcareous salts of the bones are extracted from the milk, and deposited in those parts of the body which are becoming bone, in a growing infant. The deposit converts the base of the polype into a solid cement, which fixes the animal to the surface to which it is attached; and, if the polype goes on growing not merely in height, but in breadth, while the process of calcification extends as it grows, the coral will necessarily assume the conical form exhibited in Fig. 71. It will be understood that the deposit of calcareous matter does not extend into the region of the feelers, or into the inner sac, so that the formation of the coral skeleton no more interferes with the performance of the functions of the body in the polype, than the development of the bones of a man does with his eating and drinking.",
+      "zh": "这些碳酸钙提取自它赖以生存的海水之中，正如生长中的婴儿从乳汁中汲取钙盐，并将其沉积在正在骨化的身体部位一样。这种沉积使水螅体的基部化为坚固的胶结物，将它牢牢固定在附着面上；而倘若水螅体不仅不断增高，也不断增宽，并且钙化过程随着它的生长而不断扩展，珊瑚就必然呈现出图 71 所示的圆锥形。不难理解，钙质沉积并不会延伸到触手区或内囊之中，因此，珊瑚骨骼的形成并不妨碍水螅体行使正常的生理机能，一如人体骨骼的发育并不妨碍人照常饮食。"
     },
     {
       "id": "c15-p018",
@@ -74,18 +74,6 @@
       "fig": "images/figures/fig-070.jpg"
     },
     {
-      "id": "c15-p023",
-      "kind": "p",
-      "en": "CORAL LAND.",
-      "zh": "〔珊瑚岛礁〕"
-    },
-    {
-      "id": "c15-p024",
-      "kind": "p",
-      "en": "the development of the bones of a man does with his eating and drinking.",
-      "zh": "人体骨骼的发育并不妨碍人照常饮食。"
-    },
-    {
       "id": "c15-p025",
       "kind": "p",
       "en": "Sooner or later, the coral polype dies; then, the feelers, inner sac, and all the soft upper parts of the body, and those which cover the skeleton, decay, and are washed away, while the skeleton, or corallum, as it is called, is left as a contribution to the solid floor of the sea (Fig. 72).",
@@ -94,8 +82,8 @@
     {
       "id": "c15-p026",
       "kind": "p",
-      "en": "Such solitary coral polypes as have been described give",
-      "zh": "如上所述的这类单体珊瑚水螅体，"
+      "en": "Such solitary coral polypes as have been described give a, mouth; b, inner sac or stomach; a', its inner opening; c, the soft outer wall of the body; d, the interspace between the inner sac and the body-wall, with its partitions; e, the tentacles; f, the calcified body-wall or cup of the coral; g, the hard partition of the coral; h, the base by which the coral is fixed.",
+      "zh": "如上所述的这类单体珊瑚水螅体，a，口；b，内囊（即胃）；a'，内囊的内开口；c，柔软的外层体壁；d，内囊与体壁之间的空隙及其中的隔膜；e，触手；f，钙化的体壁，即珊瑚杯；g，珊瑚的硬质隔片；h，用以固定珊瑚的基部。"
     },
     {
       "id": "c15-p028",
@@ -106,16 +94,10 @@
       "fig": "images/figures/fig-071.jpg"
     },
     {
-      "id": "c15-p029",
-      "kind": "p",
-      "en": "a, mouth; b, inner sac or stomach; a', its inner opening; c, the soft outer wall of the body; d, the interspace between the inner sac and the body-wall, with its partitions; e, the tentacles; f, the calcified body-wall or cup of the coral; g, the hard partition of the coral; h, the base by which the coral is fixed.",
-      "zh": "a，口；b，内囊（即胃）；a'，内囊的内开口；c，柔软的外层体壁；d，内囊与体壁之间的空隙及其中的隔膜；e，触手；f，钙化的体壁，即珊瑚杯；g，珊瑚的硬质隔片；h，用以固定珊瑚的基部。"
-    },
-    {
       "id": "c15-p030",
       "kind": "p",
-      "en": "rise to numerous eggs, the young developed from which float away, and sooner or later, fixing themselves, take on the form of the parent. Very often they have other modes of multiplication. A coral polype may give off small buds, each of which grows into a perfect animal with its own stomach, mouth, and feelers, but remains closely connected with the parent. In other cases, the coral animal spontaneously splits into two halves; and these, in turn, may divide and subdivide, the product of each division growing into a perfect polype. By frequent repetition of these processes of budding and splitting, the corals may form masses of great size; in some cases, branching like a tree, with separate polypes budding out in all directions; and, in other cases, spreading into a confused mass, like the well known \"brain-stone coral,\" which is to be seen in every museum. Since the multiplication of the polypes may go on to an almost unlimited extent, it is evident that the",
-      "zh": "会产出大量卵，由卵发育而成的幼体漂离而去，迟早会附着固定下来，长成亲代的模样。此外，它们还往往具备其他繁殖方式。珊瑚水螅体可能萌发出小芽，每个小芽都会长成一个拥有自己的胃、口和触手的完整个体，却仍与亲代紧密相连。而在另一些情况下，珊瑚动物会自发分裂为两半，这两半又可能不断分裂再分裂，每一次分裂的产物都长成一个完整的水螅体。通过如此反复进行的出芽与分裂，珊瑚便能形成体积庞大的块体：有的如树木般分枝伸展，各个独立的水螅体朝四面八方萌生；有的则铺展成一团错综盘结的块体，就像每座博物馆里都能见到的著名“脑纹珊瑚”（brain-stone coral）。既然水螅体的繁衍几乎可以无止境地进行下去，显而易见，"
+      "en": "rise to numerous eggs, the young developed from which float away, and sooner or later, fixing themselves, take on the form of the parent. Very often they have other modes of multiplication. A coral polype may give off small buds, each of which grows into a perfect animal with its own stomach, mouth, and feelers, but remains closely connected with the parent. In other cases, the coral animal spontaneously splits into two halves; and these, in turn, may divide and subdivide, the product of each division growing into a perfect polype. By frequent repetition of these processes of budding and splitting, the corals may form masses of great size; in some cases, branching like a tree, with separate polypes budding out in all directions; and, in other cases, spreading into a confused mass, like the well known \"brain-stone coral,\" which is to be seen in every museum. Since the multiplication of the polypes may go on to an almost unlimited extent, it is evident that the aggregated mass of coral may be of enormous size, although the separate polypes are but small. In fact, it is the growth of coral, in this manner, that forms those masses of land which are known as \"coral-reefs\" and \"coral-islands.\"",
+      "zh": "会产出大量卵，由卵发育而成的幼体漂离而去，迟早会附着固定下来，长成亲代的模样。此外，它们还往往具备其他繁殖方式。珊瑚水螅体可能萌发出小芽，每个小芽都会长成一个拥有自己的胃、口和触手的完整个体，却仍与亲代紧密相连。而在另一些情况下，珊瑚动物会自发分裂为两半，这两半又可能不断分裂再分裂，每一次分裂的产物都长成一个完整的水螅体。通过如此反复进行的出芽与分裂，珊瑚便能形成体积庞大的块体：有的如树木般分枝伸展，各个独立的水螅体朝四面八方萌生；有的则铺展成一团错综盘结的块体，就像每座博物馆里都能见到的著名“脑纹珊瑚”（brain-stone coral）。既然水螅体的繁衍几乎可以无止境地进行下去，显而易见，尽管单个水螅体十分微小，聚结而成的珊瑚块体却可能无比巨大。事实上，正是珊瑚以这种方式不断生长，才造就了被称为“珊瑚礁”和“珊瑚岛”的那些陆块。"
     },
     {
       "id": "c15-p033",
@@ -124,12 +106,6 @@
       "zh": "图 72：群生鞘沙珊瑚（Thecopsammia socialis，普尔塔莱斯）。",
       "fig_num": 72,
       "fig": "images/figures/fig-072.jpg"
-    },
-    {
-      "id": "c15-p034",
-      "kind": "p",
-      "en": "aggregated mass of coral may be of enormous size, although the separate polypes are but small. In fact, it is the growth of coral, in this manner, that forms those masses of land which are known as \"coral-reefs\" and \"coral-islands.\"",
-      "zh": "尽管单个水螅体十分微小，聚结而成的珊瑚块体却可能无比巨大。事实上，正是珊瑚以这种方式不断生长，才造就了被称为“珊瑚礁”和“珊瑚岛”的那些陆块。"
     },
     {
       "id": "c15-p035",
@@ -188,8 +164,8 @@
     {
       "id": "c15-p051",
       "kind": "p",
-      "en": "Outside the barrier, on its seaward edge, there may be a",
-      "zh": "在堡礁外侧向海的一边，可能会有"
+      "en": "Outside the barrier, on its seaward edge, there may be a great depth of water, varying according to the extent to which subsidence has gone on. By continued subsidence of an island encircled by a barrier, the lagoon, C C, becomes wider and wider. At length, only a few rocks may stand up in the centre of the lake; even these may at last disappear, leaving nothing but a sheet of water surrounded by the reef, and the barrier in this way becomes converted into an atoll, as shown in Fig. 75. Here the original land, A, has entirely disappeared beneath the growth of coral, B B, which surrounds the lagoon, C.",
+      "zh": "在堡礁外侧向海的一边，可能会有〔第十五章 · 珊瑚岛礁 · 259〕极深的海水，其深度视下沉幅度而异。随着堡礁环绕的岛屿持续下沉，潟湖 C C 会变得越来越宽阔。最终，湖中央或许只剩几块岩石挺立着；就连这些岩石到最后也可能消失不见，只留下一片被珊瑚礁围拢的水域——就这样，堡礁转变成了环礁，如图 75 所示。在这里，原先的陆地 A 已完全隐没在环绕潟湖 C 生长的珊瑚岩体 B B 之下。"
     },
     {
       "id": "c15-p053",
@@ -216,22 +192,10 @@
       "fig": "images/figures/fig-075.jpg"
     },
     {
-      "id": "c15-p057",
-      "kind": "p",
-      "en": "great depth of water, varying according to the extent to which subsidence has gone on. By continued subsidence of an island encircled by a barrier, the lagoon, C C, becomes wider and wider. At length, only a few rocks may stand up in the centre of the lake; even these may at last disappear, leaving nothing but a sheet of water surrounded by the reef, and the barrier in this way becomes converted into an atoll, as shown in Fig. 75. Here the original land, A, has entirely disappeared beneath the growth of coral, B B, which surrounds the lagoon, C.",
-      "zh": "〔第十五章 · 珊瑚岛礁 · 259〕极深的海水，其深度视下沉幅度而异。随着堡礁环绕的岛屿持续下沉，潟湖 C C 会变得越来越宽阔。最终，湖中央或许只剩几块岩石挺立着；就连这些岩石到最后也可能消失不见，只留下一片被珊瑚礁围拢的水域——就这样，堡礁转变成了环礁，如图 75 所示。在这里，原先的陆地 A 已完全隐没在环绕潟湖 C 生长的珊瑚岩体 B B 之下。"
-    },
-    {
       "id": "c15-p058",
       "kind": "p",
       "en": "Assuming then that, where barrier-reefs and coral-islands occur, they indicate areas of subsidence, Mr. Darwin has been able to map out the Pacific and Indian oceans into zones in which the land is, or has been, slowly sinking.¹ These zones alternate with areas in which elevation is probably going on, as indicated by the occurrence of active volcanoes. Fringing-reefs tell less about movements of the sea-bottom, for they may occur where the land is either stationary or rising. In some cases, an old fringing-reef is found standing high and dry above water, like a raised beach, and thus showing clearly that the land has been subject to elevation.",
       "zh": "于是，达尔文先生假定：凡出现堡礁和珊瑚岛之处，即标志着下沉区域；据此，他便得以在海图上将太平洋和印度洋划分出若干陆地正在或曾经缓慢下沉的地带¹。这些地带与可能正在抬升的区域彼此交替，而后者的标志就是活火山的分布。至于岸礁，它所能揭示的海底运动信息则较少，因为它们既可能出现在陆地静止不动的地方，也可能出现在陆地抬升之处。在有些情况下，人们发现古老的岸礁已高高脱离水面、干涸裸露，宛如一片隆起的海滩，从而清楚地表明这片陆地曾经历过抬升。"
-    },
-    {
-      "id": "c15-p059",
-      "kind": "p",
-      "en": "¹ The Structure and Distribution of Coral Reefs. By Charles Darwin, M.A., F.R.S. Second Edition. 1874.",
-      "zh": "〔注¹：查尔斯·达尔文（文学硕士、英国皇家学会会员）著，《珊瑚礁的结构与分布》（The Structure and Distribution of Coral Reefs），第二版，1874 年。〕"
     }
   ],
   "footnotes": [
@@ -249,28 +213,48 @@
       "id": "c15-p020",
       "en": "¹ From Mr. Gosse's Naturalist's Rambles on the Devonshire Coast.",
       "zh": "¹ 引自戈斯先生《德文郡海岸博物学家漫游记》，"
+    },
+    {
+      "id": "c15-p059",
+      "en": "¹ The Structure and Distribution of Coral Reefs. By Charles Darwin, M.A., F.R.S. Second Edition. 1874.",
+      "zh": "〔注¹：查尔斯·达尔文（文学硕士、英国皇家学会会员）著，《珊瑚礁的结构与分布》（The Structure and Distribution of Coral Reefs），第二版，1874 年。〕"
     }
   ],
   "notes": [
     {
       "term": "珊瑚水螅体隔膜与骨骼的钙化",
-      "note": "现代视角：赫胥黎沿用了当时对珊瑚成骨的认识，将其表述为水螅体下壁及隔膜在组织内部沉积碳酸钙而“硬化”。现代生物学证实，石珊瑚（六放珊瑚）的文石质碳酸钙骨骼是由基部外胚层上皮向体外分泌形成的外骨骼，其硬质隔片则是在软隔膜之间的外胚层褶皱中分泌长出，而非软隔膜本身发生钙化。"
+      "note": "现代视角：赫胥黎沿用了当时对珊瑚成骨的认识，将其表述为水螅体下壁及隔膜在组织内部沉积碳酸钙而“硬化”。现代生物学证实，石珊瑚（六放珊瑚）的文石质碳酸钙骨骼是由基部外胚层上皮向体外分泌形成的外骨骼，其硬质隔片则是在软隔膜之间的外胚层褶皱中分泌长出，而非软隔膜本身发生钙化。",
+      "num": 1,
+      "anchor_pid": "c15-p014",
+      "anchor_match": "碳酸"
     },
     {
       "term": "海葵与珊瑚水螅体的“内囊（即胃）”",
-      "note": "现代视角：图 71 中赫胥黎标注为“内囊（即胃）”的结构，现代动物学称为“咽道”（actinopharynx），主要起吞咽导食作用；真正的食物消化发生在其下方连通的中央消化循环腔内，主要由隔膜边缘的隔膜丝分泌消化酶完成。"
+      "note": "现代视角：图 71 中赫胥黎标注为“内囊（即胃）”的结构，现代动物学称为“咽道”（actinopharynx），主要起吞咽导食作用；真正的食物消化发生在其下方连通的中央消化循环腔内，主要由隔膜边缘的隔膜丝分泌消化酶完成。",
+      "num": 2,
+      "anchor_pid": "c15-p007",
+      "anchor_match": "海葵"
     },
     {
       "term": "浔与英里",
-      "note": "1 浔（fathom，旧译“英寻”）= 6 英尺 ≈ 1.83 米，为航海常用水深单位；1 陆里（statute mile）≈ 1.61 公里。文中所提澳大利亚东北海岸堡礁（大堡礁）长度约 1,200 英里（约 1,930 公里），现代实测绵延逾 2,300 公里。"
+      "note": "1 浔（fathom，旧译“英寻”）= 6 英尺 ≈ 1.83 米，为航海常用水深单位；1 陆里（statute mile）≈ 1.61 公里。文中所提澳大利亚东北海岸堡礁（大堡礁）长度约 1,200 英里（约 1,930 公里），现代实测绵延逾 2,300 公里。",
+      "num": 3,
+      "anchor_pid": "c15-p038",
+      "anchor_match": "英里"
     },
     {
       "term": "达尔文珊瑚礁下沉假说",
-      "note": "现代视角：1952 年在太平洋埃尼威托克环礁（Enewetak Atoll）的深钻穿透逾 1,200 米的珊瑚灰岩后触及火山玄武岩基底，有力证实了达尔文“基底下沉、礁体向上追随生长”的核心机制。现代地球科学在此基础上进一步引入大洋板块冷却沉降与第四纪冰期—间冰期海平面升降（戴利的冰川控制说）作为重要补充。"
+      "note": "现代视角：1952 年在太平洋埃尼威托克环礁（Enewetak Atoll）的深钻穿透逾 1,200 米的珊瑚灰岩后触及火山玄武岩基底，有力证实了达尔文“基底下沉、礁体向上追随生长”的核心机制。现代地球科学在此基础上进一步引入大洋板块冷却沉降与第四纪冰期—间冰期海平面升降（戴利的冰川控制说）作为重要补充。",
+      "num": 4,
+      "anchor_pid": "c15-p045",
+      "anchor_match": "环礁"
     },
     {
       "term": "下沉带与活火山抬升带",
-      "note": "现代视角：板块构造理论阐明，太平洋大片环礁与堡礁之所以伴随持续下沉，主要源自大洋岩石圈漂离洋中脊后的热收缩冷却及火山岛礁载荷；而活火山多集中于板块俯冲带（岛弧）或热点之上，二者格局源于板块运动，并非单纯全球性的“下沉带与抬升带彼此交替”。"
+      "note": "现代视角：板块构造理论阐明，太平洋大片环礁与堡礁之所以伴随持续下沉，主要源自大洋岩石圈漂离洋中脊后的热收缩冷却及火山岛礁载荷；而活火山多集中于板块俯冲带（岛弧）或热点之上，二者格局源于板块运动，并非单纯全球性的“下沉带与抬升带彼此交替”。",
+      "num": 5,
+      "anchor_pid": "c15-p058",
+      "anchor_match": "带与"
     }
   ]
 }

@@ -23,7 +23,7 @@
       "word_count": 5927,
       "paragraph_count": 72,
       "zh_chars": 8994,
-      "notes_count": 12
+      "notes_count": 11
     },
     {
       "number": 2,
@@ -31,7 +31,7 @@
       "zh_title": "泉水",
       "word_count": 5242,
       "paragraph_count": 81,
-      "zh_chars": 8287,
+      "zh_chars": 8265,
       "notes_count": 9
     },
     {
@@ -40,8 +40,8 @@
       "zh_title": "雨与露",
       "word_count": 4904,
       "paragraph_count": 88,
-      "zh_chars": 7722,
-      "notes_count": 9
+      "zh_chars": 7711,
+      "notes_count": 8
     },
     {
       "number": 4,
@@ -67,7 +67,7 @@
       "zh_title": "大气层",
       "word_count": 7337,
       "paragraph_count": 145,
-      "zh_chars": 11484,
+      "zh_chars": 11500,
       "notes_count": 15
     },
     {
@@ -76,7 +76,7 @@
       "zh_title": "纯水的化学组成",
       "word_count": 3921,
       "paragraph_count": 53,
-      "zh_chars": 6411,
+      "zh_chars": 6367,
       "notes_count": 9
     },
     {
@@ -85,7 +85,7 @@
       "zh_title": "天然水的化学组成",
       "word_count": 4111,
       "paragraph_count": 80,
-      "zh_chars": 6196,
+      "zh_chars": 6195,
       "notes_count": 9
     },
     {
@@ -112,7 +112,7 @@
       "zh_title": "海洋及其作用",
       "word_count": 4960,
       "paragraph_count": 84,
-      "zh_chars": 7319,
+      "zh_chars": 7318,
       "notes_count": 9
     },
     {
@@ -121,7 +121,7 @@
       "zh_title": "地震与火山",
       "word_count": 5115,
       "paragraph_count": 75,
-      "zh_chars": 8488,
+      "zh_chars": 8442,
       "notes_count": 9
     },
     {
@@ -130,7 +130,7 @@
       "zh_title": "陆地的缓慢升降",
       "word_count": 3345,
       "paragraph_count": 47,
-      "zh_chars": 5188,
+      "zh_chars": 5132,
       "notes_count": 6
     },
     {
@@ -139,7 +139,7 @@
       "zh_title": "生命物质与植物沉积",
       "word_count": 8418,
       "paragraph_count": 141,
-      "zh_chars": 13470,
+      "zh_chars": 13388,
       "notes_count": 14
     },
     {
@@ -148,7 +148,7 @@
       "zh_title": "动物营力造陆：珊瑚岛礁",
       "word_count": 3708,
       "paragraph_count": 60,
-      "zh_chars": 6123,
+      "zh_chars": 6018,
       "notes_count": 5
     },
     {
@@ -175,7 +175,7 @@
       "zh_title": "海陆分布",
       "word_count": 4510,
       "paragraph_count": 79,
-      "zh_chars": 7442,
+      "zh_chars": 7420,
       "notes_count": 9
     },
     {
@@ -184,7 +184,7 @@
       "zh_title": "地球的形状与地图绘制",
       "word_count": 5374,
       "paragraph_count": 102,
-      "zh_chars": 8047,
+      "zh_chars": 8040,
       "notes_count": 11
     },
     {
@@ -202,7 +202,7 @@
       "zh_title": "太阳",
       "word_count": 5369,
       "paragraph_count": 101,
-      "zh_chars": 7761,
+      "zh_chars": 7749,
       "notes_count": 9
     }
   ],

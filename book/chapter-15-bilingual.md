@@ -38,9 +38,9 @@ The substance of the body of the common sea-anemones is quite soft, and none of 
 
 寻常海葵的体质十分柔软，最硬的也不过像一块皮革。然而，在我们本国海域的颇深之处生活着少数几种动物，而在大洋其他海域，这类动物更是许许多多——它们在所有基本构造上都与海葵相似，却拥有一副非常坚硬的骨骼（图 70）。由于这副骨骼由水螅体的基部和侧壁硬化而成，它必然呈杯状，因此被称为杯状珊瑚，以别于红珊瑚等其他珊瑚——后者虽由相似的动物产生，形成方式却有所不同。不仅体壁如此硬化，同样质地的垂直隔片也从杯壁伸向中央，正与分隔内囊和体壁之间空腔的那些隔膜相对应。珊瑚水螅体身体下部以及这些隔膜的硬化，是靠在其组织内部沉积碳酸钙来实现的；
 
-extracted from the sea-water in which the animal lives; just as the calcareous salts of the bones are extracted from the milk, and deposited in those parts of the body which are becoming bone, in a growing infant. The deposit converts the base of the polype into a solid cement, which fixes the animal to the surface to which it is attached; and, if the polype goes on growing not merely in height, but in breadth, while the process of calcification extends as it grows, the coral will necessarily assume the conical form exhibited in Fig. 71. It will be understood that the deposit of calcareous matter does not extend into the region of the feelers, or into the inner sac, so that the formation of the coral skeleton no more interferes with the performance of the functions of the body in the polype, than
+extracted from the sea-water in which the animal lives; just as the calcareous salts of the bones are extracted from the milk, and deposited in those parts of the body which are becoming bone, in a growing infant. The deposit converts the base of the polype into a solid cement, which fixes the animal to the surface to which it is attached; and, if the polype goes on growing not merely in height, but in breadth, while the process of calcification extends as it grows, the coral will necessarily assume the conical form exhibited in Fig. 71. It will be understood that the deposit of calcareous matter does not extend into the region of the feelers, or into the inner sac, so that the formation of the coral skeleton no more interferes with the performance of the functions of the body in the polype, than the development of the bones of a man does with his eating and drinking.
 
-这些碳酸钙提取自它赖以生存的海水之中，正如生长中的婴儿从乳汁中汲取钙盐，并将其沉积在正在骨化的身体部位一样。这种沉积使水螅体的基部化为坚固的胶结物，将它牢牢固定在附着面上；而倘若水螅体不仅不断增高，也不断增宽，并且钙化过程随着它的生长而不断扩展，珊瑚就必然呈现出图 71 所示的圆锥形。不难理解，钙质沉积并不会延伸到触手区或内囊之中，因此，珊瑚骨骼的形成并不妨碍水螅体行使正常的生理机能，一如
+这些碳酸钙提取自它赖以生存的海水之中，正如生长中的婴儿从乳汁中汲取钙盐，并将其沉积在正在骨化的身体部位一样。这种沉积使水螅体的基部化为坚固的胶结物，将它牢牢固定在附着面上；而倘若水螅体不仅不断增高，也不断增宽，并且钙化过程随着它的生长而不断扩展，珊瑚就必然呈现出图 71 所示的圆锥形。不难理解，钙质沉积并不会延伸到触手区或内囊之中，因此，珊瑚骨骼的形成并不妨碍水螅体行使正常的生理机能，一如人体骨骼的发育并不妨碍人照常饮食。
 
 ![图 70：史密斯丁香珊瑚（Caryophyllia Smithii），一种产自德文郡海岸的珊瑚水螅体¹。](../docs/images/figures/fig-070.jpg)
 
@@ -48,21 +48,13 @@ extracted from the sea-water in which the animal lives; just as the calcareous s
 >
 > 图 70：史密斯丁香珊瑚（Caryophyllia Smithii），一种产自德文郡海岸的珊瑚水螅体¹。
 
-CORAL LAND.
-
-〔珊瑚岛礁〕
-
-the development of the bones of a man does with his eating and drinking.
-
-人体骨骼的发育并不妨碍人照常饮食。
-
 Sooner or later, the coral polype dies; then, the feelers, inner sac, and all the soft upper parts of the body, and those which cover the skeleton, decay, and are washed away, while the skeleton, or corallum, as it is called, is left as a contribution to the solid floor of the sea (Fig. 72).
 
 珊瑚水螅体迟早会死去；届时，触手、内囊、身体上部所有柔软部分以及覆盖在骨骼外层的软组织，都会腐烂并被海水冲走，唯有这副骨骼——通称为“珊瑚骼”（corallum）——留存下来，为坚实的海底再添一份物质（图 72）。
 
-Such solitary coral polypes as have been described give
+Such solitary coral polypes as have been described give a, mouth; b, inner sac or stomach; a', its inner opening; c, the soft outer wall of the body; d, the interspace between the inner sac and the body-wall, with its partitions; e, the tentacles; f, the calcified body-wall or cup of the coral; g, the hard partition of the coral; h, the base by which the coral is fixed.
 
-如上所述的这类单体珊瑚水螅体，
+如上所述的这类单体珊瑚水螅体，a，口；b，内囊（即胃）；a'，内囊的内开口；c，柔软的外层体壁；d，内囊与体壁之间的空隙及其中的隔膜；e，触手；f，钙化的体壁，即珊瑚杯；g，珊瑚的硬质隔片；h，用以固定珊瑚的基部。
 
 ![图 71：单体杯状珊瑚的构造剖面示意图，示水螅体的一般结构及其骨骼与软体部分的关系。](../docs/images/figures/fig-071.jpg)
 
@@ -70,23 +62,15 @@ Such solitary coral polypes as have been described give
 >
 > 图 71：单体杯状珊瑚的构造剖面示意图，示水螅体的一般结构及其骨骼与软体部分的关系。
 
-a, mouth; b, inner sac or stomach; a', its inner opening; c, the soft outer wall of the body; d, the interspace between the inner sac and the body-wall, with its partitions; e, the tentacles; f, the calcified body-wall or cup of the coral; g, the hard partition of the coral; h, the base by which the coral is fixed.
+rise to numerous eggs, the young developed from which float away, and sooner or later, fixing themselves, take on the form of the parent. Very often they have other modes of multiplication. A coral polype may give off small buds, each of which grows into a perfect animal with its own stomach, mouth, and feelers, but remains closely connected with the parent. In other cases, the coral animal spontaneously splits into two halves; and these, in turn, may divide and subdivide, the product of each division growing into a perfect polype. By frequent repetition of these processes of budding and splitting, the corals may form masses of great size; in some cases, branching like a tree, with separate polypes budding out in all directions; and, in other cases, spreading into a confused mass, like the well known "brain-stone coral," which is to be seen in every museum. Since the multiplication of the polypes may go on to an almost unlimited extent, it is evident that the aggregated mass of coral may be of enormous size, although the separate polypes are but small. In fact, it is the growth of coral, in this manner, that forms those masses of land which are known as "coral-reefs" and "coral-islands."
 
-a，口；b，内囊（即胃）；a'，内囊的内开口；c，柔软的外层体壁；d，内囊与体壁之间的空隙及其中的隔膜；e，触手；f，钙化的体壁，即珊瑚杯；g，珊瑚的硬质隔片；h，用以固定珊瑚的基部。
-
-rise to numerous eggs, the young developed from which float away, and sooner or later, fixing themselves, take on the form of the parent. Very often they have other modes of multiplication. A coral polype may give off small buds, each of which grows into a perfect animal with its own stomach, mouth, and feelers, but remains closely connected with the parent. In other cases, the coral animal spontaneously splits into two halves; and these, in turn, may divide and subdivide, the product of each division growing into a perfect polype. By frequent repetition of these processes of budding and splitting, the corals may form masses of great size; in some cases, branching like a tree, with separate polypes budding out in all directions; and, in other cases, spreading into a confused mass, like the well known "brain-stone coral," which is to be seen in every museum. Since the multiplication of the polypes may go on to an almost unlimited extent, it is evident that the
-
-会产出大量卵，由卵发育而成的幼体漂离而去，迟早会附着固定下来，长成亲代的模样。此外，它们还往往具备其他繁殖方式。珊瑚水螅体可能萌发出小芽，每个小芽都会长成一个拥有自己的胃、口和触手的完整个体，却仍与亲代紧密相连。而在另一些情况下，珊瑚动物会自发分裂为两半，这两半又可能不断分裂再分裂，每一次分裂的产物都长成一个完整的水螅体。通过如此反复进行的出芽与分裂，珊瑚便能形成体积庞大的块体：有的如树木般分枝伸展，各个独立的水螅体朝四面八方萌生；有的则铺展成一团错综盘结的块体，就像每座博物馆里都能见到的著名“脑纹珊瑚”（brain-stone coral）。既然水螅体的繁衍几乎可以无止境地进行下去，显而易见，
+会产出大量卵，由卵发育而成的幼体漂离而去，迟早会附着固定下来，长成亲代的模样。此外，它们还往往具备其他繁殖方式。珊瑚水螅体可能萌发出小芽，每个小芽都会长成一个拥有自己的胃、口和触手的完整个体，却仍与亲代紧密相连。而在另一些情况下，珊瑚动物会自发分裂为两半，这两半又可能不断分裂再分裂，每一次分裂的产物都长成一个完整的水螅体。通过如此反复进行的出芽与分裂，珊瑚便能形成体积庞大的块体：有的如树木般分枝伸展，各个独立的水螅体朝四面八方萌生；有的则铺展成一团错综盘结的块体，就像每座博物馆里都能见到的著名“脑纹珊瑚”（brain-stone coral）。既然水螅体的繁衍几乎可以无止境地进行下去，显而易见，尽管单个水螅体十分微小，聚结而成的珊瑚块体却可能无比巨大。事实上，正是珊瑚以这种方式不断生长，才造就了被称为“珊瑚礁”和“珊瑚岛”的那些陆块。
 
 ![图 72：群生鞘沙珊瑚（Thecopsammia socialis，普尔塔莱斯）。](../docs/images/figures/fig-072.jpg)
 
 > Fig. 72. — Thecopsammia socialis, Pourtales.
 >
 > 图 72：群生鞘沙珊瑚（Thecopsammia socialis，普尔塔莱斯）。
-
-aggregated mass of coral may be of enormous size, although the separate polypes are but small. In fact, it is the growth of coral, in this manner, that forms those masses of land which are known as "coral-reefs" and "coral-islands."
-
-尽管单个水螅体十分微小，聚结而成的珊瑚块体却可能无比巨大。事实上，正是珊瑚以这种方式不断生长，才造就了被称为“珊瑚礁”和“珊瑚岛”的那些陆块。
 
 Such land is popularly said to be "built" by the coral-animals, but it should be understood that it is not a constructive work, like the nest of a bird, or the comb of the bee. The land is simply an accumulation of the calcareous remains, or skeletons, of the coral-polypes. The formation of this land is, indeed, very much like the formation of the peat-bog, described in the last chapter. It was there shown that the bog-moss dies below, while it continues to grow above; and, in like manner, the coral-polypes die below, leaving their calcareous skeletons, while they continue budding and growing above: hence, a coral-island can be said to be "built" by the polypes only in the same sense that a peat moss can be said to be "built" by the plants of the remains of which it consists.
 
@@ -124,9 +108,9 @@ It has already been shown that coral-polypes can multiply by processes of buddin
 
 前文已经说明，珊瑚虫能够通过出芽和分裂的方式繁殖；但还需要补充的是，它们也能借由胚体进行繁殖——这些胚体从母体释放出来，在水中自由游动。试想，其中一些胚胎期的珊瑚落在一段倾斜的浅水海岸上，那里的生存条件适宜；它们便会不断繁衍，直至形成规模可观的岩体，环绕着陆地，但向海一侧绝不会延伸到超过 20 或 30 浔（约 37—55 米）的深度。此刻，且让这片陆地连同它那道小小的岸礁开始缓慢下沉：被带到大约 30 浔以下的那部分将只剩下死珊瑚；但礁体的上部仍将继续生长，只要下沉速度不快于珊瑚向上生长的速度，礁顶的高度看起来就会一直稳定在海平面附近。前文说过，珊瑚虫在礁体最外缘生长得最为繁盛，因为那里不断受到拍岸浪花的冲刷滋养。出于这一原因及其他因素，珊瑚礁的边缘最高；而在下沉过程中，海水涌入礁体外缘与海岸之间，便形成了一条水道。事实上，岸礁在被缓缓带向深处的同时，已经转变成了一道堡礁。对照图 73 与图 74 中的剖面图，这一点就不难理解。在图 73 中，岛屿 A 四周环绕着岸礁 B B；当陆地下沉到更低的位置时（如图 74 所示），珊瑚礁堤 B B 因不断向上生长而愈发增厚，与此同时，堡礁与海岸之间便形成了一条水道 C C。
 
-Outside the barrier, on its seaward edge, there may be a
+Outside the barrier, on its seaward edge, there may be a great depth of water, varying according to the extent to which subsidence has gone on. By continued subsidence of an island encircled by a barrier, the lagoon, C C, becomes wider and wider. At length, only a few rocks may stand up in the centre of the lake; even these may at last disappear, leaving nothing but a sheet of water surrounded by the reef, and the barrier in this way becomes converted into an atoll, as shown in Fig. 75. Here the original land, A, has entirely disappeared beneath the growth of coral, B B, which surrounds the lagoon, C.
 
-在堡礁外侧向海的一边，可能会有
+在堡礁外侧向海的一边，可能会有〔第十五章 · 珊瑚岛礁 · 259〕极深的海水，其深度视下沉幅度而异。随着堡礁环绕的岛屿持续下沉，潟湖 C C 会变得越来越宽阔。最终，湖中央或许只剩几块岩石挺立着；就连这些岩石到最后也可能消失不见，只留下一片被珊瑚礁围拢的水域——就这样，堡礁转变成了环礁，如图 75 所示。在这里，原先的陆地 A 已完全隐没在环绕潟湖 C 生长的珊瑚岩体 B B 之下。
 
 ![图 73：被岸礁环绕的岛屿剖面示意图。](../docs/images/figures/fig-073.jpg)
 
@@ -146,17 +130,9 @@ Outside the barrier, on its seaward edge, there may be a
 >
 > 图 75：中央带潟湖的珊瑚岛（即环礁）剖面示意图。
 
-great depth of water, varying according to the extent to which subsidence has gone on. By continued subsidence of an island encircled by a barrier, the lagoon, C C, becomes wider and wider. At length, only a few rocks may stand up in the centre of the lake; even these may at last disappear, leaving nothing but a sheet of water surrounded by the reef, and the barrier in this way becomes converted into an atoll, as shown in Fig. 75. Here the original land, A, has entirely disappeared beneath the growth of coral, B B, which surrounds the lagoon, C.
-
-〔第十五章 · 珊瑚岛礁 · 259〕极深的海水，其深度视下沉幅度而异。随着堡礁环绕的岛屿持续下沉，潟湖 C C 会变得越来越宽阔。最终，湖中央或许只剩几块岩石挺立着；就连这些岩石到最后也可能消失不见，只留下一片被珊瑚礁围拢的水域——就这样，堡礁转变成了环礁，如图 75 所示。在这里，原先的陆地 A 已完全隐没在环绕潟湖 C 生长的珊瑚岩体 B B 之下。
-
 Assuming then that, where barrier-reefs and coral-islands occur, they indicate areas of subsidence, Mr. Darwin has been able to map out the Pacific and Indian oceans into zones in which the land is, or has been, slowly sinking.¹ These zones alternate with areas in which elevation is probably going on, as indicated by the occurrence of active volcanoes. Fringing-reefs tell less about movements of the sea-bottom, for they may occur where the land is either stationary or rising. In some cases, an old fringing-reef is found standing high and dry above water, like a raised beach, and thus showing clearly that the land has been subject to elevation.
 
 于是，达尔文先生假定：凡出现堡礁和珊瑚岛之处，即标志着下沉区域；据此，他便得以在海图上将太平洋和印度洋划分出若干陆地正在或曾经缓慢下沉的地带¹。这些地带与可能正在抬升的区域彼此交替，而后者的标志就是活火山的分布。至于岸礁，它所能揭示的海底运动信息则较少，因为它们既可能出现在陆地静止不动的地方，也可能出现在陆地抬升之处。在有些情况下，人们发现古老的岸礁已高高脱离水面、干涸裸露，宛如一片隆起的海滩，从而清楚地表明这片陆地曾经历过抬升。
-
-¹ The Structure and Distribution of Coral Reefs. By Charles Darwin, M.A., F.R.S. Second Edition. 1874.
-
-〔注¹：查尔斯·达尔文（文学硕士、英国皇家学会会员）著，《珊瑚礁的结构与分布》（The Structure and Distribution of Coral Reefs），第二版，1874 年。〕
 
 
 ## 原著脚注
@@ -167,6 +143,8 @@ Assuming then that, where barrier-reefs and coral-islands occur, they indicate a
   *¹ Polype, from πολύς, polus, "many," and πούς, pous, "foot;" an animal with several feet or several tentacles; thus the octopus derives its name from having eight of these organs.*
 - ¹ 引自戈斯先生《德文郡海岸博物学家漫游记》，  
   *¹ From Mr. Gosse's Naturalist's Rambles on the Devonshire Coast.*
+- 〔注¹：查尔斯·达尔文（文学硕士、英国皇家学会会员）著，《珊瑚礁的结构与分布》（The Structure and Distribution of Coral Reefs），第二版，1874 年。〕  
+  *¹ The Structure and Distribution of Coral Reefs. By Charles Darwin, M.A., F.R.S. Second Edition. 1874.*
 
 ## 历史地名与现代视角译注
 

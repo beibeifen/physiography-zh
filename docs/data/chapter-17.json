@@ -2,7 +2,7 @@
   "number": 17,
   "en_title": "The Geological Structure of the Basin of the Thames",
   "zh_title": "泰晤士河盆地的地质构造",
-  "paragraph_count": 73,
+  "paragraph_count": 51,
   "zh_chars": 12274,
   "paragraphs": [
     {
@@ -100,8 +100,8 @@
     {
       "id": "c17-p035",
       "kind": "p",
-      "en": "Along the banks of the Thames, and of most other rivers, it is not uncommon to find successive terraces of gravel, which mark the height at which the river flowed at different periods. Thus in Fig. 82 (which is a section from Wimbledon to Wandsworth Common across the river Wandle, similar to that given on p. 139) it is believed that the river (R) ran at one period over the higher terrace, No. 1, and then cut its way down to the lower, No. 2. The higher deposit is consequently the older, and is distinguished sometimes as the high-level gravel; while the lower deposit, which is of more recent age, is known as the low-level or valley gravel. In a section of strata, such as that in Cannon Street, the uppermost beds are the most recent; but, on the banks of a river, the higher deposits are presumably the oldest, and will contain the remains of animals that inhabited the valley before the river reached its lower level.¹",
-      "zh": "泰晤士河及大多数其他河流的两岸，常见一级级砾石阶地，标示着河流在不同时期流经的高度。例如在图 82 中（这是一幅从温布尔登至旺兹沃思公地、横跨旺德尔河的剖面，与第 139 页的剖面相似），人们认为河流（R）曾一度流经较高的 1 号阶地，随后向下切割至较低的 2 号阶地。因此，位置较高的沉积层更为古老，有时特称为高位砾石；位置较低、年代较新的沉积层，则称为低位砾石或河谷砾石。在坎农街那样的地层剖面中，最上层的地层最新；而在河岸两侧，位置较高的沉积层推定最为古老，其中保存的应是河水降至较低水位之前便已栖息于该河谷的动物遗骸。¹"
+      "en": "Along the banks of the Thames, and of most other rivers, it is not uncommon to find successive terraces of gravel, which mark the height at which the river flowed at different periods. Thus in Fig. 82 (which is a section from Wimbledon to Wandsworth Common across the river Wandle, similar to that given on p. 139) it is believed that the river (R) ran at one period over the higher terrace, No. 1, and then cut its way down to the lower, No. 2. The higher deposit is consequently the older, and is distinguished sometimes as the high-level gravel; while the lower deposit, which is of more recent age, is known as the low-level or valley gravel. In a section of strata, such as that in Cannon Street, the uppermost beds are the most recent; but, on the banks of a river, the higher deposits are presumably the oldest, and will contain the remains of animals that inhabited the valley before the river reached its lower level.¹ valley-gravel.",
+      "zh": "泰晤士河及大多数其他河流的两岸，常见一级级砾石阶地，标示着河流在不同时期流经的高度。例如在图 82 中（这是一幅从温布尔登至旺兹沃思公地、横跨旺德尔河的剖面，与第 139 页的剖面相似），人们认为河流（R）曾一度流经较高的 1 号阶地，随后向下切割至较低的 2 号阶地。因此，位置较高的沉积层更为古老，有时特称为高位砾石；位置较低、年代较新的沉积层，则称为低位砾石或河谷砾石。在坎农街那样的地层剖面中，最上层的地层最新；而在河岸两侧，位置较高的沉积层推定最为古老，其中保存的应是河水降至较低水位之前便已栖息于该河谷的动物遗骸。¹河谷砾石。"
     },
     {
       "id": "c17-p039",
@@ -112,12 +112,6 @@
       "fig": "images/figures/fig-082.jpg"
     },
     {
-      "id": "c17-p040",
-      "kind": "p",
-      "en": "valley-gravel.",
-      "zh": "河谷砾石。"
-    },
-    {
       "id": "c17-p041",
       "kind": "p",
       "en": "In many places around London, the sheet of gravel is overlaid by a thin deposit of brownish loam,² represented on the map as brick-earth, since it is largely worked by brickmakers. This earth forms an excellent soil for vegetables, and many of the market-gardens at Fulham and elsewhere are situated upon it. It is probable that this brick-earth has been thrown down by the river in flood. When the Thames has overflowed its banks, it has deposited silt upon the neighbouring land; or, possibly, there may have been a time when the river spread out, at certain parts of its course, into wide lake-like areas, and quietly deposited mud and sand at the bottom of these sheets of water. The strips of alluvium (p. 142) deposited by the river along its margins, in comparatively modern times, are also indicated on the map, Fig. 81. This marshy land, bordering the Thames and its tributaries, spreads out below London into wide flats; and it occasionally contains shells, bones and other organic remains. Of the vegetable relics, which are found in some of the marshes, and indicate the site of an ancient forest, no mention need be made here, since they have already been noticed at p. 212.",
@@ -126,8 +120,8 @@
     {
       "id": "c17-p045",
       "kind": "p",
-      "en": "Fossils are not confined, however, to the comparatively",
-      "zh": "不过，化石并不仅限于"
+      "en": "Fossils are not confined, however, to the comparatively modern mud which forms the alluvium of the Thames; but they are also found, more or less abundantly, in the older superficial deposits, such as the gravels and brick-earths. Thus, they are especially abundant in the brick-earth which is worked at Erith and Crayford in Kent, and at Ilford and Grays in Essex; while, above London, they have been found in the sands and loam of Brentford. Many of these fossils are land and fresh-water shells, which once lived in the river and on its banks; and are, for the most part, not different from those living in the locality at the present day. Some few of the shell-fish, however, have long ceased to dwell in the rivers of this country, though still found in other parts of the world. Such, for example, is the little shell represented in Fig. 83, and known as Cyrena, or Corbicula, fluminalis. This is not uncommon in the old deposits of the Thames, but is not living at the present time in any English, or indeed in any European river, though it is still found in the Nile and in Kashmir.",
+      "zh": "不过，化石并不仅限于构成泰晤士河冲积层的相对晚近的淤泥之中；在砾石、砖土等较古老的表层沉积物中，也或多或少有所分布。例如，在肯特郡的厄里斯与克雷福德，以及埃塞克斯郡的伊尔福德与格雷斯所开采的砖土中，这类化石便尤为丰富；而在伦敦上游，布伦特福德的砂层与壤土中也曾有所发现。这些化石中有许多是曾经栖息于河中及河岸的陆生与淡水贝壳，其中绝大部分与当地现生种类并无差异。不过，也有少数几种贝类早已在英国的河流中绝迹，尽管如今仍可在世界其他地区见到。图 83 所绘的这种小贝壳便是一例，称为 Cyrena fluminalis，又称 Corbicula fluminalis（河流蚬）。这种贝壳在泰晤士河的古老沉积层中并不少见，现今在英格兰乃至整个欧洲的河流中都已绝迹，却仍见于尼罗河与克什米尔地区。"
     },
     {
       "id": "c17-p046",
@@ -138,12 +132,6 @@
       "fig": "images/figures/fig-083.jpg"
     },
     {
-      "id": "c17-p047",
-      "kind": "p",
-      "en": "modern mud which forms the alluvium of the Thames; but they are also found, more or less abundantly, in the older superficial deposits, such as the gravels and brick-earths. Thus, they are especially abundant in the brick-earth which is worked at Erith and Crayford in Kent, and at Ilford and Grays in Essex; while, above London, they have been found in the sands and loam of Brentford. Many of these fossils are land and fresh-water shells, which once lived in the river and on its banks; and are, for the most part, not different from those living in the locality at the present day. Some few of the shell-fish, however, have long ceased to dwell in the rivers of this country, though still found in other parts of the world. Such, for example, is the little shell represented in Fig. 83, and known as Cyrena, or Corbicula, fluminalis. This is not uncommon in the old deposits of the Thames, but is not living at the present time in any English, or indeed in any European river, though it is still found in the Nile and in Kashmir.",
-      "zh": "构成泰晤士河冲积层的相对晚近的淤泥之中；在砾石、砖土等较古老的表层沉积物中，也或多或少有所分布。例如，在肯特郡的厄里斯与克雷福德，以及埃塞克斯郡的伊尔福德与格雷斯所开采的砖土中，这类化石便尤为丰富；而在伦敦上游，布伦特福德的砂层与壤土中也曾有所发现。这些化石中有许多是曾经栖息于河中及河岸的陆生与淡水贝壳，其中绝大部分与当地现生种类并无差异。不过，也有少数几种贝类早已在英国的河流中绝迹，尽管如今仍可在世界其他地区见到。图 83 所绘的这种小贝壳便是一例，称为 Cyrena fluminalis，又称 Corbicula fluminalis（河流蚬）。这种贝壳在泰晤士河的古老沉积层中并不少见，现今在英格兰乃至整个欧洲的河流中都已绝迹，却仍见于尼罗河与克什米尔地区。"
-    },
-    {
       "id": "c17-p050",
       "kind": "p",
       "en": "While the shells of the old Thames deposits represent species, most of which are still living in Britain, it is far otherwise with the bones which are found in the same beds. Many of these bones, indeed, are those of animals extremely different from any which now inhabit this country, or are known to have inhabited it within historical times. And, yet, there can be no doubt that the animals which have left these remains, once lived and died within the area of the Thames basin. Just as the coins or the pieces of pottery which are found in old \"made ground\" beneath London, are unquestionable relics of the people who dwelt in the city, when the soil was in course of accumulation; so, these bones represent the animals which roamed over the Thames valley during the period when the deposits in which they occur were in course of formation.",
@@ -152,8 +140,8 @@
     {
       "id": "c17-p051",
       "kind": "p",
-      "en": "When the brick-earths of Kent and Essex were being deposited, the fauna, or animal population, of the Thames basin, included, in addition to many animals still living here, a number of extinct mammals,¹ such as the mammoth (Elephas primigenius); this was a kind of elephant adapted to live in a cold climate by having a thick woolly coat. Fig. 84 represents a restoration of this extinct elephant.² Another species of elephant (E. antiquus) also lived in the Thames valley; and along with the elephants were three distinct kinds of rhinoceros (R. tichorhinus, R. megarhinus, and R. hemitœchus). All these animals are extinct; but the hippopotamus which lived in the ancient Thames is not to be distinguished from that now dwelling in Africa. The brick-earths also contain the remains of a species of lion (Felis spelæa), no longer living, but which is likewise found in some of the bone-caves of this country. Among other animals which lived here, at the same period, may be",
-      "zh": "肯特郡与埃塞克斯郡的砖土沉积之时，泰晤士河盆地的动物群除许多至今仍栖息于此的种类外，还包括一批业已灭绝的哺乳动物¹，例如猛犸象（Elephas primigenius）——这是一种身披厚密绒毛、适于寒带生活的大象。图 84 为这种已灭绝大象的复原图²。此外，另一种大象（E. antiquus，即古象）当时也栖息于泰晤士河谷；与这些大象相伴的，还有三种截然不同的犀牛（R. tichorhinus、R. megarhinus 与 R. hemitœchus）。上述动物现已悉数灭绝；但当年生活于古泰晤士河中的河马，却与现今栖息于非洲的河马并无二致。砖土中还保存着一种已不复存在的狮子（Felis spelæa，即洞狮）的遗骸，这种狮子同样见于英国的一些兽骨洞穴之中。同一时期曾生活于此的其他动物，还可举出"
+      "en": "When the brick-earths of Kent and Essex were being deposited, the fauna, or animal population, of the Thames basin, included, in addition to many animals still living here, a number of extinct mammals,¹ such as the mammoth (Elephas primigenius); this was a kind of elephant adapted to live in a cold climate by having a thick woolly coat. Fig. 84 represents a restoration of this extinct elephant.² Another species of elephant (E. antiquus) also lived in the Thames valley; and along with the elephants were three distinct kinds of rhinoceros (R. tichorhinus, R. megarhinus, and R. hemitœchus). All these animals are extinct; but the hippopotamus which lived in the ancient Thames is not to be distinguished from that now dwelling in Africa. The brick-earths also contain the remains of a species of lion (Felis spelæa), no longer living, but which is likewise found in some of the bone-caves of this country. Among other animals which lived here, at the same period, may be mentioned the brown bear, the grizzly bear, the spotted hyaena, and two kinds of large wild oxen,—the bison and the urus. The gigantic Irish \"elk\" (Cervus megaceros), which is now extinct, has also left its bones in the brick-earth; and Professor Boyd Dawkins found, at Crayford, a skull of the musk-sheep (Ovibos moschatus), which is a creature living at the present day only in Arctic America. Most of these are represented, not by a mere bone or two, indicating an occasional straggler, but by remains so abundant as to show that the animals which they represent were important members of the old fauna. Thus, the collection of Sir Antonio Brady contains portions of no fewer than a hundred elephants, all collected from the brick-earth of Ilford.",
+      "zh": "肯特郡与埃塞克斯郡的砖土沉积之时，泰晤士河盆地的动物群除许多至今仍栖息于此的种类外，还包括一批业已灭绝的哺乳动物¹，例如猛犸象（Elephas primigenius）——这是一种身披厚密绒毛、适于寒带生活的大象。图 84 为这种已灭绝大象的复原图²。此外，另一种大象（E. antiquus，即古象）当时也栖息于泰晤士河谷；与这些大象相伴的，还有三种截然不同的犀牛（R. tichorhinus、R. megarhinus 与 R. hemitœchus）。上述动物现已悉数灭绝；但当年生活于古泰晤士河中的河马，却与现今栖息于非洲的河马并无二致。砖土中还保存着一种已不复存在的狮子（Felis spelæa，即洞狮）的遗骸，这种狮子同样见于英国的一些兽骨洞穴之中。同一时期曾生活于此的其他动物，还可举出棕熊、灰熊、斑鬣狗，以及两种大型野生牛类——野牛与原牛。如今业已灭绝、体型庞大的爱尔兰“驼鹿”（Cervus megaceros）也在砖土中留下了骨骼；博伊德·道金斯教授还在克雷福德发掘出一具麝羊（Ovibos moschatus，即麝牛）的头骨——这种动物如今仅栖息于美洲北极地区。上述动物中的绝大多数，并非仅留下一两块骨头、仿佛只是偶然游荡至此的离群个体，而是遗骸极为丰富，足以表明它们当年曾是这支古老动物群中的重要成员。例如，安东尼奥·布雷迪爵士的藏品中，便收录有不下百头大象的局部遗骸，且全部采自伊尔福德的砖土。"
     },
     {
       "id": "c17-p056",
@@ -162,12 +150,6 @@
       "zh": "图 84：猛犸象（Elephas primigenius）。",
       "fig_num": 84,
       "fig": "images/figures/fig-084.jpg"
-    },
-    {
-      "id": "c17-p057",
-      "kind": "p",
-      "en": "mentioned the brown bear, the grizzly bear, the spotted hyaena, and two kinds of large wild oxen,—the bison and the urus. The gigantic Irish \"elk\" (Cervus megaceros), which is now extinct, has also left its bones in the brick-earth; and Professor Boyd Dawkins found, at Crayford, a skull of the musk-sheep (Ovibos moschatus), which is a creature living at the present day only in Arctic America. Most of these are represented, not by a mere bone or two, indicating an occasional straggler, but by remains so abundant as to show that the animals which they represent were important members of the old fauna. Thus, the collection of Sir Antonio Brady contains portions of no fewer than a hundred elephants, all collected from the brick-earth of Ilford.",
-      "zh": "棕熊、灰熊、斑鬣狗，以及两种大型野生牛类——野牛与原牛。如今业已灭绝、体型庞大的爱尔兰“驼鹿”（Cervus megaceros）也在砖土中留下了骨骼；博伊德·道金斯教授还在克雷福德发掘出一具麝羊（Ovibos moschatus，即麝牛）的头骨——这种动物如今仅栖息于美洲北极地区。上述动物中的绝大多数，并非仅留下一两块骨头、仿佛只是偶然游荡至此的离群个体，而是遗骸极为丰富，足以表明它们当年曾是这支古老动物群中的重要成员。例如，安东尼奥·布雷迪爵士的藏品中，便收录有不下百头大象的局部遗骸，且全部采自伊尔福德的砖土。"
     },
     {
       "id": "c17-p060",
@@ -228,122 +210,14 @@
     {
       "id": "c17-p081",
       "kind": "p",
-      "en": "BASIN OF THE THAMES",
-      "zh": "泰晤士河盆地"
-    },
-    {
-      "id": "c17-p082",
-      "kind": "p",
-      "en": "Plate V",
-      "zh": "图版 V"
-    },
-    {
-      "id": "c17-p083",
-      "kind": "p",
-      "en": "INDEX OF COLOURS",
-      "zh": "设色图例"
-    },
-    {
-      "id": "c17-p084",
-      "kind": "p",
-      "en": "□",
-      "zh": "（图例色块）"
+      "en": "BASIN OF THE THAMES Plate V INDEX OF COLOURS □",
+      "zh": "泰晤士河盆地图版 V设色图例（图例色块）"
     },
     {
       "id": "c17-p085",
       "kind": "p",
-      "en": "BAGSHOT BEDS",
-      "zh": "巴格肖特层"
-    },
-    {
-      "id": "c17-p086",
-      "kind": "p",
-      "en": "LONDON CLAY",
-      "zh": "伦敦黏土层"
-    },
-    {
-      "id": "c17-p087",
-      "kind": "p",
-      "en": "AND LOWER LONDON TERTIARIES",
-      "zh": "及下伦敦第三系"
-    },
-    {
-      "id": "c17-p088",
-      "kind": "p",
-      "en": "CHALK",
-      "zh": "白垩层"
-    },
-    {
-      "id": "c17-p089",
-      "kind": "p",
-      "en": "GREENSAND (UPPER & LOWER) AND GAULT",
-      "zh": "绿砂层（上、下）与戈尔特黏土层"
-    },
-    {
-      "id": "c17-p090",
-      "kind": "p",
-      "en": "WEALD CLAY",
-      "zh": "威尔德黏土层"
-    },
-    {
-      "id": "c17-p091",
-      "kind": "p",
-      "en": "HASTINGS SAND",
-      "zh": "黑斯廷斯砂层"
-    },
-    {
-      "id": "c17-p092",
-      "kind": "p",
-      "en": "OOLITE",
-      "zh": "鲕粒灰岩"
-    },
-    {
-      "id": "c17-p093",
-      "kind": "p",
-      "en": "LONDON",
-      "zh": "伦敦"
-    },
-    {
-      "id": "c17-p094",
-      "kind": "p",
-      "en": "North Downs",
-      "zh": "北唐斯丘陵"
-    },
-    {
-      "id": "c17-p095",
-      "kind": "p",
-      "en": "LIAS",
-      "zh": "里阿斯统"
-    },
-    {
-      "id": "c17-p096",
-      "kind": "p",
-      "en": "TRIAS",
-      "zh": "三叠系"
-    },
-    {
-      "id": "c17-p097",
-      "kind": "p",
-      "en": "Sea Level",
-      "zh": "海平面"
-    },
-    {
-      "id": "c17-p098",
-      "kind": "p",
-      "en": "ACROSS THE THAMES BASIN",
-      "zh": "横穿泰晤士河盆地"
-    },
-    {
-      "id": "c17-p099",
-      "kind": "p",
-      "en": "A.B. on the Map",
-      "zh": "地图上的 A–B 线"
-    },
-    {
-      "id": "c17-p100",
-      "kind": "p",
-      "en": "Stanford's Geographical Estabt. — Macmillan & Co. confined at the present day to warmer seas; Fig. 87, for example, is a fossil Nautilus, a genus which is represented by several species in the London clay. When it is remembered that, beneath London, this clay is about 400 feet thick, it will be readily admitted that such a deposit of fine muddy matter must have required an enormous period of time for its deposition. Moreover, it must be borne in mind, that, in the case of this clay, as of so many other sedimentary deposits, the present thickness does not necessarily indicate its original thickness, for much may have been removed by denudation.",
-      "zh": "斯坦福德地理制图所制版 · 麦克米伦公司出版〔第十七章｜泰晤士河盆地的地质构造｜第 289 页〕如今仅限于较为温暖海域的种类；例如，图 87 便是一件鹦鹉螺属（Nautilus）的化石，该属在伦敦黏土层中有数个种。只要想到在伦敦地下，这层黏土厚约 400 英尺（约 122 米），我们便不难承认，要沉积出如此巨量的细泥物质，必定耗费了极其漫长的岁月。此外还必须牢记，正如其他许多沉积层一样，这层黏土如今的厚度未必等于其原始厚度，因为其中很大一部分可能已被剥蚀作用削去了。"
+      "en": "BAGSHOT BEDS LONDON CLAY AND LOWER LONDON TERTIARIES CHALK GREENSAND (UPPER & LOWER) AND GAULT WEALD CLAY HASTINGS SAND OOLITE LONDON North Downs LIAS TRIAS Sea Level ACROSS THE THAMES BASIN A.B. on the Map Stanford's Geographical Estabt. — Macmillan & Co. confined at the present day to warmer seas; Fig. 87, for example, is a fossil Nautilus, a genus which is represented by several species in the London clay. When it is remembered that, beneath London, this clay is about 400 feet thick, it will be readily admitted that such a deposit of fine muddy matter must have required an enormous period of time for its deposition. Moreover, it must be borne in mind, that, in the case of this clay, as of so many other sedimentary deposits, the present thickness does not necessarily indicate its original thickness, for much may have been removed by denudation.",
+      "zh": "巴格肖特层伦敦黏土层及下伦敦第三系白垩层绿砂层（上、下）与戈尔特黏土层威尔德黏土层黑斯廷斯砂层鲕粒灰岩伦敦北唐斯丘陵里阿斯统三叠系海平面横穿泰晤士河盆地地图上的 A–B 线斯坦福德地理制图所制版 · 麦克米伦公司出版〔第十七章｜泰晤士河盆地的地质构造｜第 289 页〕如今仅限于较为温暖海域的种类；例如，图 87 便是一件鹦鹉螺属（Nautilus）的化石，该属在伦敦黏土层中有数个种。只要想到在伦敦地下，这层黏土厚约 400 英尺（约 122 米），我们便不难承认，要沉积出如此巨量的细泥物质，必定耗费了极其漫长的岁月。此外还必须牢记，正如其他许多沉积层一样，这层黏土如今的厚度未必等于其原始厚度，因为其中很大一部分可能已被剥蚀作用削去了。"
     },
     {
       "id": "c17-p102",
@@ -368,7 +242,8 @@
       "kind": "caption",
       "en": "Fig. 88. —Microscopic section of chalk from Sussex. Magnified about 220 diameters.",
       "zh": "图 88：苏塞克斯白垩显微薄片，放大约 220 倍。",
-      "fig_num": 88
+      "fig_num": 88,
+      "fig": "images/figures/fig-088.jpg"
     },
     {
       "id": "c17-p118",
@@ -447,14 +322,8 @@
     {
       "id": "c17-p133",
       "kind": "p",
-      "en": "There is no reason to believe that any one of this vast",
-      "zh": "没有任何理由相信，在这一连串宏大的"
-    },
-    {
-      "id": "c17-p135",
-      "kind": "p",
-      "en": "succession of changes in the physical geography of the Thames basin, has been brought about otherwise than gradually. In all probability, no human inhabitant of the region which has been the seat of these changes, would have been more inclined to doubt that things always had been as he saw them, than we are at present. And, although it is demonstrated that the living population of the region has undergone so thorough a change, that hardly a species which inhabited sea, or land, in the Cretaceous period, is to be found in, or near, the Thames basin of the present time; it is probable that, at any given epoch, the most observant and accurate naturalists might have continued their observations for centuries together, without being able to discover that the forms of animals and plants were other than fixed and permanent. Twenty generations of day-flies, however sharp their eyes, would fail to make out that the planet Uranus changes its place in the heavens.",
-      "zh": "泰晤士河盆地自然地理变迁中，有任何一次并非渐进发生的。这片经历过上述变迁的土地上，极可能没有任何一位居民会比今日的我们更容易怀疑：万物历来便是他所见的那副模样。而且，尽管事实已证明，该地区的生物群落经历了如此彻底的更替，以致白垩纪栖息于海洋或陆地上的物种，在今日的泰晤士河盆地及其附近几乎再难寻觅；但在任何一个特定时代，哪怕最敏锐、最严谨的博物学家连续观察数个世纪，恐怕也无从发现动植物的形态并非固定不变、恒久如初。二十代蜉蝣，无论眼力何等敏锐，也无从察觉天王星在天穹中移动了位置。"
+      "en": "There is no reason to believe that any one of this vast succession of changes in the physical geography of the Thames basin, has been brought about otherwise than gradually. In all probability, no human inhabitant of the region which has been the seat of these changes, would have been more inclined to doubt that things always had been as he saw them, than we are at present. And, although it is demonstrated that the living population of the region has undergone so thorough a change, that hardly a species which inhabited sea, or land, in the Cretaceous period, is to be found in, or near, the Thames basin of the present time; it is probable that, at any given epoch, the most observant and accurate naturalists might have continued their observations for centuries together, without being able to discover that the forms of animals and plants were other than fixed and permanent. Twenty generations of day-flies, however sharp their eyes, would fail to make out that the planet Uranus changes its place in the heavens.",
+      "zh": "没有任何理由相信，在这一连串宏大的泰晤士河盆地自然地理变迁中，有任何一次并非渐进发生的。这片经历过上述变迁的土地上，极可能没有任何一位居民会比今日的我们更容易怀疑：万物历来便是他所见的那副模样。而且，尽管事实已证明，该地区的生物群落经历了如此彻底的更替，以致白垩纪栖息于海洋或陆地上的物种，在今日的泰晤士河盆地及其附近几乎再难寻觅；但在任何一个特定时代，哪怕最敏锐、最严谨的博物学家连续观察数个世纪，恐怕也无从发现动植物的形态并非固定不变、恒久如初。二十代蜉蝣，无论眼力何等敏锐，也无从察觉天王星在天穹中移动了位置。"
     }
   ],
   "footnotes": [
@@ -542,63 +411,108 @@
   "notes": [
     {
       "term": "英尺",
-      "note": "英国传统长度单位，1 英尺 = 0.3048 米。文中肯蒂什镇（Kentish Town）钻孔总深 1,302 英尺（约 397 米），各层厚度合计恰为 1,302 英尺：伦敦黏土层约 71.9 米、下伦敦第三纪地层约 27.0 米、白垩层约 196.6 米、上绿砂层约 4.1 米、戈尔特黏土层约 39.8 米、时代存疑层约 57.5 米。"
+      "note": "英国传统长度单位，1 英尺 = 0.3048 米。文中肯蒂什镇（Kentish Town）钻孔总深 1,302 英尺（约 397 米），各层厚度合计恰为 1,302 英尺：伦敦黏土层约 71.9 米、下伦敦第三纪地层约 27.0 米、白垩层约 196.6 米、上绿砂层约 4.1 米、戈尔特黏土层约 39.8 米、时代存疑层约 57.5 米。",
+      "num": 1,
+      "anchor_pid": "c17-p005",
+      "anchor_match": "英尺"
     },
     {
       "term": "肯蒂什镇钻孔底部“地质时代尚存疑”的地层",
-      "note": "现代视角：肯蒂什镇钻孔在戈尔特黏土层以下钻遇的 188½ 英尺（约 57.5 米）黏土、砂岩与砾岩，当时因缺乏化石而年代存疑。现代地质研究证实，伦敦地下确实缺失泰晤士河盆地西部出露的侏罗系地层，白垩纪岩层直接不整合覆于古生代基底（伦敦地台）之上；该段无化石红杂色碎屑岩通常倾向归入泥盆系（老红砂岩），但学界亦曾有观点怀疑其属二叠—三叠系。"
+      "note": "现代视角：肯蒂什镇钻孔在戈尔特黏土层以下钻遇的 188½ 英尺（约 57.5 米）黏土、砂岩与砾岩，当时因缺乏化石而年代存疑。现代地质研究证实，伦敦地下确实缺失泰晤士河盆地西部出露的侏罗系地层，白垩纪岩层直接不整合覆于古生代基底（伦敦地台）之上；该段无化石红杂色碎屑岩通常倾向归入泥盆系（老红砂岩），但学界亦曾有观点怀疑其属二叠—三叠系。",
+      "num": 2,
+      "anchor_pid": "c17-p005",
+      "anchor_match": "地质时代尚存疑"
     },
     {
       "term": "诺曼征服与 1666 年伦敦大火",
-      "note": "诺曼征服指 1066 年诺曼底公爵威廉征服英格兰的历史事件；1666 年伦敦大火焚毁了伦敦城大部分区域，是伦敦近代城市考古确定地层年代的重要历史坐标。"
+      "note": "诺曼征服指 1066 年诺曼底公爵威廉征服英格兰的历史事件；1666 年伦敦大火焚毁了伦敦城大部分区域，是伦敦近代城市考古确定地层年代的重要历史坐标。",
+      "num": 3,
+      "anchor_pid": "c17-p026",
+      "anchor_match": "诺曼征服"
     },
     {
       "term": "泰晤士河砾石阶地与“砖土”成因",
-      "note": "现代视角：赫胥黎所称成因尚不明了的泰晤士河砾石层、河谷阶地与“砖土”，现已确认主要形成于第四纪更新世的冰期—间冰期旋回中。冰期寒冻风化与融水泛滥搬运了大量燧石砾石并伴随河流下切形成阶地，而“砖土”多系河流泛滥粉砂与冰缘风成黄土经流水再沉积混合而成。"
+      "note": "现代视角：赫胥黎所称成因尚不明了的泰晤士河砾石层、河谷阶地与“砖土”，现已确认主要形成于第四纪更新世的冰期—间冰期旋回中。冰期寒冻风化与融水泛滥搬运了大量燧石砾石并伴随河流下切形成阶地，而“砖土”多系河流泛滥粉砂与冰缘风成黄土经流水再沉积混合而成。",
+      "num": 4,
+      "anchor_pid": "c17-p041",
+      "anchor_match": "砖土"
     },
     {
       "term": "冷暖动物群混杂现象",
-      "note": "现代视角：文中将河马、古象等喜暖动物与猛犸象、披毛犀、麝牛等耐寒动物并列为“同一时期”的泰晤士河谷动物群。现代第四纪地层学表明，肯特郡与埃塞克斯郡一带的砖土与阶地跨越了更新世多个冷暖交替阶段（间冰期与冰期），上述喜暖与耐寒种类主要繁盛于不同的气候期，并非全都同时共存。"
+      "note": "现代视角：文中将河马、古象等喜暖动物与猛犸象、披毛犀、麝牛等耐寒动物并列为“同一时期”的泰晤士河谷动物群。现代第四纪地层学表明，肯特郡与埃塞克斯郡一带的砖土与阶地跨越了更新世多个冷暖交替阶段（间冰期与冰期），上述喜暖与耐寒种类主要繁盛于不同的气候期，并非全都同时共存。",
+      "num": 5,
+      "anchor_pid": "c17-p051",
+      "anchor_match": "时期"
     },
     {
       "term": "绝灭哺乳动物的现代学名",
-      "note": "现代视角：随着古生物分类学修订，文中部分绝灭哺乳动物学名已更新：猛犸象今归于 Mammuthus primigenius，古象（古菱齿象）为 Palaeoloxodon antiquus，文中三种犀牛（泰晤士河更新世标本）分别对应披毛犀（Coelodonta antiquitatis）、梅氏犀（Stephanorhinus kirchbergensis）与窄鼻犀（Stephanorhinus hemitoechus），洞狮为 Panthera spelaea，爱尔兰“驼鹿”（大角鹿）为 Megaloceros giganteus。"
+      "note": "现代视角：随着古生物分类学修订，文中部分绝灭哺乳动物学名已更新：猛犸象今归于 Mammuthus primigenius，古象（古菱齿象）为 Palaeoloxodon antiquus，文中三种犀牛（泰晤士河更新世标本）分别对应披毛犀（Coelodonta antiquitatis）、梅氏犀（Stephanorhinus kirchbergensis）与窄鼻犀（Stephanorhinus hemitoechus），洞狮为 Panthera spelaea，爱尔兰“驼鹿”（大角鹿）为 Megaloceros giganteus。",
+      "num": 6,
+      "anchor_pid": "c17-p051",
+      "anchor_match": "古象"
     },
     {
       "term": "冰海沉积与喜暖/喜冷动物群共生（第 60 段）",
-      "note": "现代视角：漂砾黏土（冰碛物）现已确认为陆地冰盖直接堆积而成，并非 19 世纪学界常猜想的“冰海”悬浮沉积；而泰晤士河谷沉积中喜暖与喜冷哺乳动物的并存，实因更新世冰期与间冰期多次冷暖交替，加之部分层位受河流扰动混杂所致。"
+      "note": "现代视角：漂砾黏土（冰碛物）现已确认为陆地冰盖直接堆积而成，并非 19 世纪学界常猜想的“冰海”悬浮沉积；而泰晤士河谷沉积中喜暖与喜冷哺乳动物的并存，实因更新世冰期与间冰期多次冷暖交替，加之部分层位受河流扰动混杂所致。",
+      "num": 7,
+      "anchor_pid": "c17-p107",
+      "anchor_match": "60"
     },
     {
       "term": "已知最古老的人类遗物（第 69 段）",
-      "note": "现代视角：赫胥黎此处反映的是 19 世纪下半叶欧洲史前考古的认知；现代考古学证实，迄今已知最早的石器出土于东非（距今约 330 万年，奥杜威石器约 260 万年），不列颠群岛最早的人类活动遗迹也早至距今 80 万年以上，远早于泰晤士河高位砾石层出土的旧石器。"
+      "note": "现代视角：赫胥黎此处反映的是 19 世纪下半叶欧洲史前考古的认知；现代考古学证实，迄今已知最早的石器出土于东非（距今约 330 万年，奥杜威石器约 260 万年），不列颠群岛最早的人类活动遗迹也早至距今 80 万年以上，远早于泰晤士河高位砾石层出土的旧石器。",
+      "num": 8,
+      "anchor_pid": "c17-p069",
+      "anchor_match": "已知最古老的人类遗物"
     },
     {
       "term": "下伦敦第三系（第 87、102 段）",
-      "note": "现代视角：“第三系”（Tertiary）已不再作为国际地层年表中的正式年代地层单位，巴格肖特层、伦敦黏土层及“下伦敦第三系”现均归入古近系（古新统至始新统，其中伦敦黏土层主属早始新世，距今约 5600 万—4800 万年）。"
+      "note": "现代视角：“第三系”（Tertiary）已不再作为国际地层年表中的正式年代地层单位，巴格肖特层、伦敦黏土层及“下伦敦第三系”现均归入古近系（古新统至始新统，其中伦敦黏土层主属早始新世，距今约 5600 万—4800 万年）。",
+      "num": 9,
+      "anchor_pid": "c17-p085",
+      "anchor_match": "下伦敦第三系"
     },
     {
       "term": "浔（fathom）",
-      "note": "英制水深单位，1 浔 = 6 英尺 ≈ 1.83 米；文中英尺按 1 英尺 ≈ 0.305 米折算。"
+      "note": "英制水深单位，1 浔 = 6 英尺 ≈ 1.83 米；文中英尺按 1 英尺 ≈ 0.305 米折算。",
+      "num": 10,
+      "anchor_pid": "c17-p005",
+      "anchor_match": "英尺"
     },
     {
       "term": "第三系与新生界",
-      "note": "现代视角：国际地层表中“第二系”“第三系”已作为旧称不再正式使用，大致分别对应中生界，以及古近系与新近系；现今“新生界”一并涵盖古近系、新近系与第四系，不再等同于旧称的“第三系”。"
+      "note": "现代视角：国际地层表中“第二系”“第三系”已作为旧称不再正式使用，大致分别对应中生界，以及古近系与新近系；现今“新生界”一并涵盖古近系、新近系与第四系，不再等同于旧称的“第三系”。",
+      "num": 11,
+      "anchor_pid": "c17-p085",
+      "anchor_match": "第三系"
     },
     {
       "term": "白垩海深度与燧石成分",
-      "note": "现代视角：现代沉积学认为，西欧晚白垩世白垩海多为水深约 100—300 米（局部可达数百米）的陆表海，虽大于 100 浔，但远浅于大西洋深海软泥（文中样本深约 4,115 米）；燧石也并非严格意义上的“无定形二氧化硅”，而是生物硅质遗骸溶解后经成岩重结晶形成的隐晶质石英。"
+      "note": "现代视角：现代沉积学认为，西欧晚白垩世白垩海多为水深约 100—300 米（局部可达数百米）的陆表海，虽大于 100 浔，但远浅于大西洋深海软泥（文中样本深约 4,115 米）；燧石也并非严格意义上的“无定形二氧化硅”，而是生物硅质遗骸溶解后经成岩重结晶形成的隐晶质石英。",
+      "num": 12,
+      "anchor_pid": "c17-p107",
+      "anchor_match": "白垩"
     },
     {
       "term": "英制长度换算",
-      "note": "1 英寸 ≈ 2.54 厘米；1 英尺 = 12 英寸 ≈ 0.3048 米（本节中伦敦地下白垩层厚 600 英尺 ≈ 183 米，已直接勘探的盆地基底厚 1,300 英尺 ≈ 396 米）。"
+      "note": "1 英寸 ≈ 2.54 厘米；1 英尺 = 12 英寸 ≈ 0.3048 米（本节中伦敦地下白垩层厚 600 英尺 ≈ 183 米，已直接勘探的盆地基底厚 1,300 英尺 ≈ 396 米）。",
+      "num": 13,
+      "anchor_pid": "c17-p126",
+      "anchor_match": "英寸"
     },
     {
       "term": "数十万年（地质年代估算）",
-      "note": "现代视角：赫胥黎著书于 19 世纪晚期，彼时尚无放射性同位素测年法，故只能依沉积速率作出“数十万年”的保守估算。现代测定显示，白垩纪距今约 1.45 亿至 6600 万年，伦敦地下白垩层主要沉积于晚白垩世，其上的伦敦黏土层则形成于始新世早期（距今约 5600 万至 4800 万年）。"
+      "note": "现代视角：赫胥黎著书于 19 世纪晚期，彼时尚无放射性同位素测年法，故只能依沉积速率作出“数十万年”的保守估算。现代测定显示，白垩纪距今约 1.45 亿至 6600 万年，伦敦地下白垩层主要沉积于晚白垩世，其上的伦敦黏土层则形成于始新世早期（距今约 5600 万至 4800 万年）。",
+      "num": 14,
+      "anchor_pid": "c17-p127",
+      "anchor_match": "数十万年"
     },
     {
       "term": "第二纪与第三纪",
-      "note": "现代视角：二者系 19 世纪地质学常用旧称。在现行国际地层表中，“第二纪”大致对应中生代（含三叠纪、侏罗纪与白垩纪），“第三纪”则已细分为古近纪与新近纪。"
+      "note": "现代视角：二者系 19 世纪地质学常用旧称。在现行国际地层表中，“第二纪”大致对应中生代（含三叠纪、侏罗纪与白垩纪），“第三纪”则已细分为古近纪与新近纪。",
+      "num": 15,
+      "anchor_pid": "c17-p132",
+      "anchor_match": "第二纪"
     }
   ]
 }

@@ -351,12 +351,65 @@ html[data-notes="closed"] .notes-rail {
   font-size: 0.84rem;
   line-height: 1.68;
   color: var(--ink-muted);
-  padding: 8px 0;
+  padding: 9px 8px;
+  margin: 0 -8px;
   border-bottom: 1px dashed var(--border);
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.rail-item:hover {
+  background: var(--accent-soft);
+}
+
+.rail-item.flash {
+  background: rgba(140, 106, 50, 0.22);
 }
 
 .rail-item:last-child { border-bottom: none; }
 .rail-item strong { color: var(--ink); }
+
+.note-ref,
+.fn-ref {
+  display: inline-block;
+  margin-left: 2px;
+  padding: 0 4px;
+  font-family: var(--font-mono);
+  font-size: 0.68em;
+  line-height: 1.35;
+  vertical-align: super;
+  cursor: pointer;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.note-ref {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid rgba(29, 77, 79, 0.24);
+}
+
+.note-ref:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.fn-ref {
+  color: var(--brass);
+  background: rgba(140, 106, 50, 0.12);
+  border: 1px solid rgba(140, 106, 50, 0.28);
+}
+
+.fn-ref:hover {
+  background: var(--brass);
+  color: #fff;
+}
+
+.para-block.flash {
+  background: rgba(140, 106, 50, 0.14);
+  transition: background 0.3s ease;
+}
 
 .rail-empty {
   font-size: 0.84rem;

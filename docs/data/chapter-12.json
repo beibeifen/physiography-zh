@@ -2,8 +2,8 @@
   "number": 12,
   "en_title": "Earthquakes and Volcanoes",
   "zh_title": "地震与火山",
-  "paragraph_count": 44,
-  "zh_chars": 8488,
+  "paragraph_count": 39,
+  "zh_chars": 8442,
   "paragraphs": [
     {
       "id": "c12-p001",
@@ -76,8 +76,8 @@
     {
       "id": "c12-p020",
       "kind": "p",
-      "en": "At the beginning of an eruption, clouds of steam are copiously belched forth, showing that water has its part to play even in these fiery phenomena. The steam generally issues spasmodically, each puff giving rise to clouds which shoot up to a great height, and are either dissipated or condensed in torrents of rain. Associated with the steam are various gaseous exhalations, most of which, however, are not combustible. Hence, the appearance of a column of flame, often said to be seen issuing from a volcano, must generally be an illusion, due to illumination of the vapours, partly by the sparks and red-hot stones and ashes shot out at the same time, and partly, by reflection from the glowing walls of the pipe and from the surface of the molten matter below. In the early stages of an eruption, huge fragments of rock may be ejected; for when, after a period of repose, the pent-up steam and gases at last gain vent, they violently eject the materials which have accumulated in the throat of the chimney, and choked its opening. Masses of rock, some as much as nine feet in diameter, are said to have been cast forth from the great volcano Cotopaxi, in Quito, during the",
-      "zh": "喷发伊始，团团水蒸气便大量喷涌而出，这表明即便在这些炽烈的自然现象中，水同样扮演着重要角色。水蒸气通常是阵发性喷出的，每喷出一股，都会化作直冲高空的云团，随后或渐渐消散，或凝结成倾盆暴雨。伴随水蒸气一同逸出的还有各种气体，但其中绝大多数并不可燃。因此，人们常说看见火山口窜出一道火柱，这种景象通常必然实为一种错觉，是蒸气被照亮所致——一部分源于同时喷射而出的火花、赤热石块与火山灰，另一部分则来自火山管道炽热内壁与下方熔融物质表面的反光。喷发初期，常有巨大的岩块被抛射而出；因为经过一段平静期后，积蓄受压的蒸汽与气体一旦终于挣得出口，便会猛烈轰出堆积在烟道咽喉处、堵塞了喷口的物质。据说，曾有一些直径达九英尺（约 2.7 米）的岩块，在基多的科托帕希大火山于"
+      "en": "At the beginning of an eruption, clouds of steam are copiously belched forth, showing that water has its part to play even in these fiery phenomena. The steam generally issues spasmodically, each puff giving rise to clouds which shoot up to a great height, and are either dissipated or condensed in torrents of rain. Associated with the steam are various gaseous exhalations, most of which, however, are not combustible. Hence, the appearance of a column of flame, often said to be seen issuing from a volcano, must generally be an illusion, due to illumination of the vapours, partly by the sparks and red-hot stones and ashes shot out at the same time, and partly, by reflection from the glowing walls of the pipe and from the surface of the molten matter below. In the early stages of an eruption, huge fragments of rock may be ejected; for when, after a period of repose, the pent-up steam and gases at last gain vent, they violently eject the materials which have accumulated in the throat of the chimney, and choked its opening. Masses of rock, some as much as nine feet in diameter, are said to have been cast forth from the great volcano Cotopaxi, in Quito, during the eruption of 1553, and to have been hurled to a distance of more than fifteen miles from the mountain.",
+      "zh": "喷发伊始，团团水蒸气便大量喷涌而出，这表明即便在这些炽烈的自然现象中，水同样扮演着重要角色。水蒸气通常是阵发性喷出的，每喷出一股，都会化作直冲高空的云团，随后或渐渐消散，或凝结成倾盆暴雨。伴随水蒸气一同逸出的还有各种气体，但其中绝大多数并不可燃。因此，人们常说看见火山口窜出一道火柱，这种景象通常必然实为一种错觉，是蒸气被照亮所致——一部分源于同时喷射而出的火花、赤热石块与火山灰，另一部分则来自火山管道炽热内壁与下方熔融物质表面的反光。喷发初期，常有巨大的岩块被抛射而出；因为经过一段平静期后，积蓄受压的蒸汽与气体一旦终于挣得出口，便会猛烈轰出堆积在烟道咽喉处、堵塞了喷口的物质。据说，曾有一些直径达九英尺（约 2.7 米）的岩块，在基多的科托帕希大火山于1553 年喷发时被猛烈抛出，飞落到距火山十五英里（约 24 公里）以外。"
     },
     {
       "id": "c12-p022",
@@ -86,12 +86,6 @@
       "zh": "图 51：火山渣锥剖面示意图。",
       "fig_num": 51,
       "fig": "images/figures/fig-051.jpg"
-    },
-    {
-      "id": "c12-p023",
-      "kind": "p",
-      "en": "eruption of 1553, and to have been hurled to a distance of more than fifteen miles from the mountain.",
-      "zh": "1553 年喷发时被猛烈抛出，飞落到距火山十五英里（约 24 公里）以外。"
     },
     {
       "id": "c12-p024",
@@ -120,8 +114,8 @@
     {
       "id": "c12-p030",
       "kind": "p",
-      "en": "It often happens that the lava which wells up in the pipe of a volcano, breaks by its sheer weight through the rim of the crater, or even breaches one side of the conical hill. Thus Fig. 52 represents a group of small extinct volcanoes in Central France, showing cones which have been broken through in this way. In some cases the flanks of the cones are rent, and lava is then injected into the cracks, forming, when cold, huge rocky ribs known as dykes. In other cases, the chimney gets choked by a plug of hard lava, and new vents may then be opened on the side of the cone. Fig. 53 † Pumice, from the Lat. pumex, formerly spumex, allied to spuma, is an ideal section of a volcano, showing the dykes of lava running through the stratified deposits, and also showing two minor cones a b, thrown up at points where the volcanic matter has been able to force its way to the surface. Mount",
-      "zh": "火山管道中涌升的熔岩，往往单凭自身重量便会冲破火山口边缘，甚至撕裂锥形山体的一侧。图 52 所绘便是法国中部的一群小型死火山，图中可见几座火山锥正是如此被冲破的。有时火山锥的侧坡会被撑裂，熔岩注入裂缝，冷凝后化作巨大的岩石肋脊，称为岩脉。另一些时候，火山烟道被坚硬的熔岩塞堵死，新的喷口便可能在锥体侧坡上另行裂开。图 53〔† 原注：pumice（浮石），源自拉丁语 pumex，古作 spumex，与 spuma是一幅火山理想剖面图，示出穿过成层沉积层的熔岩岩脉，以及在火山物质强行涌至地表之处堆起的两座次生小火山锥 a、b。"
+      "en": "It often happens that the lava which wells up in the pipe of a volcano, breaks by its sheer weight through the rim of the crater, or even breaches one side of the conical hill. Thus Fig. 52 represents a group of small extinct volcanoes in Central France, showing cones which have been broken through in this way. In some cases the flanks of the cones are rent, and lava is then injected into the cracks, forming, when cold, huge rocky ribs known as dykes. In other cases, the chimney gets choked by a plug of hard lava, and new vents may then be opened on the side of the cone. Fig. 53 is an ideal section of a volcano, showing the dykes of lava running through the stratified deposits, and also showing two minor cones a b, thrown up at points where the volcanic matter has been able to force its way to the surface. Mount",
+      "zh": "火山管道中涌升的熔岩，往往单凭自身重量便会冲破火山口边缘，甚至撕裂锥形山体的一侧。图 52 所绘便是法国中部的一群小型死火山，图中可见几座火山锥正是如此被冲破的。有时火山锥的侧坡会被撑裂，熔岩注入裂缝，冷凝后化作巨大的岩石肋脊，称为岩脉。另一些时候，火山烟道被坚硬的熔岩塞堵死，新的喷口便可能在锥体侧坡上另行裂开。图 53是一幅火山理想剖面图，示出穿过成层沉积层的熔岩岩脉，以及在火山物质强行涌至地表之处堆起的两座次生小火山锥 a、b。"
     },
     {
       "id": "c12-p035",
@@ -140,8 +134,8 @@
     {
       "id": "c12-p037",
       "kind": "p",
-      "en": "After a volcano has long been silent and the large crater",
-      "zh": "当一座火山沉寂已久、其巨大的火山口"
+      "en": "After a volcano has long been silent and the large crater has been more or less filled, partly by ejected materials which had fallen back into the cavity during the last eruption, and partly by matter washed in by rain, renewal of activity through the old channel may give rise to the XII.] EARTHQUAKES AND VOLCANOES. 195 formation of a new cone seated within the old crateral hollow. Great changes may indeed be effected in the character of a volcano by successive eruptions, new cones being thrown up at one time, and old ones obliterated at another. Fig. 54, shows the summit of Vesuvius as it appeared in 1756, when there were no fewer than three separate cones, one within another, encircling as many craters. But about ten years afterwards the summit presented the form shown in Fig. 55, where a single cone rises from the floor of the great crater. The curious stages through which a volcano may pass are well illustrated by the story of Vesuvius.",
+      "zh": "当一座火山沉寂已久、其巨大的火山口或多或少已被填塞之后——填塞物一部分是上次喷发时回落坑内的喷出物，另一部分是雨水冲入的物质——旧通道一旦恢复活动，便可能在原有火山口洼地之内堆起一座新的火山锥。事实上，接连不断的喷发会极大地改变火山的面貌：时而堆起新的火山锥，时而又将旧的抹平。图 54 展示了 1756 年维苏威火山山顶的景象，当时竟有多达三座独立的火山锥层层相套，各自环抱着一个火山口。然而约十年之后，山顶便化作了图 55 所示的模样：一座单独的火山锥从大火山口底部拔地而起。一座火山可能经历哪些奇特的阶段，维苏威火山的故事便是最好的例证。"
     },
     {
       "id": "c12-p038",
@@ -150,12 +144,6 @@
       "zh": "图 53：火山剖面示意图（示岩脉与次生小火山锥）。",
       "fig_num": 53,
       "fig": "images/figures/fig-053.jpg"
-    },
-    {
-      "id": "c12-p039",
-      "kind": "p",
-      "en": "has been more or less filled, partly by ejected materials which had fallen back into the cavity during the last eruption, and partly by matter washed in by rain, renewal of activity through the old channel may give rise to the XII.] EARTHQUAKES AND VOLCANOES. 195 formation of a new cone seated within the old crateral hollow. Great changes may indeed be effected in the character of a volcano by successive eruptions, new cones being thrown up at one time, and old ones obliterated at another. Fig. 54, shows the summit of Vesuvius as it appeared in 1756, when there were no fewer than three separate cones, one within another, encircling as many craters. But about ten years afterwards the summit presented the form shown in Fig. 55, where a single cone rises from the floor of the great crater. The curious stages through which a volcano may pass are well illustrated by the story of Vesuvius.",
-      "zh": "或多或少已被填塞之后——填塞物一部分是上次喷发时回落坑内的喷出物，另一部分是雨水冲入的物质——旧通道一旦恢复活动，便可能在原有火山口洼地之内堆起一座新的火山锥。事实上，接连不断的喷发会极大地改变火山的面貌：时而堆起新的火山锥，时而又将旧的抹平。图 54 展示了 1756 年维苏威火山山顶的景象，当时竟有多达三座独立的火山锥层层相套，各自环抱着一个火山口。然而约十年之后，山顶便化作了图 55 所示的模样：一座单独的火山锥从大火山口底部拔地而起。一座火山可能经历哪些奇特的阶段，维苏威火山的故事便是最好的例证。"
     },
     {
       "id": "c12-p040",
@@ -168,8 +156,8 @@
     {
       "id": "c12-p042",
       "kind": "p",
-      "en": "Rather less than two thousand years ago, that mountain was as peaceful as Primrose Hill is at the present day. It seems from all accounts to have had a very regular conical shape, with a crater about a mile and a half broad. Yet its shape led hardly any one to suspect that the mountain was a slumbering volcano. Wild vines were growing over the O 2 sides of the crater, and it was in the natural fortress formed by this great amphitheatre that Spartacus the Thracian, with his little band of gladiators, took up his position at the beginning of the Servile War in the year 72 B.C. Earthquakes, as already pointed out, are often the heralds of volcanic eruptions; and the first notice which the old dwellers around Vesuvius received of its renewed activity was from a series of earthquakes which began, as far as we know, in A.D. 63, and continued intermittently for about",
-      "zh": "不到两千年前，那座山还像今天的普里姆罗斯山一样安宁。据各方面记载，它当时呈极为规整的圆锥形，顶上有一个宽约一英里半（约 2.4 公里）的火山口。然而，它的外形几乎未曾令任何人怀疑，这座山竟是一座沉睡的火山。野葡萄藤爬满了火山口四周的坡壁；公元前 72 年奴隶战争爆发之初，色雷斯人斯巴达克斯正是率领着他那一小队角斗士，凭借这座大圆形剧场般的天然堡垒据守于此。如前所述，地震往往是火山喷发的先兆；而维苏威火山周围的古代居民最初察觉到它重新活跃起来的迹象，便是据我们所知始于公元 63 年的一连串地震；这些地震断断续续持续了约"
+      "en": "Rather less than two thousand years ago, that mountain was as peaceful as Primrose Hill is at the present day. It seems from all accounts to have had a very regular conical shape, with a crater about a mile and a half broad. Yet its shape led hardly any one to suspect that the mountain was a slumbering volcano. Wild vines were growing over the O 2 sides of the crater, and it was in the natural fortress formed by this great amphitheatre that Spartacus the Thracian, with his little band of gladiators, took up his position at the beginning of the Servile War in the year 72 B.C. Earthquakes, as already pointed out, are often the heralds of volcanic eruptions; and the first notice which the old dwellers around Vesuvius received of its renewed activity was from a series of earthquakes which began, as far as we know, in A.D. 63, and continued intermittently for about sixteen years. These disturbances culminated in the great eruption of A.D. 79, which has been described in two letters written by Pliny the Younger to Tacitus. The elder Pliny, the author of the famous Historia Naturalis, was, at that time, in command of the Roman fleet off Misenum. On the 24th of August a cloud of unusual size and shape was seen hanging over the mountain. It is described as having had the form of a huge pine-tree; and similarly-shaped masses of cloud usually accompany the eruptions of Vesuvius. An enormous column of steam, mingled with ashes and stones, shoots up from the crater to a height of a thousand or twelve hundred feet, where the clouds spread out in horizontal masses, some miles in breadth, while the ashes and stones fall down in showers. Attracted by so curious a sight, the elder Pliny went to Stabiae, about ten miles from Vesuvius, but his eagerness to witness the spectacle cost him his life. His nephew, who stayed at Misenum, describes the scene — the showers of ashes, the ejection of red-hot stones, the movement of the land, the retreat of the sea, and other phenomena characteristic of the eruption of a volcano attended by an earthquake. So vast were the quantities of ashes and other fragmentary matter ejected, either dry or mixed with water, that the unfortunate cities of Herculaneum, Pompeii, and Stabiae were buried beneath deposits, in some places, thirty feet in thickness. It is doubtful, however, whether any true lava was erupted on this occasion. From that date to the present day, Vesuvius has been more or less active, though sometimes quiet for considerable intervals. During the great eruption just referred to, the south-western side of the original cone was destroyed, but the half which was then left has remained in existence up to the present time, and forms the semi-circular hill known as Monte Somma. Fig. 56 is a view of Vesuvius half encircled by the cliffs of this ancient crater.",
+      "zh": "不到两千年前，那座山还像今天的普里姆罗斯山一样安宁。据各方面记载，它当时呈极为规整的圆锥形，顶上有一个宽约一英里半（约 2.4 公里）的火山口。然而，它的外形几乎未曾令任何人怀疑，这座山竟是一座沉睡的火山。野葡萄藤爬满了火山口四周的坡壁；公元前 72 年奴隶战争爆发之初，色雷斯人斯巴达克斯正是率领着他那一小队角斗士，凭借这座大圆形剧场般的天然堡垒据守于此。如前所述，地震往往是火山喷发的先兆；而维苏威火山周围的古代居民最初察觉到它重新活跃起来的迹象，便是据我们所知始于公元 63 年的一连串地震；这些地震断断续续持续了约十六年。这些动荡在公元 79 年那次大喷发中达到顶点；小普林尼致塔西佗的两封信曾记述了这场喷发。名著《博物志》的作者老普林尼当时正率领罗马舰队驻泊于米塞努姆外海。8 月 24 日，人们看见一团硕大奇特的云雾悬停在山峰上空。据说它宛如一棵参天巨松；维苏威火山喷发时，通常也伴随形状类似的云团。一股裹挟着火山灰与石块的巨大蒸汽柱，从火山口直冲至一千或一千二百英尺（约 305 至 366 米）的高空，云团在那里横向铺展成宽达数英里的云层，火山灰与石块则如暴雨般纷纷坠落。老普林尼被这一奇观吸引，前往距维苏威火山约十英里（约 16 公里）的斯塔比亚，却因急于近观这一奇景而丧了性命。留在米塞努姆的外甥记述了当时的情景——倾泻而下的火山灰、喷射而出的赤热石块、大地的震动、海水的退却，以及火山喷发伴随地震时种种典型的现象。当时喷出的火山灰与其他碎屑物质，不论干燥抑或夹水，数量之巨竟使不幸的赫库兰尼姆、庞贝和斯塔比亚三座古城深埋在局部厚达三十英尺（约 9 米）的堆积物之下。不过，那次喷发是否曾流出真正的熔岩，仍存疑问。自那以后直至今日，维苏威火山一直或多或少保持活动，只是有时也会平静相当长的一段时间。就在上述那次大喷发中，原有火山锥的西南侧被毁，留存下来的半壁山体却一直屹立至今，构成了人称索马山的半环形山岭。图 56 所示，正是被这座古老火山口峭壁半环绕的维苏威火山。"
     },
     {
       "id": "c12-p045",
@@ -180,16 +168,10 @@
       "fig": "images/figures/fig-055.jpg"
     },
     {
-      "id": "c12-p046",
-      "kind": "p",
-      "en": "sixteen years. These disturbances culminated in the great eruption of A.D. 79, which has been described in two letters written by Pliny the Younger to Tacitus. The elder Pliny, the author of the famous Historia Naturalis, was, at that time, in command of the Roman fleet off Misenum. On the 24th of August a cloud of unusual size and shape was seen hanging over the mountain. It is described as having had the form of a huge pine-tree; and similarly-shaped masses of cloud usually accompany the eruptions of Vesuvius. An enormous column of steam, mingled with ashes and stones, shoots up from the crater to a height of a thousand or twelve hundred feet, where the clouds spread out in horizontal masses, some miles in breadth, while the ashes and stones fall down in showers. Attracted by so curious a sight, the elder Pliny went to Stabiae, about ten miles from Vesuvius, but his eagerness to witness the spectacle cost him his life. His nephew, who stayed at Misenum, describes the scene — the showers of ashes, the ejection of red-hot stones, the movement of the land, the retreat of the sea, and other phenomena characteristic of the eruption of a volcano attended by an earthquake. So vast were the quantities of ashes and other fragmentary matter ejected, either dry or mixed with water, that the unfortunate cities of Herculaneum, Pompeii, and Stabiae were buried beneath deposits, in some places, thirty feet in thickness. It is doubtful, however, whether any true lava was erupted on this occasion. From that date to the present day, Vesuvius has been more or less active, though sometimes quiet for considerable intervals. During the great eruption just referred to, the south-western side of the original cone was destroyed, but the half which was then left has remained in existence up to the present time, and forms the semi-circular hill known as Monte Somma. Fig. 56 is a view of Vesuvius half encircled by the cliffs of this ancient crater.",
-      "zh": "十六年。这些动荡在公元 79 年那次大喷发中达到顶点；小普林尼致塔西佗的两封信曾记述了这场喷发。名著《博物志》的作者老普林尼当时正率领罗马舰队驻泊于米塞努姆外海。8 月 24 日，人们看见一团硕大奇特的云雾悬停在山峰上空。据说它宛如一棵参天巨松；维苏威火山喷发时，通常也伴随形状类似的云团。一股裹挟着火山灰与石块的巨大蒸汽柱，从火山口直冲至一千或一千二百英尺（约 305 至 366 米）的高空，云团在那里横向铺展成宽达数英里的云层，火山灰与石块则如暴雨般纷纷坠落。老普林尼被这一奇观吸引，前往距维苏威火山约十英里（约 16 公里）的斯塔比亚，却因急于近观这一奇景而丧了性命。留在米塞努姆的外甥记述了当时的情景——倾泻而下的火山灰、喷射而出的赤热石块、大地的震动、海水的退却，以及火山喷发伴随地震时种种典型的现象。当时喷出的火山灰与其他碎屑物质，不论干燥抑或夹水，数量之巨竟使不幸的赫库兰尼姆、庞贝和斯塔比亚三座古城深埋在局部厚达三十英尺（约 9 米）的堆积物之下。不过，那次喷发是否曾流出真正的熔岩，仍存疑问。自那以后直至今日，维苏威火山一直或多或少保持活动，只是有时也会平静相当长的一段时间。就在上述那次大喷发中，原有火山锥的西南侧被毁，留存下来的半壁山体却一直屹立至今，构成了人称索马山的半环形山岭。图 56 所示，正是被这座古老火山口峭壁半环绕的维苏威火山。"
-    },
-    {
       "id": "c12-p048",
       "kind": "p",
-      "en": "When a volcano is situated near the coast — and by far the larger number of existing volcanoes are so situated — the ashes may be showered into the sea, or be borne thither by the wind, and may, in this way, get mixed with the detrital matter which is spread over the sea-bottom. A curious series of deposits may thus be produced, consisting partly of materials worn away from the land by the action of the water, and partly of matter ejected from subterranean",
-      "zh": "当一座火山位于海岸附近——现存火山中绝大多数皆是如此——火山灰便可能洒落海中，或被风吹至海上，从而与铺展在海底的碎屑物质混杂在一起。一系列奇特的沉积物便可能由此形成：其中一部分是水流作用从陆地上磨蚀下来的物质，另一部分则源自地下"
+      "en": "When a volcano is situated near the coast — and by far the larger number of existing volcanoes are so situated — the ashes may be showered into the sea, or be borne thither by the wind, and may, in this way, get mixed with the detrital matter which is spread over the sea-bottom. A curious series of deposits may thus be produced, consisting partly of materials worn away from the land by the action of the water, and partly of matter ejected from subterranean sources. In some cases, volcanic outbreaks take place actually beneath the sea, and the matter thrown up becomes mixed with the remains of shell-fish and other marine organisms. Submarine volcanoes occasionally give rise to new land, the erupted matter being piled up in sufficient quantity to form an island rising above the waters. Thus, in the year 1831 an island, which Admiral Smyth named Graham Island (Fig. 57) appeared in the Mediterranean, between Sicily and the coast of Africa, where there had previously been more than 100 fathoms of water. The pile of volcanic matter forming this isle must have been upwards of 800 feet high, for the highest part of the island was 200 feet above water; while the circumference of the mass of land was nearly three miles. After it had stood above the waves for about three months, the island entirely disappeared.",
+      "zh": "当一座火山位于海岸附近——现存火山中绝大多数皆是如此——火山灰便可能洒落海中，或被风吹至海上，从而与铺展在海底的碎屑物质混杂在一起。一系列奇特的沉积物便可能由此形成：其中一部分是水流作用从陆地上磨蚀下来的物质，另一部分则源自地下喷发出来的物质。有时，火山喷发实际上就发生在海底，抛射上来的物质会与贝类及其他海洋生物的遗骸混杂在一起。海底火山偶尔还会形成新的陆地——喷发物堆积得足够多时，便能形成耸出水面的岛屿。例如在 1831 年，一座由史密斯海军上将（Smyth）命名为格雷厄姆岛（图 57）的岛屿，出现在地中海西西里岛与非洲海岸之间；而那里的水深原本超过 100 浔（约 183 米）。构成这座小岛的火山堆积物必定高逾 800 英尺（约 244 米），因为岛上最高处高出水面 200 英尺（约 61 米），而整个陆块的周长接近 3 英里（约 4.8 公里）。在海浪之上耸立了约三个月后，这座岛屿便彻底消失了。"
     },
     {
       "id": "c12-p053",
@@ -200,24 +182,12 @@
       "fig": "images/figures/fig-056.jpg"
     },
     {
-      "id": "c12-p054",
-      "kind": "p",
-      "en": "sources. In some cases, volcanic outbreaks take place actually beneath the sea, and the matter thrown up becomes mixed with the remains of shell-fish and other marine organisms. Submarine volcanoes occasionally give rise to new land, the erupted matter being piled up in sufficient quantity to form an island rising above the waters. Thus, in the year 1831 an island, which Admiral Smyth named",
-      "zh": "喷发出来的物质。有时，火山喷发实际上就发生在海底，抛射上来的物质会与贝类及其他海洋生物的遗骸混杂在一起。海底火山偶尔还会形成新的陆地——喷发物堆积得足够多时，便能形成耸出水面的岛屿。例如在 1831 年，一座由史密斯海军上将（Smyth）命名为"
-    },
-    {
       "id": "c12-p055",
       "kind": "caption",
       "en": "Fig. 57. — Graham Island, 1831.",
       "zh": "图 57：1831 年的格雷厄姆岛（Graham Island）。",
       "fig_num": 57,
       "fig": "images/figures/fig-057.jpg"
-    },
-    {
-      "id": "c12-p058",
-      "kind": "p",
-      "en": "Graham Island (Fig. 57) appeared in the Mediterranean, between Sicily and the coast of Africa, where there had previously been more than 100 fathoms of water. The pile of volcanic matter forming this isle must have been upwards of 800 feet high, for the highest part of the island was 200 feet above water; while the circumference of the mass of land was nearly three miles. After it had stood above the waves for about three months, the island entirely disappeared.",
-      "zh": "格雷厄姆岛（图 57）的岛屿，出现在地中海西西里岛与非洲海岸之间；而那里的水深原本超过 100 浔（约 183 米）。构成这座小岛的火山堆积物必定高逾 800 英尺（约 244 米），因为岛上最高处高出水面 200 英尺（约 61 米），而整个陆块的周长接近 3 英里（约 4.8 公里）。在海浪之上耸立了约三个月后，这座岛屿便彻底消失了。"
     },
     {
       "id": "c12-p059",
@@ -295,6 +265,11 @@
       "zh": "¹ 火山（Volcano）一词源于意大利语 vulcano，取自罗马火神伏尔甘（Vulcan）之名。"
     },
     {
+      "id": "c12-p031",
+      "en": "† Pumice, from the Lat. pumex, formerly spumex, allied to spuma,",
+      "zh": "〔† 原注：pumice（浮石），源自拉丁语 pumex，古作 spumex，与 spuma"
+    },
+    {
       "id": "c12-p049",
       "en": "1 Figs. 51 to 57 are taken, by Prof. Judd's permission, from the late Mr. Poulett Scrope's work on Volcanoes.",
       "zh": "¹ 图 51 至图 57 经贾德教授（Judd）许可，引自已故波莱特·斯克罗普先生（Poulett Scrope）关于火山的著作。"
@@ -303,39 +278,66 @@
   "notes": [
     {
       "term": "英制单位换算",
-      "note": "1 英尺 ≈ 0.305 米；1 英里 ≈ 1.61 千米。据此，圣玛丽亚岛北端抬升逾 3 米，1857 年那不勒斯大地震震源深度按马利特估算约为 13—14.5 千米，30 英里约为 48 千米。"
+      "note": "1 英尺 ≈ 0.305 米；1 英里 ≈ 1.61 千米。据此，圣玛丽亚岛北端抬升逾 3 米，1857 年那不勒斯大地震震源深度按马利特估算约为 13—14.5 千米，30 英里约为 48 千米。",
+      "num": 1,
+      "anchor_pid": "c12-p004",
+      "anchor_match": "英里"
     },
     {
       "term": "潮波（tidal wave）",
-      "note": "现代视角：英语早期常把地震引发的巨浪笼统称为 tidal wave（潮波），但现代地球科学严格称之为“海啸”（tsunami）；它由海底地壳突然错动、滑坡等扰动水体引发，与日月引潮力形成的天文潮汐无关。"
+      "note": "现代视角：英语早期常把地震引发的巨浪笼统称为 tidal wave（潮波），但现代地球科学严格称之为“海啸”（tsunami）；它由海底地壳突然错动、滑坡等扰动水体引发，与日月引潮力形成的天文潮汐无关。",
+      "num": 2,
+      "anchor_pid": "c12-p007",
+      "anchor_match": "潮波"
     },
     {
       "term": "地震成因与震源深度",
-      "note": "现代视角：19 世纪地震学常将地震比作地下“冲力中心”的突然撞击，马利特亦认为震源深度不会超过 30 英里（约 48 千米）。板块构造理论确立后，人们认识到绝大多数地震源自岩石圈断层的突然错动与弹性回跳，且俯冲带深源地震的震源深度可达约 700 千米。"
+      "note": "现代视角：19 世纪地震学常将地震比作地下“冲力中心”的突然撞击，马利特亦认为震源深度不会超过 30 英里（约 48 千米）。板块构造理论确立后，人们认识到绝大多数地震源自岩石圈断层的突然错动与弹性回跳，且俯冲带深源地震的震源深度可达约 700 千米。",
+      "num": 3,
+      "anchor_pid": "c12-p009",
+      "anchor_match": "地震"
     },
     {
       "term": "桑威奇群岛",
-      "note": "今夏威夷群岛（Hawaii）。1778 年詹姆斯·库克船长抵此后，以英国第四代桑威奇伯爵之名命名；19 世纪末逐渐改称今名。"
+      "note": "今夏威夷群岛（Hawaii）。1778 年詹姆斯·库克船长抵此后，以英国第四代桑威奇伯爵之名命名；19 世纪末逐渐改称今名。",
+      "num": 4,
+      "anchor_pid": "c12-p028",
+      "anchor_match": "桑威奇群岛"
     },
     {
       "term": "斯卡普塔约库尔",
-      "note": "即冰岛斯卡普塔冰川（Skaftárjökull）附近的拉基裂隙（Laki / Lakagígar）火山系统；1783 年喷发是历史时期规模最大的玄武岩裂隙喷发之一，喷出熔岩约 14—15 立方公里，并引发北半球显著的短期降温。"
+      "note": "即冰岛斯卡普塔冰川（Skaftárjökull）附近的拉基裂隙（Laki / Lakagígar）火山系统；1783 年喷发是历史时期规模最大的玄武岩裂隙喷发之一，喷出熔岩约 14—15 立方公里，并引发北半球显著的短期降温。",
+      "num": 5,
+      "anchor_pid": "c12-p028",
+      "anchor_match": "斯卡普塔约库尔"
     },
     {
       "term": "赫库兰尼姆与庞贝（公元 79 年喷发）",
-      "note": "现代视角：现代火山学研究表明，赫库兰尼姆并非主要被雨水拌成的火山泥流封存，而是遭高温火山碎屑流与涌流掩埋固结；庞贝则先被厚层浮石与火山灰降落物覆盖，继而遭受火山碎屑涌流袭击。此外，近年考古研究多倾向于认为该次喷发实际发生于公元 79 年秋季，而非传统抄本所记的 8 月 24 日。"
+      "note": "现代视角：现代火山学研究表明，赫库兰尼姆并非主要被雨水拌成的火山泥流封存，而是遭高温火山碎屑流与涌流掩埋固结；庞贝则先被厚层浮石与火山灰降落物覆盖，继而遭受火山碎屑涌流袭击。此外，近年考古研究多倾向于认为该次喷发实际发生于公元 79 年秋季，而非传统抄本所记的 8 月 24 日。",
+      "num": 6,
+      "anchor_pid": "c12-p027",
+      "anchor_match": "赫库兰尼姆"
     },
     {
       "term": "格雷厄姆岛",
-      "note": "1831 年喷发于地中海西西里海峡的短期海底火山岛，意大利称费迪南德岛（Isola Ferdinandea），法国称朱利亚岛（Île Julia）；因松散碎屑遭海浪侵蚀，今已成为水下浅滩。另，文中“浔”（fathom）为英制水深单位，1 浔 = 6 英尺 ≈ 1.83 米。"
+      "note": "1831 年喷发于地中海西西里海峡的短期海底火山岛，意大利称费迪南德岛（Isola Ferdinandea），法国称朱利亚岛（Île Julia）；因松散碎屑遭海浪侵蚀，今已成为水下浅滩。另，文中“浔”（fathom）为英制水深单位，1 浔 = 6 英尺 ≈ 1.83 米。",
+      "num": 7,
+      "anchor_pid": "c12-p048",
+      "anchor_match": "格雷厄姆岛"
     },
     {
       "term": "科罗拉多黄石公园",
-      "note": "原书图 58 图题有误。黄石国家公园（1872 年设立）实主要位于美国怀俄明州西北部，并小部分延伸至蒙大拿州与爱达荷州，不在科罗拉多州。"
+      "note": "原书图 58 图题有误。黄石国家公园（1872 年设立）实主要位于美国怀俄明州西北部，并小部分延伸至蒙大拿州与爱达荷州，不在科罗拉多州。",
+      "num": 8,
+      "anchor_pid": "c12-p068",
+      "anchor_match": "黄石"
     },
     {
       "term": "地热来源与地球内部状态",
-      "note": "现代视角：赫胥黎据浅部地温梯度外推深部岩石皆将熔融，并推测“泰晤士河河谷底下伏着一片熔融岩石的汪洋”。现代地震学与地球物理研究表明，地下直至约 2900 千米深的地幔主体仍为固态（在高温高压下呈缓慢塑性流动），仅外地核为液态金属；火山岩浆多由局部减压熔融或含水流体降低熔点等机制形成，地球内部热量除行星吸积与核幔分异余热外，放射性核素衰变也是主要来源。"
+      "note": "现代视角：赫胥黎据浅部地温梯度外推深部岩石皆将熔融，并推测“泰晤士河河谷底下伏着一片熔融岩石的汪洋”。现代地震学与地球物理研究表明，地下直至约 2900 千米深的地幔主体仍为固态（在高温高压下呈缓慢塑性流动），仅外地核为液态金属；火山岩浆多由局部减压熔融或含水流体降低熔点等机制形成，地球内部热量除行星吸积与核幔分异余热外，放射性核素衰变也是主要来源。",
+      "num": 9,
+      "anchor_pid": "c12-p075",
+      "anchor_match": "与地"
     }
   ]
 }

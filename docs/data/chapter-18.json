@@ -2,8 +2,8 @@
   "number": 18,
   "en_title": "The Distribution of Land and Water",
   "zh_title": "海陆分布",
-  "paragraph_count": 41,
-  "zh_chars": 7442,
+  "paragraph_count": 40,
+  "zh_chars": 7420,
   "paragraphs": [
     {
       "id": "c18-p001",
@@ -52,7 +52,8 @@
       "kind": "caption",
       "en": "Fig. 90. — Map showing the effect of an upheaval of the sea-bottom around the British Isles, to the extent of 100 fathoms. The half-shade represents the area which would then become dry land; the extent of this area is indicated by the fact that 1,000 square miles on the same scale is represented by this square □",
       "zh": "图 90：不列颠群岛周围海底隆起 100 浔后的示意图。浅阴影部分表示届时将露为陆地的区域；同一比例尺下，这个小方框 □ 代表 1,000 平方英里，借此可推知这片区域的范围。",
-      "fig_num": 90
+      "fig_num": 90,
+      "fig": "images/figures/fig-090.jpg"
     },
     {
       "id": "c18-p018",
@@ -81,8 +82,8 @@
     {
       "id": "c18-p030",
       "kind": "p",
-      "en": "To the north of this great mountain system, there is an enormous plain, which stretches through northern Eurasia to the Arctic Ocean. It commences in Europe, in what are called the Netherlands, or the Low Countries; or rather, its beginning may be traced in the flat districts of our eastern counties, for Britain, as already explained, is but an extension of north-western Europe. Thence it is continued by the great North-German plain, which stretches across Europe to Russia, where its continuity is broken by the low range of the Ural mountains; but only to be renewed, on their eastern side, by the vast plains of Siberia. To the south of the east-and-west mountain-system of Eurasia, there is no similar plain; and the mountains come down much nearer to the sea on the south, than on the north, side. In fact, the great line of elevation does not traverse the middle of the continent, so as to divide it into two equal halves, one lying on the north and the other on the south; but it runs very much nearer to the southern than to the northern shores, of the continent. As a consequence of this arrangement, a section taken across Eurasia from south to north would show — first a short slope rising rather abruptly from the sea to the top of the mountains; and then, on the other side of the ridge, a very long slope, running gradually down to the sea-level in the north. This kind of relief is illustrated, though exaggerated, in the contour given in Fig. 92, where a represents a section across India culminating in the Himalayas, b; at d, the section runs across another range called the Kuenlun, which has a general direction parallel to the Himalayas. Between these two mountain-chains is the elevated plateau or table-land of Tibet c; at e the Altai mountains are crossed, the land between the two ridges d, e, representing the plains of S",
-      "zh": "在这个宏大山系的北侧，铺展着一片辽阔无垠的大平原，纵贯欧亚大陆北部，直抵北冰洋。它起自欧洲的尼德兰（又称低地国家）；或者更确切地说，其发端还可追溯至我国东部各郡的平坦地带——因为正如前文所言，大不列颠不过是欧洲西北部的延伸。由此向东，它延展为宽广的北德平原，横越欧洲直达俄罗斯；在那里，低矮的乌拉尔山脉虽打断了它的连续性，但到了山脉以东，它又重现为辽阔的西伯利亚平原。然而，在欧亚大陆这一东西向山系的南侧，却并无类似的平原；南侧的山脉远比北侧更逼近海岸。事实上，这条宏伟的隆起轴线并非横贯大陆正中，将欧亚大陆平分为南北两半；相反，它的走向远更贴近南部较之大陆北岸更为接近。正因如此，自南向北横切欧亚大陆作一剖面，便会呈现出：先是一段较短的斜坡，自海面相当陡峭地抬升至山巅；随后越过山脊，另一侧则是一段极为漫长的斜坡，缓缓降至北方的海平面。图 92 所绘的轮廓线虽有所夸张，却清晰地展现了这种地势起伏：其中 a 代表横贯印度、直抵喜马拉雅山脉（b）巅顶的剖面；在 d 处，剖面穿过另一条名为昆仑的山脉，其大体走向与喜马拉雅山脉平行。夹在这两条山链之间的，是高耸的西藏高原（或称台地）c；在 e 处，剖面跨越阿尔泰山脉；两条山脊 d 与 e 之间的地带，则代表着S（南）"
+      "en": "To the north of this great mountain system, there is an enormous plain, which stretches through northern Eurasia to the Arctic Ocean. It commences in Europe, in what are called the Netherlands, or the Low Countries; or rather, its beginning may be traced in the flat districts of our eastern counties, for Britain, as already explained, is but an extension of north-western Europe. Thence it is continued by the great North-German plain, which stretches across Europe to Russia, where its continuity is broken by the low range of the Ural mountains; but only to be renewed, on their eastern side, by the vast plains of Siberia. To the south of the east-and-west mountain-system of Eurasia, there is no similar plain; and the mountains come down much nearer to the sea on the south, than on the north, side. In fact, the great line of elevation does not traverse the middle of the continent, so as to divide it into two equal halves, one lying on the north and the other on the south; but it runs very much nearer to the southern than to the northern shores, of the continent. As a consequence of this arrangement, a section taken across Eurasia from south to north would show — first a short slope rising rather abruptly from the sea to the top of the mountains; and then, on the other side of the ridge, a very long slope, running gradually down to the sea-level in the north. This kind of relief is illustrated, though exaggerated, in the contour given in Fig. 92, where a represents a section across India culminating in the Himalayas, b; at d, the section runs across another range called the Kuenlun, which has a general direction parallel to the Himalayas. Between these two mountain-chains is the elevated plateau or table-land of Tibet c; at e the Altai mountains are crossed, the land between the two ridges d, e, representing the plains of Mongolia and the desert of Gobi; and then, from the Altai range, the section is continued across the vast Siberian plains to the northern sea.",
+      "zh": "在这个宏大山系的北侧，铺展着一片辽阔无垠的大平原，纵贯欧亚大陆北部，直抵北冰洋。它起自欧洲的尼德兰（又称低地国家）；或者更确切地说，其发端还可追溯至我国东部各郡的平坦地带——因为正如前文所言，大不列颠不过是欧洲西北部的延伸。由此向东，它延展为宽广的北德平原，横越欧洲直达俄罗斯；在那里，低矮的乌拉尔山脉虽打断了它的连续性，但到了山脉以东，它又重现为辽阔的西伯利亚平原。然而，在欧亚大陆这一东西向山系的南侧，却并无类似的平原；南侧的山脉远比北侧更逼近海岸。事实上，这条宏伟的隆起轴线并非横贯大陆正中，将欧亚大陆平分为南北两半；相反，它的走向远更贴近南部较之大陆北岸更为接近。正因如此，自南向北横切欧亚大陆作一剖面，便会呈现出：先是一段较短的斜坡，自海面相当陡峭地抬升至山巅；随后越过山脊，另一侧则是一段极为漫长的斜坡，缓缓降至北方的海平面。图 92 所绘的轮廓线虽有所夸张，却清晰地展现了这种地势起伏：其中 a 代表横贯印度、直抵喜马拉雅山脉（b）巅顶的剖面；在 d 处，剖面穿过另一条名为昆仑的山脉，其大体走向与喜马拉雅山脉平行。夹在这两条山链之间的，是高耸的西藏高原（或称台地）c；在 e 处，剖面跨越阿尔泰山脉；两条山脊 d 与 e 之间的地带，则代表着蒙古平原与戈壁沙漠；此后，剖面自阿尔泰山脉继续延伸，横穿广袤的西伯利亚平原，直抵北方的海洋。"
     },
     {
       "id": "c18-p036",
@@ -91,12 +92,6 @@
       "zh": "图 92：欧亚大陆示意剖面图",
       "fig_num": 92,
       "fig": "images/figures/fig-092.jpg"
-    },
-    {
-      "id": "c18-p037",
-      "kind": "p",
-      "en": "Mongolia and the desert of Gobi; and then, from the Altai range, the section is continued across the vast Siberian plains to the northern sea.",
-      "zh": "蒙古平原与戈壁沙漠；此后，剖面自阿尔泰山脉继续延伸，横穿广袤的西伯利亚平原，直抵北方的海洋。"
     },
     {
       "id": "c18-p038",
@@ -262,7 +257,7 @@
       "id": "c18-p078",
       "kind": "p",
       "en": "Again, it may be observed that the land and water are not uniformly distributed, so as to preserve the same proportions in all parts of the world. The northern parts evidently contain much more land than water, while the southern parts contain much more water than land. There is, in fact, about three times as much land in the northern half of the world as in the southern half. Fig. 96 represents that half of the world which contains the greatest amount of land, and Fig. 97 the other half, which contains the greatest proportion of water.",
-      "zh": "此外还可以看出，海陆分布并不均匀，并非世界各地都保持着相同的比例。地球北半部的陆地显然远多于水域，而〔316 自然地理学 · 第十八章〕南半部则水域远多于陆地。事实上，北半球的陆地面积约为南半球的三倍。图 96 绘出陆地面积最大的那一半地球，图 97 则绘出另一半，即水域占比最大的那一半。"
+      "zh": "此外还可以看出，海陆分布并不均匀，并非世界各地都保持着相同的比例。地球北半部的陆地显然远多于水域，而南半部则水域远多于陆地。事实上，北半球的陆地面积约为南半球的三倍。图 96 绘出陆地面积最大的那一半地球，图 97 则绘出另一半，即水域占比最大的那一半。"
     }
   ],
   "footnotes": [
@@ -280,39 +275,66 @@
   "notes": [
     {
       "term": "德意志洋 / 不列颠海峡",
-      "note": "均为 19 世纪英国通行旧称：“德意志洋”（German Ocean）今称北海（North Sea），“不列颠海峡”（British Channel）今称英吉利海峡（English Channel）。后文“波斯”今为伊朗，“黄金海岸”指今加纳南部沿海，“俾路支”（Beloochistan）位于今巴基斯坦、伊朗与阿富汗交界地带。"
+      "note": "均为 19 世纪英国通行旧称：“德意志洋”（German Ocean）今称北海（North Sea），“不列颠海峡”（British Channel）今称英吉利海峡（English Channel）。后文“波斯”今为伊朗，“黄金海岸”指今加纳南部沿海，“俾路支”（Beloochistan）位于今巴基斯坦、伊朗与阿富汗交界地带。",
+      "num": 1,
+      "anchor_pid": "c18-p008",
+      "anchor_match": "德意志洋"
     },
     {
       "term": "浔 / 英里 / 平方英里",
-      "note": "书中旧制与英制单位换算：1 浔（fathom）= 6 英尺 ≈ 1.83 米；1 英里 ≈ 1.61 公里；1 平方英里 ≈ 2.59 平方公里。"
+      "note": "书中旧制与英制单位换算：1 浔（fathom）= 6 英尺 ≈ 1.83 米；1 英里 ≈ 1.61 公里；1 平方英里 ≈ 2.59 平方公里。",
+      "num": 2,
+      "anchor_pid": "c18-p007",
+      "anchor_match": "英里"
     },
     {
       "term": "海底隆起 100 浔（图 90）",
-      "note": "现代视角：不列颠群岛周围这片“海底台地”即现代所称的欧洲西北部大陆架，其外缘水深约 100 浔（约 183 米）。该海域在更新世冰期确曾大面积露为陆地（如连接大不列颠与欧陆的“多格兰”），但现代地球科学认为，其主因并非海底地壳自身隆起，而是大量海水凝结为大陆冰盖、引发全球海平面大幅下降（末次盛冰期下降约 120 米）所致。"
+      "note": "现代视角：不列颠群岛周围这片“海底台地”即现代所称的欧洲西北部大陆架，其外缘水深约 100 浔（约 183 米）。该海域在更新世冰期确曾大面积露为陆地（如连接大不列颠与欧陆的“多格兰”），但现代地球科学认为，其主因并非海底地壳自身隆起，而是大量海水凝结为大陆冰盖、引发全球海平面大幅下降（末次盛冰期下降约 120 米）所致。",
+      "num": 3,
+      "anchor_pid": "c18-p008",
+      "anchor_match": "100"
     },
     {
       "term": "福尔摩沙及历史地名",
-      "note": "福尔摩沙：今中国台湾；西里伯斯岛：今印度尼西亚苏拉威西岛；阿比西尼亚：今埃塞俄比亚；桑给巴尔（Zanguebar）：旧时泛指东非沿海地区（今坦桑尼亚、肯尼亚沿岸一带）；尼亚萨湖：今马拉维湖；奥克苏斯河、亚克萨尔特斯河分别为阿姆河与锡尔河的古希腊语名称。"
+      "note": "福尔摩沙：今中国台湾；西里伯斯岛：今印度尼西亚苏拉威西岛；阿比西尼亚：今埃塞俄比亚；桑给巴尔（Zanguebar）：旧时泛指东非沿海地区（今坦桑尼亚、肯尼亚沿岸一带）；尼亚萨湖：今马拉维湖；奥克苏斯河、亚克萨尔特斯河分别为阿姆河与锡尔河的古希腊语名称。",
+      "num": 4,
+      "anchor_pid": "c18-p046",
+      "anchor_match": "福尔摩沙"
     },
     {
       "term": "孔山山脉（Kong Mountains）",
-      "note": "现代视角：18 至 19 世纪西方地图多误绘一条与几内亚湾北岸平行的“孔山山脉”。1880 年代末法国探险家的实地考察证实，这一横贯西非的连续山脉并不存在，系早期传闻与制图误传所致。"
+      "note": "现代视角：18 至 19 世纪西方地图多误绘一条与几内亚湾北岸平行的“孔山山脉”。1880 年代末法国探险家的实地考察证实，这一横贯西非的连续山脉并不存在，系早期传闻与制图误传所致。",
+      "num": 5,
+      "anchor_pid": "c18-p043",
+      "anchor_match": "孔山山脉"
     },
     {
       "term": "撒哈拉“古老海底”",
-      "note": "现代视角：撒哈拉部分地区在白垩纪至古近纪确曾被浅海覆盖，但并非晚近地质时期（第四纪）才整体抬升的古海底；晚近表层沉积物中发现的大量贝壳，多为“绿色撒哈拉”湿润期湖沼与河道中的淡水软体动物遗存。"
+      "note": "现代视角：撒哈拉部分地区在白垩纪至古近纪确曾被浅海覆盖，但并非晚近地质时期（第四纪）才整体抬升的古海底；晚近表层沉积物中发现的大量贝壳，多为“绿色撒哈拉”湿润期湖沼与河道中的淡水软体动物遗存。",
+      "num": 6,
+      "anchor_pid": "c18-p044",
+      "anchor_match": "撒哈拉"
     },
     {
       "term": "（I）/（XI）/（XVII）/（DLXXXIII）与英制换算",
-      "note": "文中面积后的罗马数字标注为赫胥黎采用的相对面积倍数（以约 90,000 平方英里为 1 单位：I＝1，XI＝11，XVII＝17，DLXXXIII＝583，依次对应 9 万、98 万、150 万与 5,250 万平方英里）。主要英制单位换算：1 英里 ≈ 1.61 公里，1 平方英里 ≈ 2.59 平方公里，1 英尺 ≈ 0.305 米。"
+      "note": "文中面积后的罗马数字标注为赫胥黎采用的相对面积倍数（以约 90,000 平方英里为 1 单位：I＝1，XI＝11，XVII＝17，DLXXXIII＝583，依次对应 9 万、98 万、150 万与 5,250 万平方英里）。主要英制单位换算：1 英里 ≈ 1.61 公里，1 平方英里 ≈ 2.59 平方公里，1 英尺 ≈ 0.305 米。",
+      "num": 7,
+      "anchor_pid": "c18-p018",
+      "anchor_match": "XI"
     },
     {
       "term": "大西洋两岸平行与山脉临海规律（第 53、62 段）",
-      "note": "现代视角：赫胥黎观察到大西洋两岸凹凸大致呼应、且最高山脉毗邻最大洋盆，但当时尚缺乏成因解释；现代板块构造学说指出，大西洋系超大陆裂解后由中洋脊扩张形成，而安第斯山脉与落基山脉一带的隆起则与太平洋及相邻海洋板块的俯冲作用密切相关。"
+      "note": "现代视角：赫胥黎观察到大西洋两岸凹凸大致呼应、且最高山脉毗邻最大洋盆，但当时尚缺乏成因解释；现代板块构造学说指出，大西洋系超大陆裂解后由中洋脊扩张形成，而安第斯山脉与落基山脉一带的隆起则与太平洋及相邻海洋板块的俯冲作用密切相关。",
+      "num": 8,
+      "anchor_pid": "c18-p063",
+      "anchor_match": "62"
     },
     {
       "term": "海洋最深处与全球海陆占比（第 73–79 段）",
-      "note": "现代视角：19 世纪 70 年代“挑战者号”所测最大海深尚略浅于珠穆朗玛峰，故赫胥黎对此存疑；今测马里亚纳海沟挑战者深渊深逾 10,900 米，远超珠峰海拔（8,848.86 米），而大洋平均深度（约 3,688 米）确远大于陆地平均海拔（约 840 米）。另按现代测算，全球海洋约占 70.8%、陆地约占 29.2%，北半球仍以海洋为主（陆地约占 39%），其陆地面积约为计入南极洲后的南半球的两倍。"
+      "note": "现代视角：19 世纪 70 年代“挑战者号”所测最大海深尚略浅于珠穆朗玛峰，故赫胥黎对此存疑；今测马里亚纳海沟挑战者深渊深逾 10,900 米，远超珠峰海拔（8,848.86 米），而大洋平均深度（约 3,688 米）确远大于陆地平均海拔（约 840 米）。另按现代测算，全球海洋约占 70.8%、陆地约占 29.2%，北半球仍以海洋为主（陆地约占 39%），其陆地面积约为计入南极洲后的南半球的两倍。",
+      "num": 9,
+      "anchor_pid": "c18-p073",
+      "anchor_match": "海洋"
     }
   ]
 }

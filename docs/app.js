@@ -165,6 +165,46 @@ async function loadChapter(num) {
     )
     .join("");
 
+  const fnList = data.footnotes || [];
+  const modernList = data.notes || [];
+
+  // Map notes by anchor_pid for inline [注N] badges
+  const notesByPid = {};
+  modernList.forEach((n, idx) => {
+    const numId = n.num || idx + 1;
+    const pid = n.anchor_pid;
+    if (pid) {
+      if (!notesByPid[pid]) notesByPid[pid] = [];
+      notesByPid[pid].push({ num: numId, term: n.term, match: n.anchor_match || "" });
+    }
+  });
+
+  // Track original footnote sequence in text (*, ¹, ², ³, †)
+  let fnCursor = 0;
+  function formatZhWithAnchors(pid, rawZh) {
+    let htmlStr = escapeHtml(rawZh);
+    // 1. Turn original footnote superscripts (¹, ², ³, ⁴, *, †) into clickable fn-ref badges
+    if (fnList.length) {
+      htmlStr = htmlStr.replace(/([¹²³⁴⁵⁶⁷⁸⁹†‡]|\*(?=[（\(，。；、\s]|$))/g, (sym) => {
+        const idx = Math.min(fnCursor, fnList.length - 1);
+        fnCursor += 1;
+        return `<sup class="fn-ref" data-note-target="fn-${idx}" title="查看原著脚注">${sym}</sup>`;
+      });
+    }
+    // 2. Inject clickable [注N] badges for bound modern/historical notes
+    const bound = notesByPid[pid] || [];
+    for (const b of bound) {
+      const badge = `<sup class="note-ref" data-note-target="note-${b.num}" title="${escapeHtml(b.term)}">注${b.num}</sup>`;
+      const escMatch = b.match ? escapeHtml(b.match) : "";
+      if (escMatch && htmlStr.includes(escMatch)) {
+        htmlStr = htmlStr.replace(escMatch, `${escMatch}${badge}`);
+      } else {
+        htmlStr = `${htmlStr}${badge}`;
+      }
+    }
+    return htmlStr;
+  }
+
   const parasHtml = data.paragraphs
     .map((p) => {
       if (p.kind === "caption" && p.fig) {
@@ -177,14 +217,12 @@ async function loadChapter(num) {
         </figure>`;
       }
       return `<div class="para-block ${p.kind === "caption" ? "caption" : ""}" id="${p.id}">
-        <p class="para-zh">${escapeHtml(p.zh)}</p>
+        <p class="para-zh">${formatZhWithAnchors(p.id, p.zh)}</p>
         <p class="para-en">${escapeHtml(p.en)}</p>
       </div>`;
     })
     .join("");
 
-  const fnList = data.footnotes || [];
-  const modernList = data.notes || [];
   const totalNotes = fnList.length + modernList.length;
   const notesToggleBtn = $("#notes-toggle");
   if (notesToggleBtn) notesToggleBtn.textContent = totalNotes ? `注释 (${totalNotes})` : "注释";
@@ -195,7 +233,7 @@ async function loadChapter(num) {
       <div class="rail-group-title">原著脚注（T·H·赫胥黎原注 · ${fnList.length}）</div>
       ${fnList
         .map(
-          (f) => `<div class="rail-item">
+          (f, idx) => `<div class="rail-item" id="fn-${idx}" data-back-pid="">
             <div class="para-zh" style="text-indent:0;font-size:0.84rem;line-height:1.68">${escapeHtml(f.zh)}</div>
             <div class="para-en" style="font-size:0.82rem;line-height:1.58">${escapeHtml(f.en)}</div>
           </div>`
@@ -207,7 +245,10 @@ async function loadChapter(num) {
     railParts.push(`<div class="rail-group">
       <div class="rail-group-title">历史地名与现代地球科学译注（${modernList.length}）</div>
       ${modernList
-        .map((n, idx) => `<div class="rail-item"><strong>${idx + 1}. ${escapeHtml(n.term)}</strong>：${escapeHtml(n.note)}</div>`)
+        .map((n, idx) => {
+          const numId = n.num || idx + 1;
+          return `<div class="rail-item" id="note-${numId}" data-back-pid="${escapeHtml(n.anchor_pid || "")}"><strong>[注${numId}] ${escapeHtml(n.term)}</strong>：${escapeHtml(n.note)}</div>`;
+        })
         .join("")}
     </div>`);
   }
@@ -217,6 +258,21 @@ async function loadChapter(num) {
       ? railParts.join("")
       : `<div class="rail-empty">本章暂无原注与译注。</div>`;
     railBody.scrollTop = 0;
+
+    railBody.querySelectorAll(".rail-item[data-back-pid]").forEach((card) => {
+      card.addEventListener("click", () => {
+        const pid = card.dataset.backPid;
+        if (!pid) return;
+        const target = document.getElementById(pid);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth", block: "center" });
+          target.classList.add("flash");
+          setTimeout(() => target.classList.remove("flash"), 1400);
+          const isOverlay = window.innerWidth <= 1180 || document.documentElement.getAttribute("data-mode") === "bilingual";
+          if (isOverlay) setNotes("closed", false);
+        }
+      });
+    });
   }
 
   const prevDisabled = num <= 0 ? "disabled" : "";
@@ -249,6 +305,20 @@ async function loadChapter(num) {
   content.querySelectorAll("[data-fig-src]").forEach((img) => {
     img.addEventListener("click", () => {
       openLightbox({ file: img.dataset.figSrc, zh: img.dataset.figZh, en: img.dataset.figEn });
+    });
+  });
+
+  content.querySelectorAll("[data-note-target]").forEach((ref) => {
+    ref.addEventListener("click", (e) => {
+      e.preventDefault();
+      const targetId = ref.dataset.noteTarget;
+      setNotes("open", false);
+      const card = document.getElementById(targetId);
+      if (card) {
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+        card.classList.add("flash");
+        setTimeout(() => card.classList.remove("flash"), 1600);
+      }
     });
   });
 

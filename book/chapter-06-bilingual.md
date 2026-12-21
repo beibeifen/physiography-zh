@@ -14,19 +14,15 @@ It is especially notable that during the rusting of quicksilver, as indeed of al
 
 尤其值得注意的是，在水银——其实在一切金属——的生锈过程中，参与反应的物质重量都会显著增加。一磅金属生成的锈，重量远超过一磅。事实上，每 100 磅水银至少能生成 108 磅红锈。重量的增加说明，金属在生锈时必定吸收了某种物质；又因水银只需单独与空气接触并受热，便能化为红锈，所以多出来的那部分物质显然吸收自大气。至于被吸收的究竟是什么物质，只需一个简单的实验便可查明。
 
-Let a small quantity of red precipitate, or rust of mercury, be strongly heated in a tube of hard glass, represented at a, Fig. 20. If the tube be heated for a sufficient time the red powder may entirely disappear. But by making a bend in the tube, as at b, you may catch anything that distils over; and it will be found, at the end of the experiment, that this part of the tube contains metallic mercury. If 108 grains of the red powder be heated in a, you may obtain in b 100 grains of the liquid metal; in other words, you have expelled all the matter which has been absorbed from the atmosphere during the process of rusting, and have regained the original weight of quicksilver. The matter which has been thus expelled from the powder by heat need not be lost; for by attaching to the apparatus a tube c, which dips
+Let a small quantity of red precipitate, or rust of mercury, be strongly heated in a tube of hard glass, represented at a, Fig. 20. If the tube be heated for a sufficient time the red powder may entirely disappear. But by making a bend in the tube, as at b, you may catch anything that distils over; and it will be found, at the end of the experiment, that this part of the tube contains metallic mercury. If 108 grains of the red powder be heated in a, you may obtain in b 100 grains of the liquid metal; in other words, you have expelled all the matter which has been absorbed from the atmosphere during the process of rusting, and have regained the original weight of quicksilver. The matter which has been thus expelled from the powder by heat need not be lost; for by attaching to the apparatus a tube c, which dips beneath water in a vessel d, it will be found, on heating the powder in a, that bubbles of gas rise in the water; and these bubbles may be conveniently collected in the bell-jar E. In this way you obtain a colourless and transparent gaseous body, not to be distinguished by the eye from ordinary air. Yet you have only to plunge a lighted taper into it in order to see at once that you are dealing with something distinct from common air. The taper burns in it with unusual brilliancy; and even if extinguished before entering the gas, so that only the merest point remains in a state of glow, this glowing point will be rekindled and the taper burst again into full flame. The gas is, in fact, what is known to chemists as Oxygen. The red powder is a combination of this oxygen with mercury, and is known therefore as red oxide of mercury or mercuric oxide. When strongly heated, it is completely decomposed or split up into its constituents; every 108 grains of the red oxide yielding 100 grains of metallic mercury and 8 grains of the gas oxygen.
 
-取少量红降汞（即汞的红锈），置入图 20 中 a 处所示的硬质玻璃管内强热。只要加热时间足够长，红色粉末便会完全消失。不过，倘若在管身上折出一处弯曲（如图中 b 处所示），便能截获所有蒸馏过来的物质；实验结束时会发现，管子的这一段里积聚着金属态的水银。倘若在 a 处加热 108 格令红色粉末，便能在 b 处收集到 100 格令液态水银；换言之，生锈过程中从大气里吸收的物质已悉数逐出，我们又重新获得了水银原本的重量。这样靠加热从粉末中逐出的物质，也不必任其散失：只需在装置上接一根导管 c，使其管口
+取少量红降汞（即汞的红锈），置入图 20 中 a 处所示的硬质玻璃管内强热。只要加热时间足够长，红色粉末便会完全消失。不过，倘若在管身上折出一处弯曲（如图中 b 处所示），便能截获所有蒸馏过来的物质；实验结束时会发现，管子的这一段里积聚着金属态的水银。倘若在 a 处加热 108 格令红色粉末，便能在 b 处收集到 100 格令液态水银；换言之，生锈过程中从大气里吸收的物质已悉数逐出，我们又重新获得了水银原本的重量。这样靠加热从粉末中逐出的物质，也不必任其散失：只需在装置上接一根导管 c，使其管口伸入盛水容器 d 的水面之下，加热 a 处的粉末时，便会看到气泡从水中升起；这些气泡可以方便地收集在钟罩 E 中。这样得到的是一种无色透明的气体，单凭肉眼根本无法将它与普通空气区分开来。然而，只要把一根点燃的细蜡烛伸进去，立刻就能看出它与寻常空气截然不同。蜡烛在其中燃烧得异常明亮；即便伸入前先将火焰吹灭，只留烛芯末端一点极微弱的火星，这点火星也会立刻复燃，使细蜡烛重新窜起旺盛的火焰。这种气体，正是化学家所称的“氧”（氧气）。红色粉末便是这种氧与汞的化合物，因此称为红色氧化汞，或称氧化汞。在强热之下，它会完全分解，即拆解为自身的组成成分：每 108 格令红色氧化汞生成 100 格令金属汞和 8 格令氧气。
 
 ![图 20：红色氧化汞的分解。](../docs/images/figures/fig-020.jpg)
 
 > Fig. 20. — Decomposition of red oxide of mercury.
 >
 > 图 20：红色氧化汞的分解。
-
-beneath water in a vessel d, it will be found, on heating the powder in a, that bubbles of gas rise in the water; and these bubbles may be conveniently collected in the bell-jar E. In this way you obtain a colourless and transparent gaseous body, not to be distinguished by the eye from ordinary air. Yet you have only to plunge a lighted taper into it in order to see at once that you are dealing with something distinct from common air. The taper burns in it with unusual brilliancy; and even if extinguished before entering the gas, so that only the merest point remains in a state of glow, this glowing point will be rekindled and the taper burst again into full flame. The gas is, in fact, what is known to chemists as Oxygen. The red powder is a combination of this oxygen with mercury, and is known therefore as red oxide of mercury or mercuric oxide. When strongly heated, it is completely decomposed or split up into its constituents; every 108 grains of the red oxide yielding 100 grains of metallic mercury and 8 grains of the gas oxygen.
-
-伸入盛水容器 d 的水面之下，加热 a 处的粉末时，便会看到气泡从水中升起；这些气泡可以方便地收集在钟罩 E 中。这样得到的是一种无色透明的气体，单凭肉眼根本无法将它与普通空气区分开来。然而，只要把一根点燃的细蜡烛伸进去，立刻就能看出它与寻常空气截然不同。蜡烛在其中燃烧得异常明亮；即便伸入前先将火焰吹灭，只留烛芯末端一点极微弱的火星，这点火星也会立刻复燃，使细蜡烛重新窜起旺盛的火焰。这种气体，正是化学家所称的“氧”（氧气）。红色粉末便是这种氧与汞的化合物，因此称为红色氧化汞，或称氧化汞。在强热之下，它会完全分解，即拆解为自身的组成成分：每 108 格令红色氧化汞生成 100 格令金属汞和 8 格令氧气。
 
 It was on the 1st of August, 1774, that oxygen was originally discovered by Dr. Priestley. He obtained it from the red mercurial powder just as we have obtained it, excepting that he heated the powder by means of a large burning glass. Various other methods were soon discovered for obtaining the gas, and its properties were fully examined, especially by the Swedish chemist, Scheele, and the French chemist, Lavoisier. It was Lavoisier who gave to this curious kind of air or gas the name of Oxygen,* by which it is now universally known; and it was he, too, who first showed, by the most conclusive experiments, what was really the composition of atmospheric air. His determination of the constitution of the air was made in the year 1777. It is therefore only within the last century that chemists have become acquainted with the exact nature of so common a body as the air we breathe.
 
@@ -52,21 +48,41 @@ But although nitrogen is not a dangerous gas, there are other gaseous bodies alw
 
 不过，尽管氮气并非危险气体，大气中却始终存在着另一些气体，它们在纯净状态下都是烈性毒物。将一碟澄清的石灰水敞置于空气中，数小时后，液面便会覆上一层泛白的薄膜；这是石灰水从大气中吸收了某种物质所致，但无论是氧气还是氮气，都不会产生这种现象。事实上，这正是源于前文已经提到过的那种气体，即碳酸气。它作用于石灰水，生成固态的碳酸钙，即人们更常说的碳酸石灰；水面结出的那层薄膜，正是由这种白色固体构成的。由此可见，大气中确有碳酸气存在；它是由碳和氧两种截然不同的物质化合而成的。氧已于前文述及；碳则是一种广泛分布于自然界的固体，只是很少以纯净状态出现。在最纯净的天然形态下，它结晶为金刚石；纯度稍逊时，便构成石墨，亦即所谓的“黑铅”；而在与其他物质发生化合时，它又构成了煤以及所有其他常见燃料的很大一部分。此外，无论动物还是植物，一切生命物质的构成中也都含有大量碳；而且，碳（或多或少混杂着其他物质）也会留存下来，见于这些物质被烧焦或未完全燃烧之时，如焦炭、木炭、动物炭等皆是。在一切燃烧、呼吸和腐烂的过程中，这些碳都会与空气中的氧结合生成碳酸气，因而这种气体正源源不断地排入大气层。取一根麦秆，对着一杯澄清的石灰水吹气；当肺部呼出的碳酸气化作气泡穿过原本清澈的液体时，你会看到石灰水变得乳白浑浊。接着，若往浑浊的液体里倒进一点醋，乳白色立刻就会消散，因为醋中的酸溶解了刚才呼气所生成的白色固体碳酸石灰。碳酸气在醋的作用下重新释放出来；倘若石灰水中生成的固体碳酸盐足够多，你甚至能亲眼看见气体化作细小的气泡逸出。将醋——或几乎任何其他酸——倒在蛋壳、牡蛎壳上，或是倒在一块白垩、石灰岩或大理石上，同样会产生这种冒泡，即泡腾现象。其实，这些物质全都是由碳酸石灰构成的，遇酸便会分解，并释放出碳酸气。假如真如传说所言，克利奥帕特拉曾溶化珍珠，或者汉尼拔曾用醋软化阿尔卑斯山的岩石，那么当时所发生的化学分解，正与方才所述如出一辙。正因为这种气体仿佛被“束缚”在各种固体物质之中，它的发现者、爱丁堡的布莱克博士便将其命名为“固定空气”。一支点燃的细蜡烛一旦探入这种气体中，火焰会立即熄灭，动物也会随即窒息。因此，居室中的空气实有必要适时更新。显然，室内的人越多，点亮的煤气灯、油灯或蜡烛越多，就越需要良好的通风。
 
-As carbonic acid gas is being constantly produced by
+As carbonic acid gas is being constantly produced by such processes as combustion and respiration, it is clear that the proportion of this gas in the atmosphere must vary locally, being, for example, higher in a crowded space than in the open country. The average proportion of carbonic acid in the air may be estimated at from .03 to .04 per cent. by volume; thus ten thousand gallons of air will contain between three and four gallons of carbonic acid. Dr. Angus Smith has published, in his work on "Air and Rain," a large number of analyses of air from various localities, with the view of determining the variation in the proportion of carbonic acid; and, from his analyses, the following examples are selected: —
 
-由于碳酸气不断产生于
-
-such processes as combustion and respiration, it is clear that the proportion of this gas in the atmosphere must vary locally, being, for example, higher in a crowded space than in the open country. The average proportion of carbonic acid in the air may be estimated at from .03 to .04 per cent. by volume; thus ten thousand gallons of air will contain between three and four gallons of carbonic acid. Dr. Angus Smith has published, in his work on "Air and Rain," a large number of analyses of air from various localities, with the view of determining the variation in the proportion of carbonic acid; and, from his analyses, the following examples are selected: —
-
-燃烧、呼吸等过程，显然，这种气体在大气中的比例必然因地而异——例如，拥挤的室内就高于开阔的乡野。空气中碳酸气的平均体积比例可估计为 0.03% 至 0.04%；也就是说，一万加仑空气中约含三至四加仑碳酸气。安格斯·史密斯博士在其著作《空气与雨》中，发表了大量取自不同地点的空气分析数据，旨在测定碳酸气比例的变化；以下示例即选自他的分析结果：
+由于碳酸气不断产生于燃烧、呼吸等过程，显然，这种气体在大气中的比例必然因地而异——例如，拥挤的室内就高于开阔的乡野。空气中碳酸气的平均体积比例可估计为 0.03% 至 0.04%；也就是说，一万加仑空气中约含三至四加仑碳酸气。安格斯·史密斯博士在其著作《空气与雨》中，发表了大量取自不同地点的空气分析数据，旨在测定碳酸气比例的变化；以下示例即选自他的分析结果：
 
 Percentage of Carbonic Acid in Air
 
 空气中碳酸气的百分含量
 
-On the Thames at London, mean ...... .0343 In the streets of London, mean ...... .0380 From the top of Ben Nevis ...... .0327 From the Queen's ward, St. Thomas's Hospital ...... .0400 From the Haymarket Theatre, dress circle, at 11.30 P.M. ...... .0757 From Chancery Court, 7 feet from ground ...... .1930 From Underground Railway, mean ...... .1452 From workings in mines, average of 339 samples ...... .7850 Largest amount in a Cornish mine ...... 2.5000 These figures express percentages, but it is obvious that they may be read as whole numbers per million. For example, instead of saying that air from the streets of London contains on an average .0380 per cent., it may be said that a million gallons of the air contain 380 gallons of carbonic acid; that a million gallons of air from the Thames contain 343 gallons of the gas; and so on.
+On the Thames at London, mean ...... .0343
 
-伦敦泰晤士河面（平均值） …… 0.0343伦敦街道（平均值） …… 0.0380本尼维斯山顶 …… 0.0327圣托马斯医院女王病房 …… 0.0400；海马克特剧院头等楼座，晚11 时 30 分 …… 0.0757衡平法院（距地面 7 英尺处） …… 0.1930地下铁路（平均值） …… 0.1452矿井采掘面（339 份样本平均值） …… 0.7850康沃尔矿井中的最高含量 …… 2.5000这些数字表示的是百分含量，但显然也可以读作每百万份中的整数份数。例如，除了说伦敦街道的空气平均含有 0.0380% 的碳酸气之外，也可以说每百万加仑空气中含有 380 加仑碳酸气，每百万加仑泰晤士河面的空气中含有 343 加仑这种气体，依此类推。
+伦敦泰晤士河面（平均值） …… 0.0343
+
+In the streets of London, mean ...... .0380
+
+伦敦街道（平均值） …… 0.0380
+
+From the top of Ben Nevis ...... .0327
+
+本尼维斯山顶 …… 0.0327
+
+From the Queen's ward, St. Thomas's Hospital ...... .0400 From the Haymarket Theatre, dress circle, at
+
+圣托马斯医院女王病房 …… 0.0400；海马克特剧院头等楼座，晚
+
+11.30 P.M. ...... .0757 From Chancery Court, 7 feet from ground ...... .1930
+
+11 时 30 分 …… 0.0757衡平法院（距地面 7 英尺处） …… 0.1930
+
+From Underground Railway, mean ...... .1452 From workings in mines, average of 339 samples ...... .7850
+
+地下铁路（平均值） …… 0.1452矿井采掘面（339 份样本平均值） …… 0.7850
+
+Largest amount in a Cornish mine ...... 2.5000 These figures express percentages, but it is obvious that they may be read as whole numbers per million. For example, instead of saying that air from the streets of London contains on an average .0380 per cent., it may be said that a million gallons of the air contain 380 gallons of carbonic acid; that a million gallons of air from the Thames contain 343 gallons of the gas; and so on.
+
+康沃尔矿井中的最高含量 …… 2.5000这些数字表示的是百分含量，但显然也可以读作每百万份中的整数份数。例如，除了说伦敦街道的空气平均含有 0.0380% 的碳酸气之外，也可以说每百万加仑空气中含有 380 加仑碳酸气，每百万加仑泰晤士河面的空气中含有 343 加仑这种气体，依此类推。
 
 Since the atmosphere is constantly receiving vast volumes of carbonic acid from various sources, it might not un- naturally be assumed that this gas would unduly accumulate, and at length vitiate the entire bulk of the atmosphere. Such accumulation is, however, prevented by the action of living plants. To show that so small a proportion of carbonic acid in the atmosphere as 0.035 per cent. is sufficient to supply the vegetable world with its carbon, it is simply necessary to calculate the weight of this gas in the atmosphere resting on a square mile of land. The weight of air on this area is about 59,012,997,120 lbs., (or 26,345,088 tons), and the carbonic acid which it contains weighs not less than 13,800 tons. The weight of carbon in this carbonic acid is about 3,700 tons. The carbonic acid, so injurious to the animal, is the source whence ordinary plants derive the whole of the carbon in their structure. Wood, for example, contains about half its weight of carbon; yet every particle of carbon in a forest of trees has been derived from the gaseous carbonic acid invisibly distributed through the surrounding atmosphere.¹ Before leaving the subject of carbonic acid, it should be remarked that this gas is one of great density, being in fact about half as heavy again as an equal bulk of atmospheric air. It might, therefore, not unfairly be assumed that the carbonic acid in the atmosphere would tend to settle down in a stratum near the ground. If we shake up a mixture of liquids of different densities — say mercury, water, and oil — the liquids soon settle down, after agitation, in the order of their relative weights; the heavy quicksilver sinking to the bottom, and the light oil floating on the top of the water. Such a separation does not however take place when gases of different densities are mixed. The following table shows the densities, or specific gravities, of the three gases which compose the atmosphere: —
 
@@ -80,13 +96,9 @@ Oxygen ...... 1.1056
 
 氧气 …… 1.1056
 
-Carbonic-acid gas ...... 1.5203
+Carbonic-acid gas ...... 1.5203 The term specific gravity is used to denote the weights of equal bulks of different kinds or species of matter, compared with some known standard. Air is the standard used in the comparison just made, and it is seen from the figures that if a given bulk of atmospheric air weighs 100 pounds, then the same bulk of nitrogen weighs 97 pounds; the same volume of oxygen 110 pounds, and of carbonic acid 157 pounds. Hence it might be assumed that the atmosphere would consist of three strata or layers (like the mixture of quicksilver, water, and oil), with the nitrogen as the top layer, and the carbonic acid at the bottom. As a matter of fact, however, this is not the case. All gases tend to intermingle with each other, so that when different gases are mixed they soon produce a uniform mixture, in spite of differences in their relative weights; in fact, the particles of the heavy gas rise and the particles of the light gas fall, until they are completely diffused through each other. In consequence of this property, the composition of the atmosphere is kept practically uniform, although local variations, within narrow limits, may be detected.
 
-碳酸气 …… 1.5203
-
-The term specific gravity is used to denote the weights of equal bulks of different kinds or species of matter, compared with some known standard. Air is the standard used in the comparison just made, and it is seen from the figures that if a given bulk of atmospheric air weighs 100 pounds, then the same bulk of nitrogen weighs 97 pounds; the same volume of oxygen 110 pounds, and of carbonic acid 157 pounds. Hence it might be assumed that the atmosphere would consist of three strata or layers (like the mixture of quicksilver, water, and oil), with the nitrogen as the top layer, and the carbonic acid at the bottom. As a matter of fact, however, this is not the case. All gases tend to intermingle with each other, so that when different gases are mixed they soon produce a uniform mixture, in spite of differences in their relative weights; in fact, the particles of the heavy gas rise and the particles of the light gas fall, until they are completely diffused through each other. In consequence of this property, the composition of the atmosphere is kept practically uniform, although local variations, within narrow limits, may be detected.
-
-“比重”一词，用来表示同等体积的不同物质相对于某种已知标准的重量。方才所作的比较正是以空气为标准。从这些数字可以看出，倘若一定体积的大气重 100 磅，那么同样体积的氮气重 97 磅，氧气重 110 磅，碳酸气则重 157 磅。由此人们或许会以为，大气层会像水银、水和油混合后那样分成三层，氮气居顶，碳酸气沉底。然而，事实并非如此。一切气体都有相互交融的倾向，因而无论彼此的相对重量相差多少，不同气体只要混在一起，很快便会形成均匀的混合体；实际上，较重气体的微粒会上升，较轻气体的微粒会下沉，直至彼此完全扩散均匀。正是由于这一性质，大气的组成大体上始终保持均匀，尽管局部地区在很小的范围内仍可察觉到细微的差异。
+碳酸气 …… 1.5203“比重”一词，用来表示同等体积的不同物质相对于某种已知标准的重量。方才所作的比较正是以空气为标准。从这些数字可以看出，倘若一定体积的大气重 100 磅，那么同样体积的氮气重 97 磅，氧气重 110 磅，碳酸气则重 157 磅。由此人们或许会以为，大气层会像水银、水和油混合后那样分成三层，氮气居顶，碳酸气沉底。然而，事实并非如此。一切气体都有相互交融的倾向，因而无论彼此的相对重量相差多少，不同气体只要混在一起，很快便会形成均匀的混合体；实际上，较重气体的微粒会上升，较轻气体的微粒会下沉，直至彼此完全扩散均匀。正是由于这一性质，大气的组成大体上始终保持均匀，尽管局部地区在很小的范围内仍可察觉到细微的差异。
 
 In addition to the oxygen, nitrogen, and carbonic acid, the atmosphere always contains other constituents, but only in subordinate and variable proportions. The gas called ammonia, well known as the pungent gas which escapes from "spirit of hartshorn," is constantly present in the air, being indeed evolved from decomposing animal and vegetable matter. Yet the proportion of ammonia is always excessively small; for example, twenty grains have been obtained from a million cubic feet (or 536 million grains) of air. This ammonia is a compound of nitrogen with a gas called hydrogen, which will be described in the next chapter; it is necessary however to refer briefly, in this place, to the composition of ammonia, since this gas, though present in only such minute proportion, directly or indirectly furnishes to plants a large part of their nitrogen, just as the carbonic acid gas supplies them with their carbon. Traces of nitric acid, the substance known commonly as aquafortis, are occasionally found in the atmosphere, especially after thunderstorms; this nitric acid readily combines with the ammonia to form nitrate of ammonia, the presence of which may frequently be detected in rain water. Sulphuretted hydrogen, an offensive gas given off during the putrefaction of animal and vegetable matter, may also be often found in the air; and a few other gases are sometimes present, especially in air taken from the neighbourhood of large towns. Nor should mention be omitted of the organic germs, which constantly float in the atmosphere, but of which it is beyond our present purpose to speak. As to the watery vapour, which is ever present in the air, it is unnecessary to say anything here, since the subject was fully discussed in the last Chapter.
 
@@ -104,19 +116,15 @@ Since air possesses weight, it necessarily presses upon any object exposed to it
 
 既然空气具有重量，它就必然会对处在其中的任何物体施加压力。大气层宛如一片空气之海，将整个地球环抱其中；人类与一切陆生生物，都栖息在这片海洋的底部。因此，我们周围地表上的万物，都必须承受上方空气的压力，正如海底的物体承受着上覆海水的重压一样。这片空气之海的深度——或者说高度——至今尚未确切测定，但我们有理由相信，大气层从地表向上至少延伸 50 英里（约 80 千米）。由此可见，地面上的一切物体都必然承受着巨大的压力。例如，房屋的屋顶必须承受压在其表面上、一路向上延伸至大气尽头的整根空气柱的压力。经测定，地球大气在每平方英寸暴露表面上施加的压力将近 15 磅（14.73 磅），因此整座屋顶承受着许多吨的重压。然而，哪怕最精巧脆弱的构造直接暴露在大气之中，也丝毫没有被压碎之虞。这是因为流体¹传递压力的方式与固体截然不同：固体只向下压，流体却向四面八方——向上与向下皆然——均匀施压。比如屋里的空气，压在天花板上的力丝毫不亚于压在地板上的力，压在每一面墙壁上的力也丝毫不亚于压在天花板上的力。因此在通常情况下，大气层并不会压碎物体，因为它向下的压力恰好被它向上的压力抵消了。你伸出手，丝毫感觉不到压力，尽管手表面每一平方英寸无疑都承受着将近 15 磅的压力，整只手所受的总压力因而非常巨大；只不过，压在上表面的重量被空气作用于下表面、朝上的压力抵消了，这两股大小相等、方向相反的压力互相平衡。而且，手也丝毫没有在这两股相对压力之间被压扁的趋势，因为人体脉管及各种组织中的空气和其他流体同样向四面八方均匀施压，因而来自外部的任何压力，都会被内部同等大小的压力完全平衡。即便是极薄的肥皂泡，尽管外表面承受着许多磅的压力，也能安然飘荡在空中；因为泡内的空气正以同样强劲的力顶住内壁，从而抗衡了外界的大气压，有效地防止了塌陷。在常见的“盒中小丑”玩具里，盒盖扣紧时，小人里面的弹簧会向上顶着盖子；同理，装有空气的密闭容器，其器壁也受到内部密闭空气的弹力向外推顶。如果抽走密闭容器内的空气，留下一片完全空无一物的真空空间，外界大气的压力便会立时显现出来，因为此时内部已再无力量与之抗衡；例如，只要把薄玻璃容器里的空气吸出，它便极易被压碎。
 
-It is easy to measure the amount of this atmospheric pressure by a simple experiment, first made in 1643, by an Italian philosopher named Torricelli. Take a glass tube, rather more than 30 inches in length, closed at one end and open at the other; fill this tube with quicksilver, and closing the open end with the thumb, as shown in the right-hand figure of Fig. 21, invert it in a basin of mercury so that the open end may dip beneath the liquid; it will then be found that the mercury falls for a short distance in the tube, but that a column about 30 inches in length remains suspended, as shown in the left-hand figure. Torricelli argued that this column must be supported by the pressure of the external atmosphere on the surface of the mercury; the downward pressure of the column of mercury being exactly balanced by the upward pressure of the atmosphere transmitted through the quicksilver. Indeed, if we admit air by making a hole in the top of the tube, the column immediately falls, since it is then pressed down by the atmosphere above; but when the tube is closed there is no atmospheric pressure on the top within the tube, for the space above the column of mercury is completely empty, or rather contains only mercurial vapour, whence it is called the Torricellian vacuum. Since the column of mercury inside is balanced by the atmosphere without, it follows that if we know the weight of the mercury we know also the weight
+It is easy to measure the amount of this atmospheric pressure by a simple experiment, first made in 1643, by an Italian philosopher named Torricelli. Take a glass tube, rather more than 30 inches in length, closed at one end and open at the other; fill this tube with quicksilver, and closing the open end with the thumb, as shown in the right-hand figure of Fig. 21, invert it in a basin of mercury so that the open end may dip beneath the liquid; it will then be found that the mercury falls for a short distance in the tube, but that a column about 30 inches in length remains suspended, as shown in the left-hand figure. Torricelli argued that this column must be supported by the pressure of the external atmosphere on the surface of the mercury; the downward pressure of the column of mercury being exactly balanced by the upward pressure of the atmosphere transmitted through the quicksilver. Indeed, if we admit air by making a hole in the top of the tube, the column immediately falls, since it is then pressed down by the atmosphere above; but when the tube is closed there is no atmospheric pressure on the top within the tube, for the space above the column of mercury is completely empty, or rather contains only mercurial vapour, whence it is called the Torricellian vacuum. Since the column of mercury inside is balanced by the atmosphere without, it follows that if we know the weight of the mercury we know also the weight of a column of air standing on a similar base and extending upwards to the extreme limit of the atmosphere. Now a column of mercury 30 inches long, in a tube of one square inch in sectional area, weighs about 15 lbs.; hence it is found, as before stated, that the weight or pressure of the atmosphere is about 15 lbs. on every square inch.
 
-要测量这种大气压力的大小十分容易，只需做一个简单的实验即可——这个实验最早由意大利自然哲学家托里拆利于 1643 年完成。取一根长度略超过 30 英寸（约 76 厘米）、一端封闭而另一端开口的玻璃管，将管内灌满水银，然后用拇指按住开口端（如图 21 右侧所示），将玻璃管倒置在水银槽中，使开口端浸没在液面以下；这时便会发现，管内水银下降了一小段，但仍有一段约 30 英寸（约 76 厘米）高的水银柱悬停在管中（如图 21 左侧所示）。托里拆利推断，这根水银柱定是靠外部大气作用于槽内水银面的压力支撑起来的；水银柱向下的压强，恰与经由水银传递上来的大气向上压强相平衡。事实上，倘若我们在管顶开一小孔，让空气进入，水银柱便会立刻落下，因为此时它的顶端也承受了上方大气向下的挤压；然而当管顶封闭时，管内水银柱顶端并不承受大气压力，因为水银柱上方的空间空无一物——或者更确切地说，只含有水银蒸气——这一空间因而被称为“托里拆利真空”。既然管内的水银柱与管外的大气相平衡，那么我们只要知道这水银柱有多重，也就知道了
+要测量这种大气压力的大小十分容易，只需做一个简单的实验即可——这个实验最早由意大利自然哲学家托里拆利于 1643 年完成。取一根长度略超过 30 英寸（约 76 厘米）、一端封闭而另一端开口的玻璃管，将管内灌满水银，然后用拇指按住开口端（如图 21 右侧所示），将玻璃管倒置在水银槽中，使开口端浸没在液面以下；这时便会发现，管内水银下降了一小段，但仍有一段约 30 英寸（约 76 厘米）高的水银柱悬停在管中（如图 21 左侧所示）。托里拆利推断，这根水银柱定是靠外部大气作用于槽内水银面的压力支撑起来的；水银柱向下的压强，恰与经由水银传递上来的大气向上压强相平衡。事实上，倘若我们在管顶开一小孔，让空气进入，水银柱便会立刻落下，因为此时它的顶端也承受了上方大气向下的挤压；然而当管顶封闭时，管内水银柱顶端并不承受大气压力，因为水银柱上方的空间空无一物——或者更确切地说，只含有水银蒸气——这一空间因而被称为“托里拆利真空”。既然管内的水银柱与管外的大气相平衡，那么我们只要知道这水银柱有多重，也就知道了那根底面积相同、一直向上延伸至大气层最外缘的空气柱的重量。而在截面积为 1 平方英寸的管中，一段长 30 英寸的水银柱，其重量约为 15 磅（约 6.8 千克）；因此，正如前文所述，大气的重量——或者说压力——约为每平方英寸 15 磅（每平方厘米约 1.05 千克力）。
 
 ![图 21：托里拆利实验。](../docs/images/figures/fig-021.jpg)
 
 > Fig. 21. — Torricelli's experiment.
 >
 > 图 21：托里拆利实验。
-
-of a column of air standing on a similar base and extending upwards to the extreme limit of the atmosphere. Now a column of mercury 30 inches long, in a tube of one square inch in sectional area, weighs about 15 lbs.; hence it is found, as before stated, that the weight or pressure of the atmosphere is about 15 lbs. on every square inch.
-
-那根底面积相同、一直向上延伸至大气层最外缘的空气柱的重量。而在截面积为 1 平方英寸的管中，一段长 30 英寸的水银柱，其重量约为 15 磅（约 6.8 千克）；因此，正如前文所述，大气的重量——或者说压力——约为每平方英寸 15 磅（每平方厘米约 1.05 千克力）。
 
 If instead of using a dense liquid, like mercury, the experimentalist took a lighter one, such as water, he would naturally expect that the column required to balance the weight of the external atmosphere would be proportionally longer. As a matter of fact it is found that, when water is used, the suspended column is something like 33 feet in length: in other words, as water is about 13½ times lighter than mercury, bulk for bulk, the column of water will be about 13½ times longer than the mercurial column. It was indeed, by observing a body of water raised in the suction-pipe of a pump at Florence, that Torricelli was led to his experiment with quicksilver. In working a common pump, air is sucked out of the tube communicating with the source of water below, and the pressure of the atmosphere then forces the water up the pipe in order to supply the place of the air which has been removed. But, when the pipe reaches a length of more than about 30 feet, the column of water which it contains balances the atmospheric pressure, and consequently if the tube be longer than this no more water rises, and the pump ceases to act. In seeking to find out why water cannot rise higher, Torricelli was led to make the experiment to which reference has been made, and to construct the instrument which is represented on the left-hand side of Fig. 21. It is called a Barometer.¹ Various forms have been given to the barometer, but with the exception of the aneroid¹ — an entirely distinct instrument — they all depend on the same principle, namely, that of causing a column of liquid to be balanced against the weight of the atmosphere. Almost any liquid may be employed, but as a matter of convenience, mercury is the only substance in common use.² As the pressure of the atmosphere in any given locality varies from day to day, and even from hour to hour, the height of the mercurial column is subject to corresponding fluctuation. The great use of the barometer, in fact, is to indicate these changes of atmospheric pressure — changes which are of vast importance to the meteorologist, since they are related to general changes in the weather. Not that the barometer forms a "weather-glass" as popularly understood: it does not indicate absolutely the character of the forthcoming weather, and the indications given on the dial of common instruments are scarcely of any scientific value. But still the changes in atmospheric pressure point to changes in the winds; and these are the prime movers in effecting changes in our weather. Hence, the readings of the barometer form the chief element in the weather-charts and reports issued of late by most of the London daily papers, and as these are forced every morning upon the reader's attention it may be worth while to explain the kind of information which they give, and how they are to be interpreted.
 
@@ -128,15 +136,9 @@ If instead of using a dense liquid, like mercury, the experimentalist took a lig
 >
 > 图 22 翻印了今日
 
-![图 22：《泰晤士报》天气图。](../docs/images/figures/fig-022.jpg)
+Rising Heavy Clouds Bar. Rising Steadily Times of to-day (March 31, 1877), and it shows the state of the weather at 6 p.m. yesterday. The most striking feature in the chart is the series of dotted curved lines, which are called isobars.¹ An isobar is simply a line connecting all those places which have, at a given time, the same barometric pressure. Thus the first isobaric line, reckoning from the bottom of the chart, passes through the south of Ireland and the south-west of England, and then sweeps in a bold curve through France into the Bay of Biscay. At all points along this course the barometer stood at 30.1 inches, as indicated by the figures at each extremity of the curve. The next isobar, passing across the north of Ireland and England, is marked 30 inches, so that between the two lines there is a difference of pressure equal to that of one-tenth of an inch of mercury. Another isobar stretches across Scotland, and indicates a pressure of 29.9 inches; and the last curve on the chart is drawn through the north of Scotland, where the mercury stood at 29.8 inches. The chart therefore shows at a glance the distribution of atmospheric pressure over the area represented, and from this we can learn a good deal about the character of the winds. Between two successive isobars there is a difference of pressure represented by one-tenth of an inch of mercury, and the distance between these two lines gives us the gradient. This term is familiar enough in engineering; if a railroad, for example, rises one foot for every 100 feet of distance, the line is said to have a "gradient" of 1 in 100. The gradient is therefore the engineer's expression for the slope of the ground; in like manner it is the meteorologist's expression for what has been called the slope of the atmosphere. Only, in talking about meteorological gradients, it must be borne in mind that the vertical scale is measured in hundredths of an inch of barometric pressure, while the horizontal scale is measured in miles of distance, the unit being one degree, or 60 nautical miles. ¹ Isobar, from ἴσος, isos, equal; and βάρος, baros, weight.
 
-> Fig. 22. — Times weather chart.
->
-> 图 22：《泰晤士报》天气图。
-
-Times of to-day (March 31, 1877), and it shows the state of the weather at 6 p.m. yesterday. The most striking feature in the chart is the series of dotted curved lines, which are called isobars.¹ An isobar is simply a line connecting all those places which have, at a given time, the same barometric pressure. Thus the first isobaric line, reckoning from the bottom of the chart, passes through the south of Ireland and the south-west of England, and then sweeps in a bold curve through France into the Bay of Biscay. At all points along this course the barometer stood at 30.1 inches, as indicated by the figures at each extremity of the curve. The next isobar, passing across the north of Ireland and England, is marked 30 inches, so that between the two lines there is a difference of pressure equal to that of one-tenth of an inch of mercury. Another isobar stretches across Scotland, and indicates a pressure of 29.9 inches; and the last curve on the chart is drawn through the north of Scotland, where the mercury stood at 29.8 inches. The chart therefore shows at a glance the distribution of atmospheric pressure over the area represented, and from this we can learn a good deal about the character of the winds. Between two successive isobars there is a difference of pressure represented by one-tenth of an inch of mercury, and the distance between these two lines gives us the gradient. This term is familiar enough in engineering; if a railroad, for example, rises one foot for every 100 feet of distance, the line is said to have a "gradient" of 1 in 100. The gradient is therefore the engineer's expression for the slope of the ground; in like manner it is the meteorologist's expression for what has been called the slope of the atmosphere. Only, in talking about meteorological gradients, it must be borne in mind that the vertical scale is measured in hundredths of an inch of barometric pressure, while the horizontal scale is measured in miles of distance, the unit being one degree, or 60 nautical miles. ¹ Isobar, from ἴσος, isos, equal; and βάρος, baros, weight.
-
-《泰晤士报》（1877 年 3 月 31 日）刊载的天气图，展示的是昨日傍晚 6 时的天气状况。图中最引人注目的特征，是一组用点线绘成的曲线，称为“等压线”。¹ 所谓等压线，就是把某一时刻气压读数相同的所有地点连成的一条线。因此，从图底向上数，第一条等压线穿过爱尔兰南部和英格兰西南部，随即划出一道大幅弧线，经由法国延伸入比斯开湾。正如曲线两端的数字所示，沿此线各处的气压计读数均为 30.1 英寸。下一条等压线横穿爱尔兰和英格兰的北部，标为 30 英寸；可见这两条线之间的气压差，相当于 0.1 英寸水银柱（约 2.5 毫米）所产生的压力。再往北的一条等压线横贯苏格兰，表示 29.9 英寸的气压；图中最后一条曲线则绘于苏格兰北部，那里的水银柱高 29.8 英寸。由此，这张图一目了然地呈现出所绘区域的气压分布，我们也得以从中了解不少关于风的特征。相邻两条等压线之间的气压差相当于 0.1 英寸水银柱，而从这两条线之间的距离即可求得“梯度”（gradient）。这个词在工程学中十分常见：例如一条铁路每延伸 100 英尺升高 1 英尺，这条线路就称为有 1∶100 的“坡度”（gradient）。工程师用它表述地面倾斜度；同理，气象学家也用它表述所谓“大气倾斜度”。不过，谈及气象梯度时必须记住：垂直尺度以气压的百分之一英寸计量，而水平尺度则以距离（英里）计量，其基本单位是 1 度，即 60 海里（约 111 千米）。¹ 等压线（Isobar），源自希腊语 ἴσος（isos，“相等”）和 βάρος（baros，“重量”）。
+〔图 22 图内文字：回升　厚云〕〔图 22 图内文字：气压稳步回升〕《泰晤士报》（1877 年 3 月 31 日）刊载的天气图，展示的是昨日傍晚 6 时的天气状况。图中最引人注目的特征，是一组用点线绘成的曲线，称为“等压线”。¹ 所谓等压线，就是把某一时刻气压读数相同的所有地点连成的一条线。因此，从图底向上数，第一条等压线穿过爱尔兰南部和英格兰西南部，随即划出一道大幅弧线，经由法国延伸入比斯开湾。正如曲线两端的数字所示，沿此线各处的气压计读数均为 30.1 英寸。下一条等压线横穿爱尔兰和英格兰的北部，标为 30 英寸；可见这两条线之间的气压差，相当于 0.1 英寸水银柱（约 2.5 毫米）所产生的压力。再往北的一条等压线横贯苏格兰，表示 29.9 英寸的气压；图中最后一条曲线则绘于苏格兰北部，那里的水银柱高 29.8 英寸。由此，这张图一目了然地呈现出所绘区域的气压分布，我们也得以从中了解不少关于风的特征。相邻两条等压线之间的气压差相当于 0.1 英寸水银柱，而从这两条线之间的距离即可求得“梯度”（gradient）。这个词在工程学中十分常见：例如一条铁路每延伸 100 英尺升高 1 英尺，这条线路就称为有 1∶100 的“坡度”（gradient）。工程师用它表述地面倾斜度；同理，气象学家也用它表述所谓“大气倾斜度”。不过，谈及气象梯度时必须记住：垂直尺度以气压的百分之一英寸计量，而水平尺度则以距离（英里）计量，其基本单位是 1 度，即 60 海里（约 111 千米）。¹ 等压线（Isobar），源自希腊语 ἴσος（isos，“相等”）和 βάρος（baros，“重量”）。
 
 Hence a gradient of 4 means that over a distance of 60 nautical miles the barometer rises 4/100 or 1/25 of an inch. If the isobars run close together it shows that the gradient is high, and therefore the winds will be strong; if they are wide apart the gradient is low, and the winds are light. Thus, in Fig. 22, the isobars indicate only light winds.
 
@@ -164,13 +166,9 @@ this report that the mercury has been steadily rising. Such comparative readings
 
 这份报告中可以清楚看出，水银柱一直在稳步上升。这类对比读数极具价值，因为天气的性质与其说取决于气压计的绝对高度，不如说取决于水银柱是在上升还是下降，以及升降的缓急。此外还应补充说明，《每日新闻》近期的气压图已用虚线标出气压计的极值变化。
 
-The barometer chart published by the Daily Telegraph
+The barometer chart published by the Daily Telegraph THE ATMOSPHERE. for the same day is given in Fig. 24. This shows, by a graphic method, the movements of the barometer for four days, ending at midnight of March 30–31. The thick curved line, running across the diagram, represents the variations of the mercurial column, and it is seen, as before, that the barometer has been slowly rising; the line taking, in fact, a steady upward course from 29.15 to 30.06 inches. It should be explained that, in all these charts, the actual reading of the barometer has been reduced to certain standards, in order to secure the requisite uniformity for FRI. 30 ao y
 
-《每日电讯报》刊登的气压图
-
-THE ATMOSPHERE. for the same day is given in Fig. 24. This shows, by a graphic method, the movements of the barometer for four days, ending at midnight of March 30–31. The thick curved line, running across the diagram, represents the variations of the mercurial column, and it is seen, as before, that the barometer has been slowly rising; the line taking, in fact, a steady upward course from 29.15 to 30.06 inches. It should be explained that, in all these charts, the actual reading of the barometer has been reduced to certain standards, in order to secure the requisite uniformity for FRI. 30 ao y
-
-同日所绘见图 24。该图以图示法呈现了截至 3 月 30 日至 31 日午夜的四日内气压计的变动情况。横贯图表的粗曲线代表水银柱的升降；与前图一样，可见气压计一直在缓慢上升，事实上，这条曲线自 29.15 英寸稳步升至 30.06 英寸。需要说明的是，所有这些图表中的气压计实际读数，都已按特定标准加以换算，以便保持必要的统一口径，从而周五 30 日（原图扫描字符残缺：ao y）
+《每日电讯报》刊登的气压图同日所绘见图 24。该图以图示法呈现了截至 3 月 30 日至 31 日午夜的四日内气压计的变动情况。横贯图表的粗曲线代表水银柱的升降；与前图一样，可见气压计一直在缓慢上升，事实上，这条曲线自 29.15 英寸稳步升至 30.06 英寸。需要说明的是，所有这些图表中的气压计实际读数，都已按特定标准加以换算，以便保持必要的统一口径，从而周五 30 日（原图扫描字符残缺：ao y）
 
 ![图 24：《每日电讯报》气压图。](../docs/images/figures/fig-024.jpg)
 
@@ -186,21 +184,13 @@ The Standard, instead of giving diagrams or charts, publishes reports which, in 
 
 《标准报》不刊登图解或曲线图，而是发表气象报告，除气压计读数外，还向读者提供大量实用的天气信息。下面摘自今日（1877 年 3 月 31 日）该报的一则实例，便可见一斑：
 
-Date.
+Date. Barometer reduced to Sea Level, and 32° F. Direction of Wind. Mar. 25 „ 26 „ 27 „ 28 „ 29 „ 30 ESE.
 
-日期
-
-Barometer reduced to Sea Level, and 32° F. Direction of Wind. Mar. 25 „ 26 „ 27 „ 28 „ 29 „ 30 ESE.
-
-订正至海平面并换算至 32°F 的气压计读数风向3 月 25 日〃 26 日〃 27 日〃 28 日〃 29 日〃 30 日东南偏东（ESE）
+日期订正至海平面并换算至 32°F 的气压计读数风向3 月 25 日〃 26 日〃 27 日〃 28 日〃 29 日〃 30 日东南偏东（ESE）
 
 SSE
 
 东南偏南（SSE）
-
-N
-
-北（N）
 
 W NW
 
@@ -210,61 +200,17 @@ NNE
 
 东北偏北（NNE）
 
-Dry Bulb.
+Dry Bulb. 4Q
 
-干球
+干球4Q（原扫数字模糊）
 
-4Q
+During the past 24 hours. Wet Bulb. Max. Solar Radia. in Vac.
 
-4Q（原扫数字模糊）
+过去 24 小时内湿球  最大太阳辐射（真空中）
 
-During the past 24 hours.
+Max. Shade Temp. Min. Rain- Temp. fall 1.01 0.?1 0.18 This gives the readings of the barometer for six consecutive days, taken daily at 7 p.m., and duly corrected as just explained. The table also gives the direction of the wind at the same hour each day; and indicates the humidity of the atmosphere, by a comparison of the wet and dry bulbs of Mason's hygrometer, represented in Fig. 19. It likewise gives the highest and lowest temperature during the day, and the depth of rain which had fallen in the course of the twenty-four hours. The column left blank, but headed "Maximum solar radiation in vacuo" is intended to receive the readings of a radiation thermometer. This generally consists of a delicate thermometer, having a dull, blackened bulb, and inclosed in a glass tube, from which the air has been removed. The instrument is freely exposed to the heat of the sun, and its maximum reading is registered. The greatest amount of solar radiation which occurs during the day is then indicated by the excess of this temperature over the maximum temperature of the air in the shade.
 
-过去 24 小时内
-
-Wet Bulb. Max. Solar
-
-湿球  最大太阳
-
-Radia.
-
-辐射
-
-in Vac.
-
-（真空中）
-
-Max.
-
-最高
-
-Shade Temp.
-
-遮荫气温
-
-Min.
-
-最低
-
-Rain-
-
-降
-
-Temp.
-
-气温
-
-fall 1.01
-
-雨量 1.01
-
-0.?1 0.18
-
-0.?1（原扫数字模糊）  0.18
-
-This gives the readings of the barometer for six consecutive days, taken daily at 7 p.m., and duly corrected as just explained. The table also gives the direction of the wind at the same hour each day; and indicates the humidity of the atmosphere, by a comparison of the wet and dry bulbs of Mason's hygrometer, represented in Fig. 19. It likewise gives the highest and lowest temperature during the day, and the depth of rain which had fallen in the course of the twenty-four hours. The column left blank, but headed "Maximum solar radiation in vacuo" is intended to receive the readings of a radiation thermometer. This generally consists of a delicate thermometer, having a dull, blackened bulb, and inclosed in a glass tube, from which the air has been removed. The instrument is freely exposed to the heat of the sun, and its maximum reading is registered. The greatest amount of solar radiation which occurs during the day is then indicated by the excess of this temperature over the maximum temperature of the air in the shade.
-
-这张表列出了连续六天的气压计读数，均于每日傍晚 7 时测得，并按上文所述妥善订正。表格同时列出了每日同一时刻的风向，并通过对比图 19 所示梅森湿度计的干球与湿球读数来指示大气湿度。此外，表中还给出了当日最高与最低气温，以及 24 小时内的降雨深度。留空未填、但标有“真空中最大太阳辐射”的那一栏，供登记辐射温度计读数之用。这种仪器通常是一支灵敏的温度计，其球部涂成无光泽的黑色，封入已抽去空气的玻璃管内。将它敞置于日光照射之下，记录其最高读数；白昼出现的最大太阳辐射量，便由这一温度超出遮荫处空气最高温度的差值来表示。
+最高遮荫气温最低降气温雨量 1.010.?1（原扫数字模糊）  0.18这张表列出了连续六天的气压计读数，均于每日傍晚 7 时测得，并按上文所述妥善订正。表格同时列出了每日同一时刻的风向，并通过对比图 19 所示梅森湿度计的干球与湿球读数来指示大气湿度。此外，表中还给出了当日最高与最低气温，以及 24 小时内的降雨深度。留空未填、但标有“真空中最大太阳辐射”的那一栏，供登记辐射温度计读数之用。这种仪器通常是一支灵敏的温度计，其球部涂成无光泽的黑色，封入已抽去空气的玻璃管内。将它敞置于日光照射之下，记录其最高读数；白昼出现的最大太阳辐射量，便由这一温度超出遮荫处空气最高温度的差值来表示。
 
 Although, in this chapter, the subject of atmospheric pressure has been dwelt upon at some length, it must not be supposed that we have travelled away from our specific purpose — the study of the basin of the Thames. It has been pointed out that differences of atmospheric pressure give rise to the winds, and the character of the winds determines the supply of atmospheric moisture by which the river is fed. It is, therefore, hardly too much to say that, in the long run, the flow of the Thames is regulated by the changes in the atmosphere which are registered by the barometer.
 
@@ -301,9 +247,9 @@ Moreover, every phenomenon of oxidation and combustion and the well-being, and e
 1. **磅、盎司与格令（pound / ounce / grain）**：均为英国传统常衡制质量单位：1 磅（lb）= 16 盎司（oz）= 7000 格令（grain）≈ 0.454 千克；1 盎司 ≈ 28.35 克；1 格令 ≈ 0.0648 克。按现代精确原子量计（Hg = 200.59，O = 16.00），100 份质量的水银确实与约 7.98 份质量的氧结合成约 108 份氧化汞。
 2. **氧（Oxygen）的发现与命名**：现代视角：瑞典化学家舍勒早于 1771—1772 年即已制得氧气（称“火空气”），只是发表时间晚于普里斯特利（1774 年发现，1775 年发表）。此外，拉瓦锡基于“氧是成酸元素”之假定将其命名为 Oxygen，但后来化学家证实盐酸（HCl）等酸并不含氧，许多含氧化合物也不呈酸性，这一名称则因约定俗成而沿用至今。
 3. **大气的组成比例**：现代视角：现代测定的干燥洁净大气按体积计约为氮气 78.08%、氧气 20.95%、氩气 0.93% 及二氧化碳约 0.04%（另有微量其他气体），按质量计约为氮 75.5%、氧 23.1%、氩 1.3%。氩等惰性气体直至 1894 年才由瑞利与拉姆齐发现，因此 19 世纪的空气分析均将其归入“氮气”之中。
-4. **碳酸气与碳酸石灰（c06-p021、p023、p028）**：文中“碳酸气”（carbonic acid gas）即今称二氧化碳（CO₂），“碳酸石灰”（carbonate of lime）即今称碳酸钙（CaCO₃）。现代化学中“碳酸”专指 CO₂ 溶于水形成的 H₂CO₃；另需注意，现代视角下，工业化前全球大气 CO₂ 平均体积浓度约 0.028%，19 世纪后期文中引述为 0.03%–0.04%（300–400 ppm），现今全球平均浓度已升至约 0.042%（420 ppm 以上）。
-5. **英制单位换算（c06-p028、p035、p043）**：1 英加仑 ≈ 4.546 升；1 英尺 = 0.3048 米；1 平方英里 ≈ 2.590 平方千米；1 磅 ≈ 0.4536 千克；1 英吨（长吨，2,240 磅）≈ 1.016 公吨。按此折算，一平方英里土地上空空气约重 2,677 万公吨，其中碳酸气不下 1.40 万公吨，含碳约 3,760 公吨。
-6. **气体比重表（c06-p046–p048）**：现代视角：表中比重以空气为 1。本版出版时（1877 年）惰性气体氩尚未被发现（1894 年由瑞利与拉姆齐分离），当时测得的“大气氮气”实则混有约 0.93% 的氩，故其比重（0.9713）略高于纯氮气相对空气的比重（约 0.967）；氧气与二氧化碳的数值则与现代值（分别约 1.105、1.52–1.53）接近。
+4. **碳酸气与碳酸石灰**：文中“碳酸气”（carbonic acid gas）即今称二氧化碳（CO₂），“碳酸石灰”（carbonate of lime）即今称碳酸钙（CaCO₃）。现代化学中“碳酸”专指 CO₂ 溶于水形成的 H₂CO₃；另需注意，现代视角下，工业化前全球大气 CO₂ 平均体积浓度约 0.028%，19 世纪后期文中引述为 0.03%–0.04%（300–400 ppm），现今全球平均浓度已升至约 0.042%（420 ppm 以上）。
+5. **英制单位换算**：1 英加仑 ≈ 4.546 升；1 英尺 = 0.3048 米；1 平方英里 ≈ 2.590 平方千米；1 磅 ≈ 0.4536 千克；1 英吨（长吨，2,240 磅）≈ 1.016 公吨。按此折算，一平方英里土地上空空气约重 2,677 万公吨，其中碳酸气不下 1.40 万公吨，含碳约 3,760 公吨。
+6. **气体比重表**：现代视角：表中比重以空气为 1。本版出版时（1877 年）惰性气体氩尚未被发现（1894 年由瑞利与拉姆齐分离），当时测得的“大气氮气”实则混有约 0.93% 的氩，故其比重（0.9713）略高于纯氮气相对空气的比重（约 0.967）；氧气与二氧化碳的数值则与现代值（分别约 1.105、1.52–1.53）接近。
 7. **碳酸气（157 磅）**：“碳酸气”即今称二氧化碳（CO₂）。以标准空气为 100 计，二氧化碳对空气的相对密度（比重）实约为 1.529，同等体积约重 152—153 磅；底本此处作“157 磅”，疑为原书印误或数字“2”误识为“7”，正文依原貌保留。
 8. **大气层高度**：现代视角：现代大气科学表明，地球大气并无截然的上界，而是随高度递增而逐渐稀薄。约 99.9% 的大气质量集中在海拔约 50 千米以下，国际通用的外层空间分界线（卡门线）位于海拔 100 千米处，而极其稀薄的散逸层（外层）可向外延伸数千千米。赫胥黎所谓“至少 50 英里（约 80 千米）”大致相当于现代大气分层中的中间层顶高度。
 9. **英制与旧制单位换算**：1 格令 ≈ 0.0648 克；1 常衡磅 = 7,000 格令 ≈ 453.6 克；1 英吨（长吨）= 2,240 磅 ≈ 1,016 千克；1 英寸 = 2.54 厘米；1 英尺 = 30.48 厘米；1 英里 ≈ 1.609 千米；1 磅/平方英寸（psi）≈ 6.895 千帕（原书按 30 英寸水银柱计作 14.73 psi，约合 101.6 千帕，略高于现代标准大气压 101.325 千帕）。

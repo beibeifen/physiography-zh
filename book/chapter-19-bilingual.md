@@ -40,25 +40,21 @@ It is possible to obtain similar proof of the earth's roundness by observing a v
 
 通过观察一艘静止不动的船只，同样可以获得证明地球浑圆的证据。试想，一个人正准备在风平浪静的海里游泳，下水前看见离岸一两英里处有一只小船。随后让他走入水中，使眼睛只高出海平面几英寸，贴着水面朝小船的方向望去。这时他会发现，小船或多或少被遮掩了起来，甚至可能完全从视线中消失。其实，正是弯曲的海面挡住了视线；而且游泳者的眼睛位置越低，遮挡就越严重。人站在岸上时，眼睛高出地面约五英尺；可当头浸在水里时，眼睛仅高出海平面几英寸，视野自然就受到了阻挡。观察者身处高处时，目光能够越过在低处遮蔽视野的那道低矮水丘；因此，从塔顶远望，所能看到的远处船只部分要比从塔底多得多。
 
-If a person standing on a wide plain, with nothing to obstruct his view, looks round about him, he finds that the boundary of his vision extends equally in all directions, and thus forms a circle. This boundary is called the horizon.¹ The term horizon, at least as used in this sense, therefore denotes the circle of vision which seems to separate the sky from the earth on land, or the sky from the water on sea. But, if the observer mounts a hill, or ascends a tower, or climbs to the mast-head of a ship, he finds that his circle of vision becomes extended, and he can see objects which were before beyond his range; in other words, his horizon increases, or becomes a larger circle. This is illustrated by Fig. 100. A person standing at the
+If a person standing on a wide plain, with nothing to obstruct his view, looks round about him, he finds that the boundary of his vision extends equally in all directions, and thus forms a circle. This boundary is called the horizon.¹ The term horizon, at least as used in this sense, therefore denotes the circle of vision which seems to separate the sky from the earth on land, or the sky from the water on sea. But, if the observer mounts a hill, or ascends a tower, or climbs to the mast-head of a ship, he finds that his circle of vision becomes extended, and he can see objects which were before beyond his range; in other words, his horizon increases, or becomes a larger circle. This is illustrated by Fig. 100. A person standing at the foot of the mountain at k, has his view limited by the circle l; if he goes half-way up the mountain to r, his horizon expands to the circle marked e; and, if he goes quite to the top, s, it enlarges to the circle s. If a man's eyes are five feet above ground, as they might be if he stood at the base of the hill, the radius of his horizon will be less than two miles and three-quarters; but, if he went to the top of St. Paul's, his horizon would then have a radius of more than twenty-four miles.
 
-倘若一个人站在开阔的平原上，四周没有任何东西遮挡视线，环顾周遭时，他会发现视野的边界向四面八方等距延伸，从而围成一个圆圈。这条边界便叫作地平线。¹ 因此，“地平线”一词——至少在这个意义上使用时——指的就是在陆地上看似将天空与大地隔开、在海上看似将天空与水面隔开的那一圈视野边界。不过，若观察者登上山丘、爬上塔楼，或攀上船的桅顶，便会发现自己视野所及的圆圈扩大了，能够看到原先在视野范围之外的物体；换句话说，他的地平线扩大了，变成了一个更大的圆。图 100 说明了这个道理。一个人站在
+倘若一个人站在开阔的平原上，四周没有任何东西遮挡视线，环顾周遭时，他会发现视野的边界向四面八方等距延伸，从而围成一个圆圈。这条边界便叫作地平线。¹ 因此，“地平线”一词——至少在这个意义上使用时——指的就是在陆地上看似将天空与大地隔开、在海上看似将天空与水面隔开的那一圈视野边界。不过，若观察者登上山丘、爬上塔楼，或攀上船的桅顶，便会发现自己视野所及的圆圈扩大了，能够看到原先在视野范围之外的物体；换句话说，他的地平线扩大了，变成了一个更大的圆。图 100 说明了这个道理。一个人站在山脚 k 处时，视野局限于圆圈 l 之内；若他走到半山腰的 r 处，地平线便扩展到标有 e 的圆圈；而若他一直登上山顶 s 处，地平线则会扩大到圆圈 s。假如一个人站在山脚下，眼睛高出地面五英尺，那么他的地平线半径将不到二又四分之三英里；但倘若他登上圣保罗大教堂的顶端，他的地平线半径便会超过二十四英里。
+
+![图 100：登山时地平线的扩大。](../docs/images/figures/fig-100.jpg)
 
 > Fig. 100. — Enlargement of horizon by ascending a hill.
 >
 > 图 100：登山时地平线的扩大。
 
-foot of the mountain at k, has his view limited by the circle l; if he goes half-way up the mountain to r, his horizon expands to the circle marked e; and, if he goes quite to the top, s, it enlarges to the circle s. If a man's eyes are five feet above ground, as they might be if he stood at the base of the hill, the radius of his horizon will be less than two miles and three-quarters; but, if he went to Y
-
-山脚 k 处时，视野局限于圆圈 l 之内；若他走到半山腰的 r 处，地平线便扩展到标有 e 的圆圈；而若他一直登上山顶 s 处，地平线则会扩大到圆圈 s。假如一个人站在山脚下，眼睛高出地面五英尺，那么他的地平线半径将不到二又四分之三英里；但倘若他登上Y（印张记号）
-
-the top of St. Paul's, his horizon would then have a radius of more than twenty-four miles.
-
-圣保罗大教堂的顶端，他的地平线半径便会超过二十四英里。
-
 Since it is found that the horizon is invariably circular in every part of the world, it is proved that the earth must be spherical. For a sphere is the only kind of solid which presents a circular contour from whatever point it is viewed. Other means of demonstrating that the surface of the earth is rounded, and not flat, may be obtained from observations on some of the heavenly bodies. One interesting mode of proof may be explained by the help of Fig. 101.
 
 既然人们发现在世界各地，地平线无一例外都是圆形的，这便证明地球必然是球形的。因为球体是唯一一种无论从哪一点望去、轮廓都呈圆形的几何体。此外，通过观测某些天体，还能得到其他证明地球表面浑圆而非平坦的方法。其中一种颇有趣味的证法，我们可以借助图 101 来说明。
+
+![图 101：恒星天球之内的地球。](../docs/images/figures/fig-101.jpg)
 
 > Fig. 101. — The earth within the star-sphere.
 >
@@ -88,19 +84,15 @@ Such evidence as that which has been adduced in this chapter, proves conclusivel
 
 本章举出的这些证据无可辩驳地表明，地球表面是弯曲的，而且其曲率属于球状天体。极为精密的测量工作，已使人们能够十分准确地测定地球的形状，并证明它并非严格意义上的正球体。事实上，它在两极附近略微扁平；借用一个通俗的比喻，它的形状好比一只橘子——只是必须记住，按比例来看，地球的扁平程度要比橘子小得多。由于这种扁平，绕地球一周并穿过南北两极的线并不是正圆，而是一个椭圆，好比一个在相对两端被轻轻挤压过的圆圈。图 102 画的就是这样一个椭圆，只不过扁平程度被大大夸张了。人们测得地球的极直径——即穿过地心、连接南北两极的直线——长为 7,899.5 英里（约 12,713 公里）。此外，也有一定理由认为，地球的赤道直径——即穿过地心、连接赤道上相对两点的直线——在各个方向上并非完全相等，赤道圆周也不是正圆，而是略呈椭圆形，其较长直径比短直径长约 2 英里（约 3.2 公里）。赤道平均直径约为 7,926.5 英里（约 12,756 公里）；换句话说，赤道直径比极直径长约 27 英里（约 43.5 公里）。27 英里与 7,926 英里之比非常接近 1 比 294，故称地球的扁率为 1/294。
 
-These variations from the shape of a true sphere are so extremely slight, in comparison with the great magnitude of the earth, that, speaking roughly, the earth may for practical purposes be called a sphere; and it may be regarded as having the shape represented by our ordinary globes. In fact, the departure from the spherical shape is too slight to affect a model of this kind, unless it is of unusual magnitude.¹
+These variations from the shape of a true sphere are so extremely slight, in comparison with the great magnitude of the earth, that, speaking roughly, the earth may for practical purposes be called a sphere; and it may be regarded as having the shape represented by our ordinary globes. In fact, the departure from the spherical shape is too slight to affect a model of this kind, unless it is of unusual magnitude.¹ In order to represent any country by drawing its outline upon a globe, or upon a map, it is necessary, in the first place, to have some means of fixing the position of places upon the surface of the earth. The means by which this is accomplished may be easily understood. Suppose that it is desired to fix the position of the point P, in Fig. 103; let any two straight lines be drawn at right angles to each other, such as OA and OB, and then measure how far the point P is from one of them, say OB. Let P be three inches from OB, then it is known that the point must be somewhere in the course of the dotted line CD, which is supposed to be three inches from OB. Some clue has thus been obtained to the position of the point, but it is not yet definitely determined. To fix the point, it is necessary to measure its distance also from the other line OA; let this distance be two inches: it is clear that the position of the point must be somewhere in the line EF, which is everywhere two inches from OA. But as it has also been shown to be in the line CD, it is evident that its position is fixed at P, for this is the only point at which the two lines cross. The distances three and two, referred to these lines OB, OA respectively, will accurately mark the position of P, and they are called by mathematicians the co-ordinates of the point. Fig. 103. — Co-ordinates of a point.
 
-与地球庞大的规模相比，这些偏离正球体的差异实在微乎其微，以至于就实际用途而言，大可粗略地将地球称作球体，并视之为寻常地球仪所呈现的形状。事实上，它对球形的偏离实在过于细微；除非做得异乎寻常地庞大，否则这类模型根本不受这点差异影响。¹
+与地球庞大的规模相比，这些偏离正球体的差异实在微乎其微，以至于就实际用途而言，大可粗略地将地球称作球体，并视之为寻常地球仪所呈现的形状。事实上，它对球形的偏离实在过于细微；除非做得异乎寻常地庞大，否则这类模型根本不受这点差异影响。¹为了将任何一个国家的轮廓绘制在地球仪或地图上，首先必须有办法确定地球表面各地的位置。实现这一点的方法其实不难理解。假设我们第十九章] 地球的形状。327 要确定图 103 中 P 点的位置，可以先任意画出两条相互垂直的直线（如 OA 和 OB），然后量出 P 点到其中一条直线（譬如 OB）的距离。假设 P 点距离 OB 为 3 英寸（约 7.6 厘米），我们就知道该点一定落在虚线 CD 上的某处——这条虚线处处距离 OB 都是 3 英寸。这样一来，我们便有了确定该点位置的一些线索，但还没有把它最终定下来。要最终确定这个点，还必须再量出它到另一条直线 OA 的距离；假设这段距离为 2 英寸（约 5.1 厘米），那么它必然位于处处距离 OA 为 2 英寸的直线 EF 上。不过，既然前文已经表明它同时也在直线 CD 上，它的位置显然就被定在 P 点，因为这两条直线仅在这一点相交。相对于 OB 和 OA 这两条直线而言，3 和 2 这两个距离能精确标记 P 点的位置，数学家称之为该点的“坐标”。图 103：一点的坐标。
 
 ![图 102：地球极直径与赤道直径差异形态示意图（差异幅度已大大夸张）。](../docs/images/figures/fig-102.jpg)
 
 > Fig. 102. — Diagram showing the kind of difference between the polar and equatorial diameters of the earth; the amount being greatly exaggerated.
 >
 > 图 102：地球极直径与赤道直径差异形态示意图（差异幅度已大大夸张）。
-
-In order to represent any country by drawing its outline upon a globe, or upon a map, it is necessary, in the first place, to have some means of fixing the position of places upon the surface of the earth. The means by which this is accomplished may be easily understood. Suppose that it is desired to fix the position of the point P, in Fig. 103; let any two straight lines be drawn at right angles to each other, such as OA and OB, and then measure how far the point P is from one of them, say OB. Let P be three inches from OB, then it is known that the point must be somewhere in the course of the dotted line CD, which is supposed to be three inches from OB. Some clue has thus been obtained to the position of the point, but it is not yet definitely determined. To fix the point, it is necessary to measure its distance also from the other line OA; let this distance be two inches: it is clear that the position of the point must be somewhere in the line EF, which is everywhere two inches from OA. But as it has also been shown to be in the line CD, it is evident that its position is fixed at P, for this is the only point at which the two lines cross. The distances three and two, referred to these lines OB, OA respectively, will accurately mark the position of P, and they are called by mathematicians the co-ordinates of the point. Fig. 103. — Co-ordinates of a point.
-
-为了将任何一个国家的轮廓绘制在地球仪或地图上，首先必须有办法确定地球表面各地的位置。实现这一点的方法其实不难理解。假设我们第十九章] 地球的形状。327 要确定图 103 中 P 点的位置，可以先任意画出两条相互垂直的直线（如 OA 和 OB），然后量出 P 点到其中一条直线（譬如 OB）的距离。假设 P 点距离 OB 为 3 英寸（约 7.6 厘米），我们就知道该点一定落在虚线 CD 上的某处——这条虚线处处距离 OB 都是 3 英寸。这样一来，我们便有了确定该点位置的一些线索，但还没有把它最终定下来。要最终确定这个点，还必须再量出它到另一条直线 OA 的距离；假设这段距离为 2 英寸（约 5.1 厘米），那么它必然位于处处距离 OA 为 2 英寸的直线 EF 上。不过，既然前文已经表明它同时也在直线 CD 上，它的位置显然就被定在 P 点，因为这两条直线仅在这一点相交。相对于 OB 和 OA 这两条直线而言，3 和 2 这两个距离能精确标记 P 点的位置，数学家称之为该点的“坐标”。图 103：一点的坐标。
 
 Geographers use co-ordinates in this way to indicate the position of places upon the surface of the earth. When they wish to mark the place of any point, they refer it to certain fixed lines which they imagine to be drawn upon the surface of the globe. They proceed on the convenient fiction that a line is traced entirely round the earth, midway between the two poles; and this line, which is practically a circle, they call the equator¹ (Fig. 104). The equator consequently divides the world into two equal halves — a ¹ Equator, from Lat. æquo, to make equal.
 
@@ -150,9 +142,9 @@ On a terrestrial globe, it is easy enough to lay down the lines of latitude and 
 
 在地球仪上，画出经纬线再描出任一国家的轮廓，那是再容易不过的事。但如果要绘制平面地图而非地球仪，就不容易弄清这些线究竟该怎么画了。倘若剥下半个橙子的皮，便会发现，不让果皮在某些地方裂开，就根本无法把这片弧形果皮平铺在桌面上。正因如此，世界地图永远无法如实呈现地球表面。
 
-It was said in the first chapter (p. 5) that a map of the Thames is an outline-sketch of the river, as it might be drawn by a person in a balloon, at a great height, immediately above the place which is mapped. This statement is perfectly true as far as it goes. As long as the man in the balloon looks at the country directly beneath him, he sees it in its true aspect; but, if he looks a long way off, the curvature of the earth produces distortion in the distant outlines. In one kind of map, however, the person who makes it is supposed to be standing at an immeasurable [CHAP. distance, and to depict what he sees upon a flat plane which is placed between his eye and the earth¹ (Fig. 106). But his representation will be distorted much in the same way as the shadows of objects are distorted when the light does not fall square upon their surfaces. Hold a plate in the sunshine, in front of a flat surface, and, when the light comes down perpendicularly upon it, the shadow is a true circle; but, incline the plate, and the circle passes into an ellipse; and, as the plate is inclined more and more, so the ellipse gets narrower and narrower, until at last, when
+It was said in the first chapter (p. 5) that a map of the Thames is an outline-sketch of the river, as it might be drawn by a person in a balloon, at a great height, immediately above the place which is mapped. This statement is perfectly true as far as it goes. As long as the man in the balloon looks at the country directly beneath him, he sees it in its true aspect; but, if he looks a long way off, the curvature of the earth produces distortion in the distant outlines. In one kind of map, however, the person who makes it is supposed to be standing at an immeasurable [CHAP. distance, and to depict what he sees upon a flat plane which is placed between his eye and the earth¹ (Fig. 106). But his representation will be distorted much in the same way as the shadows of objects are distorted when the light does not fall square upon their surfaces. Hold a plate in the sunshine, in front of a flat surface, and, when the light comes down perpendicularly upon it, the shadow is a true circle; but, incline the plate, and the circle passes into an ellipse; and, as the plate is inclined more and more, so the ellipse gets narrower and narrower, until at last, when the sunlight is passing along the edge of the plate, the shadow is reduced to a straight line. The shadow is said to be projected on to the flat surface; and the method of throwing a representation of the rounded surface of the earth on to a flat sheet of paper is also called projection.
 
-第一章（第 5 页）曾提到，泰晤士河地图就好比有人乘气球高悬在所绘地区正上方，俯瞰着画出来的河流轮廓草图。就其适用范围而言，这一说法完全正确。只要气球上的人注视着正下方的地面，他看到的就是其真实模样；但若他放眼远眺，地球的曲率就会使远处的轮廓发生畸变。不过，在某一类地图中，假定绘图者站在无法丈量的[第 距离之外，把所见景象绘在眼睛与地球之间的一个平面上¹（图 106）。不过，他绘出的图像会出现畸变，道理正如同光线未能垂直照在物体表面时，影子也会发生畸变一样。拿一只盘子迎着阳光举在一块平整的表面前：光线垂直照射盘面时，影子是一个正圆；将盘子倾斜，圆便变成椭圆；盘子越斜，椭圆也就越窄，直至最后，当
+第一章（第 5 页）曾提到，泰晤士河地图就好比有人乘气球高悬在所绘地区正上方，俯瞰着画出来的河流轮廓草图。就其适用范围而言，这一说法完全正确。只要气球上的人注视着正下方的地面，他看到的就是其真实模样；但若他放眼远眺，地球的曲率就会使远处的轮廓发生畸变。不过，在某一类地图中，假定绘图者站在无法丈量的[第 距离之外，把所见景象绘在眼睛与地球之间的一个平面上¹（图 106）。不过，他绘出的图像会出现畸变，道理正如同光线未能垂直照在物体表面时，影子也会发生畸变一样。拿一只盘子迎着阳光举在一块平整的表面前：光线垂直照射盘面时，影子是一个正圆；将盘子倾斜，圆便变成椭圆；盘子越斜，椭圆也就越窄，直至最后，当阳光沿着盘子边缘掠过时，影子便缩成了一条直线。这时便说影子被“投影”到了平面上；同样，将地球曲面的图像投射到一张平纸上的方法，也叫作“投影”。
 
 ![图 106：正射投影。](../docs/images/figures/fig-106.jpg)
 
@@ -165,10 +157,6 @@ It was said in the first chapter (p. 5) that a map of the Thames is an outline-s
 > Fig. 107. — Globular projection.
 >
 > 图 107：球状投影。
-
-the sunlight is passing along the edge of the plate, the shadow is reduced to a straight line. The shadow is said to be projected on to the flat surface; and the method of throwing a representation of the rounded surface of the earth on to a flat sheet of paper is also called projection.
-
-阳光沿着盘子边缘掠过时，影子便缩成了一条直线。这时便说影子被“投影”到了平面上；同样，将地球曲面的图像投射到一张平纸上的方法，也叫作“投影”。
 
 In the method of projection which has been just explained—that in which the eye of the map-maker is supposed to be infinitely distant—the central parts of the hemisphere The parallels of latitude become straight lines, as seen in the figure.
 
@@ -204,9 +192,9 @@ The parallels of latitude then touch the glass, and form circles round the cylin
 
 此时，各条纬线便触及玻璃，绕着圆筒形成一个个圆圈；各条经线则随之拉长，并〔原书脚注〕墨卡托是佛兰德人，生于 1512 年。他的本名是杰拉德·考夫曼，但依当时的习俗，他那意为“商人”的姓氏被译作拉丁文“墨卡托”（Mercator）。
 
-form lines which run up and down the length of the cylinder. If, when the bladder touches the inside, it could be ripped up, and spread out flat, it would form Mercator's projection. (Fig. 109.) All the lines of longitude are straight lines at equal distances apart; and all the lines of latitude are also straight lines, but not at equal distances. On a globe, the meridians run together near the poles, but on this projection they are equidistant: hence the high latitudes are evidently too much spread out to the east and west, and to counteract this distortion, the parallels of latitude are also stretched north and south. By thus increasing the distances between the parallels of latitude, as they advance from the equator, the shape of the land is preserved, but its size is grossly The polar regions are not brought within
+form lines which run up and down the length of the cylinder. If, when the bladder touches the inside, it could be ripped up, and spread out flat, it would form Mercator's projection. (Fig. 109.) All the lines of longitude are straight lines at equal distances apart; and all the lines of latitude are also straight lines, but not at equal distances. On a globe, the meridians run together near the poles, but on this projection they are equidistant: hence the high latitudes are evidently too much spread out to the east and west, and to counteract this distortion, the parallels of latitude are also stretched north and south. By thus increasing the distances between the parallels of latitude, as they advance from the equator, the shape of the land is preserved, but its size is grossly The polar regions are not brought within exaggerated. Mercator's projection, for the poles are supposed, by the cylindrical development, to be indefinitely distant. Such a map is therefore not used in the navigation of arctic seas, but is otherwise universally employed by mariners.
 
-形成沿圆筒纵向上下延伸的线条。倘若在膀胱紧贴内壁时，能将它剖开摊平，所得便是墨卡托投影（图 109）。所有经线都是彼此等距的直线；所有纬线也都是直线，但间距并不相等。在地球仪上，经线会在两极附近彼此汇合，而在这种投影上它们却彼此等距：因此，高纬度地区在东西方向上显然被拉得过宽；为了抵消这种变形，各条纬线在南北方向上也随之拉开。随着纬线自赤道向两极推移，如此不断增大彼此间距，陆地的形状便得以保留，面积却被严重……极地地区并未纳入
+形成沿圆筒纵向上下延伸的线条。倘若在膀胱紧贴内壁时，能将它剖开摊平，所得便是墨卡托投影（图 109）。所有经线都是彼此等距的直线；所有纬线也都是直线，但间距并不相等。在地球仪上，经线会在两极附近彼此汇合，而在这种投影上它们却彼此等距：因此，高纬度地区在东西方向上显然被拉得过宽；为了抵消这种变形，各条纬线在南北方向上也随之拉开。随着纬线自赤道向两极推移，如此不断增大彼此间距，陆地的形状便得以保留，面积却被严重……极地地区并未纳入夸大了。〔承上段“面积却被严重……”〕墨卡托投影之中，因为在这种圆柱展开方式下，两极被假定远在无穷之处。因此，这类地图不用于北极海域的航行，但在其他海域却为航海家所普遍采用。
 
 ![图 109：墨卡托投影](../docs/images/figures/fig-109.jpg)
 
@@ -214,13 +202,11 @@ form lines which run up and down the length of the cylinder. If, when the bladde
 >
 > 图 109：墨卡托投影
 
-exaggerated. Mercator's projection, for the poles are supposed, by the cylindrical development, to be indefinitely distant. Such a map is therefore not used in the navigation of arctic seas, but is otherwise universally employed by mariners.
-
-夸大了。〔承上段“面积却被严重……”〕墨卡托投影之中，因为在这种圆柱展开方式下，两极被假定远在无穷之处。因此，这类地图不用于北极海域的航行，但在其他海域却为航海家所普遍采用。
-
 For arctic charts the polar projection represented in Fig. 110, is commonly used. Here the parallels of latitude are concentric circles around the pole, and the meridians take the form of radiating straight lines. The map-maker is supposed to have his eye at the centre of the globe, and to depict what he sees upon a plane which is at the end of the axis, and perpendicular to it. (See the map of the Arctic regions, p. 314.)
 
 绘制北极海图时，通常采用图 110 所示的极地投影。在这种投影上，各条纬线是围绕极点的同心圆，各条经线则呈放射状直线。不妨设想制图者将眼睛置于地球仪的中心，把所见景象描绘在一个位于地轴端点且垂直于地轴的平面上。（参见第 314 页的北极地区地图。）
+
+![图 110：极地投影](../docs/images/figures/fig-110.jpg)
 
 > Fig. 110. — Polar projection.
 >
@@ -253,9 +239,9 @@ For arctic charts the polar projection represented in Fig. 110, is commonly used
 3. **地球形状与地平面**：现代视角：严格而言，地球并非正球体，而是两极略扁的扁球体（本章后文亦会详述），更精确的形状则以大地水准面刻画；此外，天文学所定义的“地平面”（真地平）是过地心、垂直于天顶—天底连线的平面，与肉眼所见、受海拔与大气折射影响的“视地平线”有所区别。
 4. **贝德福德水平渠实验（华莱士）**：文中“华莱士先生”即与达尔文共同提出自然选择进化论的英国博物学家阿尔弗雷德·拉塞尔·华莱士（Alfred Russel Wallace）。1870 年，他为回应一场关于地平说的公开赌约，在英格兰剑桥郡贝德福德水平渠（即老贝德福德河的笔直河段）进行了这一实验，并有意将视线抬高至水面以上 13 英尺 4 英寸，以减弱贴近水面处大气折射造成的误差。
 5. **地球直径与扁率**：现代视角：赫胥黎所引数值为 19 世纪大地测量估算。据现代 WGS 84 参考椭球体标准，地球赤道直径约为 12,756.3 公里（约 7,926.4 英里），极直径约为 12,713.5 公里（约 7,899.8 英里），两者相差约 42.8 公里（约 26.6 英里），扁率约为 1/298.26。此外，现代卫星大地测量显示，地球赤道最长与最短直径之差仅约 140 米，远小于 19 世纪文献中推测的约 2 英里（约 3.2 公里）。
-6. **地理英里与节（c19-p063）**：1 码 = 0.9144 米，故文中 2,028 码约合 1,854 米，1,760 码约合 1,609 米。现代视角：国际标准海里（nautical mile）已定为精确的 1,852 米（约合地球平均子午线 1′ 弧长；因地球呈扁球体，1′ 纬度实际由赤道约 1,843 米增至两极约 1,862 米）。此外，现代航海严格区分距离单位“海里”与速度单位“节”（1 节 = 1 海里/小时），不再像 19 世纪那样混称。
-7. **本初子午线（c19-p066）**：现代视角：赫胥黎写作本书初版（1877 年）时，各国确实各自选用本国天文台作为经度起点；至 1884 年国际子午线会议，方才公议以穿过英国格林尼治天文台的经线作为全球统一本初子午线（0° 经线，法国等国稍后才陆续采用）。现今国际标准经度系基于地球质心与国际地球参考框架确定，现代本初子午线位于原格林尼治艾里中星仪以东约 102 米处。
-8. **墨卡托投影与恒向线（c19-p086）**：现代视角：墨卡托投影属于等角圆柱投影，其优势在于图上任意直线的方位角恒定，即“恒向线”（等角航线），便于航海者按固定罗盘航向行驶；但恒向线并非球面两点间的最短路径（最短路径为“大圆航线”），且该投影会显著夸大高纬度地区的面积（如格陵兰岛在图上看似接近非洲，实际面积仅约为非洲的十四分之一）。
+6. **地理英里与节**：1 码 = 0.9144 米，故文中 2,028 码约合 1,854 米，1,760 码约合 1,609 米。现代视角：国际标准海里（nautical mile）已定为精确的 1,852 米（约合地球平均子午线 1′ 弧长；因地球呈扁球体，1′ 纬度实际由赤道约 1,843 米增至两极约 1,862 米）。此外，现代航海严格区分距离单位“海里”与速度单位“节”（1 节 = 1 海里/小时），不再像 19 世纪那样混称。
+7. **本初子午线**：现代视角：赫胥黎写作本书初版（1877 年）时，各国确实各自选用本国天文台作为经度起点；至 1884 年国际子午线会议，方才公议以穿过英国格林尼治天文台的经线作为全球统一本初子午线（0° 经线，法国等国稍后才陆续采用）。现今国际标准经度系基于地球质心与国际地球参考框架确定，现代本初子午线位于原格林尼治艾里中星仪以东约 102 米处。
+8. **墨卡托投影与恒向线**：现代视角：墨卡托投影属于等角圆柱投影，其优势在于图上任意直线的方位角恒定，即“恒向线”（等角航线），便于航海者按固定罗盘航向行驶；但恒向线并非球面两点间的最短路径（最短路径为“大圆航线”），且该投影会显著夸大高纬度地区的面积（如格陵兰岛在图上看似接近非洲，实际面积仅约为非洲的十四分之一）。
 9. **杰拉德·考夫曼（Gerard Kauffman）**：墨卡托（Gerardus Mercator，1512—1594）的荷兰语本名通考为赫拉德·德克雷默（Gerard de Cremer），“de Cremer”意为“商人”（或杂货商），与德语“Kaufmann”同义；19 世纪英文著作常误以德语拼写“Kauffman”充作其本名。
 10. **墨卡托投影**：现代视角：严格而言，墨卡托投影并非通过弹性气囊物理膨胀得到，而是以数学方式构造的等角（正形）圆柱投影，使经线与纬线方向上的局部比例尺随纬度同步按 sec φ 放大；它严格保持的是局部形状与方位角，并使罗盘航向恒定的恒向线呈直线，但高纬度地区的面积被急剧放大（如面积仅约非洲十四分之一的格陵兰岛，在常见墨卡托地图上却看似与非洲相当）。
 11. **极地投影**：现代视角：正文此处以“视线置于球心、投射至极点切平面”所描述的投影方式，在现代地图学中专称“极地心射切平面投影”（又称极地日晷投影，polar gnomonic projection）；其特点是地球上所有大圆（最短航线）在图上皆呈直线，但距极点越远畸变越大，无法囊括赤道。
