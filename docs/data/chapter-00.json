@@ -143,23 +143,23 @@
     {
       "term": "Physiography（自然地理学）",
       "note": "原在矿物学中指「矿物描述学」（源于希腊语，意为「自然描述」）。赫胥黎借用此词指代由近及远研究自然现象整体秩序的导论性学科，以区别于当时偏重罗列地球参数与物种分布的狭义「地文学」（Physical Geography）。",
-      "num": 1,
       "anchor_pid": "c00-p005",
-      "anchor_match": "Physiography"
+      "anchor_match": "Physiography",
+      "num": 1
     },
     {
       "term": "自然知识的预备学",
       "note": "指德国哲学家伊曼努尔·康德在其《自然地理学》讲义中的相关论断，他将自然地理学视为通向自然与世界知识的预备学科。",
-      "num": 2,
       "anchor_pid": "c00-p006",
-      "anchor_match": "自然知识的预备学"
+      "anchor_match": "自然知识的预备学",
+      "num": 2
     },
     {
       "term": "拉德勒先生（Mr. Rudler）",
       "note": "即弗雷德里克·威廉·拉德勒（Frederick William Rudler，1840—1915），英国地质学家、矿物学家，曾任伦敦实用地质博物馆馆长兼图书馆员，受托协助赫胥黎整理并编订本书讲稿。",
-      "num": 3,
       "anchor_pid": "c00-p013",
-      "anchor_match": "拉德勒先生（Mr. Rudler）"
+      "anchor_match": "拉德勒先生（Mr. Rudler）",
+      "num": 3
     }
   ]
 }

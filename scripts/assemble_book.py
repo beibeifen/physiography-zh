@@ -140,7 +140,7 @@ def clean_and_dedup_notes(raw_notes: list) -> list:
         note = str(n.get("note", "")).strip()
         if not term or not note:
             continue
-        is_imp = ("英制单位" in term or "度量衡" in term) and len(term) <= 16
+        is_imp = ("英制单位" in term or "度量衡" in term) and "云量" not in term
         if is_imp:
             if has_imperial_note:
                 continue
@@ -198,10 +198,21 @@ def bind_note_anchors(paragraphs: list, notes: list) -> list:
                     best_match = next((tok for tok in zh_tokens if tok in p["zh"]), "")
 
         item = dict(n)
-        item["num"] = idx
-        item["anchor_pid"] = best_pid or prose[0]["id"]
+        pid = best_pid or prose[0]["id"]
+        item["anchor_pid"] = pid
         item["anchor_match"] = best_match
+        p_idx = next((i for i, p in enumerate(paragraphs) if p["id"] == pid), 0)
+        c_pos = paragraphs[p_idx]["zh"].find(best_match) if best_match else len(paragraphs[p_idx]["zh"])
+        if c_pos < 0:
+            c_pos = len(paragraphs[p_idx]["zh"])
+        item["_sort_key"] = (p_idx, c_pos)
         bound.append(item)
+
+    # Sort strictly by reading order in chapter, then number 1..N
+    bound.sort(key=lambda x: x["_sort_key"])
+    for idx, item in enumerate(bound, 1):
+        item.pop("_sort_key", None)
+        item["num"] = idx
     return bound
 
 
