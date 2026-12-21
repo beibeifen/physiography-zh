@@ -88,7 +88,7 @@ There can be no doubt that the foraminiferal shower falls over the area, occupie
 
 毫无疑问，有孔虫壳雨同样会持续不断地落在灰色软泥和红黏土所占据的海域，与别处并无二致。那么，这些介壳究竟到哪里去了呢？看来我们只能得出一个无可回避的结论：构成介壳的钙质物质被溶解掉了。抱球虫如此微小，其骨骼要想穿过覆盖在深邃海底上方那三四英里（约 4.8 至 6.4 公里）深的海水沉落下去，势必耗费漫长的时间。而海水中含有大量碳酸，况且前文早已讲明，碳酸钙——尤其是极其细微的碳酸钙——能够溶解于这种含碳酸的水中。因此，极有可能发生的情形是：这场有孔虫壳雨在抵达海底之前便已部分重新溶解；而且在其他条件相同的情况下，海水越深，以此方式损失的介壳也就越多。
 
-The difficulty is to understand, not why the Globigerinæ should disappear from the bottom of the very deep parts of the ocean, but why the process of solution should be so [chap. much hastened, at depths between 2,500 and 3,000 fathoms, that an abundant residuum of undissolved shells is left at the former depth, and none at all at the latter. Here is a question which cannot as yet be answered.
+The difficulty is to understand, not why the Globigerinæ should disappear from the bottom of the very deep parts of the ocean, but why the process of solution should be so uch hastened, at depths between 2,500 and 3,000 fathoms, that an abundant residuum of undissolved shells is left at the former depth, and none at all at the latter. Here is a question which cannot as yet be answered.
 
 真正难以理解的，并不是抱球虫何以会从大洋极深处的海底消失，而是溶解过程何以会在 2,500 浔至 3,000 浔（约 4,572 至 5,486 米）的深度之间加快得如此显著，以致在前一深度尚有大量未溶解的介壳残留，到了后一深度却已荡然无存。这个问题，迄今仍无法解答。
 

@@ -84,7 +84,10 @@ def clean_inline_headers(p: dict) -> dict:
     zh = re.sub(r"[〔［]原表末行[^〕］]{2,60}[〕］]", "", zh)
     zh = re.sub(r"\s{2,}", " ", zh)
     p["zh"] = zh.strip()
-    p["en"] = INLINE_EN_HEADER_RE.sub("", p["en"]).strip()
+    en = INLINE_EN_HEADER_RE.sub("", p["en"]).strip()
+    en = re.sub(r"\s*\b\d{1,3}\s+PHYSIOGRAPHY\.?\s*(?:\[?(?:CHAP|CH)\.?\s*[IVXLCDM0-9l]*\.?\]?)?\s*", " ", en, flags=re.IGNORECASE)
+    en = re.sub(r"\s*\[(?:CHAP|CH)\.?\s*[IVXLCDM0-9l]*\.?\]?\s*", " ", en, flags=re.IGNORECASE)
+    p["en"] = re.sub(r"\s{2,}", " ", en).strip()
     return p
 
 

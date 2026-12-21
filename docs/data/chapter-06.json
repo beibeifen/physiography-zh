@@ -264,7 +264,7 @@
     {
       "id": "c06-p101",
       "kind": "p",
-      "en": "comparison. These corrections refer to the height at which the instrument is placed, and to the temperature at which the reading is taken. It is obvious that the barometer will be affected by its height above the sea-level; for, as we ascend, we leave a portion of the atmosphere below us, and, consequently, the pressure is lessened and the mercury falls. Hence a barometer at the top of a house always reads lower than one on the basement; the instrument is, indeed, often used for the approximate measurement of heights. Barometric readings from different stations [CHAP. cannot therefore be compared together until we know at what elevations the instruments are situated; one observer may live on high ground and another on low, one may have his barometer up stairs and another down stairs. Hence it has come to be understood that all barometric readings shall be reduced to what they would be if the instrument were at the sea-level, which gives, of course, a fixed datum line. Then, again, the barometer needs correction for temperature. Mercury, in common with other liquids, expands by heat, and expands much more than the glass tube which holds it; hence the barometer will rise on a hot day and fall on a cold day, although the atmospheric pressure may not have changed. It is essential therefore that all barometric readings should be reduced to the same temperature, and the standard taken for this purpose is the freezing-point of water, or 32° of Fahrenheit's thermometer. All the figures given in the newspaper charts are consequently reduced to sea-level and to 32°.",
+      "en": "comparison. These corrections refer to the height at which the instrument is placed, and to the temperature at which the reading is taken. It is obvious that the barometer will be affected by its height above the sea-level; for, as we ascend, we leave a portion of the atmosphere below us, and, consequently, the pressure is lessened and the mercury falls. Hence a barometer at the top of a house always reads lower than one on the basement; the instrument is, indeed, often used for the approximate measurement of heights. Barometric readings from different stations annot therefore be compared together until we know at what elevations the instruments are situated; one observer may live on high ground and another on low, one may have his barometer up stairs and another down stairs. Hence it has come to be understood that all barometric readings shall be reduced to what they would be if the instrument were at the sea-level, which gives, of course, a fixed datum line. Then, again, the barometer needs correction for temperature. Mercury, in common with other liquids, expands by heat, and expands much more than the glass tube which holds it; hence the barometer will rise on a hot day and fall on a cold day, although the atmospheric pressure may not have changed. It is essential therefore that all barometric readings should be reduced to the same temperature, and the standard taken for this purpose is the freezing-point of water, or 32° of Fahrenheit's thermometer. All the figures given in the newspaper charts are consequently reduced to sea-level and to 32°.",
       "zh": "便于比较。这些订正涉及仪器安放的高度和读数时的温度。显而易见，气压计会受到所处海拔高度的影响；因为我们每升高一分，便有一部分大气留在脚下，于是压强减小，水银柱也随之下降。因此，置于房屋顶层的气压计，其读数总是低于置于地下室的；实际上，人们也常常用它来粗略测定高度。来自不同测站的气压计读数，因此，若不清楚各台仪器所处的海拔，这些读数便无法相互比较；一位观测者可能居于高处，另一位则居于低处，一人可能把气压计放在楼上，另一人则放在楼下。由此便形成了一种约定：所有气压计读数都须换算成仪器位于海平面时应有的读数，这当然就提供了一个固定的基准线。此外，气压计还需要进行温度订正。水银与其他液体一样，受热会膨胀，且膨胀幅度远大于盛装它的玻璃管；因此，即便大气压强毫无变化，气压计在热天也会上升，在冷天则会下降。所以，所有气压计读数都必须换算到同一温度，为此选定的标准便是水的冰点，即华氏温度计的 32°（0°C）。故而，报纸图表上列出的所有数字，均已订正至海平面并换算至 32°。"
     },
     {
@@ -433,14 +433,14 @@
       "term": "气体比重表",
       "note": "现代视角：表中比重以空气为 1。本版出版时（1877 年）惰性气体氩尚未被发现（1894 年由瑞利与拉姆齐分离），当时测得的“大气氮气”实则混有约 0.93% 的氩，故其比重（0.9713）略高于纯氮气相对空气的比重（约 0.967）；氧气与二氧化碳的数值则与现代值（分别约 1.105、1.52–1.53）接近。",
       "anchor_pid": "c06-p048",
-      "anchor_match": "气体",
+      "anchor_match": "比重",
       "num": 6
     },
     {
       "term": "大气的组成比例",
       "note": "现代视角：现代测定的干燥洁净大气按体积计约为氮气 78.08%、氧气 20.95%、氩气 0.93% 及二氧化碳约 0.04%（另有微量其他气体），按质量计约为氮 75.5%、氧 23.1%、氩 1.3%。氩等惰性气体直至 1894 年才由瑞利与拉姆齐发现，因此 19 世纪的空气分析均将其归入“氮气”之中。",
       "anchor_pid": "c06-p050",
-      "anchor_match": "气体",
+      "anchor_match": "微量",
       "num": 7
     },
     {
@@ -475,7 +475,7 @@
       "term": "大气层高度",
       "note": "现代视角：现代大气科学表明，地球大气并无截然的上界，而是随高度递增而逐渐稀薄。约 99.9% 的大气质量集中在海拔约 50 千米以下，国际通用的外层空间分界线（卡门线）位于海拔 100 千米处，而极其稀薄的散逸层（外层）可向外延伸数千千米。赫胥黎所谓“至少 50 英里（约 80 千米）”大致相当于现代大气分层中的中间层顶高度。",
       "anchor_pid": "c06-p064",
-      "anchor_match": "的大",
+      "anchor_match": "表明",
       "num": 12
     },
     {
@@ -489,7 +489,7 @@
       "term": "气压读数订正与气象单位",
       "note": "现代视角：国际气象观测现已普遍改用百帕（hPa，数值等于旧制毫巴 mb）与摄氏度（°C），标准海平面气压定为 1013.25 百帕（约 29.92 英寸水银柱）。此外，精确的水银气压计订正除海拔高度与温度（折算至 0°C）外，还须进行因纬度和高度变化引起的重力加速度订正。",
       "anchor_pid": "c06-p101",
-      "anchor_match": "标准",
+      "anchor_match": "订正",
       "num": 14
     },
     {
