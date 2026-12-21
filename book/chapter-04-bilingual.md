@@ -64,7 +64,7 @@ If the air during a snow-storm be still, each flake that falls will be found to 
 
 Although ice does not ordinarily exhibit well-defined crystals, it is nevertheless built up of crystalline particles interlaced together. Prof. Tyndall has shown us how to reveal this beautiful architecture, by submitting a block of ice to the action of a sunbeam, or even to a beam of electric light. Part of the heat enters the solid, and produces internal liquefaction, which proceeds with great regularity. Small shining points first appear in the ice, and around each of these points, as a centre, six rays shoot forth, producing figures such as those represented in Fig. 17.¹ These beautiful forms, which commonly resemble blossoms with six petals or floral leaves, are not solid crystals, like our crystals of snow, but are simply hollow spaces of regular shape filled with water; they may indeed be called "negative" or "inverse" crystals, developed by the breaking-down or "decrystallisation" of the ice. The ice is in fact crystalline, whilst the snow is crystallised.
 
-尽管冰在平时并不显出轮廓分明的晶体，但它其实是由彼此交错的晶质微粒构筑而成的。丁达尔教授曾向我们演示如何揭示这一精妙的内部构造：只要让一束阳光，甚至一束电光，照射在一块冰上即可。部分热量会透入固体内部，引发极其规整的内部液化。冰中起初会出现细小的亮点，随后以每个亮点为中心，向四周伸出六道星芒，形成如图 17 所示的图形。¹ 这些美妙的图形通常酷似生着六片花瓣或花叶的花朵，但它们并非像雪晶那样的固态晶体，而只是形状规则、充满水的空腔；它们确实可以称为“负晶体”或“逆晶体”，是由冰的瓦解即所谓“解晶”而形成的。实际上，冰是具晶质的（crystalline），而雪则是已结晶的（crystallised）。
+尽管冰在平时并不显出轮廓分明的晶体，但它其实是由彼此交错的晶质微粒构筑而成的。丁达尔教授曾向我们演示如何揭示这一精妙的内部构造：只要让一束阳光，甚至一束电光，照射在一块冰上即可。部分热量会透入固体内部，引发极其规整的内部液化。冰中起初会出现细小的亮点，随后以每个亮点为中心，向四周伸出六道星芒，形成如图 17 所示的图形。[原1] 这些美妙的图形通常酷似生着六片花瓣或花叶的花朵，但它们并非像雪晶那样的固态晶体，而只是形状规则、充满水的空腔；它们确实可以称为“负晶体”或“逆晶体”，是由冰的瓦解即所谓“解晶”而形成的。实际上，冰是具晶质的（crystalline），而雪则是已结晶的（crystallised）。
 
 When there is much wind astir, the snow falls in shapeless masses, or even in small hardened pellets. If the snow-flakes become partially melted in their descent by falling through a layer of warm moist air, they produce SNOW AND ICE.
 
@@ -99,8 +99,8 @@ In one or other of the forms described in this and the preceding chapter, all at
 
 ## 原著脚注
 
-- ¹ 见丁达尔《热：运动的一种形式》（Heat as a Mode of Motion），第 5 版，第 11 页。  
-  *¹ See Tyndall's Heat as a Mode of Motion, 5th ed. p. 11.*
+- **[原1]** 见丁达尔《热：运动的一种形式》（Heat as a Mode of Motion），第 5 版，第 11 页。  
+  *See Tyndall's Heat as a Mode of Motion, 5th ed. p. 11.*
 
 ## 历史地名与现代视角译注
 

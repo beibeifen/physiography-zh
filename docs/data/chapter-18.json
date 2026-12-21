@@ -3,7 +3,7 @@
   "en_title": "The Distribution of Land and Water",
   "zh_title": "海陆分布",
   "paragraph_count": 40,
-  "zh_chars": 7420,
+  "zh_chars": 7419,
   "paragraphs": [
     {
       "id": "c18-p001",
@@ -15,7 +15,7 @@
       "id": "c18-p002",
       "kind": "p",
       "en": "Passing from river-basin to river-basin, the observer would find bolder reliefs than he has met with in the Thames valley, in the almost mountainous hills of Wales, Cumberland, and Scotland; the strata would often possess a different composition, and would contain organic remains of other kinds; and the rainfall and other climatal conditions would, sometimes, differ widely from those of the Thames basin; but there would be nothing new in the general truths exemplified by the study of these additional facts.",
-      "zh": "从一个流域走向另一个流域，观察者会在威尔士、坎伯兰和苏格兰那些几乎堪比高山的丘陵间，看到比泰晤士河谷更为雄峻的地势起伏；那里的地层往往成分迥异，所含的生物遗存也属于另一些种类；降雨量及其他气候条件，有时更会大不同于泰晤士河流域；然而，研究这些新增事实所能印证的普遍真理，却并无任何新的内容。"
+      "zh": "从一个流域走向另一个流域，观察者会在威尔士、坎伯兰和苏格兰那些几乎堪比高山的丘陵间，看到比泰晤士河谷更为雄峻的地势起伏；那里的地层往往成分迥异，所含的生物遗存也属于另一些种类；降雨量及其他气候条件，有时更会大不同于{{FN:1}}泰晤士河流域；然而，研究这些新增事实所能印证的普遍真理，却并无任何新的内容。"
     },
     {
       "id": "c18-p006",
@@ -191,7 +191,7 @@
       "id": "c18-p062",
       "kind": "p",
       "en": "It has been pointed out by Professor Dana¹ that, in all parts of the world, the highest mountains border the largest oceanic basins. This rule is strikingly illustrated by the relief of the American continent. Thus, the Rocky mountains, which face the vast Pacific ocean, are considerably higher than the Appalachians, or Alleghanies, which are opposite to the much narrower Atlantic.",
-      "zh": "丹纳教授¹曾指出，世界各地最高的山脉都毗邻面积最大的洋盆。美洲大陆的地势起伏，正鲜明地印证了这一规律。因此，面朝浩瀚太平洋的落基山脉，便比面对狭窄得多的大西洋的阿巴拉契亚山脉（又称阿勒格尼山脉）高出许多。"
+      "zh": "丹纳教授{{FN:2}}曾指出，世界各地最高的山脉都毗邻面积最大的洋盆。美洲大陆的地势起伏，正鲜明地印证了这一规律。因此，面朝浩瀚太平洋的落基山脉，便比面对狭窄得多的大西洋的阿巴拉契亚山脉（又称阿勒格尼山脉）高出许多。"
     },
     {
       "id": "c18-p063",
@@ -262,14 +262,18 @@
   ],
   "footnotes": [
     {
+      "num": 1,
       "id": "c18-p003",
-      "en": "¹ Prof. Ramsay's Physical Geology and Geography of Great Britain should be studied by those who desire further information on these subjects.",
-      "zh": "¹ 欲深入了解这些课题的读者，宜研读拉姆齐教授（Ramsay）的《大不列颠自然地质学与地理学》（Physical Geology and Geography of Great Britain）。"
+      "anchor_pid": "c18-p002",
+      "en": "Prof. Ramsay's Physical Geology and Geography of Great Britain should be studied by those who desire further information on these subjects.",
+      "zh": "欲深入了解这些课题的读者，宜研读拉姆齐教授（Ramsay）的《大不列颠自然地质学与地理学》（Physical Geology and Geography of Great Britain）。"
     },
     {
+      "num": 2,
       "id": "c18-p064",
-      "en": "¹ From whose Manual of Geology the contours of the sections in Figs.",
-      "zh": "¹ 其《地质学手册》提供了图"
+      "anchor_pid": "c18-p062",
+      "en": "From whose Manual of Geology the contours of the sections in Figs.",
+      "zh": "其《地质学手册》提供了图"
     }
   ],
   "notes": [
@@ -333,7 +337,7 @@
       "term": "海洋最深处与全球海陆占比（第 73–79 段）",
       "note": "现代视角：19 世纪 70 年代“挑战者号”所测最大海深尚略浅于珠穆朗玛峰，故赫胥黎对此存疑；今测马里亚纳海沟挑战者深渊深逾 10,900 米，远超珠峰海拔（8,848.86 米），而大洋平均深度（约 3,688 米）确远大于陆地平均海拔（约 840 米）。另按现代测算，全球海洋约占 70.8%、陆地约占 29.2%，北半球仍以海洋为主（陆地约占 39%），其陆地面积约为计入南极洲后的南半球的两倍。",
       "anchor_pid": "c18-p073",
-      "anchor_match": "海拔",
+      "anchor_match": "海洋",
       "num": 9
     }
   ]

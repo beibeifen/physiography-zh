@@ -3,7 +3,7 @@
   "en_title": "Evaporation",
   "zh_title": "蒸发",
   "paragraph_count": 12,
-  "zh_chars": 3994,
+  "zh_chars": 3991,
   "paragraphs": [
     {
       "id": "c05-p001",
@@ -39,13 +39,13 @@
       "id": "c05-p009",
       "kind": "p",
       "en": "Meteorologists occasionally measure the rapidity of evaporation by means of instruments called atmometers.¹ It is",
-      "zh": "气象学家有时会用一种称为“蒸发计”（atmometer）¹ 的仪器来测量蒸发的快慢。"
+      "zh": "气象学家有时会用一种称为“蒸发计”（atmometer）{{FN:1}} 的仪器来测量蒸发的快慢。"
     },
     {
       "id": "c05-p013",
       "kind": "p",
       "en": "more useful however to determine the proportion of moisture in the atmosphere, and this determination is effected by instruments termed hygrometers. The simplest but least trustworthy of such instruments depend for their action on the fact that organic structures readily absorb moisture and change their dimensions; a hair, for instance, is longer when wet than when dry. Taking advantage of this fact De Saussure constructed the simple little instrument represented in Fig. 18. It consists of a human hair free from grease, stretched by a small weight, and furnished with an index, moving over a graduated arc. As the hair is affected by moisture the index moves over the scale, but its indications are not sufficiently exact to be of much scientific value. The instrument, though still used in certain parts of Europe, simply indicates the presence of moisture without accurately measuring its amount; it is, in truth, a hygroscope rather than a hygrometer.¹ Cruder even than this hair hygroscope is the well-known toy in the form of a little house with two doors, having the figure of a man at one door and of a woman at the other. When the air is moist and rain may be expected, the man comes out; when the air is dry, and the weather likely to be fine, the woman [Fig. 18. — Hair hygrometer.] makes her appearance. The movements of the figures depend on the effect of moisture upon pieces of catgut or of twisted string.",
-      "zh": "不过，测定大气中所含水分的比例更为有用，这项工作须借助称为“湿度计”（hygrometer）的仪器来完成。这类仪器中最简单也最不可靠的一种，利用的是有机组织易于吸湿并随之改变尺寸的特性；例如，一根头发在潮湿时就会比干燥时更长。德·索绪尔利用这一事实，制成了图 18 所示的简易小仪器。它由一根脱脂的人发构成，借一个小重锤拉紧，并装有指针，在带刻度的弧形标尺上移动。头发受湿气影响时，指针便在刻度上摆动，但它的指示不够精确，没有多大科学价值。尽管欧洲某些地区至今仍在沿用这种仪器，它却只能显示湿气的存在，无法准确测定湿气的含量；严格说来，它其实是一台“示湿器”（hygroscope），而非“湿度计”（hygrometer）¹。比这台毛发示湿器更简陋的，是那种人尽皆知的双门小屋玩具：一扇门口站着个男人偶，另一扇门口站着个女人偶。空气潮湿、预计有雨时，男人偶便会走出来；空气干燥、天气多半晴好时，女人偶便会现身。〔图 18：毛发湿度计〕这两个人偶的进退，取决于湿气对肠线或捻绳的作用。"
+      "zh": "不过，测定大气中所含水分的比例更为有用，这项工作须借助称为“湿度计”（hygrometer）的仪器来完成。这类仪器中最简单也最不可靠的一种，利用的是有机组织易于吸湿并随之改变尺寸的特性；例如，一根头发在潮湿时就会比干燥时更长。德·索绪尔利用这一事实，制成了图 18 所示的简易小仪器。它由一根脱脂的人发构成，借一个小重锤拉紧，并装有指针，在带刻度的弧形标尺上移动。头发受湿气影响时，指针便在刻度上摆动，但它的指示不够精确，没有多大科学价值。尽管欧洲某些地区至今仍在沿用这种仪器，它却只能显示湿气的存在，无法准确测定湿气的含量；严格说来，它其实是一台“示湿器”（hygroscope），而非“湿度计”（hygrometer）{{FN:2}}。比这台毛发示湿器更简陋的，是那种人尽皆知的双门小屋玩具：一扇门口站着个男人偶，另一扇门口站着个女人偶。空气潮湿、预计有雨时，男人偶便会走出来；空气干燥、天气多半晴好时，女人偶便会现身。〔图 18：毛发湿度计〕这两个人偶的进退，取决于湿气对肠线或捻绳的作用。"
     },
     {
       "id": "c05-p018",
@@ -65,7 +65,7 @@
       "id": "c05-p021",
       "kind": "p",
       "en": "up much more rapidly; a little ether, again, being still more volatile, reduces the temperature yet lower. The evaporation of the water from the wet bulb therefore lowers its temperature, and the more rapid the evaporation the greater will be this difference of temperature between the wet and the dry bulbs. If the air were saturated with moisture there could be no evaporation, and consequently the two thermometers would stand exactly alike. When, on the other hand, the air is very dry, evaporation becomes exceedingly rapid, and the temperature of the wet bulb consequently falls very low. From a comparison of the temperature shown by the two thermometers, the dewpoint, the relative humidity of the atmosphere, and the quantity of vapour in a given volume of air, can be determined by simple methods of calculation. Such an instrument as that just described is sometimes called a Psychrometer.* From what has been advanced in this chapter, it is evident that more or less watery vapour is always to be found in the atmosphere; its presence is constant, but its proportion variable. It may perhaps be said that the air of England contains on an average something like [? OCR: \\\\] per cent. of aqueous vapour. This vapour is intimately associated with the other constituents of the atmosphere, all being gaseous bodies existing in a state of mechanical mixture. The composition of the atmosphere, however, is so important a subject that its full discussion must be reserved for the next chapter.",
-      "zh": "挥发得快得多；再如少许乙醚，挥发性更强，能使温度降得更低。因此，湿球上的水分蒸发会使其温度降低；蒸发越快，湿球与干球之间的温差也就越大。假如空气中的水汽已达饱和，便不会发生蒸发，两支温度计的读数也就完全相同。相反，空气若非常干燥，蒸发便会极为迅速，湿球温度也随之降得很低。只要对照两支温度计所示的温度，就能通过简便的计算方法求出露点、大气的相对湿度，以及一定体积空气中的水汽含量。刚才描述的这种仪器，有时也称作干湿球湿度计（Psychrometer）。*由本章前文的论述可见，大气中显然始终或多或少含有水汽；它的存在是恒定的，所占比例却变动不居。或许可以说，英格兰的空气平均含有约百分之[？原扫描误识为 \\\\，待核]的水汽。这种水汽与大气的其他成分密切相伴，它们都是气态物质，彼此处于机械混合状态。不过，大气的组成是个极其重要的课题，必须留待下一章详加探讨。"
+      "zh": "挥发得快得多；再如少许乙醚，挥发性更强，能使温度降得更低。因此，湿球上的水分蒸发会使其温度降低；蒸发越快，湿球与干球之间的温差也就越大。假如空气中的水汽已达饱和，便不会发生蒸发，两支温度计的读数也就完全相同。相反，空气若非常干燥，蒸发便会极为迅速，湿球温度也随之降得很低。只要对照两支温度计所示的温度，就能通过简便的计算方法求出露点、大气的相对湿度，以及一定体积空气中的水汽含量。刚才描述的这种仪器，有时也称作干湿球湿度计（Psychrometer）。{{FN:3}}由本章前文的论述可见，大气中显然始终或多或少含有水汽；它的存在是恒定的，所占比例却变动不居。或许可以说，英格兰的空气平均含有约百分之[？原扫描误识为 \\\\，待核]的水汽。这种水汽与大气的其他成分密切相伴，它们都是气态物质，彼此处于机械混合状态。不过，大气的组成是个极其重要的课题，必须留待下一章详加探讨。"
     },
     {
       "id": "c05-p023",
@@ -82,19 +82,25 @@
   ],
   "footnotes": [
     {
+      "num": 1,
       "id": "c05-p010",
-      "en": "¹ Atmometer, from ἀτμός, atmos, vapour; whence also atmosphere, the sphere of vapour or air.",
-      "zh": "¹ 蒸发计（atmometer），源自希腊语 ἀτμός（atmos，意为“水汽、蒸气”）；“大气”（atmosphere）一词也由此而来，意为“水汽或空气之球层”。"
+      "anchor_pid": "c05-p009",
+      "en": "Atmometer, from ἀτμός, atmos, vapour; whence also atmosphere, the sphere of vapour or air.",
+      "zh": "蒸发计（atmometer），源自希腊语 ἀτμός（atmos，意为“水汽、蒸气”）；“大气”（atmosphere）一词也由此而来，意为“水汽或空气之球层”。"
     },
     {
+      "num": 2,
       "id": "c05-p014",
-      "en": "¹ Instruments having names terminating in meter (μέτρον, metron, measure) are generally more exact in their indications than those terminated in scope (σκοπέω, skopeo, to view). Thus a microscope enables us to see very minute objects, whilst a micrometer enables us to measure them.",
-      "zh": "¹ 名称以 -meter（源自希腊语 μέτρον [metron]，意为“度量”）结尾的仪器，其指示通常比以 -scope（源自希腊语 σκοπέω [skopeo]，意为“观察”）结尾的仪器更为精确。例如，显微镜（microscope）使我们得以看见极其微小的物体，而测微计（micrometer）则使我们得以测量它们的大小。"
+      "anchor_pid": "c05-p013",
+      "en": "Instruments having names terminating in meter (μέτρον, metron, measure) are generally more exact in their indications than those terminated in scope (σκοπέω, skopeo, to view). Thus a microscope enables us to see very minute objects, whilst a micrometer enables us to measure them.",
+      "zh": "名称以 -meter（源自希腊语 μέτρον [metron]，意为“度量”）结尾的仪器，其指示通常比以 -scope（源自希腊语 σκοπέω [skopeo]，意为“观察”）结尾的仪器更为精确。例如，显微镜（microscope）使我们得以看见极其微小的物体，而测微计（micrometer）则使我们得以测量它们的大小。"
     },
     {
+      "num": 3,
       "id": "c05-p024",
-      "en": "* Psychrometer, from ψυχρός, psuchros, cold.",
-      "zh": "* 干湿球湿度计（Psychrometer），源自希腊语 ψυχρός（psuchros），意为“冷”。"
+      "anchor_pid": "c05-p021",
+      "en": "Psychrometer, from ψυχρός, psuchros, cold.",
+      "zh": "干湿球湿度计（Psychrometer），源自希腊语 ψυχρός（psuchros），意为“冷”。"
     }
   ],
   "notes": [
@@ -123,7 +129,7 @@
       "term": "空气水汽平均占比",
       "note": "原书扫描件此处百分比数字误识为 \\\\，审校依体例不凭臆测补改，留待核对原版书影。现代视角：按近地面平均水汽压估算，英格兰空气中的水汽按体积计年均约占 1%（随冬夏冷暖大致在 0.5%～1.5% 之间波动）。",
       "anchor_pid": "c05-p021",
-      "anchor_match": "水汽",
+      "anchor_match": "英格",
       "num": 4
     },
     {

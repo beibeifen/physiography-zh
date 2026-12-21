@@ -30,7 +30,7 @@ These bubbles of gas result from the decomposition of the water. The electricity
 
 103 head of water in C will force the gas out of the narrow orifice, and it can be examined as it escapes. On applying a match with its end in a state of glow, it bursts suddenly into flame, and burns vividly (Fig. 26), just as it did in the oxygen described in the last chapter; we have in fact now obtained oxygen by the decomposition of water. On applying a flame to the gas which issues from the other tube, H, it catches fire and burns with a pale flame; this is the gas which was formerly known as inflammable air, and is now called hydrogen.* The longer the current of electricity is allowed to pass, the more oxygen and hydrogen are generated; and, if the current could be continued for a sufficient time, all the water might be thus decomposed, and resolved into these two gases. This experiment therefore shows that pure water consists of oxygen and hydrogen. But it teaches more than this. You cannot fail to observe, from the figures, that the quantity of gas generated is not the same in each tube. In fact, a careful examination shows that twice as much hydrogen as oxygen is obtained.
 
-［103］管 C 中的水柱压力（水头）便会将气体从窄小的管口压出，于是可以在它逸出时加以检验。若将一根末端尚带余烬、微微发红的火柴凑近管口，火柴便会骤然蹿起火苗，明亮地燃烧起来（图 26），正如上一章所述在氧气中的情形一样；事实上，我们此刻正是通过分解水获得了氧气。若将火焰凑近从另一支管子 H 逸出的气体，它便会被点燃，以浅淡的火焰燃烧；这种气体从前称作“可燃空气”（inflammable air），如今则称为“氢”（hydrogen）*。电流通入的时间越长，生成的氧气和氢气也就越多；倘若能让电流持续足够长的时间，全部的水便都可以照此分解，化为这两种气体。因此，这一实验表明纯水是由氧和氢组成的。但它所揭示的还不止于此。从插图中你定会注意到，两支管内生成的气体量并不相等。事实上，仔细检验便会发现，所得氢气的量是氧气的两倍。
+［103］管 C 中的水柱压力（水头）便会将气体从窄小的管口压出，于是可以在它逸出时加以检验。若将一根末端尚带余烬、微微发红的火柴凑近管口，火柴便会骤然蹿起火苗，明亮地燃烧起来（图 26），正如上一章所述在氧气中的情形一样；事实上，我们此刻正是通过分解水获得了氧气。若将火焰凑近从另一支管子 H 逸出的气体，它便会被点燃，以浅淡的火焰燃烧；这种气体从前称作“可燃空气”（inflammable air），如今则称为“氢”（hydrogen）[原1]。电流通入的时间越长，生成的氧气和氢气也就越多；倘若能让电流持续足够长的时间，全部的水便都可以照此分解，化为这两种气体。因此，这一实验表明纯水是由氧和氢组成的。但它所揭示的还不止于此。从插图中你定会注意到，两支管内生成的气体量并不相等。事实上，仔细检验便会发现，所得氢气的量是氧气的两倍。
 
 ![图 26：水分解生成的氧气与氢气。](../docs/images/figures/fig-026.jpg)
 
@@ -92,7 +92,7 @@ The proof of the composition of water, derived from the 110 PHYSIOGRAPHY. [CHAP.
 
 When a compound is resolved into its components the process is called analysis.¹ All the processes hitherto described have been analytical processes, but to complete the discussion of the subject it is necessary to show how the composition of water may be demonstrated by synthesis,² that is to say, by putting the constituents together and building up the compound. The discovery of the composition of water was indeed made originally by synthetical, and not by analytical, processes.
 
-将一种化合物分解为其组成成分的过程，称为“分析”（analysis）。¹ 迄今所述的所有过程都属于分析法；然而，为了全面论述这一课题，我们还必须说明怎样通过“合成”（synthesis）²——也就是将各组分合在一起、构建出化合物——来证明水的组成。事实上，水的组成最初正是通过合成法，而非分析法发现的。
+将一种化合物分解为其组成成分的过程，称为“分析”（analysis）。[原2] 迄今所述的所有过程都属于分析法；然而，为了全面论述这一课题，我们还必须说明怎样通过“合成”（synthesis）²——也就是将各组分合在一起、构建出化合物——来证明水的组成。事实上，水的组成最初正是通过合成法，而非分析法发现的。
 
 Let pure hydrogen be perfectly dried, and then burnt: hold over the jet of burning gas a cold dry glass jar, Fig. 29, and the surface becomes rapidly bedewed, the moisture condensing in drops which trickle down the side, and may be collected. These drops are nothing but pure water, which has been produced by the union of the burning hydrogen with the oxygen of the surrounding air. Most of our ordinary combustibles — such as coal, wood, oil, wax, tallow, and gas — are rich in hydrogen, and they consequently produce water during their combustion. Hold a cold bright mirror near to a flame, and the moisture is instantly condensed upon its surface.
 
@@ -123,10 +123,10 @@ And thus we arrive at the last word of science, in its present state, respecting
 
 ## 原著脚注
 
-- * “氢”（hydrogen）源自希腊语 ὕδωρ（hudor，意为“水”）和 γεννάω（gennao，意为“生成”）。  
-  ** Hydrogen, from ὕδωρ, hudor, water; γεννάω, gennao, to produce.*
-- ¹ Analysis（分析），源自 ἀνά（ana，意为“再次”）和 λύσις（lusis，意为“分离”）。² Synthesis（合成），源自 σύν（sun，意为“一起”）和 θέσις（thesis，意为“放置”）。  
-  *¹ Analysis, from ἀνά, ana, again; λύσις, lusis, a separation. ² Synthesis, from σύν, sun, together; θέσις, thesis, putting.*
+- **[原1]** “氢”（hydrogen）源自希腊语 ὕδωρ（hudor，意为“水”）和 γεννάω（gennao，意为“生成”）。  
+  *Hydrogen, from ὕδωρ, hudor, water; γεννάω, gennao, to produce.*
+- **[原2]** Analysis（分析），源自 ἀνά（ana，意为“再次”）和 λύσις（lusis，意为“分离”）。² Synthesis（合成），源自 σύν（sun，意为“一起”）和 θέσις（thesis，意为“放置”）。  
+  *Analysis, from ἀνά, ana, again; λύσις, lusis, a separation. ² Synthesis, from σύν, sun, together; θέσις, thesis, putting.*
 
 ## 历史地名与现代视角译注
 

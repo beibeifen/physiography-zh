@@ -3,7 +3,7 @@
   "en_title": "The Thames",
   "zh_title": "泰晤士河",
   "paragraph_count": 30,
-  "zh_chars": 8994,
+  "zh_chars": 8990,
   "paragraphs": [
     {
       "id": "c01-p001",
@@ -33,7 +33,7 @@
       "id": "c01-p008",
       "kind": "p",
       "en": "Above Teddington Weir the motion of the river is totally different from that which is observed at London Bridge. There is no alternate backward-and-forward motion, no regular rise and fall of the water, but the river flows onwards in one constant direction, always running down towards London. Careful observations at Teddington have shown that, with the water at ordinary summer-level, about 380 million gallons * flow over the weir every four-and-twenty hours. This vast volume of water is swept down past London, and ultimately carried out to sea. As the ebb-tide runs for about seven hours, whilst the flood lasts only five, it is clear that much more water runs down than flows up; and it is in this way that the vast volume of water sent down from above Teddington drains away seawards.",
-      "zh": "在特丁顿堰上游，河水的运动方式与伦敦桥所见截然不同。这里既没有交替往复的流动，也没有规律性的水位涨落，河水只是沿着恒定的单一方向向前流淌，始终流向伦敦。在特丁顿所作的细致观测表明，夏季常水位时，每二十四小时约有 3.8 亿加仑*（约 173 万立方米）河水漫过这座堰。如此庞大的水量奔流经过伦敦，最终被带入大海。由于落潮持续约七个小时，而涨潮仅持续五个小时，下泄的水量显然远大于上溯的水量；特丁顿上游输送下来的大量河水，正是这样排入海洋的。"
+      "zh": "在特丁顿堰上游，河水的运动方式与伦敦桥所见截然不同。这里既没有交替往复的流动，也没有规律性的水位涨落，河水只是沿着恒定的单一方向向前流淌，始终流向伦敦。在特丁顿所作的细致观测表明，夏季常水位时，每二十四小时约有 3.8 亿加仑{{FN:1}}（约 173 万立方米）河水漫过这座堰。如此庞大的水量奔流经过伦敦，最终被带入大海。由于落潮持续约七个小时，而涨潮仅持续五个小时，下泄的水量显然远大于上溯的水量；特丁顿上游输送下来的大量河水，正是这样排入海洋的。"
     },
     {
       "id": "c01-p012",
@@ -45,7 +45,7 @@
       "id": "c01-p013",
       "kind": "p",
       "en": "Although the spring at Thames Head is thus popularly called the \"source\" of the river, it should be remembered that the quantity of water delivered by this spring is quite insignificant when compared with that derived from the numerous streams which flow into the Thames at various points along its course. Every tributary helps to swell the bulk of the river by discharging its water into the main stream; yet it does not follow that the river is necessarily increased in width by the influx of this water, for it often happens that the additional supply is carried off by increased rapidity of flow. As the Thames rolls along, it receives a number of these feeders, or affluents,¹ which empty themselves into the river, some on one side and some on the other.",
-      "zh": "尽管泰晤士河源的那眼泉水俗称这条河的“源头”，但应当记住：与沿途各处汇入泰晤士河的众多溪流相比，这眼泉水所供给的水量其实微不足道。每一条支流都将自己的水注入干流，使河水的总量不断增大；然而，这并不意味着河道一定会因这些河水的汇入而变宽，因为新增的水量往往会随流速加快而排走。泰晤士河滚滚向前，沿途接纳了许多这样的补给溪流，即所谓支流（affluent）¹，它们分别从河道两侧注入干流。"
+      "zh": "尽管泰晤士河源的那眼泉水俗称这条河的“源头”，但应当记住：与沿途各处汇入泰晤士河的众多溪流相比，这眼泉水所供给的水量其实微不足道。每一条支流都将自己的水注入干流，使河水的总量不断增大；然而，这并不意味着河道一定会因这些河水的汇入而变宽，因为新增的水量往往会随流速加快而排走。泰晤士河滚滚向前，沿途接纳了许多这样的补给溪流，即所谓支流（affluent）{{FN:2}}，它们分别从河道两侧注入干流。"
     },
     {
       "id": "c01-p015",
@@ -95,7 +95,7 @@
       "id": "c01-p031",
       "kind": "p",
       "en": "But it is by no means necessary to have daylight in order to discover the direction of the cardinal points. If you look up into the heavens on a clear starry night, you will have no difficulty, in this part of the world, in finding that curious group of seven bright stars known as Charles's Wain, forming part of the Great Bear (Fig. 1). A line drawn through two of these stars (β, α) will, if prolonged to about five times its length, pass very close to the famous Pole-star.¹ On a clear night, all the groups of stars appear to move slowly round a certain motionless point in the sky, which is the north pole of the heavens. That point of the earth which is directly opposite the celestial north pole is the north pole of the earth. If the explorers in the Alert and Discovery could have reached the north pole, they would have found the pole-star almost directly overhead.",
-      "zh": "不过，要辨认基本方位，绝不一定要靠白昼。如果在晴朗的夜晚仰望星空，在我们这片地方，你不难找到由七颗亮星组成的奇特星群——人们称之为“查理大车”（即北斗七星），它们属于大熊座的一部分（图 1）。通过其中两颗星（β、α）引一条直线，再沿 β 至 α 的方向向外延长约五倍距离，便会非常靠近著名的北极星。¹ 在晴朗的夜晚，所有星群看起来都绕着天空中某一个静止不动的点缓慢旋转，那个点就是天北极。地球上正对着天北极的那个点，就是地球的北极。“警觉号”（Alert）和“发现号”（Discovery）上的探险者当初若能抵达北极，便会发现北极星几乎就悬在头顶正上方。"
+      "zh": "不过，要辨认基本方位，绝不一定要靠白昼。如果在晴朗的夜晚仰望星空，在我们这片地方，你不难找到由七颗亮星组成的奇特星群——人们称之为“查理大车”（即北斗七星），它们属于大熊座的一部分（图 1）。通过其中两颗星（β、α）引一条直线，再沿 β 至 α 的方向向外延长约五倍距离，便会非常靠近著名的北极星。{{FN:3}} 在晴朗的夜晚，所有星群看起来都绕着天空中某一个静止不动的点缓慢旋转，那个点就是天北极。地球上正对着天北极的那个点，就是地球的北极。“警觉号”（Alert）和“发现号”（Discovery）上的探险者当初若能抵达北极，便会发现北极星几乎就悬在头顶正上方。"
     },
     {
       "id": "c01-p035",
@@ -135,7 +135,7 @@
       "id": "c01-p047",
       "kind": "p",
       "en": "In most maps, except those on an extremely small scale, an attempt is made to show something of the general features of the ground, especially whether the country is hilly or not. This is commonly effected by a system of hill-shading, such as that represented in Fig. 3.¹ If the ground is steep, the lines, or hachures, are drawn thick and close together, so that the hilly spots become dark; if the ground is tolerably level, the lines are thinner and farther apart, and the general appearance of the map is consequently lighter. Such a system of shading, however effective by its combination of light and shade, shows in most cases merely that one part of the country is higher or lower than another, without enabling us to judge how much higher or how much lower. But in very accurate maps, such as those employed for military purposes, a definite scale of shade is often used. The same object may, however, be attained by an entirely different system, such as that used in the map of the Thames forming Plate I.",
-      "zh": "除了比例尺极小的地图外，大多数地图都会设法大致表现地面的地势特征，尤其是标明当地是否丘陵起伏。这通常借助地形阴影法来实现，如图 3 所示。¹ 地势陡峭之处，这些线条——即晕滃线（阴影斜线）——画得又粗又密，使丘陵地带显得深暗；地面较为平坦之处，线条则画得又细又疏，图面整体也就显得较为浅淡。这样的阴影画法凭借明暗对比，视觉效果固然鲜明，但在大多数情况下，它只能表明一处比另一处更高或更低，却无法让我们判断究竟高多少、低多少。不过在极其精确的地图中，例如军用地图，常常采用明确的阴影分级标度。然而，同样的目的亦可借助一套截然不同的方法来实现，例如图版 I 泰晤士河地图所采用的那种方法。"
+      "zh": "除了比例尺极小的地图外，大多数地图都会设法大致表现地面的地势特征，尤其是标明当地是否丘陵起伏。这通常借助地形阴影法来实现，如图 3 所示。{{FN:4}} 地势陡峭之处，这些线条——即晕滃线（阴影斜线）——画得又粗又密，使丘陵地带显得深暗；地面较为平坦之处，线条则画得又细又疏，图面整体也就显得较为浅淡。这样的阴影画法凭借明暗对比，视觉效果固然鲜明，但在大多数情况下，它只能表明一处比另一处更高或更低，却无法让我们判断究竟高多少、低多少。不过在极其精确的地图中，例如军用地图，常常采用明确的阴影分级标度。然而，同样的目的亦可借助一套截然不同的方法来实现，例如图版 I 泰晤士河地图所采用的那种方法。"
     },
     {
       "id": "c01-p048",
@@ -196,24 +196,32 @@
   ],
   "footnotes": [
     {
+      "num": 1,
       "id": "c01-p009",
-      "en": "* Many of the statistical data relating to the Thames have been obligingly furnished by Mr. Leach, of the Thames Conservancy Board.",
-      "zh": "* 有关泰晤士河的诸多统计数据，承蒙泰晤士河保护委员会的利奇先生慷慨提供。"
+      "anchor_pid": "c01-p008",
+      "en": "Many of the statistical data relating to the Thames have been obligingly furnished by Mr. Leach, of the Thames Conservancy Board.",
+      "zh": "有关泰晤士河的诸多统计数据，承蒙泰晤士河保护委员会的利奇先生慷慨提供。"
     },
     {
+      "num": 2,
       "id": "c01-p017",
-      "en": "¹ Affluent, from the Latin ad and fluo, \"to flow.\" The junction of an affluent with the main stream is termed the confluence, or place where they \"flow together.\" Thus, the town of Coblenz takes its name from the Latin form Confluentes, in allusion to its position at the junction of the Moselle and the Rhine.",
-      "zh": "¹ 支流（affluent）一词源自拉丁语的 ad（意为“朝、向”）与 fluo（意为“流”）。支流与干流的交汇处称为汇流处（confluence），亦即两水“合流”之地。因此，科布伦茨城便得名于拉丁语词形 Confluentes，指的正是它坐落在摩泽尔河与莱茵河的交汇处。"
+      "anchor_pid": "c01-p013",
+      "en": "Affluent, from the Latin ad and fluo, \"to flow.\" The junction of an affluent with the main stream is termed the confluence, or place where they \"flow together.\" Thus, the town of Coblenz takes its name from the Latin form Confluentes, in allusion to its position at the junction of the Moselle and the Rhine.",
+      "zh": "支流（affluent）一词源自拉丁语的 ad（意为“朝、向”）与 fluo（意为“流”）。支流与干流的交汇处称为汇流处（confluence），亦即两水“合流”之地。因此，科布伦茨城便得名于拉丁语词形 Confluentes，指的正是它坐落在摩泽尔河与莱茵河的交汇处。"
     },
     {
+      "num": 3,
       "id": "c01-p032",
-      "en": "¹ It is the practice of astronomers to distinguish the several stars of a particular group, or constellation, by means of Greek letters. Thus the two stars in the Great Bear, known as the Pointers, since a line joining them points towards the pole-star, are distinguished in Fig. 1 by the letters α and β. The first of these stars would be technically described as α Ursæ Majoris, or the alpha star of the Great Bear. This constellation contains several stars of which only seven conspicuous ones are represented in the figure. The pole-star, known also as Polaris, is the brightest of a group called the Little Bear, and is consequently described as α Ursæ Minoris. The word \"pole,\" which, in common English, signifies a long straight stick, is used in astronomy and geography in the sense of the Greek πόλος (polos), a pivot on which everything turns. The heavens appear to turn round the north pole as if it were a pivot.",
-      "zh": "¹ 天文学家的惯例是用希腊字母来区分同一星群（即星座）中的各颗恒星。因此，大熊座中有两颗星因连线指向北极星而被称为“指极星”（Pointers），在图 1 中分别用字母 α 和 β 标出。其中前一颗星正式称为 α Ursæ Majoris，即大熊座 α 星。该星座包含多颗恒星，图中只画出了其中七颗最醒目的。北极星又称 Polaris（即勾陈一），是小熊座中最亮的一颗星，因此被称为 α Ursæ Minoris（小熊座 α 星）。英文的 pole（极）一词，在日常用语中意指一根又长又直的木杆，而在天文学和地理学中则沿用了希腊语 πόλος（polos）的含义，指万物环绕转动的枢轴。整片天空看起来就像围绕着北极这个枢轴转动一般。"
+      "anchor_pid": "c01-p031",
+      "en": "It is the practice of astronomers to distinguish the several stars of a particular group, or constellation, by means of Greek letters. Thus the two stars in the Great Bear, known as the Pointers, since a line joining them points towards the pole-star, are distinguished in Fig. 1 by the letters α and β. The first of these stars would be technically described as α Ursæ Majoris, or the alpha star of the Great Bear. This constellation contains several stars of which only seven conspicuous ones are represented in the figure. The pole-star, known also as Polaris, is the brightest of a group called the Little Bear, and is consequently described as α Ursæ Minoris. The word \"pole,\" which, in common English, signifies a long straight stick, is used in astronomy and geography in the sense of the Greek πόλος (polos), a pivot on which everything turns. The heavens appear to turn round the north pole as if it were a pivot.",
+      "zh": "天文学家的惯例是用希腊字母来区分同一星群（即星座）中的各颗恒星。因此，大熊座中有两颗星因连线指向北极星而被称为“指极星”（Pointers），在图 1 中分别用字母 α 和 β 标出。其中前一颗星正式称为 α Ursæ Majoris，即大熊座 α 星。该星座包含多颗恒星，图中只画出了其中七颗最醒目的。北极星又称 Polaris（即勾陈一），是小熊座中最亮的一颗星，因此被称为 α Ursæ Minoris（小熊座 α 星）。英文的 pole（极）一词，在日常用语中意指一根又长又直的木杆，而在天文学和地理学中则沿用了希腊语 πόλος（polos）的含义，指万物环绕转动的枢轴。整片天空看起来就像围绕着北极这个枢轴转动一般。"
     },
     {
+      "num": 4,
       "id": "c01-p049",
-      "en": "¹ This figure is copied from part of sheet 59 of the one-inch Ordnance map of England and Wales, and shows the physical characters of a district in North Wales. The portion of the map here copied is a square measuring two inches along each side, so that the total area represented in Fig. 3 amounts to four square miles.",
-      "zh": "¹ 本图据英格兰与威尔士一英寸比例尺地形测量局地图第 59 幅局部摹绘，展示了北威尔士某一地区的自然地貌特征。所截取的部分是一个边长两英寸的正方形，因此图 3 所表示的总面积为四平方英里。"
+      "anchor_pid": "c01-p047",
+      "en": "This figure is copied from part of sheet 59 of the one-inch Ordnance map of England and Wales, and shows the physical characters of a district in North Wales. The portion of the map here copied is a square measuring two inches along each side, so that the total area represented in Fig. 3 amounts to four square miles.",
+      "zh": "本图据英格兰与威尔士一英寸比例尺地形测量局地图第 59 幅局部摹绘，展示了北威尔士某一地区的自然地貌特征。所截取的部分是一个边长两英寸的正方形，因此图 3 所表示的总面积为四平方英里。"
     }
   ],
   "notes": [
@@ -228,7 +236,7 @@
       "term": "现代视角：半日潮周期",
       "note": "文中将伦敦桥每日两次高潮与两次低潮概称为“每二十四小时”，系导论讲演中的简化表述。因月球公转与地球自转同向，一个太阴日约为 24 小时 50 分钟，故半日潮相邻两次高潮的平均间隔约为 12 小时 25 分钟，高潮时刻逐日推迟约 50 分钟。",
       "anchor_pid": "c01-p004",
-      "anchor_match": "两次",
+      "anchor_match": "十四",
       "num": 2
     },
     {
@@ -270,7 +278,7 @@
       "term": "泰晤士河流域面积",
       "note": "现代视角：赫胥黎所引 6,160 平方英里（约 15,954 平方公里）与现代包含河口及相关支流在内的广义泰晤士河流域区范围大致相当；按英格兰陆地面积约 13.03 万平方公里（约 5.03 万平方英里）计，该数值约占英格兰总面积的八分之一（约 12.2%），略低于原文“超过七分之一”的估算。",
       "anchor_pid": "c01-p057",
-      "anchor_match": "面积",
+      "anchor_match": "格兰",
       "num": 8
     },
     {

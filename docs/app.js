@@ -179,18 +179,12 @@ async function loadChapter(num) {
     }
   });
 
-  // Track original footnote sequence in text (*, ¹, ², ³, †)
-  let fnCursor = 0;
   function formatZhWithAnchors(pid, rawZh) {
     let htmlStr = escapeHtml(rawZh);
-    // 1. Turn original footnote superscripts (¹, ², ³, ⁴, *, †) into clickable fn-ref badges
-    if (fnList.length) {
-      htmlStr = htmlStr.replace(/([¹²³⁴⁵⁶⁷⁸⁹†‡]|\*(?=[（\(，。；、\s]|$))/g, (sym) => {
-        const idx = Math.min(fnCursor, fnList.length - 1);
-        fnCursor += 1;
-        return `<sup class="fn-ref" data-note-target="fn-${idx}" title="查看原著脚注">${sym}</sup>`;
-      });
-    }
+    // 1. Replace exact {{FN:N}} tokens with clickable sequential [原N] badges
+    htmlStr = htmlStr.replace(/\{\{FN:(\d+)\}\}/g, (_, n) => {
+      return `<sup class="fn-ref" data-note-target="fn-${n}" title="查看原著脚注 ${n}">原${n}</sup>`;
+    });
     // 2. Inject clickable [注N] badges for bound modern/historical notes
     const bound = notesByPid[pid] || [];
     for (const b of bound) {
@@ -208,10 +202,11 @@ async function loadChapter(num) {
   const parasHtml = data.paragraphs
     .map((p) => {
       if (p.kind === "caption" && p.fig) {
+        const cleanCapAlt = p.zh.replace(/\{\{FN:\d+\}\}/g, "");
         return `<figure class="inline-fig" id="${p.id}">
-          <img src="${p.fig}" alt="${escapeHtml(p.zh)}" data-fig-src="${p.fig}" data-fig-zh="${escapeHtml(p.zh)}" data-fig-en="${escapeHtml(p.en)}" loading="lazy" />
+          <img src="${p.fig}" alt="${escapeHtml(cleanCapAlt)}" data-fig-src="${p.fig}" data-fig-zh="${escapeHtml(cleanCapAlt)}" data-fig-en="${escapeHtml(p.en)}" loading="lazy" />
           <figcaption>
-            <span class="para-zh">${escapeHtml(p.zh)}</span>
+            <span class="para-zh">${formatZhWithAnchors(p.id, p.zh)}</span>
             <span class="para-en">${escapeHtml(p.en)}</span>
           </figcaption>
         </figure>`;
@@ -232,12 +227,13 @@ async function loadChapter(num) {
     railParts.push(`<div class="rail-group orig-fn">
       <div class="rail-group-title">原著脚注（T·H·赫胥黎原注 · ${fnList.length}）</div>
       ${fnList
-        .map(
-          (f, idx) => `<div class="rail-item" id="fn-${idx}" data-back-pid="">
-            <div class="para-zh" style="text-indent:0;font-size:0.84rem;line-height:1.68">${escapeHtml(f.zh)}</div>
-            <div class="para-en" style="font-size:0.82rem;line-height:1.58">${escapeHtml(f.en)}</div>
-          </div>`
-        )
+        .map((f, idx) => {
+          const fnId = f.num || idx + 1;
+          return `<div class="rail-item" id="fn-${fnId}" data-back-pid="${escapeHtml(f.anchor_pid || "")}">
+            <div class="para-zh" style="text-indent:0;font-size:0.84rem;line-height:1.68"><strong>[原${fnId}]</strong> ${escapeHtml(f.zh)}</div>
+            <div class="para-en" style="font-size:0.82rem;line-height:1.58"><strong>[${fnId}]</strong> ${escapeHtml(f.en)}</div>
+          </div>`;
+        })
         .join("")}
     </div>`);
   }

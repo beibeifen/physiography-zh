@@ -56,7 +56,7 @@ But this is not all. The rocks have not only been uplifted, but in many cases ha
 
 isolated tracts separated by intervening patches of bare chalk. In the Isle of Wight, the beds have been so greatly disturbed that the chalk strata stand almost on end, as is well shown by the bands of black flints which run in almost vertical lines. Incidentally it may be remarked that when strata lie in this shape ◡ they are said to form a synclinal,¹ and when in this form ◠ an anticlinal.² The strata in the south-eastern part of England have been but little disturbed; but, among the old rocks of Wales and other parts of western Britain, it is not uncommon to find the beds thrown into a succession of sharp anticlinals and synclinals.
 
-一块块孤立的地带，中间隔着一片片裸露的白垩岩。在怀特岛，岩层所受的扰动极为剧烈，白垩层几乎直立了起来——从那些近乎垂直延伸的黑色燧石带中便能看得分明。顺便可以一提，当岩层呈 ◡ 形（下凹）排列时，称为「向斜」¹；当呈 ◠ 形（上拱）排列时，则称为「背斜」²。英格兰东南部的地层所受扰动甚微；但在威尔士及不列颠西部其他地区的古老岩石中，却不难见到岩层被挤压成一连串陡峻的背斜与向斜。
+一块块孤立的地带，中间隔着一片片裸露的白垩岩。在怀特岛，岩层所受的扰动极为剧烈，白垩层几乎直立了起来——从那些近乎垂直延伸的黑色燧石带中便能看得分明。顺便可以一提，当岩层呈 ◡ 形（下凹）排列时，称为「向斜」[原1]；当呈 ◠ 形（上拱）排列时，则称为「背斜」²。英格兰东南部的地层所受扰动甚微；但在威尔士及不列颠西部其他地区的古老岩石中，却不难见到岩层被挤压成一连串陡峻的背斜与向斜。
 
 During the disturbances to which strata have been subjected since their original deposition, it has frequently happened that the rocks have been broken and dislocated, as represented in Fig. 10, p. 30; where the series of beds, on one side of the fracture or fault, have been thrown down to a much lower level than that occupied by the strata on the opposite side. Even in an area so little disturbed as the London basin, such dislocations of the strata may be detected; and, indeed, a considerable fault runs along part of the valley of the Thames below London, and throws down the beds on the north to the extent of 100 feet, or even more. Before leaving this subject, it may be well to mention that contortion and dislocation of strata may be due to squeezing at the sides, and not to the direct operation of forces acting immediately from below.
 
@@ -69,8 +69,8 @@ From what has been said in this chapter, it will be seen that deposits, formed o
 
 ## 原著脚注
 
-- ¹ 向斜（synclinal）源自希腊语 σύν（sun，意为“共同、相向”）与 κλίνω（klino，意为“倾斜”）。² 背斜（anticlinal）源自 ἀντί（anti，意为“相对、相反”）与 κλίνω。  
-  *¹ Synclinal, from σύν, sun, with; and κλίνω, klino, to slope. ² Anticlinal, from ἀντί, anti, against; and κλίνω.*
+- **[原1]** 向斜（synclinal）源自希腊语 σύν（sun，意为“共同、相向”）与 κλίνω（klino，意为“倾斜”）。² 背斜（anticlinal）源自 ἀντί（anti，意为“相对、相反”）与 κλίνω。  
+  *Synclinal, from σύν, sun, with; and κλίνω, klino, to slope. ² Anticlinal, from ἀντί, anti, against; and κλίνω.*
 
 ## 历史地名与现代视角译注
 

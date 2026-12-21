@@ -3,7 +3,7 @@
   "en_title": "Slow Movements of the Land",
   "zh_title": "陆地的缓慢升降",
   "paragraph_count": 15,
-  "zh_chars": 5132,
+  "zh_chars": 5131,
   "paragraphs": [
     {
       "id": "c13-p001",
@@ -85,7 +85,7 @@
       "id": "c13-p037",
       "kind": "p",
       "en": "isolated tracts separated by intervening patches of bare chalk. In the Isle of Wight, the beds have been so greatly disturbed that the chalk strata stand almost on end, as is well shown by the bands of black flints which run in almost vertical lines. Incidentally it may be remarked that when strata lie in this shape ◡ they are said to form a synclinal,¹ and when in this form ◠ an anticlinal.² The strata in the south-eastern part of England have been but little disturbed; but, among the old rocks of Wales and other parts of western Britain, it is not uncommon to find the beds thrown into a succession of sharp anticlinals and synclinals.",
-      "zh": "一块块孤立的地带，中间隔着一片片裸露的白垩岩。在怀特岛，岩层所受的扰动极为剧烈，白垩层几乎直立了起来——从那些近乎垂直延伸的黑色燧石带中便能看得分明。顺便可以一提，当岩层呈 ◡ 形（下凹）排列时，称为「向斜」¹；当呈 ◠ 形（上拱）排列时，则称为「背斜」²。英格兰东南部的地层所受扰动甚微；但在威尔士及不列颠西部其他地区的古老岩石中，却不难见到岩层被挤压成一连串陡峻的背斜与向斜。"
+      "zh": "一块块孤立的地带，中间隔着一片片裸露的白垩岩。在怀特岛，岩层所受的扰动极为剧烈，白垩层几乎直立了起来——从那些近乎垂直延伸的黑色燧石带中便能看得分明。顺便可以一提，当岩层呈 ◡ 形（下凹）排列时，称为「向斜」{{FN:1}}；当呈 ◠ 形（上拱）排列时，则称为「背斜」²。英格兰东南部的地层所受扰动甚微；但在威尔士及不列颠西部其他地区的古老岩石中，却不难见到岩层被挤压成一连串陡峻的背斜与向斜。"
     },
     {
       "id": "c13-p042",
@@ -102,9 +102,11 @@
   ],
   "footnotes": [
     {
+      "num": 1,
       "id": "c13-p038",
-      "en": "¹ Synclinal, from σύν, sun, with; and κλίνω, klino, to slope. ² Anticlinal, from ἀντί, anti, against; and κλίνω.",
-      "zh": "¹ 向斜（synclinal）源自希腊语 σύν（sun，意为“共同、相向”）与 κλίνω（klino，意为“倾斜”）。² 背斜（anticlinal）源自 ἀντί（anti，意为“相对、相反”）与 κλίνω。"
+      "anchor_pid": "c13-p037",
+      "en": "Synclinal, from σύν, sun, with; and κλίνω, klino, to slope. ² Anticlinal, from ἀντί, anti, against; and κλίνω.",
+      "zh": "向斜（synclinal）源自希腊语 σύν（sun，意为“共同、相向”）与 κλίνω（klino，意为“倾斜”）。² 背斜（anticlinal）源自 ἀντί（anti，意为“相对、相反”）与 κλίνω。"
     }
   ],
   "notes": [

@@ -4,7 +4,7 @@
 
 The operations of the reef-building coral polypes, described in the last chapter, are carried out on a gigantic scale. The Australian barrier-reef, alone, spreads a constantly increasing deposit of coral limestone over an area larger than that of Scotland;¹ while the totality of the surface, over which coral reefs are spread in the Pacific ocean, exceeds that of Asia. Moreover, reefs and atolls are conspicuous objects, forcing themselves on the attention of the traveller by their beauty and their singularity, and awakening that of the navigator by the dangers which they create. But the conversion of the contents of the ocean into solid rock is constantly taking place, over a still greater area, and probably as rapidly, by agents which are inconspicuous, and, indeed, for the most part, invisible; not only by reason of their minuteness, but because the results of their work accumulate, not in shallow waters, but at the bottom of the deep sea. Out of sight, they would be also out of mind, if various circumstances had not, of late years, led to the careful exploration of the depths of the ocean.
 
-上一章所述造礁珊瑚虫的作用，规模可谓宏大。单是澳大利亚大堡礁，就在比苏格兰还辽阔的海域上铺开了一层不断增厚的珊瑚灰岩沉积；¹ 而整个太平洋上珊瑚礁分布区的总面积，更是超过了亚洲。况且，珊瑚礁与环礁都是显眼之物，既以其瑰丽奇特之姿闯入旅行者的眼帘，又因暗藏凶险而警醒航海者。然而，在更为广袤的海域里，还有另一些毫不显眼、甚至多半肉眼难见的营力，正以恐怕同样迅捷的速度，不断将海水中的物质转化为坚硬岩石。它们之所以不为人知，不仅因为身形微细，更因为其工作成果并非堆积在浅水之中，而是沉淀在深海之底。眼不见，心亦不念；若非近年来种种机缘促使人们细致探测大洋深处，这些营力原本也就会被人置之脑后。
+上一章所述造礁珊瑚虫的作用，规模可谓宏大。单是澳大利亚大堡礁，就在比苏格兰还辽阔的海域上铺开了一层不断增厚的珊瑚灰岩沉积；[原1] 而整个太平洋上珊瑚礁分布区的总面积，更是超过了亚洲。况且，珊瑚礁与环礁都是显眼之物，既以其瑰丽奇特之姿闯入旅行者的眼帘，又因暗藏凶险而警醒航海者。然而，在更为广袤的海域里，还有另一些毫不显眼、甚至多半肉眼难见的营力，正以恐怕同样迅捷的速度，不断将海水中的物质转化为坚硬岩石。它们之所以不为人知，不仅因为身形微细，更因为其工作成果并非堆积在浅水之中，而是沉淀在深海之底。眼不见，心亦不念；若非近年来种种机缘促使人们细致探测大洋深处，这些营力原本也就会被人置之脑后。
 
 CH. XVI.] FORAMINIFERAL LAND. 261 Almost everything that is known about the deep-sea bottom and its inhabitants has been learnt within the last quarter of a century. When it was first proposed to bring the Old World into relation with the New, by means of a telegraph-cable, it became necessary to make a careful survey of that portion of the sea-bed on which the cable was to rest. The bed of the North Atlantic was first examined, in detail, in 1853, by Lieutenant Berryman, in the United States brig Dolphin; and, in 1857, it was thoroughly surveyed, between Ireland and Newfoundland, by Captain Dayman in H.M.S. Cyclops. During these surveys, numerous samples of the sea-bottom were procured; and those which were brought up by the American survey were submitted to Ehrenberg and Bailey, while those from the English survey were examined by myself. In subsequent years, the exploration of the sea-bottom has been actively carried on in various parts of the world; and the valuable series of observations made during the expedition of H.M.S. Challenger has given us exact information of its nature, at a series of stations, in all the great oceans.
 
@@ -16,7 +16,7 @@ In the ordinary method of sounding, or ascertaining the depth of the sea, a lead
 
 Without referring to the various modifications of sounding apparatus which have been employed by successive deep-sea expeditions,¹ it will be sufficient to describe the sounding machine which was very largely used, during the recent voyage of the Challenger. This is represented in Fig. 76, and a section is given in Fig. 77. The apparatus is a modification of one which had been used by Captain Shortland in H.M.S. Hydra, whence it is sometimes called the "Hydra Machine;" its present form, however, is due to Lieutenant Baillie.
 
-历次深海考察曾使用过各式改良测深装置，此处无须一一列举，¹ 只需介绍“挑战者”号近期航行中广泛采用的那台测深机即可。该装置外形见图 76，剖面见图 77。它是由肖特兰舰长在英国皇家海军“九头蛇”号（H.M.S. Hydra）上用过的装置改进而来，因此有时也叫作“九头蛇”机；不过，如今这种形制则归功于贝利上尉（Lieutenant Baillie）。
+历次深海考察曾使用过各式改良测深装置，此处无须一一列举，[原2] 只需介绍“挑战者”号近期航行中广泛采用的那台测深机即可。该装置外形见图 76，剖面见图 77。它是由肖特兰舰长在英国皇家海军“九头蛇”号（H.M.S. Hydra）上用过的装置改进而来，因此有时也叫作“九头蛇”机；不过，如今这种形制则归功于贝利上尉（Lieutenant Baillie）。
 
 This apparatus consists of a metal tube a, mostly of iron, five and-a-half feet in length, and two and-a-half inches in diameter. Its upper end is furnished with a brass cylinder, b, in which a heavy piece of iron works up and down, like a piston in a cylinder. At c, this iron is furnished with a shoulder, which carries the iron-wire sling to which the sinking-weights are attached. These sinkers, d, are made of iron, cast in the form of cylinders, each with a central hole; they are provided with teeth and notches, so as to fit one Fig.
 
@@ -36,7 +36,7 @@ into another; and thus several may be fitted together, forming a compact mass pe
 
 The careful soundings made during these surveys revealed the remarkable configuration of the Atlantic sea-bed. This is shown in Fig. 78, which shows the contour of the floor of the sea between Valentia Island off Ireland, and St. John's in Newfoundland. It will be seen that there is a gradual downward slope from the Irish coast, for a distance of about 200 miles; then there is a more rapid descent,¹ leading to a vast undulating plain which stretches across the ocean, until it reaches a distance of about 300 miles from Newfoundland, and from thence it gradually ascends towards the American coast. This great submarine plain, which has been called the "telegraph plateau," has a width of more than 1000 miles, and an average depth of more than 1000 fathoms. It is almost uniformly covered with a wide-spread deposit of fine creamy or greyish mud, generally called "ooze." When this mud is dried, it hardens into a grey friable substance, which may be used for writing on a board, as chalk is used. Moreover, when any acid is poured upon the mud, the greater part of it dissolves with effervescence, just as a piece of chalk would do; and it can readily be ascertained that the ooze, like chalk, consists mainly of carbonate of lime.
 
-这些勘测中细致的测深工作，揭示了大西洋海床令人瞩目的地形轮廓。图 78 展示了爱尔兰近海的瓦伦西亚岛与纽芬兰圣约翰斯之间的海底剖面。可以看出，自爱尔兰海岸向外约 200 英里内，海床缓缓下倾；随后坡度转陡，¹ 由此降入一片横跨大洋、广袤而起伏平缓的平原，一直延伸至距纽芬兰约 300 英里处，此后又逐渐向美洲海岸缓升。这片辽阔的海底平原，便是人们所称的“电报海台”，宽度超过 1,000 英里，平均深度逾 1,000 浔（约合 1,829 米）。海台表面几乎均匀地覆盖着一层分布极广的细腻乳白色或浅灰色淤泥，通常称为“软泥”（ooze）。这种淤泥干燥后会硬化成一种灰色的易碎物质，像白垩一样能在黑板上写字。不仅如此，若将任何酸倒在这种淤泥上，它的大部分便会起泡溶解，正如白垩一般；由此不难断定，这种软泥和白垩一样，主要由碳酸钙构成。
+这些勘测中细致的测深工作，揭示了大西洋海床令人瞩目的地形轮廓。图 78 展示了爱尔兰近海的瓦伦西亚岛与纽芬兰圣约翰斯之间的海底剖面。可以看出，自爱尔兰海岸向外约 200 英里内，海床缓缓下倾；随后坡度转陡，[原3] 由此降入一片横跨大洋、广袤而起伏平缓的平原，一直延伸至距纽芬兰约 300 英里处，此后又逐渐向美洲海岸缓升。这片辽阔的海底平原，便是人们所称的“电报海台”，宽度超过 1,000 英里，平均深度逾 1,000 浔（约合 1,829 米）。海台表面几乎均匀地覆盖着一层分布极广的细腻乳白色或浅灰色淤泥，通常称为“软泥”（ooze）。这种淤泥干燥后会硬化成一种灰色的易碎物质，像白垩一样能在黑板上写字。不仅如此，若将任何酸倒在这种淤泥上，它的大部分便会起泡溶解，正如白垩一般；由此不难断定，这种软泥和白垩一样，主要由碳酸钙构成。
 
 ![图 79：A. 泡抱球虫（Globigerina bulloides, D'Orb.）；B. 普生圆球虫（Orbulina universa, D'Orb.）；C. 颗石球；D. 颗石，侧面观与四分之三侧面观（据海克尔绘，放大倍率高得多）。](../docs/images/figures/fig-079.jpg)
 
@@ -111,12 +111,12 @@ It would, in fact, be a highly "fossiliferous" limestone with more or less silex
 
 ## 原著脚注
 
-- ¹ 这道堡礁的面积估计为 33,000 平方英里；苏格兰面积为 31,324 平方英里。  
-  *¹ The area of the barrier-reef is estimated to be 33,000 square miles; that of Scotland is 31,324 square miles.*
-- ¹ 关于这些仪器的说明与插图，可参阅 C·怀维尔·汤姆森爵士（Sir C. Wyville Thomson）所著《深海》（The Depths of the Sea）。该测深装置实物在南肯辛顿博物馆有陈列。  
-  *¹ Descriptions and figures of these instruments will be found in The Depths of the Sea, by Sir C. Wyville Thomson. The sounding apparatus itself may be seen in the Museum at South Kensington.*
-- ¹ 在示意图中，这段下降看似悬崖峭壁，但这其实是垂直比例尺被夸大所造成的错觉。若像图 78 的 D 那样按真实比例绘制，便能看出这段斜坡的坡度不过 1 比 25，相当于一座坡度适中的小山。单就坡度而言，赶一辆四轮马车沿海底从爱尔兰一路驶向纽芬兰，也毫不费力。  
-  *¹ In the diagram this descent looks like a steep cliff. But this is a deception arising from the exaggeration of the vertical height. Drawn to a true scale as in D, Fig. 78, the inclination of the slope is seen to be not more than 1 in 25, or that of a hill of moderate steepness. If it were a mere question of gradients, a waggon could be driven along the sea-bottom from Ireland to Newfoundland without any difficulty.*
+- **[原1]** 这道堡礁的面积估计为 33,000 平方英里；苏格兰面积为 31,324 平方英里。  
+  *The area of the barrier-reef is estimated to be 33,000 square miles; that of Scotland is 31,324 square miles.*
+- **[原2]** 关于这些仪器的说明与插图，可参阅 C·怀维尔·汤姆森爵士（Sir C. Wyville Thomson）所著《深海》（The Depths of the Sea）。该测深装置实物在南肯辛顿博物馆有陈列。  
+  *Descriptions and figures of these instruments will be found in The Depths of the Sea, by Sir C. Wyville Thomson. The sounding apparatus itself may be seen in the Museum at South Kensington.*
+- **[原3]** 在示意图中，这段下降看似悬崖峭壁，但这其实是垂直比例尺被夸大所造成的错觉。若像图 78 的 D 那样按真实比例绘制，便能看出这段斜坡的坡度不过 1 比 25，相当于一座坡度适中的小山。单就坡度而言，赶一辆四轮马车沿海底从爱尔兰一路驶向纽芬兰，也毫不费力。  
+  *In the diagram this descent looks like a steep cliff. But this is a deception arising from the exaggeration of the vertical height. Drawn to a true scale as in D, Fig. 78, the inclination of the slope is seen to be not more than 1 in 25, or that of a hill of moderate steepness. If it were a mere question of gradients, a waggon could be driven along the sea-bottom from Ireland to Newfoundland without any difficulty.*
 
 ## 历史地名与现代视角译注
 

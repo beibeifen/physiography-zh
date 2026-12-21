@@ -8,7 +8,7 @@ The disquisitions contained in the preceding chapters have been devoted to the d
 
 Passing from river-basin to river-basin, the observer would find bolder reliefs than he has met with in the Thames valley, in the almost mountainous hills of Wales, Cumberland, and Scotland; the strata would often possess a different composition, and would contain organic remains of other kinds; and the rainfall and other climatal conditions would, sometimes, differ widely from those of the Thames basin; but there would be nothing new in the general truths exemplified by the study of these additional facts.
 
-从一个流域走向另一个流域，观察者会在威尔士、坎伯兰和苏格兰那些几乎堪比高山的丘陵间，看到比泰晤士河谷更为雄峻的地势起伏；那里的地层往往成分迥异，所含的生物遗存也属于另一些种类；降雨量及其他气候条件，有时更会大不同于泰晤士河流域；然而，研究这些新增事实所能印证的普遍真理，却并无任何新的内容。
+从一个流域走向另一个流域，观察者会在威尔士、坎伯兰和苏格兰那些几乎堪比高山的丘陵间，看到比泰晤士河谷更为雄峻的地势起伏；那里的地层往往成分迥异，所含的生物遗存也属于另一些种类；降雨量及其他气候条件，有时更会大不同于[原1]泰晤士河流域；然而，研究这些新增事实所能印证的普遍真理，却并无任何新的内容。
 
 Whatever direction the journey of the traveller from London might take, he would, sooner or later, reach seawater, which, whatever its local name, is really a dependence of the Atlantic Ocean; and he would, thereby, convince himself that the land of Great Britain constitutes what geographers term an island. Indeed, it is an island of no great magnitude; for there is no point of its surface from which the sea coast may not be reached, by three days' good walking.
 
@@ -128,7 +128,7 @@ nent is very abrupt, while the eastern side is carried gradually down to great p
 
 It has been pointed out by Professor Dana¹ that, in all parts of the world, the highest mountains border the largest oceanic basins. This rule is strikingly illustrated by the relief of the American continent. Thus, the Rocky mountains, which face the vast Pacific ocean, are considerably higher than the Appalachians, or Alleghanies, which are opposite to the much narrower Atlantic.
 
-丹纳教授¹曾指出，世界各地最高的山脉都毗邻面积最大的洋盆。美洲大陆的地势起伏，正鲜明地印证了这一规律。因此，面朝浩瀚太平洋的落基山脉，便比面对狭窄得多的大西洋的阿巴拉契亚山脉（又称阿勒格尼山脉）高出许多。
+丹纳教授[原2]曾指出，世界各地最高的山脉都毗邻面积最大的洋盆。美洲大陆的地势起伏，正鲜明地印证了这一规律。因此，面朝浩瀚太平洋的落基山脉，便比面对狭窄得多的大西洋的阿巴拉契亚山脉（又称阿勒格尼山脉）高出许多。
 
 America presents the grandest illustrations of fresh-water phenomena to be found in any part of the world. Its river-systems are framed on a gigantic scale; the basin of the Amazon, for instance, embracing an area of 1,500,000 square miles (XVII.), and that of the Mississippi about 980,000 (XI.) miles. The drainage of the north-western part of America is remarkable for its connection with a chain of lakes which present a total area of 90,000 square miles (I.) of fresh-water. These are known as lakes Superior, Michigan, Huron, Erie and Ontario; and their waters are ultimately discharged into the Atlantic Ocean by the River St. Lawrence. It is in passing from Lake Erie to Lake Ontario, that the stream is suddenly precipitated to a depth of 162 feet, to form the falls of Niagara. The peculiar chasms through which some of the North American rivers run, are illustrated by the Colorado cañon figured on p. 137.
 
@@ -179,10 +179,10 @@ Again, it may be observed that the land and water are not uniformly distributed,
 
 ## 原著脚注
 
-- ¹ 欲深入了解这些课题的读者，宜研读拉姆齐教授（Ramsay）的《大不列颠自然地质学与地理学》（Physical Geology and Geography of Great Britain）。  
-  *¹ Prof. Ramsay's Physical Geology and Geography of Great Britain should be studied by those who desire further information on these subjects.*
-- ¹ 其《地质学手册》提供了图  
-  *¹ From whose Manual of Geology the contours of the sections in Figs.*
+- **[原1]** 欲深入了解这些课题的读者，宜研读拉姆齐教授（Ramsay）的《大不列颠自然地质学与地理学》（Physical Geology and Geography of Great Britain）。  
+  *Prof. Ramsay's Physical Geology and Geography of Great Britain should be studied by those who desire further information on these subjects.*
+- **[原2]** 其《地质学手册》提供了图  
+  *From whose Manual of Geology the contours of the sections in Figs.*
 
 ## 历史地名与现代视角译注
 

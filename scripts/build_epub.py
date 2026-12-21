@@ -2,6 +2,7 @@
 """Build dual-licensed EPUB 3.0 editions (Chinese-only & Bilingual) with 5 embedded 1892 Coloured Plates."""
 import html
 import json
+import re
 import uuid
 import zipfile
 from datetime import datetime, timezone
@@ -135,25 +136,28 @@ def build_epub(bilingual: bool):
                     )
             for p in ch["paragraphs"]:
                 is_cap = p.get("kind") == "caption"
+                zh_epub = re.sub(r"\{\{FN:(\d+)\}\}", r"[原\1]", p["zh"])
                 if is_cap and p.get("fig"):
                     fname_fig = Path(p["fig"]).name
-                    cap_txt = f"{html.escape(p['zh'])}<br/><em>{html.escape(p['en'])}</em>" if bilingual else html.escape(p["zh"])
+                    cap_txt = f"{html.escape(zh_epub)}<br/><em>{html.escape(p['en'])}</em>" if bilingual else html.escape(zh_epub)
                     parts.append(
-                        f'<figure><img src="images/{fname_fig}" alt="{html.escape(p["zh"])}"/>'
+                        f'<figure><img src="images/{fname_fig}" alt="{html.escape(zh_epub)}"/>'
                         f'<figcaption>{cap_txt}</figcaption></figure>'
                     )
                     continue
                 if bilingual:
                     cls = "caption" if is_cap else "en"
                     parts.append(f'<p class="{cls}">{html.escape(p["en"])}</p>')
-                    parts.append(f'<p class="{"caption" if is_cap else "zh-bi"}">{html.escape(p["zh"])}</p>')
+                    parts.append(f'<p class="{"caption" if is_cap else "zh-bi"}">{html.escape(zh_epub)}</p>')
                 else:
                     cls = ' class="caption"' if is_cap else ""
-                    parts.append(f'<p{cls}>{html.escape(p["zh"])}</p>')
+                    parts.append(f'<p{cls}>{html.escape(zh_epub)}</p>')
             if ch.get("footnotes"):
                 fn_li = "".join(
-                    f"<li>{html.escape(f['zh'])}" + (f"<br/><em>{html.escape(f['en'])}</em>" if bilingual else "") + "</li>"
-                    for f in ch["footnotes"]
+                    f"<li><strong>[原{f.get('num', idx)}]</strong> {html.escape(f['zh'])}"
+                    + (f"<br/><em>[{f.get('num', idx)}] {html.escape(f['en'])}</em>" if bilingual else "")
+                    + "</li>"
+                    for idx, f in enumerate(ch["footnotes"], 1)
                 )
                 parts.append(f'<div class="notes"><h3>原著脚注</h3><ul style="list-style:none;padding-left:0">{fn_li}</ul></div>')
             if ch.get("notes"):

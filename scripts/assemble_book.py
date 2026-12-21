@@ -237,13 +237,34 @@ def assemble_chapter(ch_meta: dict, fig_manifest: dict):
             raw_paras.append(p)
         raw_notes.extend(c.get("notes", []))
 
-    # Pass 1: Separate author footnotes and tag figures (dedup duplicate fig captions in same chapter)
+    # Pass 1: Separate author footnotes (binding each to its preceding paragraph) and tag figures
     body = []
     footnotes = []
     seen_figs = set()
+    fn_symbol_re = re.compile(r"([¹²³⁴⁵⁶⁷⁸⁹†‡]|\*(?=[（\(，。；、\s]|$))")
     for p in raw_paras:
         if is_footnote(p):
-            footnotes.append({"id": p["id"], "en": p["en"], "zh": p["zh"]})
+            fn_num = len(footnotes) + 1
+            clean_fn_zh = re.sub(r"^[¹²³⁴⁵⁶⁷⁸⁹\*†‡§\s]+", "", p["zh"]).strip()
+            clean_fn_en = re.sub(r"^[¹²³⁴⁵⁶⁷⁸⁹\*†‡§\s]+", "", p["en"]).strip()
+            # Look backward up to 6 items in body for an unclaimed footnote symbol
+            bound_pid = body[-1]["id"] if body else ""
+            matched_sym = False
+            for back in reversed(body[-6:]):
+                if fn_symbol_re.search(back["zh"]):
+                    back["zh"] = fn_symbol_re.sub(f"{{{{FN:{fn_num}}}}}", back["zh"], count=1)
+                    bound_pid = back["id"]
+                    matched_sym = True
+                    break
+            if not matched_sym and body:
+                body[-1]["zh"] = body[-1]["zh"] + f"{{{{FN:{fn_num}}}}}"
+            footnotes.append({
+                "num": fn_num,
+                "id": p["id"],
+                "anchor_pid": bound_pid,
+                "en": clean_fn_en,
+                "zh": clean_fn_zh,
+            })
             continue
         fnum = is_caption_para(p)
         if fnum:
@@ -298,10 +319,19 @@ def assemble_chapter(ch_meta: dict, fig_manifest: dict):
         i += 1
 
     paragraphs = merged
-    notes = bind_note_anchors(paragraphs, clean_and_dedup_notes(raw_notes))
-    zh_chars = sum(len(p["zh"]) for p in paragraphs)
+    # Refresh footnote anchor_pid after Pass 3 paragraph merges
+    for f in footnotes:
+        token = f"{{{{FN:{f['num']}}}}}"
+        for p in paragraphs:
+            if token in p["zh"]:
+                f["anchor_pid"] = p["id"]
+                break
 
-    # Write docs/data/chapter-XX.json
+    # Clean {{FN:N}} tokens for plain-text Markdown/EPUB while keeping [原N] in Markdown
+    notes = bind_note_anchors(paragraphs, clean_and_dedup_notes(raw_notes))
+    zh_chars = sum(len(re.sub(r"\{\{FN:\d+\}\}", "", p["zh"])) for p in paragraphs)
+
+    # Write docs/data/chapter-XX.json (keeps {{FN:N}} for exact clickable badge placement in app.js)
     DOCS_DATA_DIR.mkdir(parents=True, exist_ok=True)
     ch_json = {
         "number": num,
@@ -323,22 +353,23 @@ def assemble_chapter(ch_meta: dict, fig_manifest: dict):
     zh_lines = [header]
     bi_lines = [header]
     for p in paragraphs:
+        zh_md = re.sub(r"\{\{FN:(\d+)\}\}", r"[原\1]", p["zh"])
         if p.get("kind") == "caption":
             if p.get("fig"):
-                zh_lines.append(f"![{p['zh']}](../docs/{p['fig']})\n")
-                bi_lines.append(f"![{p['zh']}](../docs/{p['fig']})\n")
-            zh_lines.append(f"> {p['zh']}\n")
-            bi_lines.append(f"> {p['en']}\n>\n> {p['zh']}\n")
+                zh_lines.append(f"![{zh_md}](../docs/{p['fig']})\n")
+                bi_lines.append(f"![{zh_md}](../docs/{p['fig']})\n")
+            zh_lines.append(f"> {zh_md}\n")
+            bi_lines.append(f"> {p['en']}\n>\n> {zh_md}\n")
         else:
-            zh_lines.append(p["zh"] + "\n")
-            bi_lines.append(f"{p['en']}\n\n{p['zh']}\n")
+            zh_lines.append(zh_md + "\n")
+            bi_lines.append(f"{p['en']}\n\n{zh_md}\n")
 
     if footnotes:
         zh_lines.append("\n## 原著脚注\n")
         bi_lines.append("\n## 原著脚注\n")
         for fn_item in footnotes:
-            zh_lines.append(f"- {fn_item['zh']}")
-            bi_lines.append(f"- {fn_item['zh']}  \n  *{fn_item['en']}*")
+            zh_lines.append(f"- **[原{fn_item['num']}]** {fn_item['zh']}")
+            bi_lines.append(f"- **[原{fn_item['num']}]** {fn_item['zh']}  \n  *{fn_item['en']}*")
 
     if notes:
         zh_lines.append("\n## 历史地名与现代视角译注\n")

@@ -3,7 +3,7 @@
   "en_title": "Ice and Its Work",
   "zh_title": "冰川及其作用",
   "paragraph_count": 25,
-  "zh_chars": 6545,
+  "zh_chars": 6542,
   "paragraphs": [
     {
       "id": "c10-p001",
@@ -15,7 +15,7 @@
       "id": "c10-p002",
       "kind": "p",
       "en": "In addition to the mechanical force exerted by water during freezing, there are other ways in which ice assists in the destruction of the land. In a country with a mild climate, like that of Britain, the effects of ice are extremely feeble; yet they are not altogether wanting, even within the basin of the Thames. It has been explained in Chapter IV., that when a body of water is cooled, it shrinks in bulk, like other substances; but it shrinks only when cooled down to a certain temperature. In fact when water is reduced to about 39° Fahr. (4° Cent.)¹ its molecules are packed more closely together than at any other temperature, so that whether you raise or lower the temperature above or below this point, precisely the same effect is produced; the bulk of the liquid is increased. At 39° Fahr., therefore, water is said to have its maximum density. This can easily be observed by repeating an old experiment devised originally by Dr. Hope. Insert two thermometers (Fig. 38), at different levels into a cylinder of water, and chill the water by applying ice around the middle of the vessel. As the water becomes cooled it grows denser, and therefore sinks to the bottom, so that the lower thermometer falls until it reaches 39° Fahr. Further cooling then expands the water, instead of condensing it, and consequently the cold water rises, so that now the upper thermometer, which has meanwhile been almost stationary, begins to fall, and continues falling until, like the lower one, it reaches 39° Fahr. The whole body of water is then at its maximum density, and any further reduction of temperature causes expansion, the cold water becoming specifically lighter and rising to the surface. Gradually, the upper thermometer sinks to the freezing-point, and then a layer of ice begins to form upon the surface. This experiment roughly imitates what occurs in a natural piece of water, such as a lake: the surface freezes, while the bottom-water remains several degrees warmer.",
-      "zh": "除了水在结冰时施加的机械力之外，冰还以其他方式协助破坏陆地。在英国这样气候温和的国度，冰的作用极其微弱，但即便在泰晤士河盆地之内，也并非完全没有它的踪迹。第 4 章已经讲过，当水体冷却时，会像其他物质一样体积收缩，但这种收缩只进行到某一特定温度为止。事实上，当水温降至约 39°F（4°C）¹ 时，水分子比在任何其他温度下排列得都更为紧密；故而，无论你将温度升高到此点之上，还是降低到此点之下，产生的效果都完全相同：液体的体积都会增大。因此，在 39°F 时，水便处于最大密度状态。这一点只要重复一下霍普博士（Dr. Hope）早年设计的那个经典实验，就很容易观察到。将两支温度计一高一低插入一个盛水的圆筒中（图 38），再在容器中部四周敷上冰块来冷却筒中的水。水受冷后密度变大，因而下沉到筒底，于是下方温度计的示数不断下降，直至降至 39°F。此后若继续冷却，水非但不再收缩，反而膨胀起来，于是冷水向上浮升；这样一来，此前几乎静止不动的上方温度计便开始下降，并一直降至与下方温度计相同的 39°F。此时整筒水都处于最大密度状态；温度再有任何降低，都会引起膨胀，使冷水的比重变小而浮向水面。渐渐地，上方温度计降到冰点，水面便开始结出一层冰。这个实验大致模拟了湖泊等天然水域里的情形：水面结起冰层，而底部的水温却仍高出好几度。"
+      "zh": "除了水在结冰时施加的机械力之外，冰还以其他方式协助破坏陆地。在英国这样气候温和的国度，冰的作用极其微弱，但即便在泰晤士河盆地之内，也并非完全没有它的踪迹。第 4 章已经讲过，当水体冷却时，会像其他物质一样体积收缩，但这种收缩只进行到某一特定温度为止。事实上，当水温降至约 39°F（4°C）{{FN:1}} 时，水分子比在任何其他温度下排列得都更为紧密；故而，无论你将温度升高到此点之上，还是降低到此点之下，产生的效果都完全相同：液体的体积都会增大。因此，在 39°F 时，水便处于最大密度状态。这一点只要重复一下霍普博士（Dr. Hope）早年设计的那个经典实验，就很容易观察到。将两支温度计一高一低插入一个盛水的圆筒中（图 38），再在容器中部四周敷上冰块来冷却筒中的水。水受冷后密度变大，因而下沉到筒底，于是下方温度计的示数不断下降，直至降至 39°F。此后若继续冷却，水非但不再收缩，反而膨胀起来，于是冷水向上浮升；这样一来，此前几乎静止不动的上方温度计便开始下降，并一直降至与下方温度计相同的 39°F。此时整筒水都处于最大密度状态；温度再有任何降低，都会引起膨胀，使冷水的比重变小而浮向水面。渐渐地，上方温度计降到冰点，水面便开始结出一层冰。这个实验大致模拟了湖泊等天然水域里的情形：水面结起冰层，而底部的水温却仍高出好几度。"
     },
     {
       "id": "c10-p005",
@@ -53,7 +53,7 @@
       "id": "c10-p012",
       "kind": "p",
       "en": "When a snow-storm occurs in this country, the snow does little or nothing in the way of denudation, beyond what it may effect indirectly, by giving rise to floods when a rapid thaw takes place. In fact, the snow, as snow, protects rather than destroys. But the result is different in a mountainous country, such as that of the Swiss Alps. The greater part of the snow which falls there above the snow-line, as explained in Chapter IV., lies all the year round unmelted; and, therefore, every fall must needs add to the thickness of the heap piled upon the mountain-top. It is true that the snow evaporates, but the evaporation is extremely slow, and is far from equal to the additions constantly received; and, though the heat of the sun during the day, may melt the surface layer, the water thus formed sinks in and becomes frozen in the interior of the mass. Occasionally, the accumulation is relieved by a great mass of snow sliding down the mountain slope, as an avalanche. Usually, however, the pressure of the heaped-up snow gets rid of the surplus by gently squeezing it into the valleys below, where it moves down with extreme slowness. Yet it does not come down as a mass of white opaque snow. It has been shown in an earlier part of this work (p. 64) that snow is white and opaque in consequence of the [¹ Report of the Thames Commissioners, Appendix i. 1866.]",
-      "zh": "每当我国遭遇暴风雪，积雪本身在剥蚀方面几乎毫无作为，顶多在迅速融化引发洪水时，间接地发挥些许作用。事实上，雪就其本身而言，保护的作用还要大于破坏。然而在瑞士阿尔卑斯山这样的多山地区，情形却大不一样。如第 4 章所述，那里降在雪线以上的大部分积雪终年不化；因此，每一场新雪都必然会增加山顶雪堆的厚度。诚然，雪也会蒸发，但蒸发极其缓慢，远不足以抵消不断增加的新雪；尽管白天的阳光热量可能会融化表层积雪，由此形成的水却会向下渗入雪堆内部并重新冻结。偶尔，一大片积雪会化作雪崩沿山坡滑落，以纾解这种堆积。不过在通常情况下，重重积雪产生的压力会缓缓把多余的雪挤入下方的山谷，让它在谷中极为缓慢地向下移动。然而，它下行时却不再是一团洁白而不透明的雪了。本书前文（第 64 页）已经指出，雪之所以洁白而不透明，是因为【注 ¹：《泰晤士河委员会报告》，附录一，1866 年。】"
+      "zh": "每当我国遭遇暴风雪，积雪本身在剥蚀方面几乎毫无作为，顶多在迅速融化引发洪水时，间接地发挥些许作用。事实上，雪就其本身而言，保护的作用还要大于破坏。然而在瑞士阿尔卑斯山这样的多山地区，情形却大不一样。如第 4 章所述，那里降在雪线以上的大部分积雪终年不化；因此，每一场新雪都必然会增加山顶雪堆的厚度。诚然，雪也会蒸发，但蒸发极其缓慢，远不足以抵消不断增加的新雪；尽管白天的阳光热量可能会融化表层积雪，由此形成的水却会向下渗入雪堆内部并重新冻结。偶尔，一大片积雪会化作雪崩沿山坡滑落，以纾解这种堆积。不过在通常情况下，重重积雪产生的压力会缓缓把多余的雪挤入下方的山谷，让它在谷中极为缓慢地向下移动。然而，它下行时却不再是一团洁白而不透明的雪了。本书前文（第 64 页）已经指出，雪之所以洁白而不透明，是因为【注 {{FN:2}}：《泰晤士河委员会报告》，附录一，1866 年。】"
     },
     {
       "id": "c10-p013",
@@ -93,7 +93,7 @@
       "id": "c10-p024",
       "kind": "p",
       "en": "This sluggish motion of a glacier, and the way in which it accommodates itself to all the inequalities of the surface over which it travels, long ago gave rise to the supposition that ice is a plastic or viscous substance, something like dough or even treacle, so that it can sink into a depression, or ride over a ridge, without losing its continuity. Yet, as a matter of fact, ice is so brittle that if you pull, or try to bend, it, it will snap, without stretching to any appreciable extent. How, then, can the apparent plasticity be reconciled with the undoubted brittleness? Prof. Tyndall * has shown the way out of this difficulty.",
-      "zh": "冰川这种迟缓的运动，以及它能贴合所经地表一切凹凸起伏的特性，很早就使人产生了一种假说：冰是一种具有可塑性或黏滞性的物质，有点像面团，甚至像糖浆，因此既能沉入洼地，又能越过山脊，而不致失去连续性。然而事实上，冰质地极脆，只要稍加拉扯或试图折弯，便会应声而断，几乎察觉不到任何伸长。那么，这种表观上的可塑性，又该如何与它毋庸置疑的脆性相调和呢？丁达尔（Tyndall）教授 * 指出了走出这一困境的门径。"
+      "zh": "冰川这种迟缓的运动，以及它能贴合所经地表一切凹凸起伏的特性，很早就使人产生了一种假说：冰是一种具有可塑性或黏滞性的物质，有点像面团，甚至像糖浆，因此既能沉入洼地，又能越过山脊，而不致失去连续性。然而事实上，冰质地极脆，只要稍加拉扯或试图折弯，便会应声而断，几乎察觉不到任何伸长。那么，这种表观上的可塑性，又该如何与它毋庸置疑的脆性相调和呢？丁达尔（Tyndall）教授 {{FN:3}} 指出了走出这一困境的门径。"
     },
     {
       "id": "c10-p025",
@@ -168,34 +168,40 @@
   ],
   "footnotes": [
     {
+      "num": 1,
       "id": "c10-p003",
-      "en": "¹ The thermometer commonly used in this country is graduated according to a plan introduced by Daniel Gabriel Fahrenheit, a native of Dantzic, who settled at Amsterdam in the beginning of the last century, and became famous as a thermometer maker. In Fahrenheit's instrument the distance between the freezing and boiling points of water is divided into 180 equal parts, or degrees, and the zero or starting-point of the scale is arbitrarily placed 32 degrees below this freezing point. On the Continent another scale is commonly used, known as the centigrade scale, since the distance between the freezing and boiling points of water is divided into one hundred degrees. The centigrade scale is now frequently used in scientific investigations in this country. As a given temperature is indicated by different numbers on the two scales, they are distinguished by addition of \"Fahr.\" and \"Cent.\" to the readings or simply by the initials F. and C.",
-      "zh": "¹ 我国日常使用的温度计，采用的是丹尼尔·加布里埃尔·华伦海特（Daniel Gabriel Fahrenheit）提出的分度法。他生于但泽，上个世纪初定居阿姆斯特丹，以制造温度计而闻名。在华伦海特的温度计中，水的冰点与沸点之间的间隔被分成 180 等份（即 180 度），而零点（刻度起点）则人为设定在冰点以下 32 度处。在欧洲大陆，人们普遍采用另一种温标，称为百分温标（即摄氏温标），因为它将水的冰点与沸点之间的间隔划分为 100 度。如今我国的科学研究中也常使用百分温标。由于同一温度在两种温标上以不同的数字表示，人们便在读数后加上“Fahr.”与“Cent.”，或仅用首字母 F 与 C 加以区分。"
+      "anchor_pid": "c10-p002",
+      "en": "The thermometer commonly used in this country is graduated according to a plan introduced by Daniel Gabriel Fahrenheit, a native of Dantzic, who settled at Amsterdam in the beginning of the last century, and became famous as a thermometer maker. In Fahrenheit's instrument the distance between the freezing and boiling points of water is divided into 180 equal parts, or degrees, and the zero or starting-point of the scale is arbitrarily placed 32 degrees below this freezing point. On the Continent another scale is commonly used, known as the centigrade scale, since the distance between the freezing and boiling points of water is divided into one hundred degrees. The centigrade scale is now frequently used in scientific investigations in this country. As a given temperature is indicated by different numbers on the two scales, they are distinguished by addition of \"Fahr.\" and \"Cent.\" to the readings or simply by the initials F. and C.",
+      "zh": "我国日常使用的温度计，采用的是丹尼尔·加布里埃尔·华伦海特（Daniel Gabriel Fahrenheit）提出的分度法。他生于但泽，上个世纪初定居阿姆斯特丹，以制造温度计而闻名。在华伦海特的温度计中，水的冰点与沸点之间的间隔被分成 180 等份（即 180 度），而零点（刻度起点）则人为设定在冰点以下 32 度处。在欧洲大陆，人们普遍采用另一种温标，称为百分温标（即摄氏温标），因为它将水的冰点与沸点之间的间隔划分为 100 度。如今我国的科学研究中也常使用百分温标。由于同一温度在两种温标上以不同的数字表示，人们便在读数后加上“Fahr.”与“Cent.”，或仅用首字母 F 与 C 加以区分。"
     },
     {
+      "num": 2,
       "id": "c10-p017",
-      "en": "¹ From Agassiz's Études sur les Glaciers. Neuchâtel, 1840.",
-      "zh": "¹ 引自阿加西（Agassiz）《冰川研究》（Études sur les Glaciers），纳沙泰尔（Neuchâtel），1840 年。"
+      "anchor_pid": "c10-p012",
+      "en": "From Agassiz's Études sur les Glaciers. Neuchâtel, 1840.",
+      "zh": "引自阿加西（Agassiz）《冰川研究》（Études sur les Glaciers），纳沙泰尔（Neuchâtel），1840 年。"
     },
     {
+      "num": 3,
       "id": "c10-p026",
-      "en": "* See The Glaciers of the Alps, by John Tyndall, F.R.S. 1860.",
-      "zh": "* 参阅英国皇家学会会员约翰·丁达尔（John Tyndall, F.R.S.）所著《阿尔卑斯山的冰川》（The Glaciers of the Alps），1860 年。"
+      "anchor_pid": "c10-p024",
+      "en": "See The Glaciers of the Alps, by John Tyndall, F.R.S. 1860.",
+      "zh": "参阅英国皇家学会会员约翰·丁达尔（John Tyndall, F.R.S.）所著《阿尔卑斯山的冰川》（The Glaciers of the Alps），1860 年。"
     }
   ],
   "notes": [
     {
-      "term": "底冰成因（现代视角）",
-      "note": "现代视角：液态水对红外辐射吸收极强，河底石块并不会像文中所述那样因“自由辐射”而显著降温。现代水文学认为，底冰主要由湍流混合使整股水流轻微过冷后析出的微小水内冰晶（冰花）附着并冻结于河床石块与水草上形成。",
+      "term": "磅（pound）",
+      "note": "英制重量单位，1 磅 ≈ 0.454 千克；克拉特巴克所见“八磅”石块约合 3.63 千克。",
       "anchor_pid": "c10-p010",
       "anchor_match": "石块",
       "num": 1
     },
     {
-      "term": "磅（pound）",
-      "note": "英制重量单位，1 磅 ≈ 0.454 千克；克拉特巴克所见“八磅”石块约合 3.63 千克。",
+      "term": "底冰成因（现代视角）",
+      "note": "现代视角：液态水对红外辐射吸收极强，河底石块并不会像文中所述那样因“自由辐射”而显著降温。现代水文学认为，底冰主要由湍流混合使整股水流轻微过冷后析出的微小水内冰晶（冰花）附着并冻结于河床石块与水草上形成。",
       "anchor_pid": "c10-p010",
-      "anchor_match": "克拉",
+      "anchor_match": "石块",
       "num": 2
     },
     {

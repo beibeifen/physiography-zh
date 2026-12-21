@@ -8,7 +8,7 @@ Reference has frequently been made, in the course of the foregoing chapters, to 
 
 When the sun is shining in its full splendour, it is much too dazzling an object to be looked at with the unprotected eye. Viewed, however, through a misty atmosphere, or through a dark-coloured glass, it presents the appearance of a luminous disc, which is usually perfectly circular in shape and homogeneous over its entire surface.¹ The size of this bright disc does not, however, remain precisely the same throughout the year. It was explained in the last chapter (p. 354) that, in consequence of the shape of the earth's orbit, we are not always separated from the sun by the same distance; being, in fact, much nearer in December than in July. This difference of distance causes a corresponding difference of apparent magnitude in the solar disc. The apparent size of an object, as every one knows, varies according to the distance at which it is viewed, so that a halfpenny, held at arm's length, may actually seem larger than the entire sun.
 
-太阳光芒全盛之时，耀眼夺目，肉眼若无遮护，绝不可直视。然而，若透过薄雾弥漫的大气，或透过深色玻璃望去，它便呈现为一个发光的圆盘，形状通常浑圆，整个盘面均匀一致。¹ 不过，这个明亮日面的大小并非终年分毫不差。上一章已经说明（第 354 页），由于地球轨道的形状，我们与太阳之间的距离并非始终相同；事实上，十二月离太阳要比七月近得多。这种距离的差异，使得日面的视大小也随之发生相应的变化。人人都知道，物体的视大小会随观察距离而改变，因此，伸直手臂举起一枚半便士硬币，它看上去甚至可能比整个太阳还要大。
+太阳光芒全盛之时，耀眼夺目，肉眼若无遮护，绝不可直视。然而，若透过薄雾弥漫的大气，或透过深色玻璃望去，它便呈现为一个发光的圆盘，形状通常浑圆，整个盘面均匀一致。[原1] 不过，这个明亮日面的大小并非终年分毫不差。上一章已经说明（第 354 页），由于地球轨道的形状，我们与太阳之间的距离并非始终相同；事实上，十二月离太阳要比七月近得多。这种距离的差异，使得日面的视大小也随之发生相应的变化。人人都知道，物体的视大小会随观察距离而改变，因此，伸直手臂举起一枚半便士硬币，它看上去甚至可能比整个太阳还要大。
 
 Suppose that an object is situated at A B (Fig. 117); its apparent height will be measured by the inclination of the two lines, A O, B O, which are drawn from the opposite extremities of the object to the centre of the eye. A larger object will give a larger angle, and a smaller object a smaller angle. The apparent magnitude of an object will therefore depend upon the angle which it forms, or subtends, at the eye. If a small object, C D, be interposed in the line of sight, it may be so placed as to subtend precisely the same angle. Hence, a small object, near to the eye, may appear just as big as a large object which is a great way off.
 
@@ -22,7 +22,7 @@ Suppose that an object is situated at A B (Fig. 117); its apparent height will b
 
 It is easy to see from such a diagram as Fig. 117, how the actual size of the sun may be measured. Let a circular disc, say one inch in diameter, be cut out of cardboard; or take the halfpenny mentioned above, for this has exactly the diameter of one inch. Hold the disc, or the coin, at such a distance from the eye that it just covers the solar disc; keeping the object, of course, square to the line of sight. It will be found that the required distance is about nine feet. Now on reference to Fig. 117 it will be seen that the object A B has exactly twice the height of the object C D, and that it is also placed at exactly twice the distance; under these circumstances the two objects appear to the eye at O to have precisely the same height. To speak generally, the actual heights of two bodies which have the same apparent height, are directly proportional to their distances. Hence, the distance of the halfpenny bears to the distance of the sun just the same proportion that the actual diameter of the halfpenny bears to the actual diameter of the sun. The actual diameter of the sun is therefore found by a simple rule-of-three sum;¹ provided, of course, that the sun's distance be known. Astronomers have measured this distance, by methods too complicated to be described here, and have found it to be rather more than ninety-one million miles.² Hence, it follows, that the diameter of the sun — that is to say, the distance measured from side to side through the centre of the sun — is about 852,900 miles. The sun's diameter is therefore more than 107 times as great as the earth's diameter.
 
-从图 117 这样的示意图不难看出，太阳的实际大小可以如何测算。不妨用硬纸板剪一个圆盘，比如直径 1 英寸（2.54 厘米）；或者直接拿前面提到的半便士硬币，因为它的直径恰巧就是［第二十一章 太阳 · 第 361 页］1 英寸。将圆盘或硬币举到眼前恰当的距离处，使它正好遮住日面——当然，其盘面须与视线保持垂直。你会发现，所需的距离大约是 9 英尺（约 2.74 米）。此时再看图 117，便知物体 AB 的高度恰好是物体 CD 的两倍，它距眼睛的距离也恰好是 CD 的两倍；在这种情况下，从 O 处的眼睛望去，两物体的高度完全相等。一般而言，凡视高度相同的两个物体，其实际高度与距离成正比。因此，半便士到眼睛的距离与太阳到地球的距离之比，正等于半便士的实际直径与太阳实际直径之比。于是，只要已知日地距离，用一个简单的比例算法（三率法）便可求出太阳的实际直径。¹ 天文学家已凭借若干极为复杂、不便在此详述的方法测得这一距离，结果略高于 9100 万英里（逾 1.46 亿千米）。² 由此推知，太阳的直径——即穿过太阳中心、从一侧量至另一侧的距离——约为 852,900 英里（约 137.3 万千米）。因此，太阳的直径是地球直径的 107 倍多。
+从图 117 这样的示意图不难看出，太阳的实际大小可以如何测算。不妨用硬纸板剪一个圆盘，比如直径 1 英寸（2.54 厘米）；或者直接拿前面提到的半便士硬币，因为它的直径恰巧就是［第二十一章 太阳 · 第 361 页］1 英寸。将圆盘或硬币举到眼前恰当的距离处，使它正好遮住日面——当然，其盘面须与视线保持垂直。你会发现，所需的距离大约是 9 英尺（约 2.74 米）。此时再看图 117，便知物体 AB 的高度恰好是物体 CD 的两倍，它距眼睛的距离也恰好是 CD 的两倍；在这种情况下，从 O 处的眼睛望去，两物体的高度完全相等。一般而言，凡视高度相同的两个物体，其实际高度与距离成正比。因此，半便士到眼睛的距离与太阳到地球的距离之比，正等于半便士的实际直径与太阳实际直径之比。于是，只要已知日地距离，用一个简单的比例算法（三率法）便可求出太阳的实际直径。[原2] 天文学家已凭借若干极为复杂、不便在此详述的方法测得这一距离，结果略高于 9100 万英里（逾 1.46 亿千米）。[原3] 由此推知，太阳的直径——即穿过太阳中心、从一侧量至另一侧的距离——约为 852,900 英里（约 137.3 万千米）。因此，太阳的直径是地球直径的 107 倍多。
 
 This comparison refers only to diameters. If sections of the sun and of the earth were made exactly through the centre of each, the area of the sun's section would be 107 times 107 times as great as the earth's section. And if the volumes, or bulks, of the two bodies were compared, it would be found that the sun's bulk is 107 × 107 × 107 times greater than the earth's bulk. In other words, it would require more than a million and a quarter of bodies, having the same bulk as the earth, to be rolled together, in order to form a globe equal in size to the sun.
 
@@ -52,7 +52,7 @@ sometimes indeed, though but rarely, they are altogether absent, and the face of
 
 direction from the eastern edge or limb, towards the western side, and completing the march in about fourteen days. A fortnight afterwards, some of the very same spots which were lost may possibly reappear on the eastern edge, though altered in shape. This regular movement of the spots teaches us that the sun rotates on its axis, and thus resembles the earth. One rotation of the sun is accomplished in about twenty-six of our days.¹ From the different forms which the same spot appears to assume, in passing across the disc, it may be inferred that the shape of the sun is spherical; an inference which has been abundantly corroborated by other observations. A given spot, when near to the margin of the disc, is fore- shortened, and presents quite a different appearance from that which it shows when in full view near the centre of the disc. Fig. 119 is a central view of a great sun-spot which appeared in 1865.
 
-方向，自东侧边缘（即日轮东缘）向西侧移动，大约历时十四天走完全程。再过两星期，先前消失的那批黑子中，有些或许还会重新出现在东侧边缘，只是形状已有所改变。黑子的这种规律性运动表明，太阳像地球一样绕自身的轴线自转。太阳自转一周，约需二十六个地球日。¹从同一颗黑子在横越日面过程中所呈现的种种形态，还可推断太阳是一个球体；这一推论也已得到其他大量观测的充分印证。任何一颗黑子靠近盘面边缘时，都会因透视而显得缩短，其外观与位于日面中央、显露全貌时所呈现的模样截然不同。图 119 展示的正是 1865 年出现的一颗大黑子位于日面中央时的形态。
+方向，自东侧边缘（即日轮东缘）向西侧移动，大约历时十四天走完全程。再过两星期，先前消失的那批黑子中，有些或许还会重新出现在东侧边缘，只是形状已有所改变。黑子的这种规律性运动表明，太阳像地球一样绕自身的轴线自转。太阳自转一周，约需二十六个地球日。[原4]从同一颗黑子在横越日面过程中所呈现的种种形态，还可推断太阳是一个球体；这一推论也已得到其他大量观测的充分印证。任何一颗黑子靠近盘面边缘时，都会因透视而显得缩短，其外观与位于日面中央、显露全貌时所呈现的模样截然不同。图 119 展示的正是 1865 年出现的一颗大黑子位于日面中央时的形态。
 
 ![图 119：1865 年大黑子于 10 月 14 日呈现的形态（豪利特）。](../docs/images/figures/fig-119.jpg)
 
@@ -70,7 +70,7 @@ Observations on the motion of the sun-spots have also established the fact that 
 
 As so much of our knowledge of the sun has been derived from a study of its spots, it is worth while to inquire a little more closely into their nature. Reference to Fig. 119 will show that a spot is not equally dark throughout; the fringed margin, represented by a half-shade in the figure, is called the penumbra,¹ while the darker shade represents the umbra; and, within the umbra itself, there may sometimes be detected a yet darker part, which is called the nucleus. There is reason to believe that these spots are nothing but gigantic cavities, and that differences of shade correspond to differences of depth, the nucleus thus representing the most profound part of the hollow. The intensely luminous part of the sun, which is the seat of these spots, is called the photosphere.² It appears to consist of incandescent cloudlike matter, which is subject to violent disturbances, whereby depressions are produced, into which the solar atmosphere rushes from higher regions. The rapid changes in the shape 1 r a 3
 
-既然我们对太阳的认识有如此之多源自对太阳黑子的研究，不妨更细致地探究一下黑子的本质。参看图 119 便会发现，黑子并非通体同样暗黑；图中以半阴影绘出的毛边状外缘，称为半影¹，而较暗的阴影则代表本影；在本影之内，有时还能分辨出一块更加暗黑的区域，称为核。我们有理由相信，这些黑子无非是巨大的凹穴，明暗差异对应着深浅不同，因而核便代表这洼穴的最深处。太阳上那极其明亮、黑子所处的部分，称为光球层²。它似乎由白炽的云状物质构成，常遭剧烈扰动而形成凹陷，高层的太阳大气随即涌入其中。形状的迅速变化1 r a 3（原书图 120 内标注残片）
+既然我们对太阳的认识有如此之多源自对太阳黑子的研究，不妨更细致地探究一下黑子的本质。参看图 119 便会发现，黑子并非通体同样暗黑；图中以半阴影绘出的毛边状外缘，称为半影[原5]，而较暗的阴影则代表本影；在本影之内，有时还能分辨出一块更加暗黑的区域，称为核。我们有理由相信，这些黑子无非是巨大的凹穴，明暗差异对应着深浅不同，因而核便代表这洼穴的最深处。太阳上那极其明亮、黑子所处的部分，称为光球层[原6]。它似乎由白炽的云状物质构成，常遭剧烈扰动而形成凹陷，高层的太阳大气随即涌入其中。形状的迅速变化1 r a 3（原书图 120 内标注残片）
 
 ![图 120：一年中不同时期太阳黑子的视运动轨迹。](../docs/images/figures/fig-120.jpg)
 
@@ -124,7 +124,7 @@ On closely examining the spectrum of the sun, which has thus been formed through
 
 By means of spectrum analysis, it has been found that the sun contains a large number of elements, including hydrogen, sodium, lithium, calcium, barium, magnesium, zinc, iron, manganese, nickel, cobalt, chromium, titanium, aluminium, and copper.¹
 
-借助光谱分析，人们发现太阳含有众多元素，包括氢、钠、锂、钙、钡、镁、锌、铁、锰、镍、钴、铬、钛、铝和铜¹。
+借助光谱分析，人们发现太阳含有众多元素，包括氢、钠、锂、钙、钡、镁、锌、铁、锰、镍、钴、铬、钛、铝和铜[原7]。
 
 From the surface of the sun, enormous quantities of light and heat are continually being radiated, or thrown out into space, in all directions. The earth, however, on account of its small size and its great distance, can receive but an extremely small proportion of the total amount which is thus shed. In fact, it is calculated that our globe receives less than the two-thousand millionth part of the total quantity of the sun's light and heat. All terrestrial phenomena, which depend upon solar light and heat, are therefore effected by means of this extremely minute fraction of the sun's stores of energy.
 
@@ -132,7 +132,7 @@ From the surface of the sun, enormous quantities of light and heat are continual
 
 The sun is not only the principal source of heat and light to our earth, but it is the centre of attraction by which the revolving globe is maintained in its regular orbit. If a piece of iron be held in front of a powerful magnet, it will rush to the magnet, although there is no visible bond between them. If the same piece of iron be left unsupported in the air, it does not remain suspended, but at once falls to the ground: in other words, it moves towards the earth, just as it moved towards the magnet; though in neither case is there any visible cause of motion. The invisible cause of the motion of the iron towards the magnet is called magnetism; the cause of the motion of the iron towards the earth is called gravitation.¹
 
-太阳不仅是地球光和热的主要来源，更是维系公转中的地球循着规则轨道运行的引力中心。若将一块铁置于强磁铁前，尽管两者间并无任何肉眼可见的纽带，铁块仍会猛地扑向磁铁。若将这同一块铁悬在空中、不加支撑，它不会停留半空，而是立刻落向地面：换言之，它朝XXI.] 太阳 371 地球运动，正如它先前朝磁铁运动一样；不过在这两种情形下，都看不到任何引起运动的原因。铁块朝磁铁运动的无形原因称为磁力；铁块朝地球运动的原因则称为万有引力¹。
+太阳不仅是地球光和热的主要来源，更是维系公转中的地球循着规则轨道运行的引力中心。若将一块铁置于强磁铁前，尽管两者间并无任何肉眼可见的纽带，铁块仍会猛地扑向磁铁。若将这同一块铁悬在空中、不加支撑，它不会停留半空，而是立刻落向地面：换言之，它朝XXI.] 太阳 371 地球运动，正如它先前朝磁铁运动一样；不过在这两种情形下，都看不到任何引起运动的原因。铁块朝磁铁运动的无形原因称为磁力；铁块朝地球运动的原因则称为万有引力[原8]。
 
 The tendency of bodies to fall towards the earth is called their weight; and, the nearer bodies on the outside of the earth are to the earth's centre, the greater is their weight. In consequence of the earth's spheroidal shape, a body at the equator is more distant from the earth's centre than when at either of the poles. Hence, a given mass of matter which causes the index of a spring weighing-machine to mark one pound in London, will cause it to mark rather more than a pound in the polar regions, and rather less than a pound in the equatorial zone. If the same body could be carried into space, and placed aloof from the influence of all gravitation, its weight would entirely disappear, though the quantity of matter which it contained would remain unaltered.
 
@@ -180,7 +180,7 @@ On the other hand, if the moon always came to the meridian six hours sooner or l
 
 As a matter of fact, the moon, revolving round the earth in a lunar month, comes to the meridian about fifty minutes later every day, and constantly changes its position in relation to the sun. Hence, in the course of every lunar month, there are two periods (new and full moon) when the times of solar and lunar high water coincide, and the vertical movement of the water is greatest; and two periods (first and third quarters) when solar high water coincides with lunar low water, and the converse, and when therefore the vertical movement of the water is least. The former are called spring tides, and the latter neap tides.* In the open sea, the water is raised by the attraction of the moon, or of the moon and sun combined, and then falls; so that the true tidal wave represents a mere oscillatory movement up and down. The lunar wave rises, in the open ocean, to a height of about 2½ feet, and the solar wave to about one foot. But, in narrow channels, the tidal wave gives rise to a wave of translation, and the water actually moves backwards and forwards (p. 180). This was seen to be the case in the tidal part of the Thames, which was referred to in the opening sentences of the first chapter.
 
-事实上，月球在一个太阴月内绕地球公转一周，每天来到当地经线上空的时间约推迟五十分钟，与太阳的相对位置不断变化。因此，在每一个太阴月中，都有两个时期（新月和满月），太阳潮与太阴潮的高潮时刻重合，海水的垂直升降幅度最大；也有两个时期（上弦和下弦），太阳高潮恰逢太阴低潮，反之亦然，海水的垂直升降幅度因而最小。前者称为大潮，后者称为小潮。*在开阔的大洋中，海水因受到月球（或日月共同）的吸引而隆起，随后回落；因此，真正的潮波只表现为单纯的上下振荡运动。在开阔大洋中，太阴潮波高约两英尺半，太阳潮波高约一英尺。然而，在狭窄的水道里，潮波会引发推移波，海水实际上会前后往复流动（见第 180 页）。第一章开篇几句中提到的泰晤士河感潮河段，正是如此。
+事实上，月球在一个太阴月内绕地球公转一周，每天来到当地经线上空的时间约推迟五十分钟，与太阳的相对位置不断变化。因此，在每一个太阴月中，都有两个时期（新月和满月），太阳潮与太阴潮的高潮时刻重合，海水的垂直升降幅度最大；也有两个时期（上弦和下弦），太阳高潮恰逢太阴低潮，反之亦然，海水的垂直升降幅度因而最小。前者称为大潮，后者称为小潮。[原9]在开阔的大洋中，海水因受到月球（或日月共同）的吸引而隆起，随后回落；因此，真正的潮波只表现为单纯的上下振荡运动。在开阔大洋中，太阴潮波高约两英尺半，太阳潮波高约一英尺。然而，在狭窄的水道里，潮波会引发推移波，海水实际上会前后往复流动（见第 180 页）。第一章开篇几句中提到的泰晤士河感潮河段，正是如此。
 
 The movement of the water of the Thames at London Bridge, in fact, formed the starting-point of the studies which have gradually expanded into these one-and-twenty chapters. "What is the source of the Thames?" was the question first proposed for discussion; but, simple as this question seemed, it could not be answered, even in outline, until this last chapter had been reached; and something had been said about that vast body, more than ninety millions of miles away, around which the earth is constantly circling.
 
@@ -209,32 +209,32 @@ And thus we reach, at last, the goal of our inquiry. At the furthest point to wh
 
 ## 原著脚注
 
-- ¹ 之所以说“通常”，是因为日面的形状有时会因大气折射而扭曲变形，均匀一致的盘面偶尔（尽管罕见）也会被肉眼足以看见的暗斑所打破。  
-  *¹ "Usually," because the shape of the disc is sometimes distorted by atmospheric refraction, while its uniformity is occasionally, though rarely, broken by dark spots large enough to be seen by the unassisted eye.*
-- ¹ 不难理解，此处引入这一粗略的方法，只是为了说明这类测量所依据的原理。  
-  *¹ It will be understood that this rough method is simply introduced to illustrate the principle on which such measurements are made.*
-- ² 由于地球在不同季节离太阳远近不一（第 354 页），这里可以取其均值，即平均距离。太阳距地球最远为 92,963,000 英里（约 1.496 亿千米），最近为 89,897,000 英里（约 1.447 亿千米）；故平均距离为 91,430,000 英里（约 1.471 亿千米），约合太阳自身直径的 107 倍。  
-  *² As the earth is nearer to the sun at one season than at another (p. 354), the mean, or average distance, may be taken. The sun's greatest distance from the earth is 92,963,000 miles, and its least distance 89,897,000 miles; hence the mean is 91,430,000 miles, or about 107 diameters of the sun.*
-- ¹ 这一周期与上文所述同一黑子从日面同一边缘出现至再次出现的间隔（约 28 天）有所不同，其差异源于地球的公转。  
-  *¹ This time differs from the time given above as that at which a spot appears and reappears at the same edge of the disc (about 28 days). The difference is due to the earth's revolution.*
-- ¹ 半影（Penumbra），源自拉丁语 pæne（意为“几乎”）与 umbra（意为“影子”）。  
-  *¹ Penumbra, from pæne, almost; umbra, a shadow.*
-- ² 光球层（Photosphere），源自希腊语 φῶς（phos，意为“光”），即发光的球层。  
-  *² Photosphere, from φῶς, phos, light; the light-giving sphere.*
-- ¹ 关于太阳构成的详细论述，请参阅英国皇家学会会员 J·诺曼·洛克耶（J. Norman Lockyer, F.R.S.）著《太阳物理学论集》（Contributions to Solar Physics），1874 年。  
-  *¹ For a detailed account of the constitution of the sun, see Contributions to Solar Physics, by J. Norman Lockyer, F.R.S.; 1874.*
-- * 〔原书脚注〕万有引力（Gravitation），源自拉丁语 gravitas，意为“重量”。  
-  ** Gravitation, from Lat. gravitas, weight.*
-- * 〔原书脚注〕读者当能理解，此处仅拟就潮汐的成因作一极其概括的说明；这一课题过于复杂，已超出本书的探讨范围。  
-  ** It will be understood that only a very general notion of the origin of the tides is attempted to be given here. So complicated a subject is beyond the scope of this work.*
+- **[原1]** 之所以说“通常”，是因为日面的形状有时会因大气折射而扭曲变形，均匀一致的盘面偶尔（尽管罕见）也会被肉眼足以看见的暗斑所打破。  
+  *"Usually," because the shape of the disc is sometimes distorted by atmospheric refraction, while its uniformity is occasionally, though rarely, broken by dark spots large enough to be seen by the unassisted eye.*
+- **[原2]** 不难理解，此处引入这一粗略的方法，只是为了说明这类测量所依据的原理。  
+  *It will be understood that this rough method is simply introduced to illustrate the principle on which such measurements are made.*
+- **[原3]** 由于地球在不同季节离太阳远近不一（第 354 页），这里可以取其均值，即平均距离。太阳距地球最远为 92,963,000 英里（约 1.496 亿千米），最近为 89,897,000 英里（约 1.447 亿千米）；故平均距离为 91,430,000 英里（约 1.471 亿千米），约合太阳自身直径的 107 倍。  
+  *As the earth is nearer to the sun at one season than at another (p. 354), the mean, or average distance, may be taken. The sun's greatest distance from the earth is 92,963,000 miles, and its least distance 89,897,000 miles; hence the mean is 91,430,000 miles, or about 107 diameters of the sun.*
+- **[原4]** 这一周期与上文所述同一黑子从日面同一边缘出现至再次出现的间隔（约 28 天）有所不同，其差异源于地球的公转。  
+  *This time differs from the time given above as that at which a spot appears and reappears at the same edge of the disc (about 28 days). The difference is due to the earth's revolution.*
+- **[原5]** 半影（Penumbra），源自拉丁语 pæne（意为“几乎”）与 umbra（意为“影子”）。  
+  *Penumbra, from pæne, almost; umbra, a shadow.*
+- **[原6]** 光球层（Photosphere），源自希腊语 φῶς（phos，意为“光”），即发光的球层。  
+  *Photosphere, from φῶς, phos, light; the light-giving sphere.*
+- **[原7]** 关于太阳构成的详细论述，请参阅英国皇家学会会员 J·诺曼·洛克耶（J. Norman Lockyer, F.R.S.）著《太阳物理学论集》（Contributions to Solar Physics），1874 年。  
+  *For a detailed account of the constitution of the sun, see Contributions to Solar Physics, by J. Norman Lockyer, F.R.S.; 1874.*
+- **[原8]** 〔原书脚注〕万有引力（Gravitation），源自拉丁语 gravitas，意为“重量”。  
+  *Gravitation, from Lat. gravitas, weight.*
+- **[原9]** 〔原书脚注〕读者当能理解，此处仅拟就潮汐的成因作一极其概括的说明；这一课题过于复杂，已超出本书的探讨范围。  
+  *It will be understood that only a very general notion of the origin of the tides is attempted to be given here. So complicated a subject is beyond the scope of this work.*
 
 ## 历史地名与现代视角译注
 
 1. **半便士硬币与阿姆斯特朗炮**：维多利亚时期英国铜质半便士硬币（halfpenny）直径约为 1 英寸（2.54 厘米），文中以此作为测算太阳视大小的直观教具。100 磅阿姆斯特朗炮（Armstrong 100-pounder）为 19 世纪中叶英国研制的重型后膛线膛炮，因发射重约 100 磅（约 45.4 千克）的炮弹而得名。
 2. **日地距离与太阳尺度**：现代视角：书中引用的 19 世纪晚期测定值（日地平均距离 91,430,000 英里 ≈ 1.471 亿千米，太阳直径约 852,900 英里 ≈ 137.3 万千米，约为地球直径的 107 倍多、体积的 125 万余倍）略偏小。现代精确测定日地平均距离（1 天文单位）为 149,597,870.7 千米（约 9296 万英里），太阳直径约 139.27 万千米（约 86.54 万英里），约为地球直径的 109 倍，体积约为地球的 130 万倍。
 3. **英里换算与日地距离**：1 英里 ≈ 1.609 千米，故 70,000 英里 ≈ 11.3 万千米，9,100 万英里 ≈ 1.46 亿千米。现代视角：受限于 19 世纪 70 年代的太阳视差测量值，本书日地距离偏小；现代精确测定为 1 天文单位 = 149,597,870.7 千米（约 9,296 万英里）。
-4. **赤道与两极的重量差异**：1 磅 ≈ 0.454 千克。现代视角：物体在赤道所测视重较两极减小约 0.5%，除地球扁球体形状使赤道距地心较远外，更主要的贡献其实来自地球自转产生的离心效应（约占三分之二）。
-5. **太阳自转周期与自转轴倾角**：现代视角：书中所述约 26 天为恒星自转周期，约 28 天为受地球公转影响的会合自转周期；现代观测表明，太阳并非刚体，而是呈“较差自转”——赤道附近恒星周期约 25 天（会合周期约 27 天），随纬度升高而变慢，高纬度地区可达 34 天以上。另太阳自转轴偏离黄道面法线的倾角，现代测定约为 7.25°（书中作约 7.5°）。
+4. **太阳自转周期与自转轴倾角**：现代视角：书中所述约 26 天为恒星自转周期，约 28 天为受地球公转影响的会合自转周期；现代观测表明，太阳并非刚体，而是呈“较差自转”——赤道附近恒星周期约 25 天（会合周期约 27 天），随纬度升高而变慢，高纬度地区可达 34 天以上。另太阳自转轴偏离黄道面法线的倾角，现代测定约为 7.25°（书中作约 7.5°）。
+5. **赤道与两极的重量差异**：1 磅 ≈ 0.454 千克。现代视角：物体在赤道所测视重较两极减小约 0.5%，除地球扁球体形状使赤道距地心较远外，更主要的贡献其实来自地球自转产生的离心效应（约占三分之二）。
 6. **太阳黑子与太阳大气结构**：现代视角：太阳黑子并非白炽云层中的凹穴，而是强磁场抑制对流形成的低温暗区（约 3,500—4,500 K，低于光球层约 5,800 K），表面“斑驳纹理”实为对流米粒组织；色球层上方的日冕温度高达百万开尔文以上，远高于光球层，并非较冷的氢气包层。此外，黑子观测直接证实的是太阳自转，而太阳在空间中的自行运动需借恒星自行与视向速度测定。
 7. **已知有 182 颗称为“行星”的天体**：现代视角：1877年10月所计的 182 颗天体，包括当时已知的八颗大行星（水星、金星、地球、火星、木星、土星、天王星、海王星）及 174 颗小行星（minor planets，当时亦统称行星）。按国际天文学联合会 2006年定义，太阳系现有八颗行星、若干矮行星及逾百万颗已编目小行星与小天体。
 8. **太阴潮波高约两英尺半、太阳潮波高约一英尺**：单位换算：1 英尺 ≈ 0.305 米；2.5 英尺 ≈ 0.76 米。现代视角：依静态平衡潮理论（忽略地球弹性形变与海水自引力）计算，开阔大洋中太阴潮高低差约为 0.54 米（约 1.8 英尺），太阳潮约为 0.25 米（约 0.8 英尺）；实际大洋潮汐受海底地形、科里奥利力与海盆共振支配，各地潮差悬殊。

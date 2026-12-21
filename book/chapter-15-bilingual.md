@@ -24,7 +24,7 @@ It is extremely common to hear, or read, that these masses of land are construct
 
 Scarcely any visitor to the sea-side can fail to be familiar with the peculiar flower-like creatures which are popularly called sea anemones.¹ They are commonly to be found attached to the rocks in little pools of salt water left between tides. The body of the sea anemone is a fleshy sac, more or less cylindrical in shape, and closed at one end, which forms the base, by means of which the creature fixes itself to any solid object. Upon occasion, it can quit its hold and, by movement of this fleshy base, is able to crawl over the sea-bottom. In marine aquaria, sea-anemones may sometimes be seen creeping up the glass sides of the tank, in this fashion. At the opposite end of the cylindrical body, there is a mouth, surrounded by a great number of feelers or tentacles, disposed in a circle, or more commonly in several circles one within another. So sensitive are these feelers that, if one be lightly touched, they are all quickly drawn in, and the creature shrinks to a small conical mass, looking like a mere knob of jelly stuck to a stone. But, when the feelers are freely spread out, they form a graceful crown, variously coloured and giving the animal a very flower-like appearance, not altogether unlike that of a China-aster, or some other member of that great group of plants represented by our daisies and dandelions.
 
-凡是到过海边的人，几乎没有不熟悉那种宛如花朵的奇特生物的——人们俗称它为海葵¹。在潮间退水后留下的小小咸水池里，常能见到它们附着在岩石上。海葵的身体是一只大体呈圆柱形的肉质囊袋，一端封闭构成基部，海葵便借此固定在各种固体物上。必要时，它也能松开附着处，凭借这肉质基部的移动在海底爬行；在海洋水族箱中，有时就能看到海葵以这种方式沿着玻璃缸壁往上爬。圆柱形身体的另一端生着一张口，周围环绕着许多触须（即触手），排成一圈，更常见的是里外相套地排成好几圈。这些触手极为敏感，只要轻轻碰触其中一根，它们便会悉数迅速缩回，整个身体蜷缩成一个小小的圆锥团块，活像黏在石头上的一小疙瘩果冻。可一旦触手自由舒展开来，便组成一顶优美的花冠，色彩各异，使这种动物宛如一朵鲜花，与翠菊，或是以雏菊和蒲公英为代表的那个庞大植物类群中的其他成员，倒也颇有几分相似。
+凡是到过海边的人，几乎没有不熟悉那种宛如花朵的奇特生物的——人们俗称它为海葵[原1]。在潮间退水后留下的小小咸水池里，常能见到它们附着在岩石上。海葵的身体是一只大体呈圆柱形的肉质囊袋，一端封闭构成基部，海葵便借此固定在各种固体物上。必要时，它也能松开附着处，凭借这肉质基部的移动在海底爬行；在海洋水族箱中，有时就能看到海葵以这种方式沿着玻璃缸壁往上爬。圆柱形身体的另一端生着一张口，周围环绕着许多触须（即触手），排成一圈，更常见的是里外相套地排成好几圈。这些触手极为敏感，只要轻轻碰触其中一根，它们便会悉数迅速缩回，整个身体蜷缩成一个小小的圆锥团块，活像黏在石头上的一小疙瘩果冻。可一旦触手自由舒展开来，便组成一顶优美的花冠，色彩各异，使这种动物宛如一朵鲜花，与翠菊，或是以雏菊和蒲公英为代表的那个庞大植物类群中的其他成员，倒也颇有几分相似。
 
 If any little animal, such as a shrimp, chance to come within reach of the outspread feelers, it is at once carried to the mouth and thrust into a sac, which occupies the centre of the body. Between the walls of this sac and those of the body, there is a wide space, so that the arrangement may be compared to that of a common inkstand; the inner sac representing the glass vessel which holds the ink, and the rest of the body the body of the inkstand, into which the ink-holder drops. And, just as there are holes round the top of the inkstand for holding pens, which holes open into the interspace between the inkholder and the body of the inkstand; so, round the top of the body of the sea-anemone, there are openings, by which the cavities contained within the feelers communicate with the interspace between the inner and the outer sacs. Beyond this point, however, there are two important differences between the sea-anemone and the inkstand. For the inner sac is open at the bottom; and, consequently, the interspace between the inner and the outer sacs, and the cavities of the feelers, are in free communication with the cavity of the inner sac; and, therefore, by means of the mouth, with the exterior. Hence, all the cavities are full of sea-water. In the second place, in the sea-anemone, a number of vertical partitions stretch from the inner sac to the outer wall of the body, whereby the interspace between the two is divided into numerous chambers.
 
@@ -32,7 +32,7 @@ If any little animal, such as a shrimp, chance to come within reach of the outsp
 
 The food which is taken into the inner sac undergoes digestion; its nutritive parts are dissolved and are diffused through the fluid which fills the body, and which thus serves the purpose of blood; while the indigestible hard parts are cast out again by the mouth. The body of a true insect is divided into segments; it has a digestive canal which does not open into the cavity of the body; it has distinct organs of circulation and respiration, and a peculiarly formed nervous system. None of these features are to be met with in the sea-anemone; which, therefore, is an animal of much lower grade than an insect. Indeed, it is much more nearly allied to the jelly-fishes, which float in the sea, and to the fresh-water polypes of our ponds. The general name of "polype"¹ is, in fact, applied to the sea-anemones no less than to the latter.
 
-进入内囊的食物在此消化；其中的营养成分溶解后，扩散到充盈体内的液体之中——这液体便起着血液的作用；而无法消化的硬质部分，则再经由口排出体外。至于〔第 15 章 · 珊瑚岛礁 · 第 249 页〕真正的昆虫，身体分节；它有一条不与体腔相通的消化道，有明确的循环器官和呼吸器官，还有构造独特的神经系统。这些特征在海葵身上无一具备，因此海葵远比昆虫低等。实际上，它与海中漂浮的水母以及我们池塘里的淡水水螅亲缘关系要近得多。事实上，“水螅体”¹这一统称既用于淡水水螅，也同样适用于海葵。
+进入内囊的食物在此消化；其中的营养成分溶解后，扩散到充盈体内的液体之中——这液体便起着血液的作用；而无法消化的硬质部分，则再经由口排出体外。至于〔第 15 章 · 珊瑚岛礁 · 第 249 页〕真正的昆虫，身体分节；它有一条不与体腔相通的消化道，有明确的循环器官和呼吸器官，还有构造独特的神经系统。这些特征在海葵身上无一具备，因此海葵远比昆虫低等。实际上，它与海中漂浮的水母以及我们池塘里的淡水水螅亲缘关系要近得多。事实上，“水螅体”[原2]这一统称既用于淡水水螅，也同样适用于海葵。
 
 The substance of the body of the common sea-anemones is quite soft, and none of them acquire a greater consistency than that of a piece of leather. But there are a few animals, which live at considerable depths in our own seas, and very many in other parts of the ocean, the structure of which is, in all essential respects, similar to that of the sea-anemones, but which nevertheless possess a very hard skeleton (Fig. 70). This skeleton, inasmuch as it is formed by the solidification of the base and side-walls of the body of the polype, necessarily has the form of a cup, and it is termed a cup coral, to distinguish it from other kinds of coral such as the red coral, which, though produced by similar animals, are formed in a different manner. Not only are the walls of the body thus hardened, but vertical partitions of the same character extend from the walls of the cup to its centre, in correspondence with the partitions which divide the cavity between the inner sac and the body-wall. The hardening of the lower part of the body of the coral polype, and that of the partitions, is effected by the deposition, within their substance, of carbonate of lime
 
@@ -42,11 +42,11 @@ extracted from the sea-water in which the animal lives; just as the calcareous s
 
 这些碳酸钙提取自它赖以生存的海水之中，正如生长中的婴儿从乳汁中汲取钙盐，并将其沉积在正在骨化的身体部位一样。这种沉积使水螅体的基部化为坚固的胶结物，将它牢牢固定在附着面上；而倘若水螅体不仅不断增高，也不断增宽，并且钙化过程随着它的生长而不断扩展，珊瑚就必然呈现出图 71 所示的圆锥形。不难理解，钙质沉积并不会延伸到触手区或内囊之中，因此，珊瑚骨骼的形成并不妨碍水螅体行使正常的生理机能，一如人体骨骼的发育并不妨碍人照常饮食。
 
-![图 70：史密斯丁香珊瑚（Caryophyllia Smithii），一种产自德文郡海岸的珊瑚水螅体¹。](../docs/images/figures/fig-070.jpg)
+![图 70：史密斯丁香珊瑚（Caryophyllia Smithii），一种产自德文郡海岸的珊瑚水螅体[原3]。](../docs/images/figures/fig-070.jpg)
 
 > Fig. 70. — Caryophyllia Smithii, a coral-polype from the coast of Devonshire.¹
 >
-> 图 70：史密斯丁香珊瑚（Caryophyllia Smithii），一种产自德文郡海岸的珊瑚水螅体¹。
+> 图 70：史密斯丁香珊瑚（Caryophyllia Smithii），一种产自德文郡海岸的珊瑚水螅体[原3]。
 
 Sooner or later, the coral polype dies; then, the feelers, inner sac, and all the soft upper parts of the body, and those which cover the skeleton, decay, and are washed away, while the skeleton, or corallum, as it is called, is left as a contribution to the solid floor of the sea (Fig. 72).
 
@@ -132,19 +132,19 @@ Outside the barrier, on its seaward edge, there may be a great depth of water, v
 
 Assuming then that, where barrier-reefs and coral-islands occur, they indicate areas of subsidence, Mr. Darwin has been able to map out the Pacific and Indian oceans into zones in which the land is, or has been, slowly sinking.¹ These zones alternate with areas in which elevation is probably going on, as indicated by the occurrence of active volcanoes. Fringing-reefs tell less about movements of the sea-bottom, for they may occur where the land is either stationary or rising. In some cases, an old fringing-reef is found standing high and dry above water, like a raised beach, and thus showing clearly that the land has been subject to elevation.
 
-于是，达尔文先生假定：凡出现堡礁和珊瑚岛之处，即标志着下沉区域；据此，他便得以在海图上将太平洋和印度洋划分出若干陆地正在或曾经缓慢下沉的地带¹。这些地带与可能正在抬升的区域彼此交替，而后者的标志就是活火山的分布。至于岸礁，它所能揭示的海底运动信息则较少，因为它们既可能出现在陆地静止不动的地方，也可能出现在陆地抬升之处。在有些情况下，人们发现古老的岸礁已高高脱离水面、干涸裸露，宛如一片隆起的海滩，从而清楚地表明这片陆地曾经历过抬升。
+于是，达尔文先生假定：凡出现堡礁和珊瑚岛之处，即标志着下沉区域；据此，他便得以在海图上将太平洋和印度洋划分出若干陆地正在或曾经缓慢下沉的地带[原4]。这些地带与可能正在抬升的区域彼此交替，而后者的标志就是活火山的分布。至于岸礁，它所能揭示的海底运动信息则较少，因为它们既可能出现在陆地静止不动的地方，也可能出现在陆地抬升之处。在有些情况下，人们发现古老的岸礁已高高脱离水面、干涸裸露，宛如一片隆起的海滩，从而清楚地表明这片陆地曾经历过抬升。
 
 
 ## 原著脚注
 
-- ¹ 海葵（Anemone），得名于同名花卉银莲花；该词源自希腊语 ἄνεμος（anemos，“风”），喻指此花极易随微风摇曳。  
-  *¹ Anemone, from the flower so called; from ἄνεμος (anemos), wind, in allusion to the flower being easily blown about by the breeze.*
-- ¹ 水螅体（Polype），源自希腊语 πολύς（polus，“多”）和 πούς（pous，“足”），指长有多足或多条触手的动物；章鱼（octopus）亦因生有八条这样的器官而得名。  
-  *¹ Polype, from πολύς, polus, "many," and πούς, pous, "foot;" an animal with several feet or several tentacles; thus the octopus derives its name from having eight of these organs.*
-- ¹ 引自戈斯先生《德文郡海岸博物学家漫游记》，  
-  *¹ From Mr. Gosse's Naturalist's Rambles on the Devonshire Coast.*
-- 〔注¹：查尔斯·达尔文（文学硕士、英国皇家学会会员）著，《珊瑚礁的结构与分布》（The Structure and Distribution of Coral Reefs），第二版，1874 年。〕  
-  *¹ The Structure and Distribution of Coral Reefs. By Charles Darwin, M.A., F.R.S. Second Edition. 1874.*
+- **[原1]** 海葵（Anemone），得名于同名花卉银莲花；该词源自希腊语 ἄνεμος（anemos，“风”），喻指此花极易随微风摇曳。  
+  *Anemone, from the flower so called; from ἄνεμος (anemos), wind, in allusion to the flower being easily blown about by the breeze.*
+- **[原2]** 水螅体（Polype），源自希腊语 πολύς（polus，“多”）和 πούς（pous，“足”），指长有多足或多条触手的动物；章鱼（octopus）亦因生有八条这样的器官而得名。  
+  *Polype, from πολύς, polus, "many," and πούς, pous, "foot;" an animal with several feet or several tentacles; thus the octopus derives its name from having eight of these organs.*
+- **[原3]** 引自戈斯先生《德文郡海岸博物学家漫游记》，  
+  *From Mr. Gosse's Naturalist's Rambles on the Devonshire Coast.*
+- **[原4]** 〔注¹：查尔斯·达尔文（文学硕士、英国皇家学会会员）著，《珊瑚礁的结构与分布》（The Structure and Distribution of Coral Reefs），第二版，1874 年。〕  
+  *The Structure and Distribution of Coral Reefs. By Charles Darwin, M.A., F.R.S. Second Edition. 1874.*
 
 ## 历史地名与现代视角译注
 
