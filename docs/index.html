@@ -55,17 +55,31 @@
             <button class="seg-btn" data-font-btn="lg" type="button">A+</button>
           </div>
 
+          <button id="notes-toggle" class="theme-btn" type="button" aria-label="展开或收起本章注释">注释</button>
           <button id="theme-toggle" class="theme-btn" type="button" aria-label="切换明暗主题">暗色</button>
         </div>
       </header>
 
       <div class="progress-track"><div id="progress-bar" class="progress-bar"></div></div>
 
-      <main id="reader" class="reader">
-        <article id="chapter-content" class="chapter-article">
-          <div class="loading">正在载入案卷与地形图……</div>
-        </article>
-      </main>
+      <div class="workspace">
+        <main id="reader" class="reader">
+          <article id="chapter-content" class="chapter-article">
+            <div class="loading">正在载入案卷与地形图……</div>
+          </article>
+        </main>
+
+        <aside id="notes-rail" class="notes-rail" aria-label="本章原注与译注">
+          <div class="notes-rail-head">
+            <div>
+              <div class="notes-rail-kicker">MARGINALIA &amp; MODERN NOTES</div>
+              <h3 class="notes-rail-title">本章原注与译注</h3>
+            </div>
+            <button id="notes-close" class="modal-close" type="button" aria-label="收起注释栏">×</button>
+          </div>
+          <div id="notes-rail-body" class="notes-rail-body"></div>
+        </aside>
+      </div>
     </div>
   </div>
 

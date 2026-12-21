@@ -47,9 +47,25 @@ function initPrefs() {
   const theme = localStorage.getItem("phys_theme") || "atlas";
   const mode = localStorage.getItem("phys_mode") || "zh";
   const font = localStorage.getItem("phys_font") || "md";
+  const defaultNotes = window.innerWidth > 1180 && mode !== "bilingual" ? "open" : "closed";
+  const notesState = localStorage.getItem("phys_notes") || defaultNotes;
   setTheme(theme);
   setMode(mode);
   setFont(font);
+  setNotes(notesState, false);
+}
+
+function setNotes(state, persist = true) {
+  document.documentElement.setAttribute("data-notes", state);
+  if (persist) localStorage.setItem("phys_notes", state);
+  const btn = $("#notes-toggle");
+  if (btn) btn.classList.toggle("active", state === "open");
+  const isOverlay = window.innerWidth <= 1180 || document.documentElement.getAttribute("data-mode") === "bilingual";
+  if (isOverlay && state === "open") {
+    $("#backdrop").hidden = false;
+  } else if (!$("#sidebar").classList.contains("open")) {
+    $("#backdrop").hidden = true;
+  }
 }
 
 function setTheme(theme) {
@@ -62,6 +78,9 @@ function setMode(mode) {
   document.documentElement.setAttribute("data-mode", mode);
   localStorage.setItem("phys_mode", mode);
   $$("[data-mode-btn]").forEach((b) => b.classList.toggle("active", b.dataset.modeBtn === mode));
+  if (mode === "bilingual" && document.documentElement.getAttribute("data-notes") === "open") {
+    setNotes("closed", false);
+  }
 }
 
 function setFont(font) {
@@ -164,31 +183,37 @@ async function loadChapter(num) {
     })
     .join("");
 
-  const footnotesHtml =
-    data.footnotes && data.footnotes.length
-      ? `<section class="notes-section footnotes-section">
-          <h3 class="notes-title">原著脚注（T·H·赫胥黎原注）</h3>
-          <ul class="notes-list footnotes-list">
-            ${data.footnotes
-              .map(
-                (f) => `<li><span class="para-zh">${escapeHtml(f.zh)}</span><span class="para-en">${escapeHtml(f.en)}</span></li>`
-              )
-              .join("")}
-          </ul>
-        </section>`
-      : "";
+  const fnList = data.footnotes || [];
+  const modernList = data.notes || [];
+  const totalNotes = fnList.length + modernList.length;
+  $("#notes-toggle").textContent = totalNotes ? `注释 (${totalNotes})` : "注释";
 
-  const notesHtml =
-    data.notes && data.notes.length
-      ? `<section class="notes-section">
-          <h3 class="notes-title">历史地名与现代地球科学译注</h3>
-          <ol class="notes-list">
-            ${data.notes
-              .map((n) => `<li><strong>${escapeHtml(n.term)}</strong>：${escapeHtml(n.note)}</li>`)
-              .join("")}
-          </ol>
-        </section>`
-      : "";
+  const railParts = [];
+  if (fnList.length) {
+    railParts.push(`<div class="rail-group orig-fn">
+      <div class="rail-group-title">原著脚注（T·H·赫胥黎原注 · ${fnList.length}）</div>
+      ${fnList
+        .map(
+          (f) => `<div class="rail-item">
+            <div class="para-zh" style="text-indent:0;font-size:0.84rem;line-height:1.68">${escapeHtml(f.zh)}</div>
+            <div class="para-en" style="font-size:0.82rem;line-height:1.58">${escapeHtml(f.en)}</div>
+          </div>`
+        )
+        .join("")}
+    </div>`);
+  }
+  if (modernList.length) {
+    railParts.push(`<div class="rail-group">
+      <div class="rail-group-title">历史地名与现代地球科学译注（${modernList.length}）</div>
+      ${modernList
+        .map((n, idx) => `<div class="rail-item"><strong>${idx + 1}. ${escapeHtml(n.term)}</strong>：${escapeHtml(n.note)}</div>`)
+        .join("")}
+    </div>`);
+  }
+  $("#notes-rail-body").innerHTML = railParts.length
+    ? railParts.join("")
+    : `<div class="rail-empty">本章暂无原注与译注。</div>`;
+  $("#notes-rail-body").scrollTop = 0;
 
   const prevDisabled = num <= 0 ? "disabled" : "";
   const nextDisabled = num >= manifest.chapters.length - 1 ? "disabled" : "";
@@ -201,8 +226,6 @@ async function loadChapter(num) {
     </header>
     ${platesHtml}
     <div class="chapter-body">${parasHtml}</div>
-    ${footnotesHtml}
-    ${notesHtml}
     <nav class="chapter-nav">
       <button id="prev-ch" class="nav-btn" type="button" ${prevDisabled}>← 上一章</button>
       <button id="next-ch" class="nav-btn" type="button" ${nextDisabled}>下一章 →</button>
@@ -282,7 +305,16 @@ async function boot() {
   renderGlossary();
 
   $("#menu-toggle").addEventListener("click", openSidebar);
-  $("#backdrop").addEventListener("click", closeSidebar);
+  $("#backdrop").addEventListener("click", () => {
+    closeSidebar();
+    const isOverlay = window.innerWidth <= 1180 || document.documentElement.getAttribute("data-mode") === "bilingual";
+    if (isOverlay) setNotes("closed", false);
+  });
+  $("#notes-toggle").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-notes");
+    setNotes(cur === "open" ? "closed" : "open", true);
+  });
+  $("#notes-close").addEventListener("click", () => setNotes("closed", true));
   $("#theme-toggle").addEventListener("click", () => {
     const cur = document.documentElement.getAttribute("data-theme");
     setTheme(cur === "night" ? "atlas" : "night");
