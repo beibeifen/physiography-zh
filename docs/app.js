@@ -422,6 +422,13 @@ async function boot() {
   });
 
   window.addEventListener("scroll", updateProgress, { passive: true });
+  window.addEventListener("hashchange", () => {
+    const hm = location.hash.match(/^#ch-(\d+)$/);
+    if (hm) {
+      const target = Math.min(Math.max(0, Number(hm[1])), manifest.chapters.length - 1);
+      if (target !== currentChapter) loadChapter(target);
+    }
+  });
   window.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       $("#lightbox").hidden = true;

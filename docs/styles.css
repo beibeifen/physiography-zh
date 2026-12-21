@@ -372,6 +372,7 @@ html[data-notes="closed"] .notes-rail {
 .note-ref,
 .fn-ref {
   display: inline-block;
+  text-indent: 0;
   margin-left: 2px;
   padding: 0 4px;
   font-family: var(--font-mono);
