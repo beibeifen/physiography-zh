@@ -1,0 +1,185 @@
+{
+  "chunk_id": "c06_chunk04",
+  "chapter_number": 6,
+  "en_title": "The Atmosphere",
+  "zh_title": "大气层",
+  "paragraphs": [
+    {
+      "id": "c06-p061",
+      "kind": "p",
+      "en": "closing the open end with the thumb, as shown in the right-hand figure of Fig. 21, invert it in a basin of mercury so that the open end may dip beneath the liquid; it will then be found that the mercury falls for a short distance in the tube, but that a column about 30 inches in length remains suspended, as shown in the left-hand figure. Torricelli argued that this column must be supported by the pressure of the external atmosphere on the surface of the mercury; the downward pressure of the column of mercury being exactly balanced by the upward pressure of the atmosphere transmitted through the quicksilver. Indeed, if we admit air by making a hole in the top of the tube, the column immediately falls, since it is then pressed down by the atmosphere above; but when the tube is closed there is no atmospheric pressure on the top within the tube, for the space above the column of mercury is completely empty, or rather contains only mercurial vapour, whence it is called the Torricellian vacuum. Since the column of mercury inside is balanced by the atmosphere without, it follows that if we know the weight of the mercury we know also the weight",
+      "zh": "用拇指按住开口端（如图 21 右侧所示），将玻璃管倒置在水银槽中，使开口端浸没在液面以下；这时便会发现，管内水银下降了一小段，但仍有一段约 30 英寸（约 76 厘米）高的水银柱悬停在管中（如图 21 左侧所示）。托里拆利推断，这根水银柱定是靠外部大气作用于槽内水银面的压力支撑起来的；水银柱向下的压强，恰与经由水银传递上来的大气向上压强相平衡。事实上，倘若我们在管顶开一小孔，让空气进入，水银柱便会立刻落下，因为此时它的顶端也承受了上方大气向下的挤压；然而当管顶封闭时，管内水银柱顶端并不承受大气压力，因为水银柱上方的空间空无一物——或者更确切地说，只含有水银蒸气——这一空间因而被称为“托里拆利真空”。既然管内的水银柱与管外的大气相平衡，那么我们只要知道这水银柱有多重，也就知道了"
+    },
+    {
+      "id": "c06-p062",
+      "kind": "caption",
+      "en": "Fig. 21. — Torricelli's experiment.",
+      "zh": "图 21：托里拆利实验。"
+    },
+    {
+      "id": "c06-p063",
+      "kind": "p",
+      "en": "VI.] THE ATMOSPHERE. 91 of a column of air standing on a similar base and extending upwards to the extreme limit of the atmosphere. Now a column of mercury 30 inches long, in a tube of one square inch in sectional area, weighs about 15 lbs.; hence it is found, as before stated, that the weight or pressure of the atmosphere is about 15 lbs. on every square inch.",
+      "zh": "〔原书页眉：第六章　大气层　91〕那根底面积相同、一直向上延伸至大气层最外缘的空气柱的重量。而在截面积为 1 平方英寸的管中，一段长 30 英寸的水银柱，其重量约为 15 磅（约 6.8 千克）；因此，正如前文所述，大气的重量——或者说压力——约为每平方英寸 15 磅（每平方厘米约 1.05 千克力）。"
+    },
+    {
+      "id": "c06-p064",
+      "kind": "p",
+      "en": "If instead of using a dense liquid, like mercury, the experimentalist took a lighter one, such as water, he would naturally expect that the column required to balance the weight of the external atmosphere would be proportionally longer. As a matter of fact it is found that, when water is used, the suspended column is something like 33 feet in length: in other words, as water is about 13½ times lighter than mercury, bulk for bulk, the column of water will be about 13½ times longer than the mercurial column. It was indeed, by observing a body of water raised in the suction-pipe of a pump at Florence, that Torricelli was led to his experiment with quicksilver. In working a common pump, air is sucked out of the tube communicating with the source of water below, and the pressure of the atmosphere then forces the water up the pipe in order to supply the place of the air which has been removed. But, when the pipe reaches a length of more than about 30 feet, the column of water which it contains balances the atmospheric pressure, and consequently if the tube be longer than this no more water rises, and the pump ceases to act. In seeking to find out why water cannot rise higher, Torricelli was led to make the experiment to which reference has been made, and to construct the instrument which is represented on the left-hand side of Fig. 21. It is called a Barometer.¹",
+      "zh": "实验者若不选用像水银这样密度大的液体，而改用较轻的液体（如水），自然会预料到，平衡外部大气重量所需的液柱会按比例加长。事实上，实验表明，改用水时，悬停的水柱约长 33 英尺（约 10 米）：换言之，同体积水的重量约为水银的 1/13.5，因此水柱的长度也就约为水银柱的 13.5 倍。的确，托里拆利正是因为观察到佛罗伦萨一台水泵吸水管中升起的水柱，才想到用水银来做实验的。使用普通水泵时，人们抽走连通下方水源的管内空气，大气压力便将水压入管中，以填补空气抽走后留下的空间。然而，一旦管长超过约 30 英尺（约 9 米），管内水柱便与大气压力达到平衡；因此，倘若管子再长一些，水便不再上升，水泵也就不再起作用了。为了探究水为何不能升得更高，托里拆利做了前述实验，并制成了图 21 左侧所示的仪器。这种仪器称为“气压计”（Barometer）。¹"
+    },
+    {
+      "id": "c06-p065",
+      "kind": "p",
+      "en": "¹ Barometer, from βάρος, baros, weight, and μέτρον, metron, measure; an instrument for measuring the weight of the atmosphere. Thermometer, from θερμός, thermos, hot; an instrument for measuring temperature.",
+      "zh": "¹ 气压计（Barometer），源自希腊语 βάρος（baros，“重量”）和 μέτρον（metron，“测量”），即测量大气重量的仪器。温度计（Thermometer），源自希腊语 θερμός（thermos，“热”），即测量温度的仪器。"
+    },
+    {
+      "id": "c06-p066",
+      "kind": "p",
+      "en": "92 PHYSIOGRAPHY. [chap.",
+      "zh": "〔原书页眉：92　自然地理学　第……章〕"
+    },
+    {
+      "id": "c06-p067",
+      "kind": "p",
+      "en": "Various forms have been given to the barometer, but with the exception of the aneroid¹ — an entirely distinct instrument — they all depend on the same principle, namely, that of causing a column of liquid to be balanced against the weight of the atmosphere. Almost any liquid may be employed, but as a matter of convenience, mercury is the only substance in common use.²",
+      "zh": "气压计有多种不同的形制，但除了原理截然不同的无液气压计（又称空盒气压计）¹之外，其余各类都基于同一原理，即让一段液柱与大气的重量相平衡。几乎任何液体都可以采用，但为便利起见，日常通用的唯有水银。²"
+    },
+    {
+      "id": "c06-p068",
+      "kind": "p",
+      "en": "As the pressure of the atmosphere in any given locality varies from day to day, and even from hour to hour, the height of the mercurial column is subject to corresponding fluctuation. The great use of the barometer, in fact, is to indicate these changes of atmospheric pressure — changes which are of vast importance to the meteorologist, since they are related to general changes in the weather. Not that the barometer forms a \"weather-glass\" as popularly understood: it does not indicate absolutely the character of the forthcoming weather, and the indications given on the dial of common instruments are scarcely of any scientific value. But still the changes in atmospheric pressure point to changes in the winds; and these are the prime movers in effecting changes in our weather. Hence, the readings of the barometer form the chief element in the weather-charts and reports issued of late by most of the London daily papers, and as these are forced every morning upon the",
+      "zh": "由于任何一地的大气压力每天乃至每小时都在变化，水银柱的高度也会随之起伏。事实上，气压计最大的用途正是指示这些气压变化——这些变化对气象学家至关重要，因为它们与天气的总体变化息息相关。这倒不是说气压计真像人们通常理解的那样，是什么“晴雨表”：它并不能确切预告即将到来的天气状况，普通气压计表盘上标注的那些提示字样几乎没有任何科学价值。不过，气压的变化毕竟预示着风的变化，而风正是推动天气更迭的首要动因。因此，气压计的读数构成了近来伦敦大多数日报所刊天气图和气象报告的核心要素；既然这些内容每天早晨都会径直摆到"
+    },
+    {
+      "id": "c06-p069",
+      "kind": "p",
+      "en": "¹ Aneroid, from the privative ἀ, and νηρός, neros, moist; an instrument in which the pressure of the atmosphere acts upon a thin elastic metal case, the movements of which are transmitted to a dial.",
+      "zh": "¹ 无液气压计（Aneroid，又称空盒气压计），源自表示否定的希腊语前缀 ἀ-（“无、不”）与 νηρός（neros，“潮湿的”）；在这种仪器中，大气压力作用在一个薄而富有弹性的金属盒上，盒面的起伏随之传递到表盘上。"
+    },
+    {
+      "id": "c06-p070",
+      "kind": "p",
+      "en": "² Water-barometers have occasionally been constructed, but their great length renders them unwieldy, and they are also open to other objections. One of these instruments may be seen in the Museum of Practical Geology in Jermyn Street. Glycerine has also been used by Mr. J. B. Jordan, as may be seen in an instrument erected by him at South Kensington. But for all ordinary purposes mercury is invariably used.",
+      "zh": "² 人们也曾偶尔制造过水气压计，但管身过长，十分笨重，而且还存在其他缺点。在杰明街的实用地质博物馆里，可以看到一台这样的仪器。J·B·乔丹先生也曾用甘油制作气压计，他在南肯辛顿架设的一台便是如此。但在一切日常用途中，无一例外都用水银。"
+    },
+    {
+      "id": "c06-p071",
+      "kind": "p",
+      "en": "VI.]",
+      "zh": "〔原书页眉：第六章〕"
+    },
+    {
+      "id": "c06-p072",
+      "kind": "p",
+      "en": "THE ATMOSPHERE.",
+      "zh": "〔原书页眉：大气层〕"
+    },
+    {
+      "id": "c06-p073",
+      "kind": "p",
+      "en": "reader's attention it may be worth while to explain the kind of information which they give, and how they are to be interpreted.",
+      "zh": "读者眼前，或许值得说明一下它们传达了哪些信息，以及应当如何解读。"
+    },
+    {
+      "id": "c06-p074",
+      "kind": "caption",
+      "en": "Fig. 22 is a reproduction of the weather-chart given in the",
+      "zh": "图 22 翻印了今日"
+    },
+    {
+      "id": "c06-p075",
+      "kind": "p",
+      "en": "Dull",
+      "zh": "〔图 22 图内文字：阴沉〕"
+    },
+    {
+      "id": "c06-p076",
+      "kind": "p",
+      "en": "Rising Heavy Clouds",
+      "zh": "〔图 22 图内文字：回升　厚云〕"
+    },
+    {
+      "id": "c06-p077",
+      "kind": "p",
+      "en": "Bar. Rising Steadily",
+      "zh": "〔图 22 图内文字：气压稳步回升〕"
+    },
+    {
+      "id": "c06-p078",
+      "kind": "caption",
+      "en": "Fig. 22. — Times weather chart.",
+      "zh": "图 22：《泰晤士报》天气图。"
+    },
+    {
+      "id": "c06-p079",
+      "kind": "p",
+      "en": "Times of to-day (March 31, 1877), and it shows the state of the weather at 6 p.m. yesterday. The most striking feature in the chart is the series of dotted curved lines,",
+      "zh": "《泰晤士报》（1877 年 3 月 31 日）刊载的天气图，展示的是昨日傍晚 6 时的天气状况。图中最引人注目的特征，是一组用点线绘成的曲线，"
+    },
+    {
+      "id": "c06-p080",
+      "kind": "p",
+      "en": "94 PHYSIOGRAPHY. [chap.",
+      "zh": "〔原书页眉：94　自然地理学　第……章〕"
+    },
+    {
+      "id": "c06-p081",
+      "kind": "p",
+      "en": "which are called isobars.¹ An isobar is simply a line connecting all those places which have, at a given time, the same barometric pressure. Thus the first isobaric line, reckoning from the bottom of the chart, passes through the south of Ireland and the south-west of England, and then sweeps in a bold curve through France into the Bay of Biscay. At all points along this course the barometer stood at 30.1 inches, as indicated by the figures at each extremity of the curve. The next isobar, passing across the north of Ireland and England, is marked 30 inches, so that between the two lines there is a difference of pressure equal to that of one-tenth of an inch of mercury. Another isobar stretches across Scotland, and indicates a pressure of 29.9 inches; and the last curve on the chart is drawn through the north of Scotland, where the mercury stood at 29.8 inches. The chart therefore shows at a glance the distribution of atmospheric pressure over the area represented, and from this we can learn a good deal about the character of the winds. Between two successive isobars there is a difference of pressure represented by one-tenth of an inch of mercury, and the distance between these two lines gives us the gradient. This term is familiar enough in engineering; if a railroad, for example, rises one foot for every 100 feet of distance, the line is said to have a \"gradient\" of 1 in 100. The gradient is therefore the engineer's expression for the slope of the ground; in like manner it is the meteorologist's expression for what has been called the slope of the atmosphere. Only, in talking about meteorological gradients, it must be borne in mind that the vertical scale is measured in hundredths of an inch of barometric pressure, while the horizontal scale is measured in miles of distance, the unit being one degree, or 60 nautical miles. ¹ Isobar, from ἴσος, isos, equal; and βάρος, baros, weight.",
+      "zh": "称为“等压线”。¹ 所谓等压线，就是把某一时刻气压读数相同的所有地点连成的一条线。因此，从图底向上数，第一条等压线穿过爱尔兰南部和英格兰西南部，随即划出一道大幅弧线，经由法国延伸入比斯开湾。正如曲线两端的数字所示，沿此线各处的气压计读数均为 30.1 英寸。下一条等压线横穿爱尔兰和英格兰的北部，标为 30 英寸；可见这两条线之间的气压差，相当于 0.1 英寸水银柱（约 2.5 毫米）所产生的压力。再往北的一条等压线横贯苏格兰，表示 29.9 英寸的气压；图中最后一条曲线则绘于苏格兰北部，那里的水银柱高 29.8 英寸。由此，这张图一目了然地呈现出所绘区域的气压分布，我们也得以从中了解不少关于风的特征。相邻两条等压线之间的气压差相当于 0.1 英寸水银柱，而从这两条线之间的距离即可求得“梯度”（gradient）。这个词在工程学中十分常见：例如一条铁路每延伸 100 英尺升高 1 英尺，这条线路就称为有 1∶100 的“坡度”（gradient）。工程师用它表述地面倾斜度；同理，气象学家也用它表述所谓“大气倾斜度”。不过，谈及气象梯度时必须记住：垂直尺度以气压的百分之一英寸计量，而水平尺度则以距离（英里）计量，其基本单位是 1 度，即 60 海里（约 111 千米）。¹ 等压线（Isobar），源自希腊语 ἴσος（isos，“相等”）和 βάρος（baros，“重量”）。"
+    },
+    {
+      "id": "c06-p082",
+      "kind": "p",
+      "en": "VI.] THE ATMOSPHERE. 95",
+      "zh": "〔原书页眉：第六章　大气层　95〕"
+    },
+    {
+      "id": "c06-p083",
+      "kind": "p",
+      "en": "Hence a gradient of 4 means that over a distance of 60 nautical miles the barometer rises 4/100 or 1/25 of an inch. If the isobars run close together it shows that the gradient is high, and therefore the winds will be strong; if they are wide apart the gradient is low, and the winds are light. Thus, in Fig. 22, the isobars indicate only light winds.",
+      "zh": "因此，梯度为 4 意味着在 60 海里的距离内，气压计读数上升 4/100（即 1/25）英寸。倘若等压线排得紧密，说明梯度大，风力也就强；倘若等压线相距宽阔，说明梯度小，风力也就弱。由此可见，图 22 中的等压线指示的只是微风。"
+    },
+    {
+      "id": "c06-p084",
+      "kind": "p",
+      "en": "Although much may be learnt about winds by studying the isobaric lines, it must not be supposed that the air blows directly from regions of high pressure to those of low pressure. Prof. Buys Ballot of Utrecht has however laid down a law which gives the exact relation of winds to pressure, and which may be thus expressed: \"Stand with your back to the wind, and the barometer will be lower on your left hand than on your right.\" Thus expressed, however, the law is true only for the northern hemisphere; in the southern it will be reversed, the barometer being lower on the right hand than on the left. The same principle may be enunciated in another form. If you stand with the high barometer to your right and the low barometer to your left, the wind will blow on your back. The course of the isobars in the chart therefore indicates the direction of the wind, just as the distances between these lines indicate its strength.¹ Every Thursday the Times issues a weather diagram giving a graphic representation of the meteorology of the week, sufficiently explained, however, by the description which is annexed to it.",
+      "zh": "虽然研究等压线能让我们对风有颇多了解，但切不可以为空气会直接从高压区吹向低压区。不过，乌得勒支的拜斯·巴洛特（白贝罗）教授总结出一条定律，确切指明了风与气压的关系，可以表述如下：“背风而立，你左手边的气压比右手边低。”然而，这种表述仅适用于北半球；到了南半球，情况恰恰相反，右手边的气压比左手边低。同一原理也可换一种方式表述：若是站立时高压在右、低压在左，风就会从你背后吹来。因此，图上等压线的走向指示风向，恰如等压线的疏密指示风力强弱。¹ 每逢星期四，《泰晤士报》还会刊发一幅气象图解，直观呈现当周的气象状况，图旁附带的说明文字已足以将其解释清楚。"
+    },
+    {
+      "id": "c06-p085",
+      "kind": "p",
+      "en": "Whilst the Times publishes daily charts with isobaric curves, the other morning papers give their meteorological reports in different shapes. Fig. 23 is copied from the Daily News of to-day (March 31, 1877). It represents",
+      "zh": "《泰晤士报》每日刊发绘有等压线的天气图，其他早报则以不同的形式登载气象报告。图 23 翻印自今日的《每日新闻报》（1877 年 3 月 31 日），它展示的是"
+    },
+    {
+      "id": "c06-p086",
+      "kind": "p",
+      "en": "¹ The arrows on Fig. 22 fly with the wind; the asterisks indicate the position of meteorological stations; and the figures give the shade temperature. For further information see Mr. Scott's \"Weather Charts.\" 1876.",
+      "zh": "¹ 图 22 中的箭头顺风而指；星号标示气象站的位置；数字则表示背阴处的气温。欲知详情，可参阅斯科特先生 1876 年所著《天气图》（Weather Charts）。"
+    },
+    {
+      "id": "c06-p087",
+      "kind": "p",
+      "en": "[chap.",
+      "zh": "〔原书页眉：第……章〕"
+    }
+  ],
+  "notes": [
+    {
+      "note": "现代视角：1 标准大气压等于 760 毫米（约 29.92 英寸）汞柱，约合 1013.25 百帕（hPa，数值等同旧称毫巴 mb），约为每平方英寸 14.7 磅（每平方厘米 1.033 千克力）。现代气象业务已普遍采用百帕表示气压；文中 0.1 英寸汞柱的等压线间隔约合 3.4 百帕，梯度基准距离 60 海里约合 111 千米。",
+      "term": "气压单位与标准大气压"
+    },
+    {
+      "note": "现代视角：等压线与风向平行严格仅适用于高空不受地表摩擦影响的地转风（气压梯度力与地球自转引起的科里奥利力相平衡所致）。在近地面，由于摩擦力削弱风速与科里奥利力，实际风向通常斜穿等压线并偏向低压一侧（洋面偏角较小，陆地多在 20°～35° 左右）。",
+      "term": "白贝罗定律与近地面风向"
+    },
+    {
+      "note": "伦敦杰明街的实用地质博物馆于 1935 年迁至南肯辛顿（今已并入伦敦自然历史博物馆）。",
+      "term": "实用地质博物馆"
+    }
+  ],
+  "audit_summary": "已完成第 06 章《大气层》分块 c06_chunk04（c06-p061 至 c06-p087，共 27 段）终审精修。英文原文（含希腊语词源 βάρος、μέτρον、θερμός、ἀ、νηρός、ἴσος 及全部数值、人名、地名与图注）均已复核洁净，无 OCR 乱码。中文译文重点打磨了以下方面：（1）消除翻译腔与英式语序（如将“已被制成”“正当……时”“复制自/复制了”分别润色为“有多种不同的形制”、并列对比句式与“翻印了/翻印自”，优化“每延伸 100 英尺”等句的虚词重复）；（2）规范物理与气象术语（统一“无液气压计（又称空盒气压计）”、改“致密的液体”为“密度大的液体”、将“每平方厘米约 1.05 千克”精确为“每平方厘米约 1.05 千克力”、区分“点线”对应 dotted、将“随风向而指”改为“顺风而指”）；（3）核对白贝罗风压定律、1877 年《泰晤士报》等压线读数及梯度定义，并与《术语表》100% 保持一致；（4）补充 3 条高价值译注（气压单位与标准大气压换算、白贝罗定律与近地面风向的现代视角、杰明街实用地质博物馆沿革）。"
+}

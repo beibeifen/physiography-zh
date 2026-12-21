@@ -1,0 +1,181 @@
+{
+  "chunk_id": "c19_chunk02",
+  "chapter_number": 19,
+  "en_title": "The Figure of the Earth — Construction of Maps",
+  "zh_title": "地球的形状与地图绘制",
+  "paragraphs": [
+    {
+      "id": "c19-p034",
+      "kind": "p",
+      "en": "There are, in fact, two kinds of horizon. It was said above (p. 320) that the horizon is the circle which limits a person's vision, wherever he may happen to be. This circular boundary, so far as it is formed by the surface of the earth, is distinguished as the apparent, or sensible, horizon. The great plane which is shown in Fig. 101 passing through the centre of the earth, and extended to the celestial sphere, is distinguished as the plane of the true, or rational, horizon, which is an imaginary circle, dividing that sphere into two equal halves, one above and one below the true horizon. Practically these two horizons coincide, for the distances of the stars from us are so great that, if the apparent horizon were extended until it reached even the nearest of the fixed stars, it might be regarded as coincident with the rational horizon, to which it would be sensibly parallel, though separated from it by half the earth's diameter.",
+      "zh": "实际上，地平圈分为两种。上文（第 320 页）已经说过，无论身处何处，限制一个人视线范围的那个圆圈就是地平圈。这道圆形边界只要是由地球表面构成的，便称为“视地平圈”或“感官地平圈”。而图 101 中穿过地心并延伸至天球的那个大平面，则称为“真地平圈”或“理论地平圈”所在平面；真地平圈是一个假想的圆圈，将天球平分为两半，一半位于其上，一半位于其下。在实际观测中，这两个地平圈是重合的，因为恒星距离我们实在太过遥远：假如将视地平圈向外延伸，哪怕只延伸到最近的一颗恒星处，它虽然仍与理论地平圈相隔半个地球直径、与之基本平行，也可视作与后者重合。"
+    },
+    {
+      "id": "c19-p035",
+      "kind": "p",
+      "en": "324 PHYSIOGRAPHY. [CHAP.",
+      "zh": "324 自然地理学。[第"
+    },
+    {
+      "id": "c19-p036",
+      "kind": "p",
+      "en": "they observe, at different times, the apparent altitude of the same star, or its height above their horizon. To the man who travels northwards, the pole star will appear to mount higher and higher in the heavens; and, if the ice in the arctic regions did not bar him from getting so far, he would eventually find this star over his head. In fact, it will be seen from Fig. 101 that the pole star is in the zenith of an observer at N. But, to the person who travelled southwards, the pole star would appear to be steadily sinking lower and lower in the sky; and, when he got midway between the north and south poles of the earth, at the line called the equator, he would find that the star actually seemed to touch the horizon; while, if he continued his course to the south, it would disappear altogether. But the person who stayed at home, at O, would not have observed any movement in the position of the star. In fact, it does not sensibly change its place; and its regular movement apparent to the travellers has been due to their own change of position on the earth's rounded surface, as shown in the figure. This, therefore, proves that the earth is convex, at least in a north-and-south direction.",
+      "zh": "他们会在不同时间观测同一颗恒星的视高度，也就是它高出各自地平线的高度角。对于向北行进的人来说，北极星在天空中似乎越升越高；假如北极地区的坚冰没有阻挡他走得那么远，他最终会发现这颗星恰好悬在自己头顶正上方。事实上，从图 101 可以看出，北极星正位于 N 点观测者的天顶。然而，对于向南行进的人来说，北极星在天空中却似乎不断下沉，越来越低；当他走到地球南北两极正中、称为赤道的那条线上时，会发现这颗星仿佛真的触及了地平线；要是他继续南行，北极星便会完全消失在地平线以下。至于留在原地 O 点的那个人，则不会察觉到这颗星的位置有任何移动。其实，北极星本身的位置并没有明显变化；旅行者所看到的这种规律性移动，完全是由于他们自身在浑圆的地球表面上改变了位置，如图所示。因此，这就证明了地球至少在南北方向上是向外凸起的。"
+    },
+    {
+      "id": "c19-p037",
+      "kind": "p",
+      "en": "If the travellers, instead of going northwards and southwards, had taken their journey due east and due west, they would not have observed any alteration in the altitude of the pole star. But, the traveller to the east would have found that the sun rose earlier and set earlier than it did when he was at O; while the traveller to the west would have found that it rose later and set later. It can be shown that this is a proof of curvature in an east-and-west direction; and, therefore, by combining the two sets of observations the rounded shape of the earth's surface may be fully established.",
+      "zh": "如果旅行者不是向北和向南出发，而是分别向正东和正西行进，他们就不会发现北极星的高度有任何变化。不过，向东行进的人会发现，太阳升起和落下的时间都比他在 O 点时更早；而向西行进的人则会发现，太阳升起和落下都更晚。可以证明，这正是地球在东西方向上存在曲率的证据；因此，把这两组观测结果结合起来，便足以充分证实地球表面呈浑圆形状。"
+    },
+    {
+      "id": "c19-p038",
+      "kind": "p",
+      "en": "Engineers and surveyors are in the habit of taking the earth's sphericity into account in their calculations. If, for",
+      "zh": "工程师和测量员在计算时向来都会把地球的球形曲率考虑进去。例如，"
+    },
+    {
+      "id": "c19-p039",
+      "kind": "p",
+      "en": "XIX.] THE FIGURE OF THE EARTH. 325 example, a canal has to be cut, an allowance must be made for curvature in order that the depth of water in the canal may be the same throughout. A convincing experiment to prove the rotundity of the earth was made by Mr. Wallace, in 1870, in the Bedford Level. Three signals, each thirteen feet four inches above water-level, were erected at distances of three miles apart. On looking through a telescope, adjusted, in such a manner, that the line of sight touched the tops of the first and last poles, it was found that the middle signal was upwards of five feet above the line. This rise was of course due to the convexity of the earth's surface.",
+      "zh": "第十九章] 地球的形状。325 如果要开凿一条运河，就必须对地球曲率作出修正，才能使运河全线的水深保持一致。1870 年，华莱士先生在贝德福德水平渠做过一项极具说服力的实验，用以证明地球是浑圆的。他在运河沿线竖立了三根标杆，各高出水面 13 英尺 4 英寸（约 4.06 米），相邻两根相距 3 英里（约 4.8 公里）。然后调整望远镜，使视线恰好掠过第一根和最后一根标杆的顶端；从望远镜中望去，人们发现中间那根标杆竟高出这条视线 5 英尺（约 1.5 米）以上。中间标杆之所以高出视线，当然正是由地球表面向外凸起所致。"
+    },
+    {
+      "id": "c19-p040",
+      "kind": "p",
+      "en": "Such evidence as that which has been adduced in this chapter, proves conclusively that the earth has a curved surface, and that the curvature is that of a globular body. Very delicate operations have enabled men to determine the figure of the earth with the greatest accuracy, and have shown that this figure is not exactly that of a true sphere. The sphere is, in fact, a little flattened in the neighbourhood of the poles, so that, using a popular comparison, it may be likened to the shape of an orange: only it must be remembered that the earth's flattening is very much less proportionally than that of the orange. In consequence of this flattening, a line running round the globe through the north and south poles is not exactly a circle, but is an ellipse, or something like a circle which has been slightly squeezed at opposite points. Fig. 102 is such an ellipse, but the extent of flattening is exaggerated prodigiously. The polar diameter, or the line which passes through the earth's centre, from pole to pole, is found to measure 7899.5 miles. There is some reason to believe that the equatorial diameter, or the line which passes through the earth's centre from point to point on the equator, is not the same in all",
+      "zh": "本章举出的这些证据无可辩驳地表明，地球表面是弯曲的，而且其曲率属于球状天体。极为精密的测量工作，已使人们能够十分准确地测定地球的形状，并证明它并非严格意义上的正球体。事实上，它在两极附近略微扁平；借用一个通俗的比喻，它的形状好比一只橘子——只是必须记住，按比例来看，地球的扁平程度要比橘子小得多。由于这种扁平，绕地球一周并穿过南北两极的线并不是正圆，而是一个椭圆，好比一个在相对两端被轻轻挤压过的圆圈。图 102 画的就是这样一个椭圆，只不过扁平程度被大大夸张了。人们测得地球的极直径——即穿过地心、连接南北两极的直线——长为 7,899.5 英里（约 12,713 公里）。此外，也有一定理由认为，地球的赤道直径——即穿过地心、连接赤道上相对两点的直线——在各个"
+    },
+    {
+      "id": "c19-p041",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "[第"
+    },
+    {
+      "id": "c19-p042",
+      "kind": "p",
+      "en": "directions, and that the equatorial circumference is not exactly a circle, but is slightly elliptical; its longer diameter measuring about two miles more than its shorter diameter. The average equatorial diameter is about 7926.5 miles: in other words the equatorial exceeds the polar diameter by about twenty-seven miles. The proportion of twenty-seven miles to 7,926 miles is very nearly that of 1 to 294, and hence the earth is said to have an ellipticity of 1/294.",
+      "zh": "方向上并非完全相等，赤道圆周也不是正圆，而是略呈椭圆形，其较长直径比短直径长约 2 英里（约 3.2 公里）。赤道平均直径约为 7,926.5 英里（约 12,756 公里）；换句话说，赤道直径比极直径长约 27 英里（约 43.5 公里）。27 英里与 7,926 英里之比非常接近 1 比 294，故称地球的扁率为 1/294。"
+    },
+    {
+      "id": "c19-p043",
+      "kind": "p",
+      "en": "These variations from the shape of a true sphere are so extremely slight, in comparison with the great magnitude of",
+      "zh": "与地球庞大的规模相比，这些偏离正球体的差异实在微乎其微，"
+    },
+    {
+      "id": "c19-p044",
+      "kind": "caption",
+      "en": "Fig. 102. — Diagram showing the kind of difference between the polar and equatorial diameters of the earth; the amount being greatly exaggerated.",
+      "zh": "图 102：地球极直径与赤道直径差异形态示意图（差异幅度已大大夸张）。"
+    },
+    {
+      "id": "c19-p045",
+      "kind": "p",
+      "en": "the earth, that, speaking roughly, the earth may for practical purposes be called a sphere; and it may be regarded as having the shape represented by our ordinary globes. In fact, the departure from the spherical shape is too slight to affect a model of this kind, unless it is of unusual magnitude.¹",
+      "zh": "以至于就实际用途而言，大可粗略地将地球称作球体，并视之为寻常地球仪所呈现的形状。事实上，它对球形的偏离实在过于细微；除非做得异乎寻常地庞大，否则这类模型根本不受这点差异影响。¹"
+    },
+    {
+      "id": "c19-p046",
+      "kind": "p",
+      "en": "In order to represent any country by drawing its outline upon a globe, or upon a map, it is necessary, in the first place, to have some means of fixing the position of places upon the surface of the earth. The means by which this is accomplished may be easily understood. Suppose that it",
+      "zh": "为了将任何一个国家的轮廓绘制在地球仪或地图上，首先必须有办法确定地球表面各地的位置。实现这一点的方法其实不难理解。假设我们"
+    },
+    {
+      "id": "c19-p047",
+      "kind": "p",
+      "en": "¹ In a globe of 2 ft. 6 in. diameter, for example, the difference of the polar and equatorial diameters would be very little more than 1/10th of an inch.",
+      "zh": "¹ 例如，在一个直径 2 英尺 6 英寸（约 76.2 厘米）的地球仪上，极直径与赤道直径之差不过比 1/10 英寸（约 2.5 毫米）略多一点。"
+    },
+    {
+      "id": "c19-p048",
+      "kind": "p",
+      "en": "D",
+      "zh": "D"
+    },
+    {
+      "id": "c19-p049",
+      "kind": "p",
+      "en": "E P",
+      "zh": "E P"
+    },
+    {
+      "id": "c19-p050",
+      "kind": "p",
+      "en": "XIX.] THE FIGURE OF THE EARTH. 327 is desired to fix the position of the point P, in Fig. 103; let any two straight lines be drawn at right angles to each other, such as OA and OB, and then measure how far the point P is from one of them, say OB. Let P be three inches from OB, then it is known that the point must be somewhere in the course of the dotted line CD, which is supposed to be three inches from OB. Some clue has thus been obtained to the position of the point, but it is not yet definitely determined. To fix the point, it is necessary to measure its distance also from the other line OA; let this distance be two inches: it is clear that the position of the point must be somewhere in the line EF, which is everywhere two inches from OA. But as it has also been shown to be in the line CD, it is evident that its position is fixed at P, for this is the only point at which the two lines cross. The distances three and two, referred to these lines OB, OA respectively, will accurately mark the position of P, and they are called by mathematicians the co-ordinates of the point. Fig. 103. — Co-ordinates of a point.",
+      "zh": "第十九章] 地球的形状。327 要确定图 103 中 P 点的位置，可以先任意画出两条相互垂直的直线（如 OA 和 OB），然后量出 P 点到其中一条直线（譬如 OB）的距离。假设 P 点距离 OB 为 3 英寸（约 7.6 厘米），我们就知道该点一定落在虚线 CD 上的某处——这条虚线处处距离 OB 都是 3 英寸。这样一来，我们便有了确定该点位置的一些线索，但还没有把它最终定下来。要最终确定这个点，还必须再量出它到另一条直线 OA 的距离；假设这段距离为 2 英寸（约 5.1 厘米），那么它必然位于处处距离 OA 为 2 英寸的直线 EF 上。不过，既然前文已经表明它同时也在直线 CD 上，它的位置显然就被定在 P 点，因为这两条直线仅在这一点相交。相对于 OB 和 OA 这两条直线而言，3 和 2 这两个距离能精确标记 P 点的位置，数学家称之为该点的“坐标”。图 103：一点的坐标。"
+    },
+    {
+      "id": "c19-p051",
+      "kind": "p",
+      "en": "Geographers use co-ordinates in this way to indicate the position of places upon the surface of the earth. When they wish to mark the place of any point, they refer it to certain fixed lines which they imagine to be drawn upon the surface of the globe. They proceed on the convenient fiction that a line is traced entirely round the earth, midway between the two poles; and this line, which is practically a circle, they call the equator¹ (Fig. 104). The equator consequently divides the world into two equal halves — a ¹ Equator, from Lat. æquo, to make equal.",
+      "zh": "地理学家正是用这样的坐标方法来标示地球表面各地位置的。每当要标明某一点的方位时，他们都会参照假想画在地球表面上的某些固定线条。为此，他们采用了一种简便的假想：在南北两极正中、绕地球一周画有一条线；这条线实际上就是一个圆，称为赤道¹（图 104）。于是，赤道便把整个地球平分为两半—— ¹ 赤道（equator），源自拉丁语 æquo，意为“使相等”。"
+    },
+    {
+      "id": "c19-p052",
+      "kind": "p",
+      "en": "328",
+      "zh": "328"
+    },
+    {
+      "id": "c19-p053",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "[第"
+    },
+    {
+      "id": "c19-p054",
+      "kind": "p",
+      "en": "northern hemisphere and a southern hemisphere. It is further supposed that each of these halves is banded round by a number of circles, which run parallel to the equator, but get smaller and smaller on approaching the poles. These circles are called small circles, while the equator is called a great circle. The centre of a great circle must be the centre of the sphere on which the circle is drawn; and, it is plain, that if the earth were to be cut through at the equator by a flat plane, this plane must pass through the earth's centre:",
+      "zh": "北半球和南半球。我们还可以进一步假想，这两个半球各自都环绕着许多平行于赤道的圆圈；这些圆圈越靠近两极就越小。这些圆称作“小圆”，而赤道则称作“大圆”。大圆的圆心必然与它所在球体的球心重合；很明显，如果用一个平面沿赤道把地球切开，这个平面必定穿过地心；"
+    },
+    {
+      "id": "c19-p055",
+      "kind": "p",
+      "en": "Fig. 104. — Parallels of latitude.",
+      "zh": "图 104：纬线（平行圈）。"
+    },
+    {
+      "id": "c19-p056",
+      "kind": "caption",
+      "en": "Fig. 105. — Lines of longitude.",
+      "zh": "图 105：经线。"
+    },
+    {
+      "id": "c19-p057",
+      "kind": "p",
+      "en": "but planes passing through any of the small circles, parallel to the equator, would not pass through this central point.",
+      "zh": "但若平面穿过任何一条平行于赤道的小圆，则都不会经过这个中心点。"
+    },
+    {
+      "id": "c19-p058",
+      "kind": "p",
+      "en": "The equator serves the place of the line OA in Fig. 103; it is, in fact, a standard line from which distances may be measured. Every circle is divided, for convenience of calculation, into 360 equal parts, called degrees; and it is supposed that the circumference of the earth is divided in this way. The distance of any place from the equator, measured along a circle which passes through the poles, and expressed in degrees, is called the latitude¹ of that place.",
+      "zh": "赤道的作用就相当于图 103 中的直线 OA；事实上，它就是一条用以量算距离的基准线。为了计算方便，每一个圆周都被等分为 360 份，每份称为“度”；人们也假想地球圆周同样按此划分。任何一地沿穿过两极的圆圈量至赤道的距离，以度数表示，就叫作该地的“纬度”¹。"
+    },
+    {
+      "id": "c19-p059",
+      "kind": "p",
+      "en": "¹ Latitude, from Lat. latitudo, breadth.",
+      "zh": "¹ 纬度（latitude），源自拉丁语 latitudo，意为“宽度”。"
+    },
+    {
+      "id": "c19-p060",
+      "kind": "p",
+      "en": "XIX.] THE FIGURE OF THE EARTH. 329",
+      "zh": "第十九章] 地球的形状。329"
+    }
+  ],
+  "notes": [
+    {
+      "note": "文中“华莱士先生”即与达尔文共同提出自然选择进化论的英国博物学家阿尔弗雷德·拉塞尔·华莱士（Alfred Russel Wallace）。1870 年，他为回应一场关于地平说的公开赌约，在英格兰剑桥郡贝德福德水平渠（即老贝德福德河的笔直河段）进行了这一实验，并有意将视线抬高至水面以上 13 英尺 4 英寸，以减弱贴近水面处大气折射造成的误差。",
+      "term": "贝德福德水平渠实验（华莱士）"
+    },
+    {
+      "note": "现代视角：赫胥黎所引数值为 19 世纪大地测量估算。据现代 WGS 84 参考椭球体标准，地球赤道直径约为 12,756.3 公里（约 7,926.4 英里），极直径约为 12,713.5 公里（约 7,899.8 英里），两者相差约 42.8 公里（约 26.6 英里），扁率约为 1/298.26。此外，现代卫星大地测量显示，地球赤道最长与最短直径之差仅约 140 米，远小于 19 世纪文献中推测的约 2 英里（约 3.2 公里）。",
+      "term": "地球直径与扁率"
+    }
+  ],
+  "audit_summary": "已完成《自然地理学：自然研究导论》第 19 章分块 c19_chunk02（c19-p034 至 c19-p060，共 27 段）的终审精修。逐段复核了英文原文（无 OCR 乱码，保留原书页眉、页码与插图标号及拉丁语词源格式），核验了全部英制与公制单位换算及地球直径、扁率计算值，确保与全书术语表一致（如“自然地理学”“扁率”“大圆”“小圆”“赤道”“纬度”等）。主要润色点包括：纠正量词误用（“一台地球仪”改为“一个地球仪”）、术语与概念精准化（“赤道周长也不是一个正圆”改为“赤道圆周也不是正圆”；“为地球曲率留出余量”改为“对地球曲率作出修正”；“扁缩”统一为“扁平”；“归诸”改为“参照”；“彼此相距 3 英里”明确为“相邻两根相距 3 英里”），消除英文语序与用词重复（如“平分为相等的两半”“极为……极其……”“两个显然”“锁定”等），并补充 2 条简明译注（华莱士贝德福德水平渠实验背景，以及基于现代 WGS 84 标准的地球直径、扁率与赤道三轴形变对照简注）。全稿不含字面 \\n。"
+}

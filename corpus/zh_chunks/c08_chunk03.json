@@ -1,0 +1,179 @@
+{
+  "chunk_id": "c08_chunk03",
+  "chapter_number": 8,
+  "en_title": "The Chemical Composition of Natural Waters",
+  "zh_title": "天然水的化学组成",
+  "paragraphs": [
+    {
+      "id": "c08-p055",
+      "kind": "p",
+      "en": "which may be charged with matters capable of propagating disease. In a shallow stream, which flows rapidly over an irregular bed, and is thus thoroughly aerated, the organic impurities derived from decaying animal and vegetable substances may be gradually destroyed by oxidation. The mineral substances in solution, on the other hand, remain unaffected, save in so far as they may be consumed in supplying such matters to the organisms which inhabit the river. The mineral salts are therefore, for the most part, borne onwards by the river and finally discharged into the sea. The sea consequently becomes the ultimate receptacle for all the saline matter washed out of the land and brought down by rivers. And yet the water of the sea differs considerably in chemical composition from that of rivers or of springs. Whilst a gallon of Thames water contains in solution about 21 grains of saline matter, a gallon of sea-water will contain something like 2,400 grains. In fact, the proportion of solid matter in sea-water reaches as high as 3½ to 4 per cent. It is well known that most of this saline matter consists of common salt, such as we use at table, — a salt known to chemists as chloride of sodium, since it consists of two elements, namely, the gas chlorine and the metal sodium. Out of the 2,400 grains of mineral matter in a gallon of sea-water, nearly 2,000 grains will consist of this common salt.",
+      "zh": "其中可能含有能够传播疾病的物质。在河床凹凸不平、水流湍急的浅溪中，水体得以充分混入空气，源自腐烂动植物残骸的有机杂质，便会在氧化作用下逐渐分解消除。相比之下，溶解于水中的矿物质却不受氧化影响，仅在供栖息于河中的生物摄取时才会消耗掉一部分。因此，这些矿物盐大多随河水不断向前输运，最终注入大海。于是，海洋便成了所有从陆地淋溶出来、经河流携运而下的盐类物质的最终归宿。然而，海水在化学组成上仍与河水、泉水大相径庭。1 加仑泰晤士河水中溶解的盐类大约只有 21 格令，而 1 加仑海水中却约有 2,400 格令。事实上，海水中固体物质的占比高达 3.5% 至 4%。众所周知，这些盐类大半就是我们餐桌上的食盐——化学家称之为氯化钠，因为它由两种元素组成，即气体氯和金属钠。在 1 加仑海水的 2,400 格令矿物质中，将近 2,000 格令都是这种食盐。"
+    },
+    {
+      "id": "c08-p056",
+      "kind": "p",
+      "en": "As an example of the composition of sea-water, the following analysis¹ of water from the British Channel may be quoted. The density of this water was found to be 1027.",
+      "zh": "作为海水组成的一个例子，下面引用一份英吉利海峡海水的分析结果¹。测得该海水的密度为 1027。"
+    },
+    {
+      "id": "c08-p057",
+      "kind": "p",
+      "en": "¹ An analysis, by Schweitzer, in the Philosophical Magazine, vol. xv. p. 58. Recalculated to bring it into comparison with the analysis of Thames water on p. 125.",
+      "zh": "¹ 施韦策（Schweitzer）发表于《哲学杂志》（Philosophical Magazine）第 15 卷第 58 页的一份分析结果。此处已重新换算，以便与第 125 页泰晤士河水的分析结果对比。"
+    },
+    {
+      "id": "c08-p058",
+      "kind": "p",
+      "en": "[chap.",
+      "zh": "[章"
+    },
+    {
+      "id": "c08-p059",
+      "kind": "p",
+      "en": "COMPOSITION OF WATER OF THE BRITISH CHANNEL IN GRAINS PER GALLON OF 70,000 GRAINS.",
+      "zh": "英吉利海峡海水的组成（每加仑 70,000 格令中所含格令数）"
+    },
+    {
+      "id": "c08-p060",
+      "kind": "p",
+      "en": "Chloride of Sodium",
+      "zh": "氯化钠"
+    },
+    {
+      "id": "c08-p061",
+      "kind": "p",
+      "en": "1964.165",
+      "zh": "1964.165"
+    },
+    {
+      "id": "c08-p062",
+      "kind": "p",
+      "en": "Chloride of Potassium",
+      "zh": "氯化钾"
+    },
+    {
+      "id": "c08-p063",
+      "kind": "p",
+      "en": "53.585",
+      "zh": "53.585"
+    },
+    {
+      "id": "c08-p064",
+      "kind": "p",
+      "en": "Chloride of Magnesium",
+      "zh": "氯化镁"
+    },
+    {
+      "id": "c08-p065",
+      "kind": "p",
+      "en": "256.655",
+      "zh": "256.655"
+    },
+    {
+      "id": "c08-p066",
+      "kind": "p",
+      "en": "Bromide of Magnesium",
+      "zh": "溴化镁"
+    },
+    {
+      "id": "c08-p067",
+      "kind": "p",
+      "en": "2.044",
+      "zh": "2.044"
+    },
+    {
+      "id": "c08-p068",
+      "kind": "p",
+      "en": "Sulphate of Magnesia",
+      "zh": "硫酸镁"
+    },
+    {
+      "id": "c08-p069",
+      "kind": "p",
+      "en": "16.069",
+      "zh": "16.069"
+    },
+    {
+      "id": "c08-p070",
+      "kind": "p",
+      "en": "Sulphate of Lime",
+      "zh": "硫酸钙"
+    },
+    {
+      "id": "c08-p071",
+      "kind": "p",
+      "en": "98.462",
+      "zh": "98.462"
+    },
+    {
+      "id": "c08-p072",
+      "kind": "p",
+      "en": "Carbonate of Lime",
+      "zh": "碳酸钙"
+    },
+    {
+      "id": "c08-p073",
+      "kind": "p",
+      "en": "2.310",
+      "zh": "2.310"
+    },
+    {
+      "id": "c08-p074",
+      "kind": "p",
+      "en": "Iodine and Ammonia",
+      "zh": "碘与氨"
+    },
+    {
+      "id": "c08-p075",
+      "kind": "p",
+      "en": "traces",
+      "zh": "痕量"
+    },
+    {
+      "id": "c08-p076",
+      "kind": "p",
+      "en": "2393.290",
+      "zh": "2393.290"
+    },
+    {
+      "id": "c08-p077",
+      "kind": "p",
+      "en": "Every tide brings this sea water into contact with the fresh water of a tidal river, like the Thames, and the two kinds thus become mixed. On going down the Thames from London Bridge, it is found that the water gradually loses its freshness. A little below Gravesend, it begins to acquire a saltish flavour, and this saltness increases until the water becomes decidedly brackish and undrinkable. Going still farther out into the estuary, the saltness becomes more pronounced; and, by the time Whitstable is reached, the water is hardly to be distinguished from that of the sea itself.",
+      "zh": "每次涨潮，都会把这种海水带进来，与泰晤士河等感潮河流的淡水相遇，两种水体于是相互混合。从伦敦桥顺泰晤士河而下，会发现河水渐渐失去了清淡的滋味。在格雷夫森德下游不远处，河水开始带上一丝咸味；此后咸度不断加重，直至成为明显的半咸水，无法饮用。再往河口外去，咸味更加显著；等到抵达惠特斯特布尔一带，这水便几乎与海水无异了。"
+    },
+    {
+      "id": "c08-p078",
+      "kind": "p",
+      "en": "The fresh water brought down by a river does not however immediately mix with the salt water, but rather tends to float upon its surface. For, since the sea water is rich in solid matter, its density is proportionally high; that is to say, sea-water must weigh considerably more than fresh water when equal bulks are compared. A gallon of water from the Nore weighs rather more than a gallon of water from the Thames at Teddington. If a given measure of pure water weighs 1,000 lbs. the same measure of water from Margate will weigh 1,027 lbs. As a consequence of this high density, it is easier to swim on salt than on fresh water. Hence, too, the fresh water carried down by a river tends to float for a time upon the surface of the dense seawater; and, off the mouths of some great rivers, the water is found to be nearly fresh for some distance out to sea.",
+      "zh": "不过，河流携来的淡水并不会立刻与咸水相混，而是往往浮在咸水表面。这是因为海水富含固体物质，密度也相应较高；也就是说，体积相等时，海水要比淡水重得多。取自诺尔沙洲的 1 加仑水，就比取自泰晤士河特丁顿段的 1 加仑水稍重一些。如果一定容积的纯水重 1,000 磅，同等容积取自马盖特的海水便重 1,027 磅。正因海水密度较高，在咸水里游泳比在淡水里容易。同理，河流携下的淡水也会暂时浮在密度较大的海水表面；在有些大河的河口外，人们发现向外海延伸相当一段距离的水体仍近乎淡水。"
+    },
+    {
+      "id": "c08-p079",
+      "kind": "p",
+      "en": "From the vast surface exposed by the sea, water is continually being evaporated by the aid of solar heat. But it is practically pure water which is thus drawn up into the atmosphere, the saline constituents of the sea water being left behind. Pure water condenses from this vapour, and falling upon the land as rain, charged to a certain extent with the constituents of the atmosphere, it washes out more or less of the soluble constituents of the rocks, which are ultimately carried down to the sea, where they accumulate. There is consequently, a never-ceasing transference of solid matter from the land to the ocean — a transference, however, which entirely escapes cognizance by the sight, since the matter is carried down in a state of invisible solution. But, as was remarked at the commencement of this chapter, in addition to the dissolved mineral matter which thus eludes observation, the Thames, like other rivers, bears a vast quantity of other solid matter in a state of mechanical suspension, and therefore readily recognized by the eye. This mechanical transport of solid matter from earth to sea will form the subject of the next Chapter.",
+      "zh": "在太阳热量的作用下，广阔的海面不断蒸发水分。然而，如此升入大气中的实际上是纯水，海水中的盐类成分则留在了海里。纯水由这些水汽凝结而成，化作雨水降落陆地，途中带着一定量的大气成分，随后从岩石中或多或少地淋溶出可溶性成分；这些物质最终又被携入大海，在那里不断积聚。因此，固体物质便永不停歇地从陆地向海洋转移——然而这种转移完全逃脱了肉眼的察觉，因为它们是以看不见的溶解状态被携运入海的。不过，正如本章开头所指出的，除了这些难以直接观察的溶解矿物质之外，泰晤士河也像其他河流一样，还挟带着大量处于机械悬浮状态的固体物质，因而极易为肉眼所辨识。固体物质从陆地向海洋的这种机械搬运作用，便是下一章的主题。"
+    },
+    {
+      "id": "c08-p080",
+      "kind": "p",
+      "en": "K",
+      "zh": "K"
+    }
+  ],
+  "notes": [
+    {
+      "note": "本文采用英制单位：1 英制加仑（gallon）≈ 4.546 升（等体积纯水重 10 常衡磅，即 70,000 格令）；1 格令（grain）≈ 0.0648 克；1 常衡磅（lb）≈ 0.4536 千克。据此换算，每加仑 21 格令约合 0.30 克/升，每加仑 2,400 格令约合 34.2 克/升。",
+      "term": "加仑、格令与磅"
+    },
+    {
+      "note": "现代视角：表中所注密度“1027”系以纯水为 1000 计的相对数值（折合相对密度 1.027）。现代海洋学测得开阔大洋平均盐度约为 35‰（每千克海水约含 35 克盐类），其中硫酸镁含量通常高于硫酸钙；原书此表将硫酸镁记为 16.069 格令，明显偏低一个数量级（疑系历史文献转引或换算时小数点移位所致）。因表列各分项之和恰为 2393.290，正文仍依原书保留。",
+      "term": "英吉利海峡海水分析表"
+    },
+    {
+      "note": "现代视角：赫胥黎准确指出了河流输入与蒸发浓缩在海洋成盐中的作用，并注意到海水与河水组成差异显著。现代地球化学进一步揭示，河水中多以碳酸钙等溶解组分占优，而海水中以氯化钠占主导，这是因为钙、碳酸根及硅等不断被海洋生物造壳与沉积作用移除，钠和氯的滞留时间则极长；此外，海底热液活动与火山作用也是海洋盐分收支的重要环节。",
+      "term": "海洋盐类的最终归宿"
+    }
+  ],
+  "audit_summary": "已完成第 08 章《天然水的化学组成》分块 c08_chunk03（c08-p055 至 c08-p080，共 26 段）的终审精修与双语核校：1. 行文与科学性润色：优化了 aerated、save in so far as、freshness、brackish、below Gravesend、charged with、escapes cognizance by the sight 等表达的翻译腔与重复用字（如修正 c08-p055“多达……左右”的语义矛盾，统一 c08-p056 与 c08-p059 的“composition → 组成”）；2. 术语、地名与数值核校：泰晤士河、伦敦桥、特丁顿、诺尔沙洲、马盖特及全部盐类化学译名与术语表及现代规范 100% 一致，表格分项之和 1964.165+53.585+256.655+2.044+16.069+98.462+2.310 精确等于 2393.290（注：原书硫酸镁记作 16.069 格令疑系历史文献转引或换算小数点移位所致，已于译注客观说明并保留原文数值）；3. OCR 与排印残片排查：正文英汉文本洁净无乱码，无字面 \\n；检出两处原书版面残片——c08-p058（`[chap.`，疑为跨页页眉或章节标残片）与 c08-p080（`K`，应为 19 世纪原版书帖折标/帖码，位于 p. 125 后约 p. 129 处），为保持 26 段结构严格对应暂按原样保留，建议终排阶段从阅读视图中隐去或删除。补充高价值译注 3 条（英制单位换算、海水分析表及盐度现代视角、海洋盐类收支现代视角）。"
+}

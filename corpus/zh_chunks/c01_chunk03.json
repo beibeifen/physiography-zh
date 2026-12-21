@@ -1,0 +1,149 @@
+{
+  "chunk_id": "c01_chunk03",
+  "chapter_number": 1,
+  "en_title": "The Thames",
+  "zh_title": "泰晤士河",
+  "paragraphs": [
+    {
+      "id": "c01-p041",
+      "kind": "p",
+      "en": "This map, however, does something more than show simply the direction of the Thames and its tributaries; it gives us, in addition, some notion of their length. A map, as we have seen, is a kind of picture, and the size of this picture must bear a certain relation to the size of the object represented. This relation or proportion is called the scale of the map. If a map is said to have a scale of one inch to the mile, it is simply meant that a mile measured along the ground is represented by an inch measured on the map; or a square mile of country is represented by a square inch on the map, and so on. Most of the wonderfully accurate maps of the Ordnance Survey are constructed on",
+      "zh": "然而，这张地图的作用远不止于标出泰晤士河及其支流的流向，它还使我们对它们的长度有了大致的概念。如前所述，地图是一种图画，其幅面大小必须与所表现对象的实际大小保持一定的关系。这种关系或比例，称为地图的比例尺。如果说一张地图的比例尺是“一英寸代表一英里”，意思便是：实地上量得的一英里，在图上用一英寸表示；相应地，一平方英里的地面，在图上用一平方英寸表示，依此类推。英国地形测量局绘制的那些精密得令人叹为观止的地图，大多数便是按"
+    },
+    {
+      "id": "c01-p042",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "（原书页眉：[CHAP.）"
+    },
+    {
+      "id": "c01-p043",
+      "kind": "p",
+      "en": "this scale of one inch to the mile. In other words, in the map of a given district, the distance between any two points is 1/63,360th of the actual distance, since there are 63,360 inches in one statute mile. The fraction which denotes the ratio of the two distances is sometimes termed the representative fraction. A map of the Thames on the one-inch scale would extend to a length of about 120 inches, since the",
+      "zh": "这一“一英寸代表一英里”的比例尺绘制而成的。换言之，在某一地区的地图上，任意两点之间的图上距离仅为实际距离的 1/63,360，因为一法定英里合 63,360 英寸。表示这两个距离之比的分数，有时称为“代表分数”。若按一英寸比例尺绘制泰晤士河地图，全图将长达约 120 英寸（约 3 米），因为"
+    },
+    {
+      "id": "c01-p044",
+      "kind": "caption",
+      "en": "Fig. 3. — Hill-shading by means of hachures.",
+      "zh": "图 3：用晕滃线绘制的地形阴影。"
+    },
+    {
+      "id": "c01-p045",
+      "kind": "p",
+      "en": "greatest width of the basin of the river from east to west is about 120 miles. Maps on a scale even much greater than this are occasionally constructed. The Ordnance Survey, for example, issues county maps on a scale of six inches to a mile, the representative fraction being here 1/10,560. But it is evident, from the size of a page of this book, that our map must be on a very much smaller scale; in fact, a mile of ground is represented there by the fourteenth part of an inch.",
+      "zh": "该河流域东西向的最大宽度约为 120 英里（约 193 公里）。有时还会绘制比例尺远大于此的地图。例如，英国地形测量局发行比例尺为六英寸代表一英里的郡图，其代表分数为 1/10,560。不过显而易见，受本书开本所限，我们所附地图的比例尺必须小得多；实际上，实地上的一英里在那张图上仅以十四分之一英寸表示。"
+    },
+    {
+      "id": "c01-p046",
+      "kind": "p",
+      "en": "I.] THE THAMES. 13",
+      "zh": "（原书页眉：I.] 泰晤士河 · 13）"
+    },
+    {
+      "id": "c01-p047",
+      "kind": "p",
+      "en": "In most maps, except those on an extremely small scale, an attempt is made to show something of the general features of the ground, especially whether the country is hilly or not. This is commonly effected by a system of hill-shading, such as that represented in Fig. 3.¹ If the ground is steep, the lines, or hachures, are drawn thick and close together, so that the hilly spots become dark; if the ground is tolerably level, the lines are thinner and farther apart, and the general appearance of the map is consequently lighter. Such a system of shading, however effective by its combination of light and shade, shows in most cases merely that one part of the country is higher or lower than another, without enabling us to judge how much higher or how much lower. But in very accurate maps, such as those employed for military purposes, a definite scale of shade is often used. The same object may, however, be attained by an entirely different system, such as that used in the map of the Thames forming Plate I.",
+      "zh": "除了比例尺极小的地图外，大多数地图都会设法大致表现地面的地势特征，尤其是标明当地是否丘陵起伏。这通常借助地形阴影法来实现，如图 3 所示。¹ 地势陡峭之处，这些线条——即晕滃线（阴影斜线）——画得又粗又密，使丘陵地带显得深暗；地面较为平坦之处，线条则画得又细又疏，图面整体也就显得较为浅淡。这样的阴影画法凭借明暗对比，视觉效果固然鲜明，但在大多数情况下，它只能表明一处比另一处更高或更低，却无法让我们判断究竟高多少、低多少。不过在极其精确的地图中，例如军用地图，常常采用明确的阴影分级标度。然而，同样的目的亦可借助一套截然不同的方法来实现，例如图版 I 泰晤士河地图所采用的那种方法。"
+    },
+    {
+      "id": "c01-p048",
+      "kind": "p",
+      "en": "It will be observed that, instead of hill-shading, a number of curved lines have been traced over the map, giving it a peculiar character. These curves are called contour-lines, and their meaning is extremely simple. Suppose the valley of the Thames were flooded with water, and that this water could be dammed in or prevented from escaping, by a wall built across the mouth of the valley. If sufficient water covered the ground to stand 100 feet above the level of the sea, the surface of the water would form a",
+      "zh": "不难看出，那张地图并未采用地形阴影，而是在图面上勾绘了许多曲线，使之别具特色。这些曲线称为等高线，其含义极为简单。假想泰晤士河谷被水淹没，并在谷口横筑一道墙把水拦住，不让它外泄。倘若积水足够深，水面高出海平面 100 英尺，那么这片水面便会形成一个"
+    },
+    {
+      "id": "c01-p049",
+      "kind": "p",
+      "en": "¹ This figure is copied from part of sheet 59 of the one-inch Ordnance map of England and Wales, and shows the physical characters of a district in North Wales. The portion of the map here copied is a square measuring two inches along each side, so that the total area represented in Fig. 3 amounts to four square miles.",
+      "zh": "¹ 本图据英格兰与威尔士一英寸比例尺地形测量局地图第 59 幅局部摹绘，展示了北威尔士某一地区的自然地貌特征。所截取的部分是一个边长两英寸的正方形，因此图 3 所表示的总面积为四平方英里。"
+    },
+    {
+      "id": "c01-p050",
+      "kind": "p",
+      "en": "14",
+      "zh": "（原书页码：14）"
+    },
+    {
+      "id": "c01-p051",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "（原书页眉：[CHAP.）"
+    },
+    {
+      "id": "c01-p052",
+      "kind": "p",
+      "en": "plane, and its margin would trace a line, winding round every hill and up every valley, at a height of exactly 100 feet. Such a line has been traced on our map, and being the first of the series of curves, it is numbered 1. This is consequently the 100-feet contour-line. The second line, No. 2, is drawn at a height of 200 feet above the sea-level, and therefore represents the margin of a body of water standing in the Thames Valley 200 feet above the sea. In like manner a succession of these contour-lines has been drawn,",
+      "zh": "平面，而它的边缘便会沿着恰好 100 英尺的高度，绕过每一座山丘、蜿蜒深入每一条山谷，勾勒出一条曲线。我们的地图上已绘出这样一条线；由于它是这一组曲线的第一条，故编号为 1，即为 100 英尺等高线。第二条线编号为 2，绘在高出海平面 200 英尺处，故表示水面高出海平面 200 英尺时，泰晤士河谷中所蓄水域的边缘。照此方法，图上依次绘出了一连串这样的等高线，"
+    },
+    {
+      "id": "c01-p053",
+      "kind": "p",
+      "en": "Fig. 4. — Contour-lines round a hill.",
+      "zh": "图 4：环绕小山的等高线。"
+    },
+    {
+      "id": "c01-p054",
+      "kind": "p",
+      "en": "each at a distance of 100 feet from the next one below, just as though the flood had risen in the valley and stopped at every 100 feet to leave its mark around its margin. It is evident that a system of such lines conveys a far better notion of the character of the ground than can be obtained from ordinary hill-shading. Where the ground is very steep, the contour-lines run close together; where very flat, they stand far apart. The relation between the contour-lines and the form of the ground is clearly shown in Fig. 4. In the upper part of this figure, a hill is represented by contour-",
+      "zh": "每一条都比下方相邻一条高出 100 英尺，宛如洪水在河谷中不断上涨，每升高 100 英尺便稍作停顿，在四周水边留下一道印记。显而易见，相较于普通的地形阴影法，这样一组线条能使我们对地形特征形成清晰得多的认识。地势极为陡峭之处，等高线排列紧密；极为平坦之处，等高线则彼此疏远。图 4 清楚地展示了等高线与地形形态之间的关系。该图上半部的一座小山，是以等高"
+    },
+    {
+      "id": "c01-p055",
+      "kind": "p",
+      "en": "I.] THE THAMES. 15 lines; and supposing this hill were cut through, along the line A B, it would give such an outline as that drawn in the lower part of the figure, the corresponding points in the plan and the section being connected by broken lines.",
+      "zh": "（原书页眉：I.] 泰晤士河 · 15）线绘出的；倘若沿直线 A B 将此山剖开，便会得到该图下半部所绘的那种轮廓，平面图与剖面图上的对应各点之间以虚线相连。"
+    },
+    {
+      "id": "c01-p056",
+      "kind": "p",
+      "en": "Inspection of the map in Plate I. shows, as might have been expected, that the river there represented flows from high ground to low ground. In fact, if the reader were to travel up the Thames, by walking along its banks, he would find himself continually going up-hill. Between Thames Head and London Bridge, a distance of about 170 miles, as measured along the winding course of the river, there is a difference of level of 370 feet. We have seen that the head of the navigation is at Lechlade, about 146 miles from London; between Lechlade and London the river has a total fall of about 250 feet; and as the descent is tolerably uniform, it may be taken at an average of 21 inches per mile. At Teddington, where the river ceases to be tidal, the ordinary summer-level of low water is 16½ feet above low-water level at London Bridge; and the fall of the bed of the river below Teddington is nearly a foot in every mile. The rapidity with which a river flows will of course depend upon the amount of slope in its bed; where the fall is great, the stream is rapid; where small, the stream is slow. The bed of the Thames, fortunately, is tolerably uniform in its descent, so that the stream is free from rapids.",
+      "zh": "细察图版 I 中的地图便可见，不出所料，图上所绘的河流是由高处流向低处的。实际上，读者若沿河岸溯泰晤士河而上，就会发觉自己一路上都在走上坡路。泰晤士河源与伦敦桥之间，沿蜿蜒河道量得距离约为 170 英里，两地高差达 370 英尺（约 113 米）。我们已知泰晤士河的通航起点在莱奇莱德，距伦敦约 146 英里；莱奇莱德至伦敦段总落差约为 250 英尺，由于下降颇为均匀，平均每英里落差约 21 英寸。在潮汐止步的特丁顿，常年夏季低水位比伦敦桥处的低水位高出 16½ 英尺；特丁顿以下河床的坡降接近每英里一英尺。河流流速当然取决于河床坡度的大小：落差大，水流就急；落差小，水流就缓。幸而泰晤士河河床降势平缓均匀，因此河道里没有急滩。"
+    },
+    {
+      "id": "c01-p057",
+      "kind": "p",
+      "en": "What has been said of the Thames is equally true of any one of its tributary streams: the source is always higher than the mouth. It is seen from the contour-lines on the map that, if we travel along any of the little rivers which open into the Thames upon its left bank, we go up-hill in passing from south to north; if we travel along any of the streams on the opposite side of the river, we go up-hill in",
+      "zh": "泰晤士河如此，它的任何一条支流也莫不如此：源头总是高于河口。从地图上的等高线可以看出，倘若沿着汇入泰晤士河左岸的任何一条小河前行，由南向北走便是上坡；若沿着河对岸的任何一条溪流前行，上坡便是"
+    },
+    {
+      "id": "c01-p058",
+      "kind": "p",
+      "en": "PHYSIOGRAPHY.",
+      "zh": "（原书页眉：自然地理学）"
+    },
+    {
+      "id": "c01-p059",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "（原书页眉：[CHAP.）"
+    },
+    {
+      "id": "c01-p060",
+      "kind": "p",
+      "en": "passing southwards. As a consequence of all this, it follows that the tract of country drained by the Thames and its tributaries must be bounded on at least three sides — the west, the north, and the south — by comparatively high ground. It thus forms a shallow depression, with an outlet to the east through which the river flows out to sea. Such a depression is known as a river-basin, and the country through which the Thames and its tributaries flow is consequently called the Thames basin; while the deepest part of the basin, that in which the main stream flows, is termed the Thames Valley. The basin of the Thames, depicted in Plate I., includes a very large tract, extending over 6,160 square miles; the Thames, in fact, drains more than one-seventh of all England.",
+      "zh": "向南行进。由此推知，经泰晤士河及其支流排水的这片地域，至少在西、北、南三面必定以相对较高的地势为界。它因此构成一处浅缓的洼地，东面留有一道出口，河水由此注入大海。这样的洼地称为河流流域（亦称“河盆”），泰晤士河及其支流所流经的区域因而叫做泰晤士河盆地；盆地中最深的部分，即干流流经之地，则称为泰晤士河谷。图版 I 所绘的泰晤士河盆地幅员辽阔，面积达 6,160 平方英里（约 15,954 平方公里）；事实上，整个英格兰有超过七分之一地域的流水都经由泰晤士河排出。"
+    },
+    {
+      "id": "c01-p061",
+      "kind": "p",
+      "en": "Perhaps the term \\\"basin,\\\" just used, is one which is likely to mislead unless properly qualified. It is true that, if you go north from any part of the valley of the Thames, you find yourself sooner or later travelling up-hill, and therefore reach higher ground than that through which the river flows; if you travel southwards, you do the same thing; while towards the west, the ascent is not less marked. The river then really does occupy a hollow, inclosed on three sides by high ground. But it must be borne in mind that this hollow is nothing like the deep hollow associated with our ordinary notion of a",
+      "zh": "方才用到的“盆地”一词，若不加以恰当限定，或许容易引人误解。诚然，从泰晤士河谷的任何一处往北走，你迟早会发觉自己在走上坡路，从而抵达高于河流所经之处的地面；向南走也是如此；而往西走去，地势的抬升亦同样显著。可见，这条河确实占据着一处三面为高地环绕的洼地。但必须牢记，这处洼地绝非我们日常观念中那种深凹的"
+    }
+  ],
+  "notes": [
+    {
+      "note": "1 法定英里 = 63,360 英寸 ≈ 1.61 公里；1 英尺 = 12 英寸 ≈ 0.305 米；1 英寸 = 2.54 厘米；1 平方英里 ≈ 2.59 平方公里。",
+      "term": "英制单位换算"
+    },
+    {
+      "note": "英国官方国家测绘机构，正式设立于 1791 年，缘起于 18 世纪苏格兰高地军事测绘；其“一英寸代表一英里”（1:63,360）及“六英寸代表一英里”（1:10,560）系列地形图曾长期代表近代地形制图的最高水准。",
+      "term": "英国地形测量局（Ordnance Survey）"
+    },
+    {
+      "note": "现代视角：赫胥黎所引 6,160 平方英里（约 15,954 平方公里）与现代包含河口及相关支流在内的广义泰晤士河流域区范围大致相当；按英格兰陆地面积约 13.03 万平方公里（约 5.03 万平方英里）计，该数值约占英格兰总面积的八分之一（约 12.2%），略低于原文“超过七分之一”的估算。",
+      "term": "泰晤士河流域面积"
+    }
+  ],
+  "audit_summary": "已完成第 01 章《泰晤士河》分块 c01_chunk03（c01-p041 至 c01-p061，共 21 段）终审精修。重点工作如下：\n1. 纠正逻辑/语义偏差：修正 c01-p060 初稿“这片地域……环绕着相对较高的地势”的主客体倒置，改为“至少在西、北、南三面必定以相对较高的地势为界”；修正 c01-p045 “issues” 时态（“发行过”→“发行”）；修正 c01-p048 “this water” 误作“洪水”的问题（保留“洪水”与 c01-p054 的“the flood”呼应）；将 c01-p049 “临摹自”改为更合制图规范的“摹绘自”。\n2. 消除翻译腔并提升讲演韵致：精修 c01-p041（去除“不只是简单地”、避免“比例”前置重复）、c01-p043（“伸展到”→“长达约 120 英寸（约 3 米）”）、c01-p047（精炼阴影法描述与“图版 I 泰晤士河地图”定语）、c01-p052–p055（顺畅跨页断句与“水痕/印记”意象）、c01-p056（“逆……而上”→“溯泰晤士河而上”，“夏季平时”→“常年夏季”，统一坡降措辞）、c01-p057（消除“关于……所说的一切”欧化句式）、c01-p061（还原赫胥黎面向听众的第二人称讲演口吻）。\n3. 核查术语、数值与双语洁净度：全部地名与术语（英国地形测量局、地形测量局地图、晕滃线（阴影斜线）、等高线、河流流域、泰晤士河源、伦敦桥、特丁顿、自然地理学）均与统一表 100% 一致；核验 1 英里=63,360 英寸、6 英寸比例尺=1/10,560、120 英里≈193 公里、370 英尺≈113 米、6,160 平方英里≈15,954 平方公里等数值及所有跨页接续、上标脚注标记与字母 A B 均准确无误；复核 21 段 en 文本，确认无 OCR 乱码（页眉与页码标记按原书体例保留），全文不含字面换行符。\n4. 增补 3 条简明译注：涵盖英制单位换算、英国地形测量局背景，以及关于泰晤士河流域面积占英格兰比例估算的“现代视角”客观校注。"
+}

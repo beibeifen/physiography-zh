@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="atlas" data-mode="zh" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>自然地理学：自然研究导论 · T·H·赫胥黎（1877/1892）</title>
+  <meta name="description" content="T·H·赫胥黎经典著作《自然地理学：自然研究导论》（Physiography, 1877/1892）中文精译本与双语在线阅读器，附 5 幅 1892 年原版彩色地图与现代地球科学视角译注。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Noto+Serif+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="backdrop" class="backdrop" hidden></div>
+
+  <div class="shell">
+    <aside id="sidebar" class="sidebar" aria-label="章节目录">
+      <div class="brand">
+        <div class="brand-kicker">MACMILLAN · LONDON · 1892</div>
+        <h1 class="brand-title">自然地理学</h1>
+        <div class="brand-sub">自然研究导论 · T·H·赫胥黎</div>
+      </div>
+
+      <div class="sidebar-tools">
+        <button id="open-plates-btn" class="sidebar-btn" type="button">1892 原版彩图图谱 (5)</button>
+        <button id="open-glossary-btn" class="sidebar-btn" type="button">地名与地质术语表</button>
+      </div>
+
+      <nav id="chapter-list" class="chapter-list" aria-label="全书章节"></nav>
+
+      <footer class="sidebar-footer">
+        <a href="downloads/physiography-zh.epub" download>中文版 EPUB</a>
+        <span class="sep">|</span>
+        <a href="downloads/physiography-bilingual.epub" download>中英对照 EPUB</a>
+      </footer>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menu-toggle" class="icon-btn" type="button" aria-label="展开目录" title="目录">☰</button>
+          <span id="topbar-chapter" class="topbar-chapter">序言</span>
+        </div>
+
+        <div class="topbar-controls">
+          <div class="seg-group" role="group" aria-label="阅读模式">
+            <button class="seg-btn active" data-mode-btn="zh" type="button">中文</button>
+            <button class="seg-btn" data-mode-btn="bilingual" type="button">双语</button>
+            <button class="seg-btn" data-mode-btn="en" type="button">英文</button>
+          </div>
+
+          <div class="seg-group" role="group" aria-label="字号">
+            <button class="seg-btn" data-font-btn="sm" type="button">A-</button>
+            <button class="seg-btn active" data-font-btn="md" type="button">A</button>
+            <button class="seg-btn" data-font-btn="lg" type="button">A+</button>
+          </div>
+
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="切换明暗主题">暗色</button>
+        </div>
+      </header>
+
+      <div class="progress-track"><div id="progress-bar" class="progress-bar"></div></div>
+
+      <main id="reader" class="reader">
+        <article id="chapter-content" class="chapter-article">
+          <div class="loading">正在载入案卷与地形图……</div>
+        </article>
+      </main>
+    </div>
+  </div>
+
+  <!-- Plates Atlas Modal -->
+  <div id="plates-modal" class="modal" hidden>
+    <div class="modal-card modal-wide">
+      <div class="modal-head">
+        <div>
+          <div class="modal-kicker">STANFORD’S GEOGRAPHICAL ESTABLISHMENT · 1892</div>
+          <h2>原版彩色地理图谱（5 幅）</h2>
+        </div>
+        <button class="modal-close" data-close-modal type="button" aria-label="关闭">×</button>
+      </div>
+      <div id="plates-grid" class="plates-grid"></div>
+    </div>
+  </div>
+
+  <!-- Glossary Modal -->
+  <div id="glossary-modal" class="modal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div class="modal-kicker">HISTORICAL GAZETTEER &amp; GEOLOGY GLOSSARY</div>
+          <h2>历史地名与核心术语对照</h2>
+        </div>
+        <button class="modal-close" data-close-modal type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="glossary-search-wrap">
+        <input id="glossary-search" type="search" placeholder="检索中文或英文术语、历史地名……" />
+      </div>
+      <div id="glossary-body" class="glossary-body"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox for full-res plate inspection -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="关闭大图">×</button>
+    <img id="lightbox-img" src="" alt="" />
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

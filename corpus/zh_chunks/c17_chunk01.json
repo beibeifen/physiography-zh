@@ -1,0 +1,191 @@
+{
+  "chunk_id": "c17_chunk01",
+  "chapter_number": 17,
+  "en_title": "The Geological Structure of the Basin of the Thames",
+  "zh_title": "泰晤士河盆地的地质构造",
+  "paragraphs": [
+    {
+      "id": "c17-p001",
+      "kind": "p",
+      "en": "In the preceding chapters, the general character of the River Thames and the form of the surface which it drains, have been considered; its waters have been followed to the sea, and, thence, by way of the atmosphere, back to that surface; while the atmosphere, and the waters of the land and sea, have been traced back to the elementary bodies of which they are composed. The river, and the rains which feed it, were next considered as a grinding and dissolving machinery by which the surface of the Thames basin is being insensibly worn away and its materials carried down to the ocean; while the sea, so far as it washes the banks and shallows of the estuary and of the adjacent coasts, was shown to be a no less persistent destroyer of the dry land. And then, seeing that all rivers and all oceans are engaged in the business of denudation and dissolution, it became a matter of interest to discover what natural operations, if any, tend to compensate this constant wear and tear of the dry land. Such compensating agents were found in the forces which tend to raise submerged land; in volcanoes, which transfer fluid matter to the surface, where they",
+      "zh": "在前面各章中，我们考察了泰晤士河的总体特征及其流域的地表形态；追踪着它的河水奔流入海，又经由大气重返这片地表；同时，也将大气以及陆地和海洋的水体追溯到了构成它们的化学元素。随后，我们把河流以及补给它的雨水视作一套研磨与溶解的机器，正是这套机器在不知不觉间磨蚀着泰晤士河盆地的地表，并将磨蚀下来的物质搬运到大洋之中；至于海洋，在它冲刷河口及邻近海岸的岸坡与浅滩之处，我们也看到它同样是陆地坚持不懈的破坏者。进而，既然一切河流与大洋都在进行剥蚀作用与溶解作用，那么探寻究竟有哪些自然过程（如果存在的话）能够补偿陆地这种持续不断的损耗，便成了一件值得探究的事。我们发现，这些起补偿作用的营力包括：促使沉没陆地重新抬升的力量；将流体物质输送到地表并使其在那里"
+    },
+    {
+      "id": "c17-p002",
+      "kind": "p",
+      "en": "CH. XVII.] GEOLOGY OF THE THAMES BASIN. 273 solidify; and lastly in living matter; which, on the whole, tends constantly to increase the solids of the globe, at the expense of its fluid and gaseous components.",
+      "zh": "［第 17 章｜泰晤士河盆地的地质｜273］凝固的火山；最后还有生命物质——从总体上看，它总是以消耗地球的流体和气体组分为代价，不断增加地球的固体物质。"
+    },
+    {
+      "id": "c17-p003",
+      "kind": "p",
+      "en": "With these conceptions of the general nature of the agents which are now at work in modifying the crust of the earth, it will be possible to start with profit upon a new series of considerations.",
+      "zh": "既然我们已经认识了当前正改造地壳的各类营力的总体性质，现在便可以由此出发，富有成效地展开一系列新的探讨了。"
+    },
+    {
+      "id": "c17-p004",
+      "kind": "p",
+      "en": "The Thames basin presents, as has been seen, a surface diversified with hills and valleys; this surface is everywhere covered with a comparatively thin layer of soil, which, in many places has been more or less altered in character by the builder, the road-maker, or the farmer, and is then known as \"made ground.\" But beneath this lies the subsoil, which forms the uppermost part of the solid floor of the basin. It has been seen that this subsoil varies very much at different places, being here gravel or sand, there clay, in another place chalk, in another a different kind of calcareous rock. Moreover, it has been incidentally mentioned, that these materials are arranged in layers or strata; so that, if the floor of the Thames basin could be cut down vertically, the faces of the section would present a succession of layers, one above the other. It has been mentioned that quarries and railway cuttings, here and there, afford the opportunity of examining the strata in their natural relations and order of superposition. Sections of this kind afford direct evidence of the structure of the earth for only a very little way below the surface; but more is to be learned from the deep borings for wells, artesian and other, which have been referred to in Chapter II.",
+      "zh": "如前所述，泰晤士河盆地呈现出一片丘陵起伏、河谷交错的地表；这片地表处处覆盖着一层相对较薄的土壤，在许多地方，土壤的性质或多或少受到了建筑工、筑路工或农夫的改变，此时便被称为“人工填土”。但在其下方则是底土，它构成了盆地坚实基底的最上层。我们已经看到，各地的底土差异极大：此处是砾石或砂，彼处是黏土，换个地方是白垩，再换个地方又是另一种钙质岩。此外，前文还顺带提及，这些物质呈层状排列，即构成地层；因此，如果能将泰晤士河盆地的基底垂直切开，剖面上便会呈现出一层叠压一层的序列。散见各处的采石场与铁路路堑，为我们提供了观察这些地层自然关系及其叠置顺序的机会。然而，这类剖面所能提供的地球构造直接证据，仅限于地表以下很浅的范围；若想了解更多情况，还得借助第二章曾提到的深井钻孔——包括自流井（阿尔图瓦式自流井）及其他深井。"
+    },
+    {
+      "id": "c17-p005",
+      "kind": "p",
+      "en": "Such borings have been carried to a depth of 1,300 feet,¹ and they show that the subsoil of the Thames basin, in and",
+      "zh": "这类钻孔的深度已达 1,300 英尺（约 396 米）¹，它们表明，泰晤士河盆地的底土，在伦敦市内及"
+    },
+    {
+      "id": "c17-p006",
+      "kind": "p",
+      "en": "¹ A famous boring for water at Kentish Town, in 1854, was carried down to a depth of 1,302 feet. The boring passed through 236 feet of London clay; 88½ feet of Lower London Tertiaries; 645 feet of chalk;",
+      "zh": "¹ 1854 年，伦敦肯蒂什镇（Kentish Town）曾为取水进行过一次著名的钻探，钻孔深达 1,302 英尺（约 397 米）。该钻孔依次穿过：236 英尺厚的伦敦黏土层；88½ 英尺厚的下伦敦第三纪地层；645 英尺厚的白垩层；"
+    },
+    {
+      "id": "c17-p007",
+      "kind": "p",
+      "en": "T",
+      "zh": "［原书印张标号 T］"
+    },
+    {
+      "id": "c17-p008",
+      "kind": "p",
+      "en": "274 PHYSIOGRAPHY. [chap.",
+      "zh": "［274｜自然地理学｜第］"
+    },
+    {
+      "id": "c17-p009",
+      "kind": "p",
+      "en": "about London, is everywhere made up of beds of gravel, sand, and clay of varying thickness; these rest upon a thick bed of chalk; and, beneath this, follow strata of sandstone, hardened clay, and calcareous rocks of a totally different character from the chalk. Whether we travel to the north, the south, and the west, or the east of London, we find the bed of chalk, which underlies London at a depth of upwards of 300 feet, coming up to the surface. In other words, the layer of chalk, beneath the Thames basin, is bent up, on all sides, in such a manner as to have the form of a very shallow dish,¹ the bottom of which is covered with horizontal layers of sand and clay, while its eastern end is notched by the estuary of the Thames. Passing over the upturned edges of the layer of chalk on the north, the west, and the south, other rocks, as we have seen, lie at the surface; and, some of these, such as the greensand and the gault, are of the same nature as those which follow on the chalk in the vertical borings. It is obvious, therefore, that the stratum of chalk lies on the greensand and gault strata, just as a basin fits inside one a size larger. In the western part of the Thames basin, it has been seen that the subsoil rocks consist of limestones, sandstones, and clays. These beds are found beneath the chalk, greensand, and gault, some distance to the eastward. Underneath London, however, they are absent; for the borings which have been carried deep enough to traverse the chalk, greensand, and gault, enter rocks which are unlike any found at",
+      "zh": "其周边地区，处处都由厚薄不一的砾石层、砂层和黏土层构成；这些岩层覆于一层厚厚的白垩层之上，而白垩层之下，则紧跟着砂岩、硬结黏土以及性质与白垩截然不同的钙质岩地层。无论是从伦敦向北、向南、向西还是向东前行，我们都会发现，那层埋藏在伦敦地下 300 多英尺（逾 91 米）处的白垩层最终会升至地表出露。换句话说，泰晤士河盆地下方的白垩层四周向上翘起，宛如一只非常浅的盘子¹——盘底铺着水平的砂层与黏土层，东端则被泰晤士河河口豁开一道缺口。越过北、西、南三面向上翘起的白垩层边缘，如前所述，地表出露的是其他岩石；其中有些岩层——例如绿砂层与戈尔特黏土层——与垂直钻孔中紧接在白垩层之下的岩层性质相同。因此显而易见，白垩层正叠置在绿砂层与戈尔特黏土层之上，就像一只盆子套在另一只大一号的盆子里一样。在泰晤士河盆地西部，我们曾看到底土岩石由石灰岩、砂岩和黏土构成；这些岩层向东延伸一定距离后，仍埋藏在白垩层、绿砂层和戈尔特黏土层之下。然而在伦敦地下，它们却缺失了；因为那些深到足以钻穿白垩层、绿砂层和戈尔特黏土层的钻孔，其下钻遇的岩石与任何出露于"
+    },
+    {
+      "id": "c17-p010",
+      "kind": "p",
+      "en": "13½ feet of upper greensand; 130½ feet of gault; and 188½ feet of clays, sandstones, and conglomerates, which were of doubtful age.",
+      "zh": "13½ 英尺厚的上绿砂层；130½ 英尺厚的戈尔特黏土层；以及 188½ 英尺厚、地质时代尚存疑的黏土、砂岩和砾岩。"
+    },
+    {
+      "id": "c17-p011",
+      "kind": "p",
+      "en": "¹ The form into which the layer of chalk is bent is altogether independent of that of the Thames basin itself, although the two happen, to a certain extent, to correspond. Every area drained by a river has a more or less dish-like form, whatever may be the arrangement of the strata which constitute its floor.",
+      "zh": "¹ 白垩层弯曲所呈现的形态，与泰晤士河盆地本身的形态完全无关，尽管两者在一定程度上恰好吻合。无论构成基底的地层如何排列，凡是由河流排水的区域，都或多或少呈盘状。"
+    },
+    {
+      "id": "c17-p012",
+      "kind": "p",
+      "en": "xvii.] GEOLOGY OF THE THAMES BASIN.",
+      "zh": "［17 章｜泰晤士河盆地的地质］"
+    },
+    {
+      "id": "c17-p013",
+      "kind": "p",
+      "en": "the surface of the Thames basin; though strata of a similar character appear at the surface, further to the west. All the different strata which thus make up the floor of the Thames basin contain fossil remains of animals or of plants, or of both, sometimes in great abundance.",
+      "zh": "泰晤士河盆地地表的岩石都不相同；不过在更往西的地方，性质相似的地层又会出露地表。构成泰晤士河盆地基底的所有这些不同地层，都含有动物或植物（或二者兼有）的化石遗骸，有时数量还极为丰富。"
+    },
+    {
+      "id": "c17-p014",
+      "kind": "p",
+      "en": "Such is a broad and general statement of the facts which have been ascertained respecting the structure of the floor of the basin of the Thames. How are they to be interpreted? Some light may be thrown upon this question by considering the method which is pursued by antiquaries and archaeologists, in order to extract trustworthy history from the works of men.",
+      "zh": "关于泰晤士河盆地基底构造，目前查明的事实大致如此。我们该如何解读这些事实呢？不妨先考察一下古物学家和考古学家如何从人类造物中提炼出可靠的历史，这或许能为我们解答这一问题带来些许启发。"
+    },
+    {
+      "id": "c17-p015",
+      "kind": "p",
+      "en": "A",
+      "zh": "［图 80 标注：A］"
+    },
+    {
+      "id": "c17-p016",
+      "kind": "p",
+      "en": "E d",
+      "zh": "［图 80 标注：E d］"
+    },
+    {
+      "id": "c17-p017",
+      "kind": "p",
+      "en": "FEET",
+      "zh": "［图 80 标尺：英尺］"
+    },
+    {
+      "id": "c17-p018",
+      "kind": "caption",
+      "en": "Fig. 80. — Section exposed in Cannon Street, London, 1851.",
+      "zh": "图 80：1851 年伦敦坎农街开挖露出的剖面。"
+    },
+    {
+      "id": "c17-p019",
+      "kind": "p",
+      "en": "In 1851, during some improvements which were being made in Cannon Street, in the city of London, a deep digging exposed a section such as is represented in Fig. 80.¹ At some distance below the level of the street, A, an old pavement, B, was found; while, deeper than this, and separated from it by a considerable quantity of soil, C,",
+      "zh": "1851 年，伦敦城坎农街进行街道改造工程时，一次深挖露出了如图 80 所示的剖面¹。在街道面 A 以下一定深度处，人们发现了一层旧路面 B；而在更深处、与 B 之间隔着相当厚一层土层 C 的地方，"
+    },
+    {
+      "id": "c17-p020",
+      "kind": "p",
+      "en": "¹ This section was recorded at the time by Mr. Chaffers. See his Marks and Monograms on Pottery.",
+      "zh": "¹ 这一剖面由查弗斯先生（Mr. Chaffers）于当时记录下来。请参阅其著作《陶器标记与花押》（Marks and Monograms on Pottery）。"
+    },
+    {
+      "id": "c17-p021",
+      "kind": "p",
+      "en": "T 2",
+      "zh": "［原书印张标号 T 2］"
+    },
+    {
+      "id": "c17-p022",
+      "kind": "p",
+      "en": "276 PHYSIOGRAPHY. [chap.",
+      "zh": "［276｜自然地理学｜第］"
+    },
+    {
+      "id": "c17-p023",
+      "kind": "p",
+      "en": "was another pavement, D, of the kind which is termed tessellated; and underlying this was another bed of soil, E.",
+      "zh": "还有另一层路面 D，即所谓的镶嵌路面；其下又是一层土层 E。"
+    },
+    {
+      "id": "c17-p024",
+      "kind": "p",
+      "en": "There can be no reasonable doubt that the modern roadway, A, was laid down after the old pavement, B, and that this pavement again is of later date than the tessellated pavement. The three layers of soil, those between the pavements and that above the pavement, B, contained fragments of pottery, coins, and other articles, such as are apt to accumulate in the rubbish of great cities.",
+      "zh": "毫无疑问，现代道路 A 是铺设在旧路面 B 之后的，而这一旧路面又晚于下方的镶嵌路面。这三层土层——即各路面之间的土层与路面 B 之上的土层——都含有陶器碎片、钱币以及其他容易在大城市垃圾中积存起来的器物。"
+    },
+    {
+      "id": "c17-p025",
+      "kind": "p",
+      "en": "Taking all the circumstances of the case into consideration, this Cannon-Street section affords to the archaeologist sufficient grounds for the conclusion, that human beings occupied this locality for a very long period; though it would be quite impossible to say how long, without independent evidence. Moreover, as the pottery and other relics in the layer E, are of a totally different character from those in the layer C, the archaeologist would be justified in supposing, either that the people who inhabited the locality during the time represented by E, were of different race from those who inhabited it during the time represented by C; or, if the same, that their posterity had undergone some great change.",
+      "zh": "综合考虑这一实例的种种情况，坎农街剖面足以让考古学家得出这样的结论：人类曾在此地居住了相当长的一段时期；不过，倘若没有独立的证据，便根本无法断定这段时期究竟有多长。此外，由于 E 层中的陶器与其他遗物同 C 层中的性质截然不同，考古学家也有理由推测：E 层所代表时期的居住者，与 C 层所代表时期的居住者分属不同的种族；或者即便同属一种族，他们的后裔也已历经了某种巨大的变迁。"
+    },
+    {
+      "id": "c17-p026",
+      "kind": "p",
+      "en": "If the relics in the layers E and C, were unlike anything known, the conclusions of the archaeologist thus far would be quite justifiable, but he could get very little further. As a matter of fact, however, when the relics in the bed E are compared with what are known, on independent grounds, to be the coinage and pottery-work of the ancient Romans, they can be identified with the latter; while the tessellated pavement is no less characteristically Roman. On the other hand, the coins and other objects in the stratum C, have all the characters of those which are known, from independent evidence, to have been produced in England, in the period",
+      "zh": "假如 E 层与 C 层中的遗物与任何已知器物都不相像，那么考古学家至此所得出的结论虽然完全站得住脚，却也就难以再往前推进多少了。然而事实上，当我们把 E 层中的遗物同凭独立证据已知为古罗马的钱币和陶器相比较时，便能认出它们确属古罗马遗物；而那层镶嵌路面同样具有典型的古罗马特征。另一方面，C 层中的钱币及其他器物，则完全具备英格兰在某一时期所产器物的一切特征（这一点同样凭独立证据可知）；这一时期"
+    },
+    {
+      "id": "c17-p027",
+      "kind": "p",
+      "en": "XVII.] GEOLOGY OF THE THAMES BASIN. 277 which ranges from the Norman conquest to the sixteenth century. Hence it might be concluded that the pavement B, was put down, at least as late as the sixteenth century; and this inference is confirmed by the fact, that such a pavement was known to exist in the locality, before the great fire of 1666.",
+      "zh": "［17 章｜泰晤士河盆地的地质｜277］起自诺曼征服，止于十六世纪。由此便可推断，路面 B 的铺设时间至少不早于十六世纪；而已知在 1666 年伦敦大火之前此地确实存在过这样一层路面，这一事实也印证了上述推论。"
+    },
+    {
+      "id": "c17-p028",
+      "kind": "p",
+      "en": "Thus it will be observed, that the general conclusions deduced from the character and contents of the successive beds of made ground in Cannon Street, are fully borne out by independent evidence; and, if nothing were known of the ancient history of England, beyond such archaeological facts as these, they would leave no doubt as to the fact, and the relative age, of the Roman occupation.",
+      "zh": "由此可见，依据坎农街依次叠置的各层人工填土的性质与内涵所得出的总体结论，完全得到了独立证据的印证；即便除了这类考古事实之外，我们对英格兰古代史一无所知，单凭它们也足以令人毫无疑问地相信古罗马人曾占领此地，并确定那一占领时期的相对年代。"
+    }
+  ],
+  "notes": [
+    {
+      "note": "英国传统长度单位，1 英尺 = 0.3048 米。文中肯蒂什镇（Kentish Town）钻孔总深 1,302 英尺（约 397 米），各层厚度合计恰为 1,302 英尺：伦敦黏土层约 71.9 米、下伦敦第三纪地层约 27.0 米、白垩层约 196.6 米、上绿砂层约 4.1 米、戈尔特黏土层约 39.8 米、时代存疑层约 57.5 米。",
+      "term": "英尺"
+    },
+    {
+      "note": "现代视角：肯蒂什镇钻孔在戈尔特黏土层以下钻遇的 188½ 英尺（约 57.5 米）黏土、砂岩与砾岩，当时因缺乏化石而年代存疑。现代地质研究证实，伦敦地下确实缺失泰晤士河盆地西部出露的侏罗系地层，白垩纪岩层直接不整合覆于古生代基底（伦敦地台）之上；该段无化石红杂色碎屑岩通常倾向归入泥盆系（老红砂岩），但学界亦曾有观点怀疑其属二叠—三叠系。",
+      "term": "肯蒂什镇钻孔底部“地质时代尚存疑”的地层"
+    },
+    {
+      "note": "诺曼征服指 1066 年诺曼底公爵威廉征服英格兰的历史事件；1666 年伦敦大火焚毁了伦敦城大部分区域，是伦敦近代城市考古确定地层年代的重要历史坐标。",
+      "term": "诺曼征服与 1666 年伦敦大火"
+    }
+  ],
+  "audit_summary": "已完成第 17 章分块 c17_chunk01（c17-p001 至 c17-p028，共 28 段）终审精修，无漏段、无重段、无顺序偏差，不含字面 \\n。核查要点如下：1）术语一致性：Physiography（自然地理学）、Denudation（剥蚀作用）、Artesian well（自流井（阿尔图瓦式自流井））、London clay（伦敦黏土层）、Chalk（白垩/白垩层）、Greensand（绿砂层）、Gault（戈尔特黏土层）、Thames basin（泰晤士河盆地）等均与《统一术语与地名表》完全一致。2）行文与翻译腔精修：理顺 c17-p001（“就其冲刷……之处”“进行剥蚀与溶解作用”“值得探究的事”）、c17-p003（拆分长定语）、c17-p004（消除“躺着的是”）、c17-p006（“boring for water”由“深水钻孔”修正为更准确的“找水钻探/钻孔”）、c17-p009（“叠卧”改为“叠置”，“所进入的岩石”改为地质规范用语“钻遇的岩石”，消除“都会……都会”重复）、c17-p011（“受一条河流排水”改为“由河流排水”）、c17-p013（消除“均不相同”生硬感）、c17-p014（拆分多层定语）、c17-p019/c17-p023/c17-p024（统一“旧路面”，优化长句衔接）、c17-p025（优化“此事”及并列宾语）、c17-p026（拆分嵌套被动定语，以括号自然化处理）、c17-p027（“at least as late as the sixteenth century”由易生歧义的“至少晚至十六世纪”修正为逻辑精确的“至少不早于十六世纪”，“已知”忠实原文“was known”而不擅增“据记载”）、c17-p028（消除冗余“之”字并收束语势）；统一页眉标号数字风格（［第 17 章｜……｜273］、［17 章｜……］、［17 章｜……｜277］）。3）双语洁净与数值核验：复查全部 28 段 en 字段无乱码或截断故障；核对肯蒂什镇钻孔各层厚度之和 236 + 88½ + 645 + 13½ + 130½ + 188½ = 1,302 英尺（约 397 米），单位换算准确无误。4）原书文本细节备忘（忠实保留原文未擅改）：c17-p001→p002 中“where they solidify”原书代词略宽（zh 已自然衔接为“使其在那里凝固的火山”）；c17-p016 之“E d”疑似图 80 剖面字母标注 E 与 D 的 OCR 大小写偏差，未见原图故保持原样；c17-p024 原文“those between the pavements and that above the pavement, B”实则涵指 B 上、C（B 与 D 之间）及 E（D 以下）三层土，忠实直译。5）译注：补充 3 条简明译注，涵盖英制换算与肯蒂什镇钻孔分层对照、现代地质学对伦敦地下古生代基底与无化石红层的认识，以及诺曼征服与 1666 年伦敦大火历史背景。"
+}

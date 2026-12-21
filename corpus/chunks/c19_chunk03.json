@@ -1,0 +1,151 @@
+{
+  "chunk_id": "c19_chunk03",
+  "chapter_number": 19,
+  "en_title": "The Figure of the Earth — Construction of Maps",
+  "zh_title": "地球的形状与地图绘制",
+  "chunk_index": 3,
+  "total_chunks_in_chapter": 4,
+  "word_count": 1746,
+  "paragraphs": [
+    {
+      "id": "c19-p061",
+      "kind": "p",
+      "en": "The distance from the equator to the north pole is onefourth of the earth's circumference, and therefore the latitude of the pole is said to be 90°, or one-fourth of 360° measured from the equator nortli wards. In like manner, the south pole is in 90'' south latitude. London is described as being in ^' 51° 30' N. lat. \";^ a description which tells us at once that London is situated in the northern hemisphere, at a distance of 5iJ°, or about 3,560 statute miles from the equator. The latitude of so large a place as London will of course vary in different parts: the middle of London Bridge is in 51° 30' 2^' N. lat."
+    },
+    {
+      "id": "c19-p062",
+      "kind": "p",
+      "en": "Latitude alone could never fix the position of a place. Any number of places, for example, might be situated, like London, on the circle which runs round the northern hemisphere at 5i|° from the equator. Two sets of standard lines are therefore needed, just as two lines were required in Fig. 103. Geographers have consequently been led to draw a number of imaginary circles round the globe, all running through the north and south poles, as in Fig. 105. These are called lines of lojigitiide^ and they differ in several respects, beside that of direction, from lines of latitude. All lines of lono^itude form circles which have the earth's centre as their centre; in other woids, they are all great circles. But all the lines of latitude, except the equator, are small circles. Again, the lines of latitude form equidistant circles, and are hence commonly called parallels of latitude. But no one can speak of '' parallels of longitude,\"because these"
+    },
+    {
+      "id": "c19-p063",
+      "kind": "p",
+      "en": "^ Each degree of latitude is divided into 60 equal parts called mimctes, and eacii minute into 60 equal parts called seconds. Degrees are represented by the sjrmbol °, minutes by ', and seconds by \". Minutes and seconds of time are distinguished by the initials m and s respectively. A minute of latitude is a geographical mile, called by nautical men a knot. The geographical mile contains 2028 yards, while our statute mile contains onlv 1760 yards."
+    },
+    {
+      "id": "c19-p064",
+      "kind": "p",
+      "en": "330 PHYSIOGRAPHY. [chap."
+    },
+    {
+      "id": "c19-p065",
+      "kind": "p",
+      "en": "lines are not parallel, inasmuch as they all meet together and cross at each of the poles. It is common, however, to refer to these imaginary north-and- south circles as ineiidiaiis^ for the reason pointed out on p. 7."
+    },
+    {
+      "id": "c19-p066",
+      "kind": "p",
+      "en": "While latitude is alwa3^s measured from the equator, longitude has no natural starting-line. The reckoning may begin indeed from any meridian, and different countries actually use difterent lines for this purpose. The meridian from which the reckoning begins is called the firsts ox prime meridian; and, in this country, it is the meridian which passes through the observatory at Greenwich. Greenwich, therefore, has no longitude; and, in like manner, all places due north and south of Greenwich have no longitude, since they are on the same meridian. But all places to the east, or to the west, of this first meridian have their longitude, which is expressed in so many degrees or minutes or seconds, and is designated as east or as west, according to its position with reference to Greenwich. Thus London Bridge has a longitude of 5' 10'' W. As the equator is divided into 360 degrees, it may be supposed that a meridian passes through each of the 360 divisions. Hence a degree of longitude measured at the equator, is the -g^th part of the circumference of the earth. But in going to the north, or to the south, of the equator, the meridians draw closer and closer together until they meet at the poles, as shown in Fig. 105. Each parallel of latitude, whether large or small, is divided, like the equator, into 360°; and, therefore, the length of a degree of longitude gets less and less in passing from the equator, where it measures 60 geographical miles, to either of the poles, where it vanishes altogether. The reckoning of longitude proceeds from the first meridian to the east and to the west, until the figures reach 180°; the reckoning of latitude proceeds from the equator to the north and to the"
+    },
+    {
+      "id": "c19-p067",
+      "kind": "p",
+      "en": "XIX.] THE FIGURE OF THE EARTH. 331 south, until the figures reach 90°. Hence no place can have a greater latitude than 90°, or a greater longitude than 180°."
+    },
+    {
+      "id": "c19-p068",
+      "kind": "p",
+      "en": "It would be too long a story to explain how latitude and longitude are practically determined. Unless people happen to be mariners, or surveyors, or travellers, they never have occasion to fix their position by these means. But, still, every one is concerned more or less with latitude and longitude, for it is by means of these co-ordinates that we can find out any given place upon a map or a globe. The cross-lines of latitude and longitude form, indeed, a framework on which the geographer traces the outlines, which show the distribution of land and water upon the surface of the earth."
+    },
+    {
+      "id": "c19-p069",
+      "kind": "p",
+      "en": "On a terrestrial globe, it is easy enough to lay down the lines of latitude and longitude, and then to draw the outline of any country. But when a map, instead of a globe, is to be made, it is not so easy to see how these lines should be drawn. If the peel were taken off half an orange, it would be found impossible to spread this rounded peel upon a flat table, without the skin giving way at certain points. A map of the world, for this reason, can never give a ^ true representation of the surface of the earth."
+    },
+    {
+      "id": "c19-p070",
+      "kind": "p",
+      "en": "It was said in the first chapter (p. 5) that a map of the Thames is an outline-sketch of the river, as it might be drawn by a person in a balloon, at a great height, immediately above the place which is mapped. This statement is perfectly true as far as it goes. As long as the man in the balloon looks at the country directly beneath him, he sees it in its true aspect; but, if he looks a long way off, the curvature of the earth produces distortion in the distant outlines. In one kind of map, however, the person who makes it is supposed to be standing at an immeasurable"
+    },
+    {
+      "id": "c19-p071",
+      "kind": "p",
+      "en": "^32"
+    },
+    {
+      "id": "c19-p072",
+      "kind": "p",
+      "en": "[CHAP distance, and to depict what he sees upon a flat plane which is placed between his eye and the earth^ (Fig. io6). But his representation will be distorted much in the same way as the shadows of objects are distorted when the light does not fall square upon their surfaces. Hold a plate in the sunshine, in front of a flat surface, and, when the light comes down perpendicularly upon it, the shadow is a true circle; but, incline the plate, and the circle passes into an eUipse; and, as the plate is inclined more and more, so the ellipse gets narrower and narrower, until at last, when"
+    },
+    {
+      "id": "c19-p073",
+      "kind": "p",
+      "en": "Fig. ic6. — Orthographic projection."
+    },
+    {
+      "id": "c19-p074",
+      "kind": "caption",
+      "en": "Fig. 107. — Globular projection"
+    },
+    {
+      "id": "c19-p075",
+      "kind": "p",
+      "en": "the sunlight is passing along the edge of the plate, the shadow is reduced to a straight line. The shadow is said to be projected on to the flat surface; and the method of throwing a representation of the rounded surface of the earth on to a flat sheet of paper is also called projection."
+    },
+    {
+      "id": "c19-p076",
+      "kind": "p",
+      "en": "In the method of projection which has been just explained— that in which the eye of the map-maker is supposed to be infinitely distant— the central parts of the hemisphere"
+    },
+    {
+      "id": "c19-p077",
+      "kind": "p",
+      "en": "^ This is the method of orthographic projection, latitude become straight lines, as seen in the fi^>ure."
+    },
+    {
+      "id": "c19-p078",
+      "kind": "p",
+      "en": "The parallels 0/"
+    },
+    {
+      "id": "c19-p079",
+      "kind": "p",
+      "en": "X1X.J THE FIGURE OF THE EARTH. 335."
+    },
+    {
+      "id": "c19-p080",
+      "kind": "p",
+      "en": "are accurately represented, but the countries towards the circumference are crowded together and diminished in size. This defect has led to another method of projection, in which the map-maker is supposed to have his eye on the very surface of the globe, and to look through the solid sphere as though it were a globe of glass, so as to see the countries which are on the opposite side; the outlines are then drawn as they would be projected on a transparent screen stretched across the middle of the sphere, and in front of the observer's eye.^"
+    },
+    {
+      "id": "c19-p081",
+      "kind": "p",
+      "en": "In this method, it is found that the countries towards the centre are contracted, while those near the circumference are enlarged. The map is therefore distorted in exactly the opposite direction to that of the previous projection. Hence it seems natural that if the map-maker took up his position at some intermediate point, having his eye neither on the surface of the sphere, nor at an unlimited distance from it, an accurate representation might be obtained. The most favourable point of sight has been calculated^ and although the view obtained in this way is still distorted, the distortion is less than in the other projections. This method is consequently the usual way in which the pair of hemispheres are drawn (Fig. 107)."
+    },
+    {
+      "id": "c19-p082",
+      "kind": "p",
+      "en": "If instead of attempting to represent half the w^orld at once, the map-maker is required to represent only one country — say Europe — he usually resorts to a different device. Imagine a roll of paper screwed up like a sugarbag, and then placed over a model of the globe, like a paper extinguisher: this cap will not fit the globe completely, but can be made to touch the central parallel of latitude of the country which is to be mapped. Let the"
+    },
+    {
+      "id": "c19-p083",
+      "kind": "p",
+      "en": "^ This is the method of stereographic projection: the lines of latitude fire represented as arcs of circles. Fig. 107 may be taken to represent. this projection, as it does not differ much from \\h.^ globtilar projection."
+    },
+    {
+      "id": "c19-p084",
+      "kind": "p",
+      "en": "[CHAP."
+    },
+    {
+      "id": "c19-p085",
+      "kind": "p",
+      "en": "outline of the country be projected on this cone; then, on unfolding the paper, it may be spread out on a flat surface: hence this method is known as that of conical developDmit (Fig. io8). Most maps of Europe furnish examples of this construction."
+    },
+    {
+      "id": "c19-p086",
+      "kind": "p",
+      "en": "Any of these maps will serve tolerably well for the use of landsmen, but they are not what the mariner wants. He requires a chart which will give him the true bearing of places, so that he may steer direct from one point to another, and this he gets by the use of Mercator's projection}"
+    },
+    {
+      "id": "c19-p087",
+      "kind": "p",
+      "en": "FiOr. 108. — Conical development."
+    },
+    {
+      "id": "c19-p088",
+      "kind": "p",
+      "en": "Suppose the outlines of the various countries of the world, and the system of lines of latitude and longitude, were depicted on a globular bladder placed inside a glass cylinder;"
+    }
+  ]
+}

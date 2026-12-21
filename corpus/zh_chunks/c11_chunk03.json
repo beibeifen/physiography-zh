@@ -1,0 +1,221 @@
+{
+  "chunk_id": "c11_chunk03",
+  "chapter_number": 11,
+  "en_title": "The Sea and Its Work",
+  "zh_title": "海洋及其作用",
+  "paragraphs": [
+    {
+      "id": "c11-p052",
+      "kind": "p",
+      "en": "was very carefully examined by means of instruments specially constructed to avoid sources of error. These observations show that, as a rule, the temperature diminishes as you descend, just as was shown to be the case in the North Atlantic. Reference to Fig. 45 shows that the bottom-water of that part of the ocean has a temperature only a little above 35° F.; while, in other places, it is still lower, and may even descend below the freezing-point of fresh water.¹ It appears that the presence of such cold water in the deeper parts of the ocean, even in tropical regions, can hardly be explained otherwise than by assuming a grand movement of water from the polar towards the equatorial regions. Dr. Carpenter has brought forward much evidence to prove the existence of such a general oceanic circulation, and he refers the movement mainly to differences of density due to differences of temperature. The cold polar waters sink by their density and form a deep layer, which creeps along the ocean-floor towards the equatorial regions; while the warmer and relatively lighter water floats on the surface in a contrary direction, or from equatorial towards polar areas.² By such means, a complete",
+      "zh": "曾借助专门为排除误差来源而设计的仪器，进行了极为细致的观测。这些观测表明，正如前文所述北大西洋的情形一样，水温通常随深度增加而降低。参阅图 45 可知，该海域底层水的温度仅略高于 35°F（约 1.7°C）；而在其他海域，水温还要更低，甚至可能降至淡水的冰点以下。¹ 看来，即便在热带地区，大洋深处也有如此寒冷的海水；除非假定存在一股从极地流向赤道地区的宏大水体运动，否则这一现象几乎无法解释。卡彭特博士提出了大量证据，以证实这种大洋总环流的存在，并认为这一运动主要源于温差引起的密度差异。寒冷的极地海水因密度较大而下沉，形成一层深层冷水，沿洋底缓缓潜行，流向赤道地区；与此同时，较温暖而相对较轻的海水浮在表层，朝相反方向流动，即从赤道流向极地。² 如此一来，一套完整的"
+    },
+    {
+      "id": "c11-p053",
+      "kind": "p",
+      "en": "¹ The freezing-point of water is lowered by the addition of common salt, and ordinary sea-water does not freeze until reduced to 28.4° F.",
+      "zh": "¹ 水中加入食盐后，冰点会随之降低；普通海水要降至 28.4°F（-2°C）才会结冰。"
+    },
+    {
+      "id": "c11-p054",
+      "kind": "p",
+      "en": "² The character of this circulation will of course be greatly modified by the shape and depth of the sea-bottom over which the cold water creeps. Thus, the southern part of the Atlantic basin communicates freely with the Antarctic Sea, and the influx of cold water is therefore unimpeded; but the northern part of the basin is contracted, and the principal channel through which Arctic water can flow southwards is the shallow channel between Greenland and Iceland; hence the underflow of glacial water from the North will be much less than that from the South. This is still more strikingly shown by the shape of the great Pacific basin, where the communication with the Northern Polar seas is confined to the narrow and shallow channel of Behring's Strait, through which very little glacial water can flow to the south.",
+      "zh": "² 这种环流的特征当然会因冷水潜流所经海底的形状与深度而大为改变。因此，大西洋海盆南部与南极海自由相通，冷水涌入毫无阻碍；但海盆北部逐渐收窄，北极海水得以南下的主要通道，只是格陵兰与冰岛之间的那条浅水通道；故而来自北方的冰冷底层潜流，其水量必然远少于来自南方的。辽阔的太平洋海盆，其形态更是鲜明地印证了这一点：它与北极海域仅通过又窄又浅的白令海峡相连，极少有冰冷海水能由此南下。"
+    },
+    {
+      "id": "c11-p055",
+      "kind": "p",
+      "en": "circulation might be established; and it has consequently been said that every drop of water in the open ocean may, in course of time, be brought up from the greatest depths to the surface. Other meteorological conditions, however, may exert an influence of the same kind, as great as, or even greater than, that produced by difference of temperature. Sir Wyville Thomson regards the influx of cold water into the Pacific and Atlantic Oceans from the south as an indraught due to \"the excess of evaporation over precipitation in the northern portion of the land hemisphere, and the excess of precipitation over evaporation in the middle and southern part of the water hemisphere.\"³",
+      "zh": "环流便得以建立；因此有人说，开阔大洋中的每一滴海水，假以时日，都可能从最深的海底升至表层。不过，其他气象条件也可能产生同类作用，其影响之大，或许与温差所致者不相上下，甚至有过之而无不及。怀维尔·汤姆森爵士认为，冷水从南方向太平洋和大西洋涌入，乃是一种吸入补流，源于“陆半球北部蒸发量大于降水量，而水半球中部及南部降水量大于蒸发量”。³"
+    },
+    {
+      "id": "c11-p056",
+      "kind": "p",
+      "en": "It seems probable that ocean-currents are of no great importance as agents of denudation or of transport. A slow circulation of the entire mass of the ocean, brought about by such comparatively slight differences of density in the water of different parts of the ocean, as are here under consideration, might perhaps facilitate the dispersion of the finest sedimentary matter. Again, where the surface-currents strike upon the shore they must do something in the work of denudation, though as a rule this will be extremely slight: the effect of currents, indeed, is not so much to abrade the land as to carry off the results of its abrasion by other means, and to distribute the finely-suspended matter, far and wide, over the floor of the ocean.",
+      "zh": "洋流作为剥蚀或搬运的营力，似乎并不十分重要。这里所讨论的大洋整体水体缓慢环流，源于各海域之间相对微小的密度差，或许有助于极细微的沉积物向四周扩散。再者，表层洋流冲击海岸之处，固然也会起一定的剥蚀作用，但通常极为微弱：确切地说，洋流的作用与其说是磨蚀陆地，不如说是把其他营力磨蚀陆地所产生的碎屑带走，并将这些微细的悬浮物质广布于大洋洋底。"
+    },
+    {
+      "id": "c11-p057",
+      "kind": "p",
+      "en": "In addition to the movements of the sea which have been already noted in this chapter — the wind-waves, the surface-currents, and the general circulation — it must not",
+      "zh": "除了本章前文已谈及的海水运动——风浪、表层洋流和大洋总环流——之外，还切不可"
+    },
+    {
+      "id": "c11-p058",
+      "kind": "p",
+      "en": "Hence it is believed by Sir Wyville Thomson that the greater part of the cold bottom-water in the North Pacific, and a good deal of that in the North Atlantic, is an indraught from Antarctic, and not from Arctic seas.",
+      "zh": "（接注²）正因如此，怀维尔·汤姆森爵士认为，北太平洋底层冷水的绝大部分，以及北大西洋底层冷水的相当一部分，均来自南极海的吸入补给，而非源自北极海。"
+    },
+    {
+      "id": "c11-p059",
+      "kind": "p",
+      "en": "³ Proceedings of the Royal Society, vol. xxiv. No. 170, p. 470.",
+      "zh": "³ 《英国皇家学会会报》（Proceedings of the Royal Society），第 24 卷，第 170 期，第 470 页。"
+    },
+    {
+      "id": "c11-p060",
+      "kind": "p",
+      "en": "N 2 180 PHYSIOGRAPHY. [CHAP.",
+      "zh": "［原书页眉：印张 N 2，第 180 页，《自然地理学》］"
+    },
+    {
+      "id": "c11-p061",
+      "kind": "p",
+      "en": "be forgotten that the ocean is subject to that grand rhythmical movement which was referred to in the first chapter. We saw, when standing on London Bridge, that the water regularly ebbed and flowed; and, what it does there, it does at every point along our coast. Twice in every four-and-twenty hours the margin of the sea rises, and twice it falls, so that its level is constantly shifting up and down. And yet it is a common practice to say that a given elevation is so many feet above the sea-level. Such a statement assumes that the standard taken is neither high-water mark nor low-water mark, but the mean level between the two; the water rising, at one time, as much above our standard level as it falls, at another time, below it. The Ordnance Survey has fixed its datum line, or standard from which all heights are measured, as the mean tide-level at Liverpool. The level of high water at London Bridge, which is sometimes taken as a standard, is called, from the Trinity House, \"Trinity High-water mark.\"",
+      "zh": "忘记，海洋还受第一章曾提及的那种宏大而富有节律的运动支配。当初站在伦敦桥上，我们看到河水定时涨落；伦敦桥如此，我们海岸线的每一处亦莫不如此。每二十四小时之内，海水边缘两次上涨、两次回落，水位便如此不断上下变动。然而，人们平时却常说某地海拔在海平面以上多少英尺。这种说法默认所取的标准既非高潮线，也非低潮线，而是二者之间的平均水位——海水有时高出这一标准线多少，有时又会低于它多少。英国地形测量局将利物浦的平均潮位定为基准线，亦即测量一切高程的标准。伦敦桥处的高潮水位有时也被用作标准，因其源自三一公会（Trinity House），故称为“三一高潮线”。"
+    },
+    {
+      "id": "c11-p062",
+      "kind": "p",
+      "en": "As the cause of the tides is to be found outside our earth, its explanation must be deferred to a later portion of this work. It is sufficient to remark, in this place, that the great tidal-wave, which travels round the earth, is an oscillatory wave, and not a wave of translation; the water simply rising and falling, but not moving onwards. While, however, this is true of the tidal wave in the ocean, it must be borne in mind that, in narrow seas, it becomes converted into an actual wave of translation. Where the channel is contracted, as in a narrow strait, the tide may produce a rapid rush of water, or a race. If, again, the tidal wave rolls into a narrow estuary, the water becomes heaped up, and produces a sudden rush into the channel of the river: such a wave is called a bore, and is well seen in the Bristol Channel, at the mouth of the Severn, where at certain",
+      "zh": "潮汐的成因在地球之外，因此其原理须留待本书后文再行阐释。在此只需指出：绕地球运行的大潮波属于振荡波，而非推移波；海水只是原地升降，并不向前移动。不过，大洋中的潮波虽是如此，但须牢记，一旦进入狭窄海域，它便会转化为真正的推移波。若水道收窄（如狭窄的海峡），潮汐便可能激起湍急的水流，称为“激流”（race）。再者，倘若潮波涌入狭窄的河口湾，海水便会壅高，猛然灌入河道：这种波浪称为“涌潮”，在塞文河口处的布里斯托尔海峡尤为明显；在特定"
+    },
+    {
+      "id": "c11-p063",
+      "kind": "p",
+      "en": "seasons the head of water attains to as great a height as forty feet.",
+      "zh": "季节里，水头高度可达四十英尺（约 12 米）。"
+    },
+    {
+      "id": "c11-p064",
+      "kind": "p",
+      "en": "In the estuary of a tidal river, the tide periodically agitates the water; and thus hinders deposition of sediment. The flow of the river seawards is, however, checked every time the tide comes in, and sediment is then deposited; hence, bars, or banks of sand, are common at the mouths of rivers; and, even in the estuary of the Thames, the shifting shoals indicate similar depositions. But, it has been shown in a former chapter, that the ebb-tide, by scouring out the estuary, prevents the formation of a true delta. The position of the principal sands in the estuary of the Thames between the Nore and Margate, is shown in Fig. 48, which is reduced from a part of the Admiralty chart.",
+      "zh": "在潮汐河流的河口湾中，潮水周期性地搅动水体，从而阻碍泥沙沉积。不过，每当涨潮之时，河水入海之势受阻，泥沙便随之沉淀下来；因此，河口处常见拦门沙（即沙洲）；即便在泰晤士河口湾内，那些游移不定的浅滩也表明存在类似的沉积。但前文某一章已然说明，退潮冲刷河口湾，使真正的三角洲无法形成。图 48 所示为诺尔沙洲与马盖特之间泰晤士河口湾内的主要沙洲位置，该图据英国海军部海图局部缩绘而成。"
+    },
+    {
+      "id": "c11-p065",
+      "kind": "p",
+      "en": "The sediment which the tidal water carries away from the mouth of a river at one part of the coast may be deposited at another point, and thus the sea may become a constructive agent charged with the formation of new land. Usually, however, the suspended matter swept away by the ebb-tide is carried out to sea, where it may be caught up by currents and thus drifted to a great distance. Hence the tides and currents assist greatly in distributing the solid matter derived from the waste of the land.",
+      "zh": "潮水从海岸某处河口带走的泥沙，可能会沉积在另一处，海洋于是也可能成为一种建造营力，担负起营造新陆地的任务。不过，退潮卷走的悬浮物质通常会被带往外海，在那里或许会被洋流挟带，漂送至极远之处。因此，潮汐与洋流大大有助于散布陆地损耗所产生的固体物质。"
+    },
+    {
+      "id": "c11-p066",
+      "kind": "p",
+      "en": "Putting together what has been said in this chapter with reference to the action of the sea upon the land, it may be concluded that its work, on the whole, is a work of destruction, yet not exactly like that of rain and rivers. To observe this difference, it must be borne in mind that marine denudation is not equally active at all depths of the sea. The waves, as explained above, indicate only superficial agitation, and have no effect on deep water. Most of the destruction wrought by the sea is consequently confined",
+      "zh": "综观本章所述海洋对陆地的作用，可以得出结论：总体而言，海洋的作用属于破坏作用，却又与雨水和河流的作用不尽相同。要看清这一区别，必须牢记：海洋剥蚀作用并非在所有深度上都同样活跃。如前所述，波浪只表明表层水体的搅动，对深水并无影响。因此，海洋造成的绝大部分破坏，仅限于"
+    },
+    {
+      "id": "c11-p067",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "［原书页眉残片］"
+    },
+    {
+      "id": "c11-p068",
+      "kind": "p",
+      "en": "u o",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p069",
+      "kind": "p",
+      "en": "•cf",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p070",
+      "kind": "p",
+      "en": "■■\"■ \\:^'': '••",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p071",
+      "kind": "p",
+      "en": "'■^,-■",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p072",
+      "kind": "p",
+      "en": "Q",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p073",
+      "kind": "p",
+      "en": "Z <",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p074",
+      "kind": "p",
+      "en": "1% to ■,, O",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p075",
+      "kind": "p",
+      "en": "Q. <",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p076",
+      "kind": "p",
+      "en": "Q",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p077",
+      "kind": "p",
+      "en": "Z < uiii",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p078",
+      "kind": "p",
+      "en": "CO",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p079",
+      "kind": "p",
+      "en": "^r'll",
+      "zh": "［图 48 地图插图扫描 OCR 残片，无正文］"
+    },
+    {
+      "id": "c11-p080",
+      "kind": "p",
+      "en": "XI.]",
+      "zh": "［原书页眉残片：第 11 章］"
+    },
+    {
+      "id": "c11-p081",
+      "kind": "p",
+      "en": "THE SEA AND ITS WORK.",
+      "zh": "［原书页眉：海洋及其作用］"
+    },
+    {
+      "id": "c11-p082",
+      "kind": "p",
+      "en": "within narrow limits, not extending deeper than a few hundred feet, and being for the most part restricted to the zone of coast between high and low water-marks. At great depths, the abrasion by slow under-currents must be extremely small, for dredgings have shown that, in deep seas, there are no large fragments of rock to assist in the work of demolition; and, even if there were, the force of the current would probably be insufficient to move them. The great business of the sea is therefore confined to eating away the margin of the coast, and planing it down to a depth of perhaps a hundred fathoms. If this action went on for a sufficient time, the entire coast would be nibbled away, and Britain reduced to a great plain",
+      "zh": "狭窄的范围之内：深度不过数百英尺，且多半局限于高低潮线之间的海岸地带。在深海之处，缓慢的底层海流所造成的磨蚀必定微乎其微，因为深海拖网调查已经表明，深海中并没有大块岩屑来助其破坏；即便有，海流的力量恐怕也不足以推动它们。因此，海洋的主要工作仅限于啃蚀海岸边缘，并将其刨平至大约一百浔（约 183 米）的深度。倘若这一作用持续足够长的时间，整条海岸便会被蚕食殆尽，不列颠也将被削平为一片广袤平原，"
+    },
+    {
+      "id": "c11-p083",
+      "kind": "caption",
+      "en": "Fig. 49. — Plain of marine denudation.",
+      "zh": "图 49：海蚀平原。"
+    },
+    {
+      "id": "c11-p084",
+      "kind": "p",
+      "en": "below the sea-level. The comparatively smooth surface which would be formed in this manner has been called by Prof. Ramsay a plain of marine denudation. Were such a submarine plain to be upheaved above the surface of the water, it would immediately be attacked by rain, frost and other atmospheric agents, and would eventually be chiselled, by these means, into a variety of physical features. It is believed that old plains of marine denudation may yet be detected in certain districts. Thus, if Fig. 49 represents a section across a country where the highest points may be connected by a plane, the edge of which is A B; this plane surface, with a gentle slope seaward, probably coincides with the original plain of marine denudation, or is at least parallel to it, the present irregular surface of the country being due to subaerial denudation. Denudation by the sea differs then from that effected by other agents, in that it tends to produce an approximately level surface, while subaerial denudation gives rise to superficial irregularities.",
+      "zh": "位于海平面之下。由此形成的相对平滑的表面，拉姆齐教授称之为“海蚀平原”。倘若这样一片海底平原隆升至水面之上，它便会立即遭受雨水、霜冻及其他大气营力的侵袭，最终由这些营力雕琢出形形色色的地形地貌。人们认为，在某些地区至今仍可辨识出古老的海蚀平原。例如，设图 49 为穿过某一地区的剖面图，图中各最高点可用一个平面相连，该平面的边缘即为 AB；这一向海微倾的平面，很可能与原先的海蚀平原相重合，或至少与之平行，而当地如今起伏不平的地表，则是陆上剥蚀作用所致。可见，海洋剥蚀作用与其他营力所致的剥蚀作用不同：前者趋向于形成大致平坦的表面，而陆上剥蚀作用则会造成地表的种种起伏。"
+    }
+  ],
+  "notes": [
+    {
+      "note": "英美传统海事测深单位，1 浔 = 6 英尺 ≈ 1.83 米；文中“一百浔”约合 183 米。",
+      "term": "浔（fathom）"
+    },
+    {
+      "note": "现代视角：现代海洋学证实，全球深层环流（经向翻转环流）由温度与盐度共同决定的海水密度差驱动，风应力、地球自转及海洋混合作用也起关键作用，而非仅由温差或汤姆森爵士设想的蒸发—降水差值“吸入”驱动；同时，北大西洋也是全球深层水形成的重要源区，并非仅靠南极海补给。",
+      "term": "大洋总环流与底层冷水补给"
+    },
+    {
+      "note": "现代视角：现代地貌学确实认可波浪作用可形成海蚀平台等海岸夷平面；但就内陆广袤的等高顶面而言，拉姆齐与赫胥黎将其普遍归因于古老海蚀平原的观点已被修正——许多这类高地准平原如今被认为主要形成于长期陆上剥蚀作用，并受构造隆升与气候变化改造。",
+      "term": "海蚀平原（Plain of marine denudation）"
+    }
+  ],
+  "audit_summary": "已完成第 11 章《海洋及其作用》分块 c11_chunk03 共 33 段（c11-p052 至 c11-p084）的终审精修，ID 数量与顺序 100% 核对无误，无字面换行符。主要审校要点如下：\n1. 术语与地名核对：英国地形测量局、潮波、涌潮、剥蚀作用、陆上剥蚀作用、三角洲、泰晤士河、伦敦桥、诺尔沙洲、马盖特、塞文河、自然地理学及章名均与《统一术语与地名表》100% 一致；图号（图 45、图 48、图 49）与脚注编号（¹、²、³）及续注衔接（c11-p052→p055、c11-p057→p061、c11-p066→p082、c11-p082→p084）均准确无误。\n2. 数值与单位核查：35°F（约 1.7°C）、28.4°F（-2°C）、四十英尺（约 12 米）、一百浔（约 183 米）换算准确。\n3. 行文润色与去翻译腔：逐段打磨句法与衔接，修正如“畅通无阻”“助长破坏”“入海的去势”“堆积起来”“功用在于破坏”“将……称为”等略显生硬的表述，统一规范引文体例（《英国皇家学会会报》“第 170 期”）、破折号（c11-p057）与用词（“海流”“壅高”“尤为明显”“平坦”），保留赫胥黎层层递进的讲演节奏与生动喻象（如“啃蚀”“刨平”“雕琢”）。\n4. 双语洁净度复查：正文与脚注的 en 字段均干净无误（Behring's Strait 为 19 世纪历史拼写，予以保留）；c11-p060、c11-p067、c11-p080、c11-p081 为原书印张标记与页眉，c11-p068 至 c11-p079 为图 48 泰晤士河口海图插图扫描 OCR 残片，均保留原状不作臆造，并在译文中以统一方括号编注标识。\n5. 译注补充：新增 3 条高价值译注（“浔”的换算，以及“大洋总环流与底层冷水补给”“海蚀平原”两条现代视角简注），客观严谨、绝不篡改正文。"
+}

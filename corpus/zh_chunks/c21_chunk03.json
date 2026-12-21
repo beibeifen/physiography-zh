@@ -1,0 +1,197 @@
+{
+  "chunk_id": "c21_chunk03",
+  "chapter_number": 21,
+  "en_title": "The Sun",
+  "zh_title": "太阳",
+  "paragraphs": [
+    {
+      "id": "c21-p073",
+      "kind": "p",
+      "en": "Gravitation* is by no means confined to the earth, but is exerted, in greater or less degree, by every mass of matter in the universe. Of two bodies containing different quantities of matter, each tends to move towards the other, but the amount of motion of each will be less in proportion as its mass is greater. This fact is generally expressed by saying that the two bodies attract one another, and that the greater the mass, the greater is the intensity of the attractive force. Now the sun is a gigantic mass of matter, and it attracts all those bodies, including the earth, which circulate around it. At present (October, 1877) astronomers are acquainted with 182 bodies called planets, which revolve in regular orbits round the sun. By far the greater number",
+      "zh": "万有引力*决不仅限于地球，宇宙间的每一团物质都在或大或小的程度上施展着这种引力。设有两个所含物质多少不同的物体，二者各自都趋向对方运动，但质量越大的物体，其运动幅度便按比例地越小。这一事实通常表述为：两个物体相互吸引，且质量越大，吸引力的强度就越大。太阳正是一团无比庞大的物质，它吸引着包括地球在内的所有绕其运转的天体。截至目前（1877年10月），天文学家已知有 182 颗称为“行星”的天体，沿规则的轨道绕太阳运行。其中绝大多数"
+    },
+    {
+      "id": "c21-p074",
+      "kind": "p",
+      "en": "* Gravitation, from Lat. gravitas, weight.",
+      "zh": "* 〔原书脚注〕万有引力（Gravitation），源自拉丁语 gravitas，意为“重量”。"
+    },
+    {
+      "id": "c21-p075",
+      "kind": "p",
+      "en": "B B 2",
+      "zh": "〔原书印张记号：BB 2〕"
+    },
+    {
+      "id": "c21-p076",
+      "kind": "p",
+      "en": "372 PHYSIOGRAPHY. [CHAP.",
+      "zh": "〔原书页眉：第 372 页 · 《自然地理学》〕"
+    },
+    {
+      "id": "c21-p077",
+      "kind": "p",
+      "en": "of these bodies are comparatively small and unimportant; but eight of them are large planets, of which the earth is one, though by no means the largest. All these planets are retained in their orbits by their gravitation towards the sun, which forms the great centre of the solar system.",
+      "zh": "都相对较小，也不甚重要；但其中有八颗是大行星，地球便是其一，虽绝非最大的一颗。所有这些行星都因趋向太阳的万有引力而维持在各自的轨道上，太阳正是整个太阳系的宏大中心。"
+    },
+    {
+      "id": "c21-p078",
+      "kind": "p",
+      "en": "Let a ball be tied to a piece of string, and whirled rapidly round; and while revolving in this way, let the string be suddenly cut. The ball does not continue to move in a circle, but darts off in a straight course, until brought to the ground by terrestrial gravity. In like manner, the earth would rush into space in a straight path, if the bond of gravitation, which plays the part of the string, were broken between the sun and the earth. The revolution of the earth in a nearly circular orbit is, therefore, maintained by means of gravitation.",
+      "zh": "试将一只球系在绳上，让它快速旋转；就在它飞旋之际，突然剪断绳子。球不会继续沿着圆周运动，而是会沿直线疾飞出去，直至受地球重力牵引落回地面。同样，假如太阳与地球之间那道宛如绳索的引力纽带一旦断开，地球也会沿直线飞入太空。因此，地球沿近乎圆形的轨道周而复始地公转，正是依靠万有引力维系的。"
+    },
+    {
+      "id": "c21-p079",
+      "kind": "p",
+      "en": "Everything upon the earth's surface is subject to terrestrial gravity. Every particle of water tends to fall towards the centre of the earth, and thus the waters of the ocean are bound down so as to form an envelope around the globe. But while the water is thus held to the earth, it is also attracted by all the other components of the universe; and, as the particles of water are free to move, the position of any given particle, and, hence, the form of the surface of the whole ocean, must be determined, other things being alike, by the balance of all these attractions. Most of the bodies which lie outside the earth are so distant that their influence is inappreciable; but it is otherwise with the sun and the moon. Each of these pulls the water, which lies on the face of the globe which is turned towards it, away from the solid earth; while, at the same time, it pulls the solid earth away from the water which lies on the opposite face of the globe.",
+      "zh": "地球表面的一切物体都受地球重力支配。水的每一微粒都趋向于落向地心，海洋之水因此被束缚于地表，形成一层包覆全球的水层。然而，在海水如此附着于地球的同时，它也受到宇宙中所有其他天体的吸引。由于水的微粒可以自由移动，在其他条件相同的情况下，任一给定微粒的位置——进而整个海洋表面的形状——必然取决于所有这些引力的平衡。地球之外的大多数天体距离太过遥远，其影响微乎其微，无从察觉；但太阳与月球则不然。它们各自都会将地球朝向自己一侧的海水拉离固体地球，同时又将固体地球拉离背向自己一侧的海水。"
+    },
+    {
+      "id": "c21-p080",
+      "kind": "p",
+      "en": "In any parallel of latitude, which traverses nothing but",
+      "zh": "在任何一条只横贯"
+    },
+    {
+      "id": "c21-p081",
+      "kind": "p",
+      "en": "XXI.] THE SUN. 373 sea, the contour of the latter, if left to the attraction of the earth alone, will be, sensibly, a circle. Now suppose the sun or the moon to come to any meridian of that parallel, then the attraction of these bodies will convert the contour of the ocean into an ellipse, of which the long diameter will pass through the meridian in question, and that 180° from it; while the short diameter will traverse meridians at 90° from these two.",
+      "zh": "〔原书页眉：第 373 页 · 第二十一章 太阳〕海洋的纬线圈上，倘若仅受地球自身引力作用，海面轮廓在可察觉的程度上便是圆形。现在假设太阳或月球来到这条纬线的某一条经线上空，那么其引力就会把海洋的轮廓拉成一个椭圆：椭圆的长径会穿过该条经线以及与之相距 180° 的那条经线，而短径则会穿过与这两条经线各相距 90° 的经线。"
+    },
+    {
+      "id": "c21-p082",
+      "kind": "p",
+      "en": "If, before the intervention of the sun or moon, the water were everywhere of the same depth, it would now be deepest at the two meridians, 0° and 180°; and shallowest at 90° and 270°. In other words, it would be high water at the former, and low water at the latter meridians.",
+      "zh": "假使在太阳或月球介入之前，海水处处深度相同，那么此时 0° 和 180° 这两条经线上的海水就会最深，而 90° 和 270° 经线上的海水则会最浅。换句话说，前者处于高潮，后者处于低潮。"
+    },
+    {
+      "id": "c21-p083",
+      "kind": "p",
+      "en": "Supposing the sun or the moon to be stationary, it is obvious that, in the course of the diurnal rotation of the earth, every point of the ocean under the parallel of latitude in question will have been twice raised to the height of high water, and twice lowered to the depth of low water; which comes to the same thing as if a wave, with a crest the height of high water and a trough the depth of low water, had passed twice round the parallel in the same space of time.",
+      "zh": "假定太阳或月球静止不动，显而易见，在地球周日自转一周的过程中，该纬线下的海面每一点都会两次升至高潮水位，又两次降至低潮水位；这无异于有一道波峰高及高潮、波谷低至低潮的波浪，在同样的时间里沿着这条纬线圈绕行了两周。"
+    },
+    {
+      "id": "c21-p084",
+      "kind": "p",
+      "en": "Thus, the rotation of the earth, combined with the attraction of the ocean by the sun and moon, gives rise to solar and lunar tidal waves. If the free motion of the waters of the ocean were not interfered with by the conformation of the land, and if there were no moon, high water would always take place a little after noon and midnight; and low water would be a little after six o'clock in the morning and evening. Moreover, the rise and fall of these solar tides would be much less than our actual tides. For the great distance of the sun weakens his tide-producing value to such an extent that his effect, as compared with the moon's, is only as 4 to 9, or thereabouts.",
+      "zh": "就这样，地球自转加上太阳和月球对海洋的吸引，产生了太阳潮波和太阴潮波。假如海水的自由运动不受陆地形态干扰，而且没有月球，那么高潮总会发生在正午和午夜过后不久，低潮则会出现在早晨和傍晚六点过后不久。而且，这种太阳潮的涨落幅度会比我们实际所见的潮汐小得多。因为太阳极其遥远，其引潮能力大为削弱，与月球相比，作用之比仅约为 4 比 9。"
+    },
+    {
+      "id": "c21-p085",
+      "kind": "p",
+      "en": "374 PHYSIOGRAPHY. [CHAP.",
+      "zh": "〔原书页眉：第 374 页 · 《自然地理学》〕"
+    },
+    {
+      "id": "c21-p086",
+      "kind": "p",
+      "en": "The lunar tides, therefore, are much more important than those caused by the sun. If the moon always came to the meridian at the same time as the sun (as is the case at new moon) it is obvious that the lunar tide would strengthen the solar tide, and solar and lunar high waters and low waters would correspond.",
+      "zh": "因此，太阴潮比太阳潮重要得多。如果月球总是与太阳同时来到当地经线上空（如同新月时那样），显而易见，太阴潮就会加强太阳潮，太阳潮与太阴潮的高、低潮时刻便会各自重合。"
+    },
+    {
+      "id": "c21-p087",
+      "kind": "p",
+      "en": "Again, if the moon were always 180° from the sun (as is the case at full moon) the attractions of both would still conspire, though not so completely, to the same end, and the times of high and low water of both would still coincide.",
+      "zh": "再者，如果月球总是与太阳相距 180°（如同满月时那样），二者的引力虽不如新月时配合得那般完全，却仍会协同促成同样的结果，两者高潮与低潮的时刻也依然重合。"
+    },
+    {
+      "id": "c21-p088",
+      "kind": "p",
+      "en": "On the other hand, if the moon always came to the meridian six hours sooner or later than the sun, it is obvious that the two tidal waves would tend to neutralize one another. It would be sun low water when it was moon high water, and vice versa. In the former cases the high or low water would be the sum (or nearly so) of the solar and the lunar high or low waters, while, in the latter, it would be their difference.",
+      "zh": "另一方面，如果月球总是比太阳早六小时或晚六小时来到当地经线上空，显而易见，两股潮波就会趋于相互抵消：太阴高潮之时恰逢太阳低潮，反之亦然。在前两种情形下，高潮或低潮的幅度便为太阳潮与太阴潮各自高潮或低潮之和（或近似之和）；而在后一种情形下，则为二者之差。"
+    },
+    {
+      "id": "c21-p089",
+      "kind": "p",
+      "en": "As a matter of fact, the moon, revolving round the earth in a lunar month, comes to the meridian about fifty minutes later every day, and constantly changes its position in relation to the sun. Hence, in the course of every lunar month, there are two periods (new and full moon) when the times of solar and lunar high water coincide, and the vertical movement of the water is greatest; and two periods (first and third quarters) when solar high water coincides with lunar low water, and the converse, and when therefore the vertical movement of the water is least. The former are called spring tides, and the latter neap tides.*",
+      "zh": "事实上，月球在一个太阴月内绕地球公转一周，每天来到当地经线上空的时间约推迟五十分钟，与太阳的相对位置不断变化。因此，在每一个太阴月中，都有两个时期（新月和满月），太阳潮与太阴潮的高潮时刻重合，海水的垂直升降幅度最大；也有两个时期（上弦和下弦），太阳高潮恰逢太阴低潮，反之亦然，海水的垂直升降幅度因而最小。前者称为大潮，后者称为小潮。*"
+    },
+    {
+      "id": "c21-p090",
+      "kind": "p",
+      "en": "In the open sea, the water is raised by the attraction of the",
+      "zh": "在开阔的大洋中，海水因受到"
+    },
+    {
+      "id": "c21-p091",
+      "kind": "p",
+      "en": "* It will be understood that only a very general notion of the origin of the tides is attempted to be given here. So complicated a subject is beyond the scope of this work.",
+      "zh": "* 〔原书脚注〕读者当能理解，此处仅拟就潮汐的成因作一极其概括的说明；这一课题过于复杂，已超出本书的探讨范围。"
+    },
+    {
+      "id": "c21-p092",
+      "kind": "p",
+      "en": "XXI.] THE SUN. 375 moon, or of the moon and sun combined, and then falls; so that the true tidal wave represents a mere oscillatory movement up and down. The lunar wave rises, in the open ocean, to a height of about 2½ feet, and the solar wave to about one foot. But, in narrow channels, the tidal wave gives rise to a wave of translation, and the water actually moves backwards and forwards (p. 180). This was seen to be the case in the tidal part of the Thames, which was referred to in the opening sentences of the first chapter.",
+      "zh": "〔原书页眉：第 375 页 · 第二十一章 太阳〕月球（或日月共同）的吸引而隆起，随后回落；因此，真正的潮波只表现为单纯的上下振荡运动。在开阔大洋中，太阴潮波高约两英尺半，太阳潮波高约一英尺。然而，在狭窄的水道里，潮波会引发推移波，海水实际上会前后往复流动（见第 180 页）。第一章开篇几句中提到的泰晤士河感潮河段，正是如此。"
+    },
+    {
+      "id": "c21-p093",
+      "kind": "p",
+      "en": "The movement of the water of the Thames at London Bridge, in fact, formed the starting-point of the studies which have gradually expanded into these one-and-twenty chapters. \"What is the source of the Thames?\" was the question first proposed for discussion; but, simple as this question seemed, it could not be answered, even in outline, until this last chapter had been reached; and something had been said about that vast body, more than ninety millions of miles away, around which the earth is constantly circling.",
+      "zh": "事实上，伦敦桥下泰晤士河水的运动，正是这一系列研究的起点；它们步步拓展，最终成就了这二十一章的内容。“泰晤士河的源头在哪里？”是我们最初提出的问题。这个问题看似简单，却直到抵达这最后一章，谈及那颗远在九千多万英里（逾 1.45 亿公里）之外、地球始终绕之公转的庞大天体之后，才能哪怕粗略地作答。"
+    },
+    {
+      "id": "c21-p094",
+      "kind": "p",
+      "en": "The Thames is fed, directly or indirectly, by rain; and the rain is condensed from vapour, which has been raised into the atmosphere by means of solar heat.* Without the sun, therefore, there could neither be rain nor rivers; and hence it is not too much to say that the origin of the Thames is ultimately to be traced to the sun. Rain is dependent for its distribution upon currents in the atmosphere, but these currents are due to disturbances of equilibrium which are brought about by means of solar heat. Without the sun, then, there could be no winds. The currents of the sea engaged attention in another part of our work; but here again the sun is the prime mover. Whatever view be taken of the origin of such currents — whether they are due to the immediate action of winds, or to variations",
+      "zh": "泰晤士河直接或间接地由雨水补给；雨水由水汽凝结而成，而水汽正是借太阳热量蒸发升入大气的。*因此，没有太阳，就不会有雨，也不会有河流；说泰晤士河的源头归根结底要追溯到太阳，绝非言过其实。雨水的分布有赖于大气中的气流，而大气气流又源于太阳热量所引起的大气平衡扰动。由此可见，没有太阳，就不会有风。本书另一部分也曾专门探讨过洋流；而在这里，太阳同样是原动力。无论对这类洋流的成因持何种观点——无论认为它们源于风的直接作用，还是源于海水"
+    },
+    {
+      "id": "c21-p095",
+      "kind": "p",
+      "en": "376 PHYSIOGRAPHY. [CHAP.",
+      "zh": "〔原书页眉：第 376 页 · 《自然地理学》〕"
+    },
+    {
+      "id": "c21-p096",
+      "kind": "p",
+      "en": "of temperature in the water, or to the excess of evaporation in one place, over that of another — it is clear that the sun is the real agent in the formation of ocean-currents.",
+      "zh": "温度的差异，或是源于一地的蒸发量超过另一地——显然，太阳才是形成洋流的真正动因。"
+    },
+    {
+      "id": "c21-p097",
+      "kind": "p",
+      "en": "In another chapter, attention was directed to the phenomena which are presented by cold, and especially to the formation of glaciers; here, if anywhere, it might have been supposed that the sun certainly had no part to play. Yet it must be remembered that the ice of a glacier is water which has been distilled by the sun's heat, and that the descent of snow in one place connotes the evaporation of water in another locality. Without the sun, therefore, there could be no glaciers.",
+      "zh": "另一章曾探讨过寒冷所呈现的种种现象，尤其是冰川的形成；若说哪一处或许会让人以为太阳肯定无所作为，那多半就是这里了。然而必须记住，冰川之冰正是经太阳热量蒸馏而成的水，一地降雪，即意味着另一处必有水分蒸发。因此，没有太阳，也不会有冰川。"
+    },
+    {
+      "id": "c21-p098",
+      "kind": "p",
+      "en": "Considerable attention was given, in several chapters, to the phenomena of life, so far as they bore upon the subject under discussion. But every one knows that heat and light are such necessary conditions for the manifestation of life that the earth would become lifeless if sunshine were withheld. Without the heat which is derived from the sun, the temperature of the earth would fall far below the limit at which life can be sustained. Green plants decompose carbonic acid, and obtain their supply of carbon, only under the influence of sunshine; and it has often been remarked that our stores of coal represent so much sunshine of the Carboniferous period. Nor is this a mere wild fancy; for without the sun there would certainly have been no coal.",
+      "zh": "本书还有好几章都用了不少篇幅探讨与本课题相关的生命现象。然而人人都知道，光和热是生命得以显现的必要条件；倘若没有阳光，地球就会沦为毫无生机的世界。没有来自太阳的热量，地球的温度将降至远低于维持生命所必需的温度下限。绿色植物只有在阳光照射下，才能分解碳酸气（二氧化碳），从中获取所需的碳；人们常说，我们所蕴藏的煤炭，恰恰代表着石炭纪的阳光。这绝非无端的幻想，因为没有太阳，就决然不会有煤炭。"
+    },
+    {
+      "id": "c21-p099",
+      "kind": "p",
+      "en": "In studying the geological structure of the Thames basin, it was shown that the country had experienced great changes of climate at different periods of its history; and such changes depend entirely upon our varying relations with the sun. In fact, without the sun, the Thames could have had no geological history; for the upper beds, out of which its basin is shaped, are almost exclusively made up of fragments",
+      "zh": "在研究泰晤士河盆地的地质构造时，我们已经看到，这一带在历史上不同时期曾经历过巨大的气候变迁；而这类变迁完全取决于我们与太阳之间不断变化的关系。事实上，没有太阳，泰晤士河根本不可能拥有任何地质历史；因为塑造出其盆地的上部岩层，几乎全是由"
+    },
+    {
+      "id": "c21-p100",
+      "kind": "p",
+      "en": "XXI.] THE SUN. 377 which have been worn from pre-existing land by means of running water; and the flow of water must be connected, directly or indirectly, with the action of the sun.",
+      "zh": "〔原书页眉：第 377 页 · 第二十一章 太阳〕流水从原有陆地上磨蚀下来的碎屑所组成；而水的流动，又必定直接或间接地系于太阳的作用。"
+    },
+    {
+      "id": "c21-p101",
+      "kind": "p",
+      "en": "And thus we reach, at last, the goal of our inquiry. At the furthest point to which we have pushed our analysis of the causes of the phenomena presented to us, the sun is revealed as the grand prime mover in all that circulation of matter which goes on, and has gone on for untold ages, within the basin of the Thames; and the spectacle of the ebb and flow of the tide, under London Bridge, from which we started, proves to be a symbol of the working of forces which extend from planet to planet, and from star to star, throughout the universe.",
+      "zh": "就这样，我们终于抵达了此番探索的终点。当我们把对眼前种种现象成因的剖析推至尽头，太阳便显露为那伟大的原动力，驱动着泰晤士河盆地中绵延至今、且已持续无数岁月的一切物质循环；而作为本书起点的伦敦桥下潮涨潮落的景象，最终也证明正是种种力量运作的象征——这些力量从行星延伸至行星，从恒星延伸至恒星，贯通整个宇宙。"
+    }
+  ],
+  "notes": [
+    {
+      "note": "现代视角：1877年10月所计的 182 颗天体，包括当时已知的八颗大行星（水星、金星、地球、火星、木星、土星、天王星、海王星）及 174 颗小行星（minor planets，当时亦统称行星）。按国际天文学联合会 2006年定义，太阳系现有八颗行星、若干矮行星及逾百万颗已编目小行星与小天体。",
+      "term": "已知有 182 颗称为“行星”的天体"
+    },
+    {
+      "note": "单位换算：1 英尺 ≈ 0.305 米；2.5 英尺 ≈ 0.76 米。现代视角：依静态平衡潮理论（忽略地球弹性形变与海水自引力）计算，开阔大洋中太阴潮高低差约为 0.54 米（约 1.8 英尺），太阳潮约为 0.25 米（约 0.8 英尺）；实际大洋潮汐受海底地形、科里奥利力与海盆共振支配，各地潮差悬殊。",
+      "term": "太阴潮波高约两英尺半、太阳潮波高约一英尺"
+    },
+    {
+      "note": "现代视角：地球轨道要素变化（即米兰科维奇旋回，19 世纪末的克罗尔假说为其先声）确实主导了第四纪冰期—间冰期旋回；但在更长地质尺度上，板块构造与洋流通道变迁、大气温室气体（如二氧化碳）浓度波动、冰雪反照率反馈及太阳光度演化等，同样是驱动气候巨变的关键因素。",
+      "term": "气候变迁完全取决于与太阳之间不断变化的关系"
+    }
+  ],
+  "audit_summary": "已完成第 21 章《太阳》分块 c21_chunk03（c21-p073 至 c21-p101，共 29 段，全书收官部分）的终审精修。主要审校工作包括：1. 核验全部英文段落（en），均洁净无 OCR 乱码，原样保留；2. 对照《统一术语与地名表》，确认“万有引力”“潮波”“泰晤士河”“泰晤士河盆地”“伦敦桥”等核心术语与地名 100% 一致，并统一两条原书脚注（c21-p074、c21-p091）的标注体例为“* 〔原书脚注〕”，保留 c21-p094 中“solar heat.*”星号（对应原书脚注未在本分块出现，未予臆补）；3. 逐段祛除英文句式残留与累赘表达（如优化 c21-p073 比例表述、c21-p078“飞旋之际”与“沿直线飞入太空”、c21-p081“其引力”指代、c21-p083“波峰高及高潮、波谷低至低潮”、c21-p084 删除“假设/大致……左右”等重复词、c21-p092 去双破折号并收紧句式、c21-p094/p097/p098/p100 流畅化以及全书结语 c21-p101 的收束气韵）；4. 校核 9000 万英里（逾 1.45 亿公里）、4 比 9 日月引潮力比、每日推迟约 50 分钟等科学数值，均无误；5. 补充 3 条高价值译注，涵盖 1877 年“182 颗行星”与现代太阳系天体分类、开阔大洋潮波英制换算及现代动态潮汐视角、以及泰晤士河盆地古气候变迁的现代驱动机制；6. 严格核对 29 个段落 ID 与顺序，全文不含任何字面 \\n。"
+}

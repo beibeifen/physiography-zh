@@ -1,0 +1,485 @@
+{
+  "chunk_id": "c20_chunk03",
+  "chapter_number": 20,
+  "en_title": "The Movements of the Earth",
+  "zh_title": "地球的运动",
+  "paragraphs": [
+    {
+      "id": "c20-p039",
+      "kind": "p",
+      "en": "The diurnal rotation of the earth does not explain all the apparent movements of the heavenly bodies. For example, it is observed that the sun does not rise, day after day, in exactly the same place. In mid-spring and in mid-autumn, it rises almost precisely due east; but, in midsummer, it rises to the north of the east point of our horizon, and, in mid-winter, it rises to the south of this point. The",
+      "zh": "地球的周日自转并不能解释天体的全部视运动。例如，人们观察到，太阳并非日复一日地从完全相同的位置升起。仲春和仲秋时，太阳几乎恰好从正东升起；到了仲夏，它从我们地平线上正东点以北升起；到了仲冬，又从该点以南升起。"
+    },
+    {
+      "id": "c20-p040",
+      "kind": "p",
+      "en": "348 PHYSIOGRAPHY. [chap.",
+      "zh": "348 自然地理学 ［章］"
+    },
+    {
+      "id": "c20-p041",
+      "kind": "p",
+      "en": "sun seems, in fact, to change his place in the heavens every day, but the circuit of changes is completed in the course of a year; so that, next midsummer, he will be again in just the same place as that which he occupied last midsummer. His apparent movement is, in fact, due to the movement of our earth around the sun, in a direction, like that of its rotation, from west to east. And, just as the time of one rotation of the earth on its axis constitutes a day, so the time of one revolution round the sun makes a year. This revolution is completed in about 365¼ days.¹",
+      "zh": "事实上，太阳似乎每天都在天空中变换位置，但这一轮变化在一年之内便告完成；因此到了明年仲夏，它又会回到去年仲夏所处的那个位置。这种视运动其实源于地球绕太阳的运动，其方向与自转一样，也是自西向东。正如地球绕地轴自转一周的时间构成一日，地球绕太阳公转一周的时间便构成一年。公转一周约需 365¼ 天。¹"
+    },
+    {
+      "id": "c20-p042",
+      "kind": "p",
+      "en": "It is in consequence of this annual motion of the earth that time, told by the stars, differs from time told by the sun. It was said above (p. 342), that the sidereal day is nearly four minutes shorter than the solar day. The sidereal day represents the period of the earth's rotation, but the solar day is due, not simply to the rotation, but to this movement, combined with that of the earth's progressive movement through space. The subject is worth examining, because it offers one of the best proofs of the earth's annual movement. Suppose that it were possible to see the sun and, at the same time, a certain star, on the meridian together, at noon to-day; then, it would be found to-morrow, that the star reached the same meridian nearly four minutes before the sun came there. But, it is clear, that if the earth simply rotated upon its axis, the star and the sun ought to reach the meridian at the same time. The delay in the sun's arrival is due to his apparent journey in the heavens, which is opposite to that of the diurnal rotation of the stars, so that",
+      "zh": "正是由于地球的这一周年运动，按恒星计量的时间才与按太阳计量的时间有所不同。前文（第 342 页）已经提到，恒星日比太阳日短将近四分钟。恒星日代表地球自转的周期，而太阳日并非仅由自转造成，而是由自转与地球在太空中向前推进的运动叠加而成。这个问题值得细究，因为它为地球的周年运动提供了最有力的证据之一。假定今天正午我们能同时看到太阳和某颗恒星同在子午线上，那么到了明天就会发现，那颗恒星会比太阳提前将近四分钟回到同一条子午线。然而显而易见，倘若地球只是单纯绕地轴自转，恒星与太阳理应同时到达子午线。太阳之所以迟到，是因为它在天空中有一段视运动，方向与恒星的周日视旋转相反，以致……"
+    },
+    {
+      "id": "c20-p043",
+      "kind": "p",
+      "en": "¹ More precisely 365 days, 6 hours, 9 minutes, 10.75 seconds of mean solar time. As the calendar year contains 365 days, the extra quarter of a day gives an additional day every fourth year, or leap year; and, by this addition, the correction necessary to cause the seasons to fall in the same months of every year is nearly made.",
+      "zh": "¹ 更精确地说，是平太阳时 365 天 6 小时 9 分 10.75 秒。由于历法年为 365 天，多出的四分之一天每隔四年便凑成额外的一天，即闰年；加上这一天，便大体完成了使四季每年都落在相同月份所需的校正。"
+    },
+    {
+      "id": "c20-p044",
+      "kind": "p",
+      "en": "XX.] THE MOVEMENTS OF THE EARTH. 349 the sun appears to move backwards among them. The stars are so extremely far off that their apparent position is not sensibly affected by our yearly march round the sun; but the sun is so much nearer, that its apparent position is materially affected, and the sun, consequently, seems to lag behind every day. As a complete revolution is effected in the course of a year, 1/365th part of the journey will be accomplished in a day. But a circle is divided into 360 degrees: therefore nearly one degree will be travelled over every day. Now the 360th part of 24 hours is 4 minutes; hence the change of position, due to one day's apparent annual motion of the sun, is equal to the change of position due to about four minutes' apparent daily motion.",
+      "zh": "［第二十章］地球的运动 349　太阳在群星之间显得是在倒退。恒星距离极其遥远，地球每年绕太阳行进一周，几乎不会使它们的视位置产生可以察觉的变化；但太阳要近得多，它的视位置会受到显著影响，因此每天似乎都会落后一点。既然公转一周在一年之内完成，那么一天里便走完全程的 1/365。一个圆周划分为 360 度，所以每天走过的角度接近一度。而 24 小时的 1/360 恰好是 4 分钟；可见，太阳一日的周年视运动所引起的位置变化，就相当于它约四分钟周日视运动所引起的位置变化。"
+    },
+    {
+      "id": "c20-p045",
+      "kind": "p",
+      "en": "The position which the earth occupies in relation to the sun, at different periods of its annual journey, will be understood by reference to Fig. 112. This shows the earth at four successive positions corresponding to the four seasons. The track which the sun appears to follow in the heavens, in consequence of our motion round him, is called the ecliptic;¹ and if it be supposed that a flat surface passes through this path, and through the centres of the earth and sun, that surface will form the plane of the ecliptic, and will coincide with the plane of the earth's orbit.",
+      "zh": "地球在一年行程的不同时期相对于太阳所处的位置，参看图 112 便能明白。该图画出了地球对应四季的四个连续位置。由于我们绕太阳运动，太阳在天空中看似循行的路径称为黄道；¹ 若设想有一个平面穿过这条路径，并同时穿过地心与日心，那么这个平面就构成黄道面，并与地球轨道面重合。"
+    },
+    {
+      "id": "c20-p046",
+      "kind": "p",
+      "en": "From what has been already said (p. 340), it might be concluded, that the earth's axis is neither in this plane nor perpendicular to it, but that it is inclined to the plane. It is in fact sloped, as represented in the figure, at an angle of 66° 32'; and the extent of the slope remains the same in every part of the earth's path; in other words, the axis may be said to remain parallel to itself, and to point to the same spot of the heavens.² Great as the diameter of the earth's",
+      "zh": "根据前文所述（第 340 页），可以推知地轴既不位于黄道面内，也不与之垂直，而是相对它倾斜的。事实上，如图所示，地轴与黄道面的夹角为 66° 32′；而且在地球轨道的每一处，这一倾斜程度都保持不变。换句话说，可以说地轴始终与自身保持平行，并指向天空中的同一点。²"
+    },
+    {
+      "id": "c20-p047",
+      "kind": "p",
+      "en": "¹ Ecliptic, so called because eclipses only happen when the moon is either on or very near to this curved path.",
+      "zh": "¹ 黄道（ecliptic）之所以得名，是因为日月食（eclipse）唯有在月球恰好处在这条曲线上或非常贴近这条曲线时才会发生。"
+    },
+    {
+      "id": "c20-p048",
+      "kind": "p",
+      "en": "² It should be mentioned, however, that the earth's pole undergoes",
+      "zh": "² 不过应当指出，地极会经历……"
+    },
+    {
+      "id": "c20-p049",
+      "kind": "p",
+      "en": "[chap.",
+      "zh": "［章］"
+    },
+    {
+      "id": "c20-p050",
+      "kind": "p",
+      "en": "orbit is, it is insignificant when compared with the enormous distances of the so-called fixed stars. If, therefore, the north pole of the earth points towards the pole-star at one part of the earth's orbit, it continues to point towards it all through its journey, though that journey forms an enormous circuit in the heavens.¹",
+      "zh": "地球轨道的直径固然巨大，但与所谓“恒星”那极其遥远的距离相比，却微不足道。因此，倘若地球北极在轨道某一处指向北极星，那么在整个行程中，它都会始终指向北极星，尽管这段行程在天空中构成了一个庞大的圆圈。¹"
+    },
+    {
+      "id": "c20-p051",
+      "kind": "p",
+      "en": "Reference to Fig. 112 will now show plainly enough how the inclination of the earth's axis affects the amount of",
+      "zh": "现在参看图 112，便可清楚地看出地轴倾斜如何影响……"
+    },
+    {
+      "id": "c20-p052",
+      "kind": "p",
+      "en": "VERNAL EQUINOX",
+      "zh": "春分"
+    },
+    {
+      "id": "c20-p053",
+      "kind": "p",
+      "en": "SUMMER SOLSTICE",
+      "zh": "夏至"
+    },
+    {
+      "id": "c20-p054",
+      "kind": "p",
+      "en": "WINTER SOLSTICE",
+      "zh": "冬至"
+    },
+    {
+      "id": "c20-p055",
+      "kind": "p",
+      "en": "AUTUMNAL EQUINOX",
+      "zh": "秋分"
+    },
+    {
+      "id": "c20-p056",
+      "kind": "caption",
+      "en": "Fig. 112. — Diagram showing the earth's relation to the sun at different seasons.",
+      "zh": "图 112：地球在不同季节相对于太阳的位置示意图。"
+    },
+    {
+      "id": "c20-p057",
+      "kind": "p",
+      "en": "light and heat which the globe receives from the sun at different seasons. Suppose that the earth is in the position a slow change of position, so that it does not always point to exactly the same spot in the heavens. But this movement is so slow that it would take 25,868 years for the pole to make a complete revolution.",
+      "zh": "地球在不同季节从太阳接收到的光和热的总量。设想地球正处于……　［注²续］一种缓慢的位置变化，因此它并不总是精确指向天空中的同一点。不过这一运动极其缓慢，地极需历时 25,868 年方能绕行一周。"
+    },
+    {
+      "id": "c20-p058",
+      "kind": "p",
+      "en": "¹ If one walks in a circle ten yards in diameter, the apparent direction of objects fifty yards off will be obviously altered at every step; while the change of bearing of the spire of a distant church can only be detected by a theodolite; and that of a remote mountain top will appear to remain unchanged, even with such help.",
+      "zh": "¹ 假定有人沿着直径十码的圆圈行走，五十码外物体的视方向显然会随每一步而改变；远处教堂尖顶的方位变化，却只有借助经纬仪才能察觉；至于极远处一座山峰峰顶的方位，即便借助经纬仪，看起来也纹丝不动。"
+    },
+    {
+      "id": "c20-p059",
+      "kind": "p",
+      "en": "XX.] THE MOVEMENTS OF THE EARTH. 351 which she occupies on June 21, represented at No. 1 in the figure. Here it is seen, that the inclination of the axis causes the north pole to be fully exposed to the sun; and the sun-lit half of the earth includes much more of the northern, than of the southern, hemisphere. As the earth turns round this sloping axis, the north pole and the surrounding parts will continue in sunshine, during the entire rotation. Within a circle measuring 23½° from the north pole, the sun will not set; and, within a similar circle around the south pole, the sun will not rise. Anywhere, outside the polar regions, there will be an alternation of day and night during the 24 hours; but the day and night will not be equal, except at the equator. Thus, a place in the northern hemisphere, like London, will have the day much longer than the night; for the figure shows that it will be kept, during rotation, longer in sunshine than in shade. In fact, when the earth is in this position, it is midsummer in the northern hemisphere; and, as the figure shows, it is midwinter in the southern hemisphere. These facts are more clearly indicated in Fig. 113, which is an enlarged figure of the earth in the same position as that of the small globe at No. 1 in Fig. 112.",
+      "zh": "［第二十章］地球的运动 351　6 月 21 日所在的位置（即图中编号 1 处）。由此可见，地轴的倾斜使北极完全朝向太阳，地球被照亮的一半包含的北半球面积远大于南半球。地球绕这根倾斜的地轴旋转时，北极及其周边地区在整个自转一周内都始终处于阳光之下。在距北极 23½° 的圆圈以内，太阳不会落下；在南极周围同样大小的圆圈以内，太阳不会升起。极地以外的任何地方，在 24 小时内都会经历昼夜交替；但除赤道外，昼夜并不等长。因此，像伦敦这样位于北半球的地方，白昼远长于黑夜；从图中可以看出，它在自转过程中停留在阳光下的时间比处于阴影中的时间更长。事实上，地球处在这一位置时，北半球正值仲夏；如图所示，南半球则正值仲冬。图 113 把这些情形展示得更加清楚，它是图 112 中编号 1 处那个小地球在同一位置上的放大图。"
+    },
+    {
+      "id": "c20-p060",
+      "kind": "p",
+      "en": "As the earth travels round the sun, from June to September, it completes a quarter of its circuit. The days in the northern hemisphere have been getting shorter, and the nights longer; and when the earth has reached the position of No. 2 in Fig. 112, or on September 22, it is illuminated as represented in Fig. 114.¹ The boundary between the illuminated and the shaded halves runs directly along a meridian,",
+      "zh": "从 6 月到 9 月，地球绕太阳走完公转轨道的四分之一。其间，北半球的白昼渐短，黑夜渐长；当地球到达图 112 中编号 2 的位置，即 9 月 22 日时，其受光情形如图 114 所示。¹ 受光面与阴影面的分界线恰好沿着一条经线……"
+    },
+    {
+      "id": "c20-p061",
+      "kind": "p",
+      "en": "¹ From the point of view from which this figure is supposed to be taken, the inclination of the axis is not at first apparent. As the axis always points in one direction, it cannot now incline towards the sun as it did when in the position indicated in Fig. 113. In both figures, a",
+      "zh": "¹ 从该图所设定的视角来看，地轴的倾斜起初并不明显。由于地轴始终指向同一方向，此时它不可能像图 113 所示位置那样朝向太阳倾斜。在这两张图中，一条……"
+    },
+    {
+      "id": "c20-p062",
+      "kind": "p",
+      "en": "352 PHYSIOGRAPHY. [chap.",
+      "zh": "352 自然地理学 ［章］"
+    },
+    {
+      "id": "c20-p063",
+      "kind": "p",
+      "en": "from pole to pole. Every place on the earth's surface will therefore be just as long in sunshine as in shade; and there will be equal day and night throughout the world.",
+      "zh": "从一极延伸到另一极。因此，地球表面上的每一处，处于阳光下的时间都与处于阴影中的时间完全相等；全球各地都将昼夜平分。"
+    },
+    {
+      "id": "c20-p064",
+      "kind": "caption",
+      "en": "Fig. 113. — The Earth at the summer solstice.",
+      "zh": "图 113：夏至时的地球。"
+    },
+    {
+      "id": "c20-p065",
+      "kind": "p",
+      "en": "In passing from No. 2 to No. 3 in Fig. 112, the nights in northern latitudes get longer, and the days shorter. When the earth is in the position of No. 3, which is about December line drawn from the earth to the sun is supposed to lie in the plane of the paper. A plane drawn through both poles coincides with the plane of the paper in Fig. 113; while, as the earth has moved through a quarter of a circle in order to get into the position represented in Fig. 114, the plane of the poles is now at right angles to that of the paper; and the north circumpolar region is seen, foreshortened, in the upper part of the figure.",
+      "zh": "地球从图 112 中编号 2 运行到编号 3 的过程中，北纬地区的黑夜渐长，白昼渐短。当它到达编号 3 的位置，即大约 12 月……　［注¹续］从地球引向太阳的直线设定在纸面之内。在图 113 中，过两极的平面与纸面重合；而在图 114 所示的位置上，地球已绕行了四分之一圆周，故过两极的平面此时与纸面垂直，环北极地区在图的上部呈透视缩短状。"
+    },
+    {
+      "id": "c20-p066",
+      "kind": "p",
+      "en": "XX.] THE MOVEMENTS OF THE EARTH. 353",
+      "zh": "［第二十章］地球的运动 353"
+    },
+    {
+      "id": "c20-p067",
+      "kind": "p",
+      "en": "21, it presents exactly opposite conditions of light and shade to those represented in Fig. 113. In fact, the north pole is now turned as far as possible from the sun, and the north-polar regions revolve in darkness, while the southern polar regions are enjoying uninterrupted day.",
+      "zh": "21 日时，其受光与阴影状况与图 113 所示恰恰相反。事实上，此时北极最大限度地背离太阳，北极地区在黑暗中自转，而南极地区则享有持续不断的白昼。"
+    },
+    {
+      "id": "c20-p068",
+      "kind": "p",
+      "en": "During the remaining half of its revolution, from No. 3",
+      "zh": "在公转余下的一半行程中，从编号 3……"
+    },
+    {
+      "id": "c20-p069",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p070",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p071",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p072",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p073",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p074",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p075",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p076",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p077",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p078",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p079",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p080",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p081",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p082",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p083",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p084",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p085",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p086",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p087",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p088",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p089",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p090",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p091",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p092",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p093",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p094",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p095",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p096",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p097",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p098",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p099",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p100",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p101",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p102",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p103",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p104",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p105",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p106",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p107",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p108",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p109",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p110",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p111",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p112",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p113",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p114",
+      "kind": "p",
+      "en": "[Fig. 114 OCR noise]",
+      "zh": "［图 114 插图扫描噪点］"
+    },
+    {
+      "id": "c20-p115",
+      "kind": "caption",
+      "en": "Fig. 114. — The Earth at an equinox.",
+      "zh": "图 114：二分点时的地球。"
+    }
+  ],
+  "notes": [
+    {
+      "note": "现代视角：赫胥黎在正文注¹中给出的“365 天 6 小时 9 分 10.75 秒”实为地球相对遥远恒星公转一周的恒星年（现代测定值约为 365 天 6 小时 9 分 9.76 秒）；而决定四季循环的回归年（相邻两次春分点的间隔）因岁差影响略短约 20 分钟，现代测定值约为 365 天 5 小时 48 分 45 秒。正因如此，现行格里高利历除每四年设一闰年外，还规定整百年份须能被 400 整除方为闰年。",
+      "term": "回归年与恒星年（p. 348 注¹）"
+    },
+    {
+      "note": "现代视角：赫胥黎给出的地轴与黄道面夹角 66° 32′ 对应的黄赤交角为 23° 28′；现代精密测定的黄赤交角约为 23° 26′（对应地轴与黄道面夹角约 66° 34′），且受天体引力摄动影响缓慢变化（每世纪约 47″）。此外，文中注²所述地极岁差周期 25,868 年，现代测定值约为 25,772 年（常取约 25,800 年）。",
+      "term": "地轴夹角与岁差周期（p. 349–350）"
+    },
+    {
+      "note": "英制长度单位，1 码 = 0.9144 米。文中“十码”约合 9.1 米，“五十码”约合 45.7 米。",
+      "term": "码（yard，p. 350 注¹）"
+    }
+  ],
+  "audit_summary": "完成第 20 章分块 c20_chunk03（c20-p039 至 c20-p115，共 77 段）的终审精修，严格保留全部 77 个段落 ID 及顺序，无字面换行符，术语与《统一术语与地名表》100% 一致。主要修订：（1）文风与精准度：消除翻译腔与重复表达，将 c20-p046 中地轴与黄道面的 66° 32′ 由“倾角”改译为“夹角”，避免与现代“黄赤交角/地轴倾角”（约 23° 26′）混淆；理顺 c20-p041（修正初稿潜在歧义并保留运动→公转的递进层次）、c20-p044、c20-p059、c20-p060、c20-p065 等段的讲演语势；核验全部数值与方位表述准确无误。（2）跨页断句与脚注衔接：补齐 c20-p042（“以致……”→p044）、c20-p051（“如何影响……”→p057）、c20-p060（“沿着一条经线……”→p063）、c20-p061/p065、c20-p065/p067 的衔接标点并去除 p044 多余的“因此，”；p046 末跨页半句“Great as the diameter of the earth's”按可读性整体归入 p050 译出；p057、p065 中正文与页脚续注混排处均保留“［注²续］”“［注¹续］”清晰标示；保留 p040、p049、p062、p066 原书跨页页眉结构。（3）双语洁净：确认 c20-p069 至 c20-p114（共 46 段）均为图 114（二分点地球受光图）的网纹/阴刻扫描噪点，已将双语分别统一洁净标注为“[Fig. 114 OCR noise]”与“［图 114 插图扫描噪点］”，其余正文与图注英文经复查无 OCR 乱码。（4）译注：新增 3 条简明译注，涵盖恒星年与回归年辨析（含格里高利历闰年说明）、黄赤交角与岁差周期现代测定值，以及英制“码”的换算。"
+}

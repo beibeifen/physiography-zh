@@ -1,0 +1,95 @@
+{
+  "chunk_id": "c06_chunk03",
+  "chapter_number": 6,
+  "en_title": "The Atmosphere",
+  "zh_title": "大气层",
+  "paragraphs": [
+    {
+      "id": "c06-p049",
+      "kind": "p",
+      "en": "The term specific gravity is used to denote the weights of equal bulks of different kinds or species of matter, compared with some known standard. Air is the standard used in the comparison just made, and it is seen from the figures that if a given bulk of atmospheric air weighs 100 pounds, then the same bulk of nitrogen weighs 97 pounds; the same volume of oxygen 110 pounds, and of carbonic acid 157 pounds. Hence it might be assumed that the atmosphere would consist of three strata or layers (like the mixture of quicksilver, water, and oil), with the nitrogen as the top layer, and the carbonic acid at the bottom. As a matter of fact, however, this is not the case. All gases tend to intermingle with each other, so that when different gases are mixed they soon produce a uniform mixture, in spite of differences in their relative weights; in fact, the particles of the heavy gas rise and the particles of the light gas fall, until they are completely diffused through each other. In consequence of this property, the composition of the atmosphere is kept practically uniform, although local variations, within narrow limits, may be detected.",
+      "zh": "“比重”一词，用来表示同等体积的不同物质相对于某种已知标准的重量。方才所作的比较正是以空气为标准。从这些数字可以看出，倘若一定体积的大气重 100 磅，那么同样体积的氮气重 97 磅，氧气重 110 磅，碳酸气则重 157 磅。由此人们或许会以为，大气层会像水银、水和油混合后那样分成三层，氮气居顶，碳酸气沉底。然而，事实并非如此。一切气体都有相互交融的倾向，因而无论彼此的相对重量相差多少，不同气体只要混在一起，很快便会形成均匀的混合体；实际上，较重气体的微粒会上升，较轻气体的微粒会下沉，直至彼此完全扩散均匀。正是由于这一性质，大气的组成大体上始终保持均匀，尽管局部地区在很小的范围内仍可察觉到细微的差异。"
+    },
+    {
+      "id": "c06-p050",
+      "kind": "p",
+      "en": "In addition to the oxygen, nitrogen, and carbonic acid, the atmosphere always contains other constituents, but only in subordinate and variable proportions. The gas called ammonia, well known as the pungent gas which escapes from \"spirit of hartshorn,\" is constantly present in the air, being indeed evolved from decomposing animal and vegetable matter. Yet the proportion of ammonia is always excessively small; for example, twenty grains have been obtained from a million cubic feet (or 536 million grains) of air. This ammonia",
+      "zh": "除氧气、氮气和碳酸气之外，大气中始终还含有其他成分，只是处于次要地位，且所占比例变化不定。有一种名为氨的气体——即人们熟知的从“鹿角精”（氨水）中逸出的那种刺鼻气体——常年存在于空气之中；它实为动植物质腐烂分解时释放出来的。不过，氨气在空气中的含量总是少得惊人；例如，有人曾从一百万立方英尺（合 5.36 亿格令）空气中，仅提取出 20 格令（约 1.3 克）氨气。这种氨"
+    },
+    {
+      "id": "c06-p051",
+      "kind": "p",
+      "en": "86 PHYSIOGRAPHY. [CHAP.",
+      "zh": "［原书第 86 页页眉：《自然地理学》〔章次〕］"
+    },
+    {
+      "id": "c06-p052",
+      "kind": "p",
+      "en": "is a compound of nitrogen with a gas called hydrogen, which will be described in the next chapter; it is necessary however to refer briefly, in this place, to the composition of ammonia, since this gas, though present in only such minute proportion, directly or indirectly furnishes to plants a large part of their nitrogen, just as the carbonic acid gas supplies them with their carbon. Traces of nitric acid, the substance known commonly as aquafortis, are occasionally found in the atmosphere, especially after thunderstorms; this nitric acid readily combines with the ammonia to form nitrate of ammonia, the presence of which may frequently be detected in rain water. Sulphuretted hydrogen, an offensive gas given off during the putrefaction of animal and vegetable matter, may also be often found in the air; and a few other gases are sometimes present, especially in air taken from the neighbourhood of large towns. Nor should mention be omitted of the organic germs, which constantly float in the atmosphere, but of which it is beyond our present purpose to speak. As to the watery vapour, which is ever present in the air, it is unnecessary to say anything here, since the subject was fully discussed in the last Chapter.",
+      "zh": "是氮与另一种称为氢的气体构成的化合物，关于氢，我们将在下一章加以介绍。不过，此处有必要先简略提及氨的组成：氨气在空气中所占比例虽然微乎其微，却直接或间接地为植物提供了很大一部分氮，正如碳酸气为植物提供碳一样。大气中偶尔还能发现微量的硝酸（俗称“硝强水”），雷雨过后尤为明显；这种硝酸极易与氨气化合生成硝酸铵，雨水中常常可以检出它的踪迹。动植物质腐败时散发的恶臭气体硫化氢，也常可在空气中发现；此外，空气中偶尔还混有其他几种气体，取自大城镇附近的空气中尤为常见。此外，常年飘浮在大气中的有机胚种也不应漏提，只是它们已超出了本书当前的讨论范围。至于空气中无时无刻不存在的水汽，上一章已详加论述，这里便无需赘言了。"
+    },
+    {
+      "id": "c06-p053",
+      "kind": "p",
+      "en": "This watery vapour differs from the other constituents of the atmosphere principally in the ease with which it may be condensed or liquefied. Hence it is generally called a vapour rather than a gas. Yet there is really but little distinction between the two classes of bodies: a vapour being nothing more than an easily-condensible gas. Steam, for example, is liquefied by a comparatively slight reduction of temperature, while carbonic acid and a number of other gases require a great reduction of temperature or a great pressure, or even a combination of cold and pressure, in order to assume the liquid form; and, until quite recently, several of the gases had resisted all attempts to liquefy them, and were therefore termed permanent gases. In the closing months of 1877, however, M. M. Pictet and Cailletet succeeded in bringing even the most refractory gases, such as oxygen, hydrogen, and nitrogen, into the liquid state.",
+      "zh": "这种水汽与大气其他成分的差别，主要在于它极易凝结或液化，因此人们通常称它为“汽”而不是“气体”。然而，这两类物质之间其实并无多大区别：“汽”无非是一种易于凝结的气体。例如，水蒸气只要温度略降便能液化；而碳酸气及其他若干种气体，则必须大幅降温，或施加巨大压力，甚至需要低温与高压并用，才能转为液态。而且，直至不久之前，仍有几种气体抵挡住了一切液化尝试，因而被称为“永久气体”。然而在 1877 年的最后几个月里，皮克泰（Pictet）与卡耶泰（Cailletet）两位先生竟成功地使氧、氢、氮这类最难液化的气体也转变为液态。"
+    },
+    {
+      "id": "c06-p054",
+      "kind": "p",
+      "en": "When a liquid is evaporated, or converted into gas or vapour, it undergoes a great increase of bulk, but its weight remains unaffected. A pound of water, for example, produces neither more nor less than a pound of steam. It is clear, therefore, that gases and vapours, although generally invisible, must possess weight; but this weight is necessarily small compared with that of the same bulk of matter in the liquid or solid state. Atmospheric air is, in fact, about 800 times lighter than an equal bulk of water, and as much as 11,000 times lighter than an equal volume of quicksilver. Yet the weight of air, small as it seems, amounts to something considerable when we are dealing with a large bulk, or even with such a quantity as is contained in an ordinary dwelling-room. It is found by actual weighing that 100 cubic inches of air, under ordinary conditions, weigh about 31 grains; in other words, it requires 13 cubic feet of air to weigh a pound avoirdupois. Suppose then that we have a room measuring 10 feet long, 10 feet wide, and 10 feet high: this will contain 1,000 cubic feet of air, and the weight of this air will be about 77 pounds. But the room just taken is a very small one, and if the calculation be extended to a large public building it will be found that the air which it contains weighs more than is commonly imagined. Thus, Westminster Hall has a length of 290 feet, a width of 68 feet, and a height of 110 feet; its contents must therefore be 2,169,200 cubic feet, and the weight of the air in this hall reaches the enormous amount of nearly 75 tons!",
+      "zh": "液体蒸发、化作气体或蒸气时，体积会急剧膨胀，但重量却丝毫不变。比方说，一磅水化成的蒸汽，不多不少，恰好仍是一磅。由此显见，气体和蒸气虽然通常肉眼看不见，却必定具有重量；只不过与同等体积的液体或固体相比，其重量自然小得多。事实上，空气的重量仅约为同体积水的八百分之一，更只有同体积水银的一万一千分之一。然而，空气虽看似轻微，一旦体积庞大起来，哪怕只是普通居室里所容纳的那么多，其总重也相当可观。经实际称量，在通常状况下，100 立方英寸空气约重 31 格令；换言之，13 立方英尺空气方才重一常衡磅。不妨设想一间长、宽、高各 10 英尺的房间：其中容纳了 1,000 立方英尺空气，重约 77 磅。但这间屋子还算非常小；若把这一算法推及大型公共建筑，便会发现其中空气之重远超常人想象。例如，威斯敏斯特大厅长 290 英尺、宽 68 英尺、高 110 英尺，其容积因而达 2,169,200 立方英尺，大厅内空气的重量竟达到了近 75 吨的惊人数字！"
+    },
+    {
+      "id": "c06-p055",
+      "kind": "p",
+      "en": "88 PHYSIOGRAPHY. [CHAP.",
+      "zh": "［原书第 88 页页眉：《自然地理学》〔章次〕］"
+    },
+    {
+      "id": "c06-p056",
+      "kind": "p",
+      "en": "Since air possesses weight, it necessarily presses upon any object exposed to its influence. The atmosphere forms an ocean of air bathing the entire earth; and, on the floor of this ocean, man, in common with all terrestrial beings, has his dwelling. Everything around us on the earth's surface must therefore bear the pressure of the air above, just as anything on the bed of the ocean is pressed upon by the superincumbent water. The depth, or rather the height, of this aerial sea has never been determined, but there are reasons for believing that the atmosphere extends to at least 50 miles upwards from the earth's surface. Hence it is clear that all terrestrial objects must be subjected to enormous pressure. The roof of a house, for example, has to bear the pressure of a column of air resting upon its surface and extending upwards to the limit of the atmosphere. Now, it is found that our atmosphere exerts a pressure of nearly 15 lbs. (14.73 lbs.) on every exposed square inch of surface. The roof is consequently pressed upon by a weight of many tons. Yet the most delicate structure may be freely exposed to the atmosphere without the slightest danger of being crushed. This arises from the fact that fluids¹ transmit pressure in a manner entirely different from that in which it is transmitted by solid bodies. A solid presses downwards only, but a fluid presses equally in all directions, upwards as well as downwards. The air in a room, for instance, presses on the ceiling not less than on the floor; and on each of the walls not less than on the ceiling. Under ordinary conditions, therefore, the atmosphere has no power to crush, because its pressure downwards is exactly neutralised by",
+      "zh": "既然空气具有重量，它就必然会对处在其中的任何物体施加压力。大气层宛如一片空气之海，将整个地球环抱其中；人类与一切陆生生物，都栖息在这片海洋的底部。因此，我们周围地表上的万物，都必须承受上方空气的压力，正如海底的物体承受着上覆海水的重压一样。这片空气之海的深度——或者说高度——至今尚未确切测定，但我们有理由相信，大气层从地表向上至少延伸 50 英里（约 80 千米）。由此可见，地面上的一切物体都必然承受着巨大的压力。例如，房屋的屋顶必须承受压在其表面上、一路向上延伸至大气尽头的整根空气柱的压力。经测定，地球大气在每平方英寸暴露表面上施加的压力将近 15 磅（14.73 磅），因此整座屋顶承受着许多吨的重压。然而，哪怕最精巧脆弱的构造直接暴露在大气之中，也丝毫没有被压碎之虞。这是因为流体¹传递压力的方式与固体截然不同：固体只向下压，流体却向四面八方——向上与向下皆然——均匀施压。比如屋里的空气，压在天花板上的力丝毫不亚于压在地板上的力，压在每一面墙壁上的力也丝毫不亚于压在天花板上的力。因此在通常情况下，大气层并不会压碎物体，因为它向下的压力恰好被"
+    },
+    {
+      "id": "c06-p057",
+      "kind": "p",
+      "en": "¹ Fluids from fluo, I flow; a term embracing both liquids and gases or vapours, since the particles of both classes of bodies flow freely over each other.",
+      "zh": "¹ “流体”（fluid）一词源自拉丁语 fluo（意为“我流动”），涵盖液体以及气体或蒸气，因为这两类物质的微粒都能彼此自由流动。"
+    },
+    {
+      "id": "c06-p058",
+      "kind": "p",
+      "en": "its pressure upwards. Extend your hand, and you feel no pressure, though it is certain that every square inch of its surface bears a pressure of nearly 15 lbs., and the entire hand must therefore sustain a very large total pressure; but the weight upon the upper surface is counteracted by the upward pressure of the air on the under surface, the two equal and opposite pressures neutralising each other. Nor is there any tendency for the hand to be crushed between these opposing pressures, for the air and other fluids in the vessels and various tissues of the body press equally in all directions, so that any pressure from without is perfectly counterbalanced by an equal pressure from within. The thinnest soap-bubble sails safely through the air, though its outer surface must sustain a pressure of many pounds; for the air within the bubble presses just as forcibly against the inner wall, and thus resists the external atmospheric pressure, and effectually prevents collapse. In the common toy known as \"Jack in the Box,\" a spring inside the figure presses upwards against the lid when tightly shut down; and in like manner the walls of a closed vessel containing air are pressed outwards by the elastic force of the confined air. If the air be removed from the interior of a closed vessel, so as to leave a space altogether empty or vacuous, the pressure of the external atmosphere becomes at once evident, since it is no longer counterbalanced by any force from within; a thin glass vessel, for example, may easily be shattered by sucking the air from its interior.",
+      "zh": "它向上的压力抵消了。你伸出手，丝毫感觉不到压力，尽管手表面每一平方英寸无疑都承受着将近 15 磅的压力，整只手所受的总压力因而非常巨大；只不过，压在上表面的重量被空气作用于下表面、朝上的压力抵消了，这两股大小相等、方向相反的压力互相平衡。而且，手也丝毫没有在这两股相对压力之间被压扁的趋势，因为人体脉管及各种组织中的空气和其他流体同样向四面八方均匀施压，因而来自外部的任何压力，都会被内部同等大小的压力完全平衡。即便是极薄的肥皂泡，尽管外表面承受着许多磅的压力，也能安然飘荡在空中；因为泡内的空气正以同样强劲的力顶住内壁，从而抗衡了外界的大气压，有效地防止了塌陷。在常见的“盒中小丑”玩具里，盒盖扣紧时，小人里面的弹簧会向上顶着盖子；同理，装有空气的密闭容器，其器壁也受到内部密闭空气的弹力向外推顶。如果抽走密闭容器内的空气，留下一片完全空无一物的真空空间，外界大气的压力便会立时显现出来，因为此时内部已再无力量与之抗衡；例如，只要把薄玻璃容器里的空气吸出，它便极易被压碎。"
+    },
+    {
+      "id": "c06-p059",
+      "kind": "p",
+      "en": "It is easy to measure the amount of this atmospheric pressure by a simple experiment, first made in 1643, by an Italian philosopher named Torricelli. Take a glass tube, rather more than 30 inches in length, closed at one end and open at the other; fill this tube with quicksilver, and",
+      "zh": "要测量这种大气压力的大小十分容易，只需做一个简单的实验即可——这个实验最早由意大利自然哲学家托里拆利于 1643 年完成。取一根长度略超过 30 英寸（约 76 厘米）、一端封闭而另一端开口的玻璃管，将管内灌满水银，然后"
+    },
+    {
+      "id": "c06-p060",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "［原书页眉残行：〔章次〕］"
+    }
+  ],
+  "notes": [
+    {
+      "note": "“碳酸气”即今称二氧化碳（CO₂）。以标准空气为 100 计，二氧化碳对空气的相对密度（比重）实约为 1.529，同等体积约重 152—153 磅；底本此处作“157 磅”，疑为原书印误或数字“2”误识为“7”，正文依原貌保留。",
+      "term": "碳酸气（157 磅）"
+    },
+    {
+      "note": "现代视角：现代大气科学表明，地球大气并无截然的上界，而是随高度递增而逐渐稀薄。约 99.9% 的大气质量集中在海拔约 50 千米以下，国际通用的外层空间分界线（卡门线）位于海拔 100 千米处，而极其稀薄的散逸层（外层）可向外延伸数千千米。赫胥黎所谓“至少 50 英里（约 80 千米）”大致相当于现代大气分层中的中间层顶高度。",
+      "term": "大气层高度"
+    },
+    {
+      "note": "1 格令 ≈ 0.0648 克；1 常衡磅 = 7,000 格令 ≈ 453.6 克；1 英吨（长吨）= 2,240 磅 ≈ 1,016 千克；1 英寸 = 2.54 厘米；1 英尺 = 30.48 厘米；1 英里 ≈ 1.609 千米；1 磅/平方英寸（psi）≈ 6.895 千帕（原书按 30 英寸水银柱计作 14.73 psi，约合 101.6 千帕，略高于现代标准大气压 101.325 千帕）。",
+      "term": "英制与旧制单位换算"
+    }
+  ],
+  "audit_summary": "已完成第 06 章《大气层》c06_chunk03 共 12 段（c06-p049 至 c06-p060）的终审精修与双语核校。1) 文风与术语：逐段消除英文语序残留，理顺“比重”定义、“流体”压差平衡及托里拆利实验等论证链条，保留赫胥黎讲演口吻与跨页接续（p050→p052、p056→p058、p059 接下块），页眉残行（p051、p055、p060）按统一体例保留；《自然地理学》书名与“碳酸气”“鹿角精”“硝强水”“有机胚种”“永久气体”等历史化学/自然哲学译名精准连贯。2) 科学数值与译注校订：核验了全块密度比、格令/磅/立方英尺换算、威斯敏斯特大厅容积（290×68×110 = 2,169,200 立方英尺）及总气重（近 75 长吨）、14.73 磅/平方英寸（对应 30 英寸水银柱）等全部数据；修正了初稿中两处偏差（p052 “a large part of their nitrogen” 由“绝大部分”校回“很大一部分”；p054 “800 times lighter / 11,000 times lighter” 改为严格准确的“约八百分之一 / 约一万一千分之一”），并将 p049 中夹在正文里的校按移入译注；p056 “many tons” 由“高达数吨”校回“许多吨”；p058 “upper/under surface” 保持“上表面/下表面”以忠实原意。3) 英文校勘：全块 en 字段无明显扫描乱码；p049 之“157 pounds”疑为底本印误或“152”的识别偏差，暂不擅改原文，已在译注中予以说明。4) 新增 3 条高价值译注：碳酸气与 157/152 磅校注、大气层高度现代视角、本块英制与旧制单位换算。全稿无字面 \\n。"
+}

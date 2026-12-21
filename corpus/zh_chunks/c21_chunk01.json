@@ -1,0 +1,251 @@
+{
+  "chunk_id": "c21_chunk01",
+  "chapter_number": 21,
+  "en_title": "The Sun",
+  "zh_title": "太阳",
+  "paragraphs": [
+    {
+      "id": "c21-p001",
+      "kind": "p",
+      "en": "Reference has frequently been made, in the course of the foregoing chapters, to the effects of solar heat upon the earth. Such references, however, have been incidental rather than direct; and little, or nothing, has been said, of set purpose, about the sun itself. It is proposed, therefore, in this concluding chapter, to give a simple sketch of what we know about the nature of the sun; and to show that the influence of this body may be regarded as the prime mover in the production of most of the phenomena which are exhibited within the basin of the Thames.",
+      "zh": "前面各章曾屡次提到太阳热对地球的影响，但大多只是顺带提及，并未正面论述；至于太阳本身，更是几乎未曾专门谈过。因此，在这最后一章里，我们打算简明勾勒人类目前对太阳本质的认识，并阐明泰晤士河流域内呈现的大多数现象，都可以视为以太阳的作用为原动力。"
+    },
+    {
+      "id": "c21-p002",
+      "kind": "p",
+      "en": "When the sun is shining in its full splendour, it is much too dazzling an object to be looked at with the unprotected eye. Viewed, however, through a misty atmosphere, or through a dark-coloured glass, it presents the appearance of a luminous disc, which is usually perfectly circular in shape and homogeneous over its entire surface.¹ The size of this bright disc does not, however, remain precisely the same throughout the year. It was explained in the last chapter",
+      "zh": "太阳光芒全盛之时，耀眼夺目，肉眼若无遮护，绝不可直视。然而，若透过薄雾弥漫的大气，或透过深色玻璃望去，它便呈现为一个发光的圆盘，形状通常浑圆，整个盘面均匀一致。¹ 不过，这个明亮日面的大小并非终年分毫不差。上一章已经说明"
+    },
+    {
+      "id": "c21-p003",
+      "kind": "p",
+      "en": "¹ \"Usually,\" because the shape of the disc is sometimes distorted by atmospheric refraction, while its uniformity is occasionally, though rarely, broken by dark spots large enough to be seen by the unassisted eye.",
+      "zh": "¹ 之所以说“通常”，是因为日面的形状有时会因大气折射而扭曲变形，均匀一致的盘面偶尔（尽管罕见）也会被肉眼足以看见的暗斑所打破。"
+    },
+    {
+      "id": "c21-p004",
+      "kind": "p",
+      "en": "360",
+      "zh": "［原书第 360 页］"
+    },
+    {
+      "id": "c21-p005",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "［原书页眉：第……章］"
+    },
+    {
+      "id": "c21-p006",
+      "kind": "p",
+      "en": "(p. 354) that, in consequence of the shape of the earth's orbit, we are not always separated from the sun by the same distance; being, in fact, much nearer in December than in July. This difference of distance causes a corresponding difference of apparent magnitude in the solar disc. The apparent size of an object, as every one knows, varies according to the distance at which it is viewed, so that a halfpenny, held at arm's length, may actually seem larger than the entire sun.",
+      "zh": "（第 354 页），由于地球轨道的形状，我们与太阳之间的距离并非始终相同；事实上，十二月离太阳要比七月近得多。这种距离的差异，使得日面的视大小也随之发生相应的变化。人人都知道，物体的视大小会随观察距离而改变，因此，伸直手臂举起一枚半便士硬币，它看上去甚至可能比整个太阳还要大。"
+    },
+    {
+      "id": "c21-p007",
+      "kind": "p",
+      "en": "Suppose that an object is situated at A B (Fig. 117); its apparent height will be measured by the inclination of the two lines, A O, B O, which are drawn from the opposite extremities of the object to the centre of the eye. A larger",
+      "zh": "设想有一物体位于 AB 处（图 117），从物体相对的两端引向眼球中心的两条连线 AO、BO 之间的夹角，便可用来量度它的视高度。较大的"
+    },
+    {
+      "id": "c21-p008",
+      "kind": "caption",
+      "en": "Fig. 117.— Figure to show that apparent magnitude depends upon the visual angle",
+      "zh": "图 117：说明视大小取决于视角的示意图"
+    },
+    {
+      "id": "c21-p009",
+      "kind": "p",
+      "en": "object will give a larger angle, and a smaller object a smaller angle. The apparent magnitude of an object will therefore depend upon the angle which it forms, or subtends, at the eye. If a small object, C D, be interposed in the line of sight, it may be so placed as to subtend precisely the same angle. Hence, a small object, near to the eye, may appear just as big as a large object which is a great way off.",
+      "zh": "物体所张的角更大，较小的物体所张的角则更小。因此，物体的视大小取决于它在人眼处所形成（或所对）的角。倘若在视线上插入一个较小的物体 CD，总能将它置于恰当的位置，使它所对的角与大物体完全相同。由此可见，一个近在眼前的小物体，看上去完全可以和一个极其遥远的大物体一般大。"
+    },
+    {
+      "id": "c21-p010",
+      "kind": "p",
+      "en": "It is easy to see from such a diagram as Fig. 117, how the actual size of the sun may be measured. Let a circular disc, say one inch in diameter, be cut out of cardboard; or take the halfpenny mentioned above, for this has exactly",
+      "zh": "从图 117 这样的示意图不难看出，太阳的实际大小可以如何测算。不妨用硬纸板剪一个圆盘，比如直径 1 英寸（2.54 厘米）；或者直接拿前面提到的半便士硬币，因为它的直径恰巧就是"
+    },
+    {
+      "id": "c21-p011",
+      "kind": "p",
+      "en": "XXI.] THE SUN. 361 the diameter of one inch. Hold the disc, or the coin, at such a distance from the eye that it just covers the solar disc; keeping the object, of course, square to the line of sight. It will be found that the required distance is about nine feet. Now on reference to Fig. 117 it will be seen that the object A B has exactly twice the height of the object C D, and that it is also placed at exactly twice the distance; under these circumstances the two objects appear to the eye at O to have precisely the same height. To speak generally, the actual heights of two bodies which have the same apparent height, are directly proportional to their distances. Hence, the distance of the halfpenny bears to the distance of the sun just the same proportion that the actual diameter of the halfpenny bears to the actual diameter of the sun. The actual diameter of the sun is therefore found by a simple rule-of-three sum;¹ provided, of course, that the sun's distance be known. Astronomers have measured this distance, by methods too complicated to be described here, and have found it to be rather more than ninety-one million miles.² Hence, it follows, that the diameter of the sun — that is to say, the distance measured from side to side through the centre of the sun — is about 852,900 miles. The sun's diameter is therefore more than 107 times as great as the earth's diameter.",
+      "zh": "［第二十一章 太阳 · 第 361 页］1 英寸。将圆盘或硬币举到眼前恰当的距离处，使它正好遮住日面——当然，其盘面须与视线保持垂直。你会发现，所需的距离大约是 9 英尺（约 2.74 米）。此时再看图 117，便知物体 AB 的高度恰好是物体 CD 的两倍，它距眼睛的距离也恰好是 CD 的两倍；在这种情况下，从 O 处的眼睛望去，两物体的高度完全相等。一般而言，凡视高度相同的两个物体，其实际高度与距离成正比。因此，半便士到眼睛的距离与太阳到地球的距离之比，正等于半便士的实际直径与太阳实际直径之比。于是，只要已知日地距离，用一个简单的比例算法（三率法）便可求出太阳的实际直径。¹ 天文学家已凭借若干极为复杂、不便在此详述的方法测得这一距离，结果略高于 9100 万英里（逾 1.46 亿千米）。² 由此推知，太阳的直径——即穿过太阳中心、从一侧量至另一侧的距离——约为 852,900 英里（约 137.3 万千米）。因此，太阳的直径是地球直径的 107 倍多。"
+    },
+    {
+      "id": "c21-p012",
+      "kind": "p",
+      "en": "This comparison refers only to diameters. If sections of the sun and of the earth were made exactly through the centre of each, the area of the sun's section would be 107",
+      "zh": "上述比较仅限于直径。倘若分别精确地穿过太阳与地球的中心将其剖开，那么太阳截面的面积将是地球截面面积的 107"
+    },
+    {
+      "id": "c21-p013",
+      "kind": "p",
+      "en": "¹ It will be understood that this rough method is simply introduced to illustrate the principle on which such measurements are made.",
+      "zh": "¹ 不难理解，此处引入这一粗略的方法，只是为了说明这类测量所依据的原理。"
+    },
+    {
+      "id": "c21-p014",
+      "kind": "p",
+      "en": "² As the earth is nearer to the sun at one season than at another (p. 354), the mean, or average distance, may be taken. The sun's greatest distance from the earth is 92,963,000 miles, and its least distance 89,897,000 miles; hence the mean is 91,430,000 miles, or about 107 diameters of the sun.",
+      "zh": "² 由于地球在不同季节离太阳远近不一（第 354 页），这里可以取其均值，即平均距离。太阳距地球最远为 92,963,000 英里（约 1.496 亿千米），最近为 89,897,000 英里（约 1.447 亿千米）；故平均距离为 91,430,000 英里（约 1.471 亿千米），约合太阳自身直径的 107 倍。"
+    },
+    {
+      "id": "c21-p015",
+      "kind": "p",
+      "en": "362 PHYSIOGRAPHY. [CHAP.",
+      "zh": "［原书第 362 页 · 自然地理学］"
+    },
+    {
+      "id": "c21-p016",
+      "kind": "p",
+      "en": "times 107 times as great as the earth's section. And if the volumes, or bulks, of the two bodies were compared, it would be found that the sun's bulk is 107 × 107 × 107 times greater than the earth's bulk. In other words, it would require more than a million and a quarter of bodies, having the same bulk as the earth, to be rolled together, in order to form a globe equal in size to the sun.",
+      "zh": "乘以 107 倍。若再比较这两个天体的体积，便会发现太阳的体积是地球体积的 107 × 107 × 107 倍。换句话说，必须将一百二十五万多个与地球同样大小的球体揉合在一起，才能聚成一颗与太阳等大的巨球。"
+    },
+    {
+      "id": "c21-p017",
+      "kind": "p",
+      "en": "No adequate notion of the dimensions and of the distance of the sun is gained by casting the eye over the figures, which represent these magnitudes. But some conception of its enormous size may be formed by reference to Fig. 118, which shows a section of the sun, taken through its centre, compared with a similar section of the earth. It was shown in Chapter XIX. that the earth is a ball of vast dimensions; but it is seen by Fig. 118, that this huge ball sinks into utter insignificance when compared with the mighty sphere around which it revolves.",
+      "zh": "仅凭目光扫过这些表示太阳尺度与距离的数字，实难真正形成确切的概念。不过，参照图 118，我们倒能对其惊人的体量略窥一二：该图绘出了穿过太阳中心的截面，并与地球的同类截面作了对比。第十九章已经阐明，地球本身就是一颗极其庞大的球体；然而从图 118 一望便知，与它所绕行的那颗雄伟巨球相比，这颗硕大的地球顿时显得微不足道。"
+    },
+    {
+      "id": "c21-p018",
+      "kind": "p",
+      "en": "As to the distance which separates the sun from the earth, that may be represented in a variety of ways; but, by none perhaps more strikingly than by that which Sir John Herschel has employed. He tells us that the ball of an Armstrong 100-pounder quits the gun with a speed of about 400 yards per second. Now if this velocity could be kept up it would require nearly thirteen years before the ball could reach the sun!",
+      "zh": "至于日地之间的距离，有多种方式可以形象地表现，但或许没有哪一种比约翰·赫歇尔爵士所用的方法更令人震撼。他告诉我们，100 磅阿姆斯特朗炮射出的炮弹，出膛速度约为每秒 400 码（约 366 米）。倘若这枚炮弹能一直保持如此速度飞行，竟要将近十三年才能抵达太阳！"
+    },
+    {
+      "id": "c21-p019",
+      "kind": "p",
+      "en": "Soon after the discovery of the telescope, it was directed to the examination of the solar disc. It was thus found, in the beginning of the seventeenth century, that the sun's face, instead of being uniformly bright, is usually spotted with patches which appear dark, inasmuch as they are less luminous than the intensely bright surface which surrounds them. Very little observation is needed to show that these spots are not constant, either in shape or in position:",
+      "zh": "望远镜问世不久，人们便将它对准日面加以观测。于是，在十七世纪初，人们发现太阳表面并非处处均匀明亮，而是通常散布着一些斑块；它们之所以看上去发暗，是因为其亮度不及周围极其炽亮的日面。稍加观测便不难看出，这些黑子无论形状还是位置，都并非恒定不变："
+    },
+    {
+      "id": "c21-p020",
+      "kind": "p",
+      "en": "XXI.] THE SUN. 363 sometimes indeed, though but rarely, they are altogether absent, and the face of the sun then seems perfectly pure. If the spots are watched day after day, they may be seen to march slowly across the disc, all moving in the same",
+      "zh": "［第二十一章 太阳 · 第 363 页］有时（尽管极为罕见），它们甚至会完全绝迹，那时的日面便显得纯净无瑕。倘若日复一日地观测这些黑子，就会看见它们缓缓横越日面，并且全部沿着同一"
+    },
+    {
+      "id": "c21-p021",
+      "kind": "p",
+      "en": "EARTH",
+      "zh": "地球（图 118 标注）"
+    },
+    {
+      "id": "c21-p022",
+      "kind": "caption",
+      "en": "Fig. 118.— Comparative sizes of the sun and the earth. In the course of engraving, the circle representing the earth has become a little too large. In order to represent the true distance of the earth from the sun, the two figures ought to be about twenty-seven feet apart.",
+      "zh": "图 118：太阳与地球的大小对比。制版雕刻时，代表地球的小圆圈刻得略大了些。若要按比例表现真实的日地距离，这两个图形应相距约 27 英尺（约 8.2 米）。"
+    },
+    {
+      "id": "c21-p023",
+      "kind": "p",
+      "en": "direction from the eastern edge or limb, towards the western side, and completing the march in about fourteen days. A fortnight afterwards, some of the very same spots which were lost may possibly reappear on the eastern edge, though",
+      "zh": "方向，自东侧边缘（即日轮东缘）向西侧移动，大约历时十四天走完全程。再过两星期，先前消失的那批黑子中，有些或许还会重新出现在东侧边缘，只是"
+    },
+    {
+      "id": "c21-p024",
+      "kind": "p",
+      "en": "364 PHYSIOGRAPHY. [CHAP.",
+      "zh": "［原书第 364 页 · 自然地理学］"
+    },
+    {
+      "id": "c21-p025",
+      "kind": "p",
+      "en": "altered in shape. This regular movement of the spots teaches us that the sun rotates on its axis, and thus resembles the earth. One rotation of the sun is accomplished in about twenty-six of our days.¹",
+      "zh": "形状已有所改变。黑子的这种规律性运动表明，太阳像地球一样绕自身的轴线自转。太阳自转一周，约需二十六个地球日。¹"
+    },
+    {
+      "id": "c21-p026",
+      "kind": "p",
+      "en": "From the different forms which the same spot appears to assume, in passing across the disc, it may be inferred that the shape of the sun is spherical; an inference which has been abundantly corroborated by other observations. A given spot, when near to the margin of the disc, is fore-",
+      "zh": "从同一颗黑子在横越日面过程中所呈现的种种形态，还可推断太阳是一个球体；这一推论也已得到其他大量观测的充分印证。任何一颗黑子靠近盘面边缘时，都会因透视而显得"
+    },
+    {
+      "id": "c21-p027",
+      "kind": "p",
+      "en": "[Fig. 119 illustration — OCR artifact]",
+      "zh": "［原书图 119 插图区域扫描噪点］"
+    },
+    {
+      "id": "c21-p028",
+      "kind": "p",
+      "en": "[Fig. 119 illustration — OCR artifact]",
+      "zh": "［原书图 119 插图区域扫描噪点］"
+    },
+    {
+      "id": "c21-p029",
+      "kind": "p",
+      "en": "[Fig. 119 illustration — OCR artifact]",
+      "zh": "［原书图 119 插图区域扫描噪点］"
+    },
+    {
+      "id": "c21-p030",
+      "kind": "p",
+      "en": "[Fig. 119 illustration — OCR artifact]",
+      "zh": "［原书图 119 插图区域扫描噪点］"
+    },
+    {
+      "id": "c21-p031",
+      "kind": "p",
+      "en": "[Fig. 119 illustration — OCR artifact]",
+      "zh": "［原书图 119 插图区域扫描噪点］"
+    },
+    {
+      "id": "c21-p032",
+      "kind": "p",
+      "en": "[Fig. 119 illustration — OCR artifact]",
+      "zh": "［原书图 119 插图区域扫描噪点］"
+    },
+    {
+      "id": "c21-p033",
+      "kind": "p",
+      "en": "[Fig. 119 illustration — OCR artifact]",
+      "zh": "［原书图 119 插图区域扫描噪点］"
+    },
+    {
+      "id": "c21-p034",
+      "kind": "caption",
+      "en": "Fig. 119.— The great sun-spot of 1865 as it appeared on Oct. 14. (Howlett).",
+      "zh": "图 119：1865 年大黑子于 10 月 14 日呈现的形态（豪利特）。"
+    },
+    {
+      "id": "c21-p035",
+      "kind": "p",
+      "en": "shortened, and presents quite a different appearance from that which it shows when in full view near the centre of the disc. Fig. 119 is a central view of a great sun-spot which appeared in 1865.",
+      "zh": "缩短，其外观与位于日面中央、显露全貌时所呈现的模样截然不同。图 119 展示的正是 1865 年出现的一颗大黑子位于日面中央时的形态。"
+    },
+    {
+      "id": "c21-p036",
+      "kind": "p",
+      "en": "If the spots always travelled across the disc in straight lines parallel to the sun's equator, it would obviously indicate that the sun revolved in an upright position; that is, with",
+      "zh": "倘若黑子始终沿平行于太阳赤道的直线横越日面，那显然表明太阳是直立着自转的，也就是说，"
+    },
+    {
+      "id": "c21-p037",
+      "kind": "p",
+      "en": "¹ This time differs from the time given above as that at which a spot appears and reappears at the same edge of the disc (about 28 days). The difference is due to the earth's revolution.",
+      "zh": "¹ 这一周期与上文所述同一黑子从日面同一边缘出现至再次出现的间隔（约 28 天）有所不同，其差异源于地球的公转。"
+    },
+    {
+      "id": "c21-p038",
+      "kind": "p",
+      "en": "XXI.] THE SUN 365 its axis perpendicular to the plane of the earth's orbit. But, as a matter of fact, the spots travel in this direction only at certain seasons, and, at other times of the year, they may be seen moving in curved lines; the direction of the curve being sometimes towards the north, and sometimes towards the south. This change of direction is represented, though very much exaggerated, in Fig. 120; where the first figure indicates the apparent direction of movement in March, the second in June, the third in September, and the fourth in December. These varying directions of the paths of the spots at different periods are easily explained by supposing that the sun's axis is not perpendicular, but is oblique to the plane of the ecliptic; so that, sometimes, the sun's axis is inclined towards us, and, at other times, is directed from us. The rotation of the sun therefore takes place, like the rotation of the earth, around an inclined axis. The inclination of the sun's axis, however, is very much less than that of the earth's axis; being, in fact, only about 7½° from the vertical.",
+      "zh": "［第二十一章 太阳 · 第 365 页］其自转轴垂直于地球轨道面。然而事实上，黑子只在一年中的某些时节如此沿直线行进，其余时间则可见它们沿曲线移动，曲线时而向北弯曲，时而向南弯曲。图 120 以极为夸张的画法展示了这种方向变化：第一幅示出三月的视运动方向，第二幅为六月，第三幅为九月，第四幅为十二月。黑子轨迹在不同时期呈现不同方向，这一点不难解释——只需假定太阳的自转轴并不垂直于黄道面，而是与之斜交，于是太阳自转轴有时朝我们倾斜，有时背离我们倾斜。可见，太阳与地球一样，是围绕一根倾斜的轴线自转的；只不过，太阳自转轴的倾角比地球小得多，偏离垂直方向仅约 7.5°。"
+    }
+  ],
+  "notes": [
+    {
+      "note": "现代视角：书中引用的 19 世纪晚期测定值（日地平均距离 91,430,000 英里 ≈ 1.471 亿千米，太阳直径约 852,900 英里 ≈ 137.3 万千米，约为地球直径的 107 倍多、体积的 125 万余倍）略偏小。现代精确测定日地平均距离（1 天文单位）为 149,597,870.7 千米（约 9296 万英里），太阳直径约 139.27 万千米（约 86.54 万英里），约为地球直径的 109 倍，体积约为地球的 130 万倍。",
+      "term": "日地距离与太阳尺度"
+    },
+    {
+      "note": "现代视角：书中所述约 26 天为恒星自转周期，约 28 天为受地球公转影响的会合自转周期；现代观测表明，太阳并非刚体，而是呈“较差自转”——赤道附近恒星周期约 25 天（会合周期约 27 天），随纬度升高而变慢，高纬度地区可达 34 天以上。另太阳自转轴偏离黄道面法线的倾角，现代测定约为 7.25°（书中作约 7.5°）。",
+      "term": "太阳自转周期与自转轴倾角"
+    },
+    {
+      "note": "维多利亚时期英国铜质半便士硬币（halfpenny）直径约为 1 英寸（2.54 厘米），文中以此作为测算太阳视大小的直观教具。100 磅阿姆斯特朗炮（Armstrong 100-pounder）为 19 世纪中叶英国研制的重型后膛线膛炮，因发射重约 100 磅（约 45.4 千克）的炮弹而得名。",
+      "term": "半便士硬币与阿姆斯特朗炮"
+    }
+  ],
+  "audit_summary": "已完成第 21 章《太阳》分块 c21_chunk01（共 38 段，c21-p001 至 c21-p038）的终审精修。全面核校了所有英文原句（未见 OCR 乱码，保留 7 处图 119 扫描噪点占位及页眉页码标注）、英制/公制换算与比例计算（均准确无误）、全书统一术语（自然地理学、泰晤士河流域、黄道面等）及跨页衔接处语序；消除了多处英文长句和双破折号造成的翻译腔（如 p001、p003、p009、p011、p013、p020、p038 等），修正了 p011 漏译圆盘、p002 过早加入“视”字及“均匀无瑕”微偏、p009“视角”语义重复、p038 冗余括号“（7.5°）”等细节；并补充 3 条涵盖现代天文数据对照、较差自转与历史器物背景的简明译注。"
+}

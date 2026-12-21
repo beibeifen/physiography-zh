@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+corpus/zh_drafts/
+.DS_Store
+Thumbs.db

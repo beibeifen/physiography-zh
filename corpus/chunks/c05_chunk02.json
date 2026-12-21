@@ -1,0 +1,51 @@
+{
+  "chunk_id": "c05_chunk02",
+  "chapter_number": 5,
+  "en_title": "Evaporation",
+  "zh_title": "蒸发",
+  "chunk_index": 2,
+  "total_chunks_in_chapter": 2,
+  "word_count": 828,
+  "paragraphs": [
+    {
+      "id": "c05-p021",
+      "kind": "p",
+      "en": "up much more rapidly; a little ether, again, being still more volatile, reduces the temperature yet lower. The evaporation of the water from the wet bulb therefore lowers its temperature, and the more rapid the evaporation the greater will be this difference of temperature between the wet and the dry bulbs. If the air were saturated with moisture there could be no evaporation, and consequently the two thermometers would stand exactly alike. When, on the other hand, the air is very dry, evaporation becomes exceedingly rapid, and the temperature of the wet bulb consequently falls very low. From a comparison of the temperature shown by the two thermometers, the dewpoint, the relative humidity of the atmosphere, and the quantity of vapour in a given volume of air, can be determined by simple methods of calculation. Such an instrument as that just described is sometimes called 2i Psychro77ieter}"
+    },
+    {
+      "id": "c05-p022",
+      "kind": "p",
+      "en": "From what has been advanced in this chapter, it is evident that more or less watery vapour is always to be found in the atmosphere; its presence is constant, but its proportion variable. It may perhaps be said that the air of England contains on an average something like \\\\ per cent, of aqueous vapour. This vapour is intimately associated with the other constituents of the atmosphere, all being gaseous bodies existing in a state of mechanical mixture. The composition of the atmosphere, however, is so important a subject that its full discussion must be reserved for the next chapter."
+    },
+    {
+      "id": "c05-p023",
+      "kind": "p",
+      "en": "When the temperature of the atmosphere is sufficiently reduced in any given locality, the watery vapour which it contains condenses as a liquid, while the other constituents retain their gaseous state. The liquid drops of water thus condensed as rain are said to be distilled. In fact, the"
+    },
+    {
+      "id": "c05-p024",
+      "kind": "p",
+      "en": "* Psychrometer, from i(/uxp^s, psuchros, cold."
+    },
+    {
+      "id": "c05-p025",
+      "kind": "p",
+      "en": "v.] EVAPORATION. Ji process carried on in nature is precisely similar in principle to the artificial process of distillation. If it is required to distil a liquid, the liquid is evaporated in a boiler, and the vapour conducted to the condenser, where it becomes sufficiently cooled to be deposited in drops. The natural process is effected, not by boiling the water over a fire, but by the heat of the sun, which quietly steals vapour from every exposed piece of water, and the vapour thus raised into the atmosphere is ultimately condensed as drops of rain. In artificial distillation, any solid matter which happens to be dissolved in the original liquid will be left behind in the boiler, and the liquid consequently distils over in a state of purity, excepting so far as it may be contaminated by the presence of volatile matters. Just such a purification of water is effected by the natural process of distillation. The sea, which covers so large a proportion of the earth's surface, offers a vast exposure of salt water to the heat of the sun; yet the salt is left entirely behind and nothing but pure water evaporated. Fresh water is thus being constantly distilled from the briny ocean."
+    },
+    {
+      "id": "c05-p026",
+      "kind": "p",
+      "en": "Thus, in seeking for the sources of the Thames, we are led from the springs of the earth to the rain of the heavens; and from this to the watery vapour which forms part of the atmosphere; and thence to the- great caldron, the ocean, whence the heat of the sun distils that vapour. The great stream of fresh water which flows over Teddington Weir is fed, in large measure, by vapour which has been raised far away on the Atlantic. South and south-west winds sweeping across that ocean become highly charged with w^atery vapour; and these warm moist winds, striking the Cotteswold Hills, deposit their freight of moisture in showers of rain, much of which reaches the Thames basin. This water is ultimately carried out to sea by the flow of the"
+    },
+    {
+      "id": "c05-p027",
+      "kind": "p",
+      "en": "74 PHYSIOGRAPHY. [CH. v."
+    },
+    {
+      "id": "c05-p028",
+      "kind": "p",
+      "en": "river, and mingles once more with its parent ocean, but only to be removed in due course by further evaporation. The waters of the earth thus move in a continued cycle, without beginning and without end. From rain to river, from river to sea, from sea to air, and back again from air to earth — such is the circuit in which every drop of water is compelled to circulate. The observer, who, looking down upon the Thames, watches the fresh water hurrying onward to the sea, must remember that the sea is not its restingplace, but that most of what he sees, perhaps all, will be distilled afresh and return to the earth in showers which may enter into the stream of Thames again; or swell the affluents of somie river on the other side of the globe; or be secreted for untold ages in subterranean reservoirs. In the words of a wise man of old — '^ All the rivers run into the sea: yet the sea is not full; unto the place from whence the rivers come, thither they return again.\""
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+[
+  {
+    "chunk_id": "c00_chunk01",
+    "chapter": 0,
+    "paras": 24,
+    "words": 1215
+  },
+  {
+    "chunk_id": "c01_chunk01",
+    "chapter": 1,
+    "paras": 18,
+    "words": 1549
+  },
+  {
+    "chunk_id": "c01_chunk02",
+    "chapter": 1,
+    "paras": 22,
+    "words": 1624
+  },
+  {
+    "chunk_id": "c01_chunk03",
+    "chapter": 1,
+    "paras": 21,
+    "words": 1469
+  },
+  {
+    "chunk_id": "c01_chunk04",
+    "chapter": 1,
+    "paras": 11,
+    "words": 1285
+  },
+  {
+    "chunk_id": "c02_chunk01",
+    "chapter": 2,
+    "paras": 26,
+    "words": 1738
+  },
+  {
+    "chunk_id": "c02_chunk02",
+    "chapter": 2,
+    "paras": 29,
+    "words": 1720
+  },
+  {
+    "chunk_id": "c02_chunk03",
+    "chapter": 2,
+    "paras": 26,
+    "words": 1784
+  },
+  {
+    "chunk_id": "c03_chunk01",
+    "chapter": 3,
+    "paras": 25,
+    "words": 1681
+  },
+  {
+    "chunk_id": "c03_chunk02",
+    "chapter": 3,
+    "paras": 41,
+    "words": 1674
+  },
+  {
+    "chunk_id": "c03_chunk03",
+    "chapter": 3,
+    "paras": 22,
+    "words": 1549
+  },
+  {
+    "chunk_id": "c04_chunk01",
+    "chapter": 4,
+    "paras": 23,
+    "words": 1709
+  },
+  {
+    "chunk_id": "c04_chunk02",
+    "chapter": 4,
+    "paras": 20,
+    "words": 1234
+  },
+  {
+    "chunk_id": "c05_chunk01",
+    "chapter": 5,
+    "paras": 20,
+    "words": 1739
+  },
+  {
+    "chunk_id": "c05_chunk02",
+    "chapter": 5,
+    "paras": 8,
+    "words": 828
+  },
+  {
+    "chunk_id": "c06_chunk01",
+    "chapter": 6,
+    "paras": 20,
+    "words": 1435
+  },
+  {
+    "chunk_id": "c06_chunk02",
+    "chapter": 6,
+    "paras": 28,
+    "words": 1617
+  },
+  {
+    "chunk_id": "c06_chunk03",
+    "chapter": 6,
+    "paras": 12,
+    "words": 1592
+  },
+  {
+    "chunk_id": "c06_chunk04",
+    "chapter": 6,
+    "paras": 27,
+    "words": 1655
+  },
+  {
+    "chunk_id": "c06_chunk05",
+    "chapter": 6,
+    "paras": 58,
+    "words": 1038
+  },
+  {
+    "chunk_id": "c07_chunk01",
+    "chapter": 7,
+    "paras": 21,
+    "words": 1635
+  },
+  {
+    "chunk_id": "c07_chunk02",
+    "chapter": 7,
+    "paras": 25,
+    "words": 1723
+  },
+  {
+    "chunk_id": "c07_chunk03",
+    "chapter": 7,
+    "paras": 7,
+    "words": 563
+  },
+  {
+    "chunk_id": "c08_chunk01",
+    "chapter": 8,
+    "paras": 16,
+    "words": 1715
+  },
+  {
+    "chunk_id": "c08_chunk02",
+    "chapter": 8,
+    "paras": 38,
+    "words": 1578
+  },
+  {
+    "chunk_id": "c08_chunk03",
+    "chapter": 8,
+    "paras": 26,
+    "words": 818
+  },
+  {
+    "chunk_id": "c09_chunk01",
+    "chapter": 9,
+    "paras": 14,
+    "words": 1556
+  },
+  {
+    "chunk_id": "c09_chunk02",
+    "chapter": 9,
+    "paras": 24,
+    "words": 1717
+  },
+  {
+    "chunk_id": "c09_chunk03",
+    "chapter": 9,
+    "paras": 29,
+    "words": 1598
+  },
+  {
+    "chunk_id": "c09_chunk04",
+    "chapter": 9,
+    "paras": 4,
+    "words": 466
+  },
+  {
+    "chunk_id": "c10_chunk01",
+    "chapter": 10,
+    "paras": 14,
+    "words": 1684
+  },
+  {
+    "chunk_id": "c10_chunk02",
+    "chapter": 10,
+    "paras": 24,
+    "words": 1748
+  },
+  {
+    "chunk_id": "c10_chunk03",
+    "chapter": 10,
+    "paras": 8,
+    "words": 865
+  },
+  {
+    "chunk_id": "c11_chunk01",
+    "chapter": 11,
+    "paras": 18,
+    "words": 1577
+  },
+  {
+    "chunk_id": "c11_chunk02",
+    "chapter": 11,
+    "paras": 33,
+    "words": 1661
+  },
+  {
+    "chunk_id": "c11_chunk03",
+    "chapter": 11,
+    "paras": 33,
+    "words": 1722
+  },
+  {
+    "chunk_id": "c12_chunk01",
+    "chapter": 12,
+    "paras": 20,
+    "words": 1701
+  },
+  {
+    "chunk_id": "c12_chunk02",
+    "chapter": 12,
+    "paras": 27,
+    "words": 1699
+  },
+  {
+    "chunk_id": "c12_chunk03",
+    "chapter": 12,
+    "paras": 28,
+    "words": 1715
+  },
+  {
+    "chunk_id": "c13_chunk01",
+    "chapter": 13,
+    "paras": 26,
+    "words": 1715
+  },
+  {
+    "chunk_id": "c13_chunk02",
+    "chapter": 13,
+    "paras": 21,
+    "words": 1630
+  },
+  {
+    "chunk_id": "c14_chunk01",
+    "chapter": 14,
+    "paras": 21,
+    "words": 1659
+  },
+  {
+    "chunk_id": "c14_chunk02",
+    "chapter": 14,
+    "paras": 22,
+    "words": 1721
+  },
+  {
+    "chunk_id": "c14_chunk03",
+    "chapter": 14,
+    "paras": 23,
+    "words": 1650
+  },
+  {
+    "chunk_id": "c14_chunk04",
+    "chapter": 14,
+    "paras": 34,
+    "words": 1694
+  },
+  {
+    "chunk_id": "c14_chunk05",
+    "chapter": 14,
+    "paras": 41,
+    "words": 1694
+  },
+  {
+    "chunk_id": "c15_chunk01",
+    "chapter": 15,
+    "paras": 34,
+    "words": 1744
+  },
+  {
+    "chunk_id": "c15_chunk02",
+    "chapter": 15,
+    "paras": 26,
+    "words": 1964
+  },
+  {
+    "chunk_id": "c16_chunk01",
+    "chapter": 16,
+    "paras": 33,
+    "words": 1712
+  },
+  {
+    "chunk_id": "c16_chunk02",
+    "chapter": 16,
+    "paras": 17,
+    "words": 1352
+  },
+  {
+    "chunk_id": "c17_chunk01",
+    "chapter": 17,
+    "paras": 28,
+    "words": 1590
+  },
+  {
+    "chunk_id": "c17_chunk02",
+    "chapter": 17,
+    "paras": 31,
+    "words": 1666
+  },
+  {
+    "chunk_id": "c17_chunk03",
+    "chapter": 17,
+    "paras": 43,
+    "words": 1722
+  },
+  {
+    "chunk_id": "c17_chunk04",
+    "chapter": 17,
+    "paras": 23,
+    "words": 1706
+  },
+  {
+    "chunk_id": "c17_chunk05",
+    "chapter": 17,
+    "paras": 10,
+    "words": 1098
+  },
+  {
+    "chunk_id": "c18_chunk01",
+    "chapter": 18,
+    "paras": 32,
+    "words": 1656
+  },
+  {
+    "chunk_id": "c18_chunk02",
+    "chapter": 18,
+    "paras": 20,
+    "words": 1649
+  },
+  {
+    "chunk_id": "c18_chunk03",
+    "chapter": 18,
+    "paras": 27,
+    "words": 1205
+  },
+  {
+    "chunk_id": "c19_chunk01",
+    "chapter": 19,
+    "paras": 33,
+    "words": 1586
+  },
+  {
+    "chunk_id": "c19_chunk02",
+    "chapter": 19,
+    "paras": 27,
+    "words": 1672
+  },
+  {
+    "chunk_id": "c19_chunk03",
+    "chapter": 19,
+    "paras": 28,
+    "words": 1746
+  },
+  {
+    "chunk_id": "c19_chunk04",
+    "chapter": 19,
+    "paras": 14,
+    "words": 370
+  },
+  {
+    "chunk_id": "c20_chunk01",
+    "chapter": 20,
+    "paras": 23,
+    "words": 1685
+  },
+  {
+    "chunk_id": "c20_chunk02",
+    "chapter": 20,
+    "paras": 15,
+    "words": 1697
+  },
+  {
+    "chunk_id": "c20_chunk03",
+    "chapter": 20,
+    "paras": 77,
+    "words": 1725
+  },
+  {
+    "chunk_id": "c20_chunk04",
+    "chapter": 20,
+    "paras": 29,
+    "words": 1308
+  },
+  {
+    "chunk_id": "c21_chunk01",
+    "chapter": 21,
+    "paras": 38,
+    "words": 1741
+  },
+  {
+    "chunk_id": "c21_chunk02",
+    "chapter": 21,
+    "paras": 34,
+    "words": 1643
+  },
+  {
+    "chunk_id": "c21_chunk03",
+    "chapter": 21,
+    "paras": 29,
+    "words": 1985
+  }
+]

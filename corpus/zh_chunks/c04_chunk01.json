@@ -1,0 +1,161 @@
+{
+  "chunk_id": "c04_chunk01",
+  "chapter_number": 4,
+  "en_title": "The Crystallisation of Water: Snow and Ice",
+  "zh_title": "水的结晶：雪与冰",
+  "paragraphs": [
+    {
+      "id": "c04-p001",
+      "kind": "p",
+      "en": "During the greater part of the year, in this country, the atmospheric moisture is condensed in a liquid state, partly as rain and partly as dew. But, when the temperature of the air falls below the freezing-point, the water, unable any longer to retain this liquid condition, is reduced to a solid form; and the moisture is consequently precipitated as snow instead of rain, and as hoar-frost instead of dew. It is of much importance to have some knowledge of the manner in which this great change in the physical condition of water is brought about.",
+      "zh": "在我国，一年大部分时间里，大气中的水汽都凝结为液态，一部分化作雨，一部分化作露。然而，一旦气温降至冰点以下，水便再也无法维持液态，而会转化为固态；于是，水汽便不再化雨而降为雪，不再凝露而结为白霜。了解水的物理状态究竟如何发生这一巨大变化，十分重要。"
+    },
+    {
+      "id": "c04-p002",
+      "kind": "p",
+      "en": "Daily observation shows that almost everything gets smaller as it is cooled. Reduction of temperature, as a rule, causes the particles of which a given body is composed to be brought more closely together, and the substance consequently shrinks in bulk. Suppose a quantity of air is confined in a vessel standing over water or quicksilver, and that it is found at a given temperature to occupy a certain bulk; then, on lowering its temperature, the air will shrink in volume, or occupy less space, so that the water or quicksilver will tend to rise in the vessel, and thus fill the space which would otherwise be left by contraction of the air.",
+      "zh": "日常观察表明，几乎所有物体受冷时都会缩小。一般而言，温度降低会使构成物体的微粒彼此靠得更紧，物质因此体积收缩。假设把一定量的空气封闭在倒扣于水面或水银面上的容器内，在某一温度下占据一定体积；随后若降低其温度，空气便会体积收缩，所占空间减小，于是水或水银就会在容器内趋于上升，填补空气收缩后原本会空出来的空间。"
+    },
+    {
+      "id": "c04-p003",
+      "kind": "p",
+      "en": "56 PHYSIOGRAPHY. [chap.",
+      "zh": "（原书页眉：56 《自然地理学》· 章）"
+    },
+    {
+      "id": "c04-p004",
+      "kind": "p",
+      "en": "By careful observation it has been found that the shrinkage proceeds with great regularity as the air gets cooler, but there is no need to trouble ourselves, at present, with the law of contraction.",
+      "zh": "经过仔细观察，人们发现，随着空气变冷，这种收缩进行得极有规律；不过眼下我们不必为这条收缩定律费神。"
+    },
+    {
+      "id": "c04-p005",
+      "kind": "p",
+      "en": "Now watery vapour, such as that present in the atmosphere, is a body which may be said roughly to have a constitution similar to that of the air with which it is associated. But when this vapour is cooled, a limit is soon reached, beyond which any further cooling brings about the condensation of the vapour as liquid water. In fact, watery vapour, or steam, differs from fluids like air chiefly in the readiness with which it can thus be condensed or liquefied.",
+      "zh": "至于大气中所含的水汽，粗略地说，是一种构造与其相伴空气相近的物质。不过，一旦水汽受冷，很快便会达到一个限度；超过这个限度，再继续降温，水汽就会凝结为液态水。事实上，水汽（或称蒸汽）与空气这类流体相比，最主要的区别就在于它极易如此凝结或液化。"
+    },
+    {
+      "id": "c04-p006",
+      "kind": "p",
+      "en": "Having in this way reduced the vapour to the condition of a liquid, it is important to observe the effect of still further lowering its temperature. As the water becomes cooled, the bulk of the liquid is diminished. With most liquids, this reduction of bulk continues until their parts lose that freedom of motion upon one another which is characteristic of a liquid, and the mobile liquid passes into a compact rigid solid. The solid thus obtained by the congelation of water is termed ice. It is important however to note that water and a few other liquids, instead of continuing steadily to contract when cooled, reach a limit at which contraction stops and is succeeded by expansion, so that the solid water actually occupies a good deal more space than did the liquid from which it was derived. When a waterpipe bursts during a frost, or a jug of water cracks as the liquid freezes, we are practically taught that water, during the process of solidification, undergoes a large increase of bulk.",
+      "zh": "既然已如此将水汽凝为液态，接下来便须留心观察进一步降温会产生什么效果。随着水变冷，其液态体积会逐渐减小。对大多数液体而言，这种体积缩小会持续下去，直到其各部分失去液体特有的彼此相对自由移动的能力，流动自如的液体就此化作致密坚硬的固体。水冻结所得的这种固体，称为冰。不过值得特别注意的是，水以及少数其他液体在受冷时并不会始终持续收缩，而是会到达一个限度——收缩至此停止，继之以膨胀；因此，固态的水实际上比原先的液态水占据大得多的空间。每逢霜冻时节水管爆裂，或水罐因水结冰而破裂，都以切实例证告诉我们：水在凝固过程中，体积会大幅增大。"
+    },
+    {
+      "id": "c04-p007",
+      "kind": "p",
+      "en": "By reason of this expansion, a piece of ice necessarily weighs much less than an equal bulk of water. If, for",
+      "zh": "由于这种膨胀，一块冰必然比等体积的水轻得多。譬如，"
+    },
+    {
+      "id": "c04-p008",
+      "kind": "p",
+      "en": "instance, a given bulk of water, measured at that temperature at which its relative weight is greatest, be found to weigh 1,000 pounds, an equal bulk of ice will weigh only 916 pounds. Hence ice floats readily on water, and floats with only about one-tenth of its volume above the surface. This may be seen by dropping a lump of ice into a tumbler of water, and observing how much is exposed, and how much buried in the water (Fig. 14.) Sea-water is denser, or heavier bulk for bulk, than fresh water; and therefore a mass of ice floats higher in the ocean, about one-ninth of its volume being then exposed. Hence, in those huge masses of ice which are frequently seen floating in the sea and are known as icebergs, the bulk of ice which is submerged is about eight times as great as that above water. But it must be remembered that the proportion of the submerged to the exposed part of the total height of the berg will be affected by the shape of the mass; and probably, in many cases, the shape of the berg is such as to cause it to sink to a very much smaller proportion of its total height beneath the surface than that represented in Fig. 14. Fig. 14.—Ice in water.",
+      "zh": "若将一定体积的水在其相对重量最大的温度下称量，测得重为 1,000 磅，那么等体积的冰就只重 916 磅。因此，冰很容易浮在水面上，只有约十分之一的体积露出水面。把一块冰投入玻璃水杯，观察有多少露出水面、有多少浸没水中（图 14），就能亲眼看到这一现象。海水密度比淡水大，亦即等体积的海水更重，因此冰块在海里浮得更高，约有九分之一的体积露出海面。所以，在那些常见于海上漂浮、称为“冰山”的庞大冰体中，浸没在水下的体积约为露出水面部分的八倍。不过须记住，就冰山总高度而言，水下与露出部分的比例会受冰山形状的影响；在许多情况下，冰山的形状很可能会使其浸没于水下的高度占总高度的比例，远小于图 14 所示的情形。（图 14：水中的冰）"
+    },
+    {
+      "id": "c04-p009",
+      "kind": "p",
+      "en": "It must not be supposed that the compact hard substance which is produced by the freezing or consolidation of water is a solid body without structure, like a piece of glass. Look at a bedroom window on a frosty morning, and you will probably find that some of the moisture present in the room has condensed upon the glass and frozen into solid ice; but you will see at once that this ice, instead of spreading itself uniformly over the surface, has shot out in definite directions, producing beautiful branching forms, not unlike the graceful fronds of a fern. The ice has, in fact,",
+      "zh": "切不可以为，水冻结凝固后生成的这种致密坚硬之物，会像玻璃那样是毫无结构的固体。在结霜的清晨，瞧瞧卧室的窗玻璃，你多半会发现，室内的部分水汽已凝结在玻璃上，冻成了固态的冰；但你一眼便能看出，这些冰并未均匀铺满玻璃表面，而是沿着确定的方向伸展出去，形成许多美丽的分枝状图案，宛如蕨类植物优雅的羽叶。事实上，冰已"
+    },
+    {
+      "id": "c04-p010",
+      "kind": "p",
+      "en": "CHAP.",
+      "zh": "（原书页眉：章）"
+    },
+    {
+      "id": "c04-p011",
+      "kind": "p",
+      "en": "assumed forms which are extremely definite in themselves, and are known as crystals.",
+      "zh": "呈现出本身极其规则而确定的形态，这就是所谓的晶体。"
+    },
+    {
+      "id": "c04-p012",
+      "kind": "p",
+      "en": "In the rocks of Snowdon, and of many other parts of Britain, there may be found a beautifully transparent substance, of great hardness, which puts on very definite shapes. These shapes, as represented in Fig. 15, usually look like little six-sided towers, shooting in all directions from the rock, and terminated at one end, or sometimes at each end, by a short six-sided spire. The faces are as smooth and bright as though they had been just polished",
+      "zh": "在斯诺登山以及不列颠许多其他地区的岩石中，可以找到一种晶莹剔透、质地极为坚硬的物质，呈现出非常确定的形状。如图 15 所示，这些形状通常宛如一座座小巧的六面塔，从岩石上朝四面八方伸出，一端（有时两端）收束为一个短小的六面尖顶。各个晶面光滑明亮，宛如刚刚在"
+    },
+    {
+      "id": "c04-p013",
+      "kind": "caption",
+      "en": "Fig. 15.—Rock crystal.",
+      "zh": "图 15：水晶"
+    },
+    {
+      "id": "c04-p014",
+      "kind": "p",
+      "en": "on the lapidary's wheel; whilst the edges are as sharp and straight as though cut by a skilful workman. The ancients, who were familiar with these clear and colourless solid bodies as they occur in the granitic rocks of the Alps, supposed that they were composed of ice: that they",
+      "zh": "宝石匠的磨轮上抛光过一般；各条棱边笔直锐利，宛如经巧匠精心切割而成。古人熟知产于阿尔卑斯山花岗质岩石中的这种清澈无色的固体，以为那是由冰构成的——也就是说，"
+    },
+    {
+      "id": "c04-p015",
+      "kind": "p",
+      "en": "1 The lines on these crystals indicate shading, and not markings on the natural specimen. The prisms of rock-crystal are often marked by lines, but they run across the prisms, not longitudinally in the direction of the shading in the figure.",
+      "zh": "注 1：图中晶体上的线条仅表示阴影，并非天然标本上的纹路。水晶柱面上固然常有条纹，但那些条纹横贯柱面，而不是像图中阴影线那样沿纵向排列。"
+    },
+    {
+      "id": "c04-p016",
+      "kind": "p",
+      "en": "IV.] SNOW AND ICE. 59 were, in fact, nothing but water which had been congealed by so intense a cold that it was impossible to thaw it. And the Greek word for ice (κρύσταλλος, krustallos), thus suggested our term crystal. Even at the present day many crystallised minerals are vulgarly called \"congealed water.\" The substance which has just been noted as having given rise to the word \"crystal\" is known as rock-crystal, and must be familiar to most readers, since it is used by the jeweller for working into ornamental objects, and by the optician for the manufacture of those spectacle lenses which are said to be made of \"pebbles.\" The term \"crystal\" is now applied to all symmetrical solid shapes assumed spontaneously by lifeless matter.",
+      "zh": "（原书页眉：第四章 · 雪与冰 · 59）事实上，它们不过是遭极度严寒冻结、再也无法融化的水。希腊语中表示“冰”的词（κρύσταλλος，krustallos），便由此引出了英语中的“晶体”（crystal）一词。时至今日，许多结晶矿物仍被俗称为“冻结的水”。刚才提及的这种赋予“crystal”一词由来的物质，便是水晶；大多数读者想必对它并不陌生，因为珠宝匠用它雕琢饰物，配镜师则用它磨制那些号称以“卵石”（天然水晶原石）制成的眼镜片。如今，“晶体”一词泛指无生命物质自发呈现的一切对称固体形态。"
+    },
+    {
+      "id": "c04-p017",
+      "kind": "p",
+      "en": "Rock-crystal is sometimes found in crystals of gigantic size; at other times in excessively small specimens. This seems to show that the same species or kind of matter may assume forms unlimited in size. A few years ago some enormous specimens of dark-coloured rock-crystal were found in cavities of a rock above the Tiefen Glacier in Switzerland; one crystal, christened the \"Grandfather,\" weighing as much as 276 lbs., and another, called the \"King,\" weighing 255 lbs. Yet this same substance may be obtained in crystals so minute as to be seen only with aid of a microscope. Such great variation of size in the same kind of crystalline matter has no parallel among living bodies. It is true that certain animals and plants, placed under very favourable conditions, may increase beyond their average size, but this increase is confined within comparatively narrow limits. A crystal, however, has absolutely no limit to its growth; it increases in size by addition of matter from the outside, and as long as new matter is thus presented to it, so long will it continue to enlarge. A small crystal of alum, for example, suspended in a saturated solution of the",
+      "zh": "水晶有时呈硕大无比的晶体，有时则细微到极点。这似乎表明，同一种物质所呈现的晶体形态在尺寸上毫无限制。几年前，人们在瑞士蒂芬冰川上方一处岩洞中发现了几块巨大的深色水晶标本：其中一块得名“祖父”，重达 276 磅；另一块名叫“国王”，重 255 磅。然而，同一种物质也能结晶成极为微小的颗粒，小到唯有借助显微镜方能看见。同一种结晶物质竟有如此悬殊的尺寸差异，在生物界中绝无仅有。诚然，某些动植物在极其有利的条件下，会长得超过平均体型，但这种增长终究局限在相对狭窄的范围内。晶体的生长却完全没有上限：它靠外部不断添附新物质而增大，只要持续有新物质供应上来，它就会不断增大。例如，把一小块明矾晶体悬挂在"
+    },
+    {
+      "id": "c04-p018",
+      "kind": "p",
+      "en": "60 PHYSIOGRAPHY. [chap.",
+      "zh": "（原书页眉：60 《自然地理学》· 章）"
+    },
+    {
+      "id": "c04-p019",
+      "kind": "p",
+      "en": "same salt, gradually grows larger by deposition of new alum in a solid form from the surrounding medium. This method of growth is therefore entirely different from that by which the growth of a living body is effected. It is as though a man could actually grow bigger by putting on coat after coat, instead of growing by the ordinary process of nutrition from within. Just as there is nothing distinctive about the size of an individual crystal, so there is nothing distinctive about the size of the several faces of the crystal. A six-sided spire or pyramid of rock-crystal may have one face very large, and the next face so small as to be little more than a mere line. Size of crystal and size of face thus count for nothing, but what does tell for something in studying crystals is the slope or inclination which one face has to another; in other words, the angle made by two neighbouring faces. A set of faces symmetrically related, such as the six faces of the prism of rock-crystal, is called technically a form; and the faces of any given form, however irregular in size and shape, are always inclined to one another at the same angle.",
+      "zh": "同一种盐的饱和溶液里，便会因周围介质不断析出固态新明矾而逐渐增大。可见，这种生长方式与生物体的生长截然不同。这就好比一个人并非靠通常从内部吸收营养来长大，而是靠一件又一件地往身上套外套，居然真的越长越大一般。正如单个晶体的大小算不上它的独有特征，晶体各面的大小也同样如此。水晶的六面尖顶（六方锥）可能有一个面极为宽大，紧邻的下一面却窄小得几乎只剩一条线。因此，晶体的大小和晶面的大小都不足为凭；研究晶体时真正要紧的，是一个晶面相对于另一个晶面的倾斜度——换言之，就是相邻两晶面之间的夹角。一组在对称上彼此相关的晶面（例如水晶棱柱的六个面），在专业术语上称为“单形”（form）；而任一给定的单形，无论其各面大小与形状多么不规则，彼此之间的倾角始终保持不变。"
+    },
+    {
+      "id": "c04-p020",
+      "kind": "p",
+      "en": "Although it is not every substance that can assume these regular forms, yet by far the larger number of bodies, including water, are capable of crystallization. When water solidifies, by reduction of temperature, the particles group themselves in definite directions, and thus produce regularly-shaped solids, closely related to those of the rock-crystal. In fact the forms of ice and the forms of rock-crystal are characterised by the same kind of symmetry; a symmetry which is such that each crystal may be divided into six similar parts. The best examples of this hexagonal symmetry in solid water is furnished by crystals of snow.",
+      "zh": "虽然并非所有物质都能呈现出这些规则形态，但绝大多数物质——包括水在内——都能够结晶。当水因降温而凝固时，微粒会沿着确定的方向排列组合，从而形成规则的固体，与水晶的形态十分相近。事实上，冰与水晶具有同一种对称性，即每颗晶体都可以划分为六个相似的部分。固态水中这种六方对称性最绝佳的例证，莫过于雪花晶体。"
+    },
+    {
+      "id": "c04-p021",
+      "kind": "p",
+      "en": "If the air during a snow-storm be still, each flake that falls will be found to exhibit a regular shape. A perfectly-",
+      "zh": "降雪时若空气平静无风，便会发现飘落的每一片雪花都呈现出规则的形状。一片完全——"
+    },
+    {
+      "id": "c04-p022",
+      "kind": "p",
+      "en": "IV.]",
+      "zh": "（原书页眉：第四章）"
+    },
+    {
+      "id": "c04-p023",
+      "kind": "p",
+      "en": "SNOW AND ICE.",
+      "zh": "（原书页眉：雪与冰）"
+    }
+  ],
+  "notes": [
+    {
+      "note": "英制质量单位，1 磅 ≈ 0.454 千克。文中 1,000 磅约合 454 千克，916 磅约合 415 千克；276 磅约合 125 千克，255 磅约合 116 千克。",
+      "term": "磅（lb）"
+    },
+    {
+      "note": "现代视角：纯水密度最大的温度约为 3.98 ℃（通常取 4 ℃）。按此密度与 0 ℃ 纯冰（约 916.7 kg/m³）计算，冰浮于淡水中露出体积精确值约为 8.3%（约十二分之一），正文“约十分之一”为概数；浮于海水中露出比例约为九分之一，与正文相符。",
+      "term": "冰露出水面的比例"
+    },
+    {
+      "note": "现代视角：普通冰（Iₕ 相）确属六方晶系，具有六次对称轴；而常温下的水晶（α-石英，573 ℃ 以下稳定）严格来说属于三方晶系，仅具三次对称轴，常呈六方柱状外形（旧体系常归入六方晶系统论），高温 β-石英才属六方晶系。",
+      "term": "冰与水晶的对称性"
+    }
+  ],
+  "audit_summary": "完成第 04 章分块 c04_chunk01 共 23 段（c04-p001 至 c04-p023）终审精修，ID 顺序与英文原文完整保留、无字面换行符。核查重点：（1）科学表达精修：校正 p001 中“precipitated as snow / hoar-frost”的凝结/降落表述，修正 p009“solid body without structure”的晶体学语义，精准译出 p014“granitic rocks”（花岗质岩石）及 p019“form”（单形）等术语；（2）跨页断句衔接：顺畅理顺 p007→p008、p009→p011、p012→p014、p014→p016（消除“它们”重复）、p017→p019 的中文语流；（3）文风与翻译腔清理：打磨“达到限度”“实实在在地告诉我们”“算不上什么”等直译表达，保留赫胥黎讲演层层递进的节奏，统一页眉标注格式，并将 p017 内插单位换算移至译注以保持正文洁净；（4）英文校勘：23 段 en 均无 OCR 乱码（希腊语 κρύσταλλος 与脚注、页眉碎片均原样核对无误）；（5）补充 3 条高价值译注，涵盖英制磅换算、水最大密度温度与冰露出比例概数说明，以及冰（六方晶系）与常温水晶 α-石英（三方晶系）的现代晶体学视角辨析。"
+}

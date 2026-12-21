@@ -1,0 +1,211 @@
+{
+  "book_title_en": "Physiography: An Introduction to the Study of Nature",
+  "book_title_zh": "自然地理学：自然研究导论",
+  "author_en": "Thomas Henry Huxley",
+  "author_zh": "T·H·赫胥黎",
+  "edition": "1892 (Appleton / Macmillan Authorized Edition; first published 1877)",
+  "license_source": "Public Domain (1892)",
+  "license_translation": "CC BY-SA 4.0",
+  "chapters": [
+    {
+      "number": 0,
+      "en_title": "Preface",
+      "zh_title": "序言",
+      "word_count": 1215,
+      "paragraph_count": 24,
+      "zh_chars": 2215,
+      "notes_count": 3
+    },
+    {
+      "number": 1,
+      "en_title": "The Thames",
+      "zh_title": "泰晤士河",
+      "word_count": 5927,
+      "paragraph_count": 72,
+      "zh_chars": 9620,
+      "notes_count": 12
+    },
+    {
+      "number": 2,
+      "en_title": "Springs",
+      "zh_title": "泉水",
+      "word_count": 5242,
+      "paragraph_count": 81,
+      "zh_chars": 8922,
+      "notes_count": 9
+    },
+    {
+      "number": 3,
+      "en_title": "Rain and Dew",
+      "zh_title": "雨与露",
+      "word_count": 4904,
+      "paragraph_count": 88,
+      "zh_chars": 8262,
+      "notes_count": 9
+    },
+    {
+      "number": 4,
+      "en_title": "The Crystallisation of Water: Snow and Ice",
+      "zh_title": "水的结晶：雪与冰",
+      "word_count": 2943,
+      "paragraph_count": 43,
+      "zh_chars": 4633,
+      "notes_count": 6
+    },
+    {
+      "number": 5,
+      "en_title": "Evaporation",
+      "zh_title": "蒸发",
+      "word_count": 2567,
+      "paragraph_count": 28,
+      "zh_chars": 4294,
+      "notes_count": 6
+    },
+    {
+      "number": 6,
+      "en_title": "The Atmosphere",
+      "zh_title": "大气层",
+      "word_count": 7337,
+      "paragraph_count": 145,
+      "zh_chars": 12381,
+      "notes_count": 15
+    },
+    {
+      "number": 7,
+      "en_title": "The Chemical Composition of Pure Water",
+      "zh_title": "纯水的化学组成",
+      "word_count": 3921,
+      "paragraph_count": 53,
+      "zh_chars": 6592,
+      "notes_count": 9
+    },
+    {
+      "number": 8,
+      "en_title": "The Chemical Composition of Natural Waters",
+      "zh_title": "天然水的化学组成",
+      "word_count": 4111,
+      "paragraph_count": 80,
+      "zh_chars": 6817,
+      "notes_count": 9
+    },
+    {
+      "number": 9,
+      "en_title": "The Work of Rain and Rivers",
+      "zh_title": "雨与河流的造地作用",
+      "word_count": 5337,
+      "paragraph_count": 71,
+      "zh_chars": 8777,
+      "notes_count": 11
+    },
+    {
+      "number": 10,
+      "en_title": "Ice and Its Work",
+      "zh_title": "冰川及其作用",
+      "word_count": 4297,
+      "paragraph_count": 46,
+      "zh_chars": 7060,
+      "notes_count": 9
+    },
+    {
+      "number": 11,
+      "en_title": "The Sea and Its Work",
+      "zh_title": "海洋及其作用",
+      "word_count": 4960,
+      "paragraph_count": 84,
+      "zh_chars": 8055,
+      "notes_count": 9
+    },
+    {
+      "number": 12,
+      "en_title": "Earthquakes and Volcanoes",
+      "zh_title": "地震与火山",
+      "word_count": 5115,
+      "paragraph_count": 75,
+      "zh_chars": 8663,
+      "notes_count": 9
+    },
+    {
+      "number": 13,
+      "en_title": "Slow Movements of the Land",
+      "zh_title": "陆地的缓慢升降",
+      "word_count": 3345,
+      "paragraph_count": 47,
+      "zh_chars": 5391,
+      "notes_count": 6
+    },
+    {
+      "number": 14,
+      "en_title": "Living Matter and Deposits Formed by Plants",
+      "zh_title": "生命物质与植物沉积",
+      "word_count": 8418,
+      "paragraph_count": 141,
+      "zh_chars": 14312,
+      "notes_count": 14
+    },
+    {
+      "number": 15,
+      "en_title": "The Formation of Land by Animal Agencies — Coral Land",
+      "zh_title": "动物营力造陆：珊瑚岛礁",
+      "word_count": 3708,
+      "paragraph_count": 60,
+      "zh_chars": 6307,
+      "notes_count": 5
+    },
+    {
+      "number": 16,
+      "en_title": "The Formation of Land by Animal Agencies — Foraminiferal Land",
+      "zh_title": "动物营力造陆：有孔虫与白垩岩",
+      "word_count": 3064,
+      "paragraph_count": 50,
+      "zh_chars": 5417,
+      "notes_count": 6
+    },
+    {
+      "number": 17,
+      "en_title": "The Geological Structure of the Basin of the Thames",
+      "zh_title": "泰晤士河盆地的地质构造",
+      "word_count": 7782,
+      "paragraph_count": 135,
+      "zh_chars": 13614,
+      "notes_count": 15
+    },
+    {
+      "number": 18,
+      "en_title": "The Distribution of Land and Water",
+      "zh_title": "海陆分布",
+      "word_count": 4510,
+      "paragraph_count": 79,
+      "zh_chars": 7585,
+      "notes_count": 9
+    },
+    {
+      "number": 19,
+      "en_title": "The Figure of the Earth — Construction of Maps",
+      "zh_title": "地球的形状与地图绘制",
+      "word_count": 5374,
+      "paragraph_count": 102,
+      "zh_chars": 8540,
+      "notes_count": 11
+    },
+    {
+      "number": 20,
+      "en_title": "The Movements of the Earth",
+      "zh_title": "地球的运动",
+      "word_count": 6415,
+      "paragraph_count": 144,
+      "zh_chars": 9915,
+      "notes_count": 11
+    },
+    {
+      "number": 21,
+      "en_title": "The Sun",
+      "zh_title": "太阳",
+      "word_count": 5369,
+      "paragraph_count": 101,
+      "zh_chars": 8465,
+      "notes_count": 9
+    }
+  ],
+  "total_paragraphs": 1749,
+  "total_words": 105861
+}

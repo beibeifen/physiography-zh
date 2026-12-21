@@ -1,0 +1,121 @@
+{
+  "chunk_id": "c03_chunk03",
+  "chapter_number": 3,
+  "en_title": "Rain and Dew",
+  "zh_title": "雨与露",
+  "chunk_index": 3,
+  "total_chunks_in_chapter": 3,
+  "word_count": 1549,
+  "paragraphs": [
+    {
+      "id": "c03-p067",
+      "kind": "p",
+      "en": "It may be useful, before quitting the subject of rain, to explain how the rainfall at any given station may be determined. Although the operation is extremely simple, numerous kinds of rain-gauge have been devised. The accompanying figure (Fig. 12) represents a simple form recommended in the Instructions in the use of Meteorological Instruments (1875), compiled by Mr. R. H. Scott, director of the Meteorological Office. The instrument consists of little more than a circular metallic funnel for catching the rain, and a vessel for storing it. All the rain which falls upon the open mouth is collected, and, when collected, is exposed to but little loss by evaporation. The area of the collecting vessel varies in diiferent forms of apparatus, the Meteorological Office employing a funnel eight inches in diameter. By means of the high cylinder around the top of the funnel, snow may be collected \\ but there are great difficulties in making accurate observations"
+    },
+    {
+      "id": "c03-p068",
+      "kind": "p",
+      "en": "Fig."
+    },
+    {
+      "id": "c03-p069",
+      "kind": "p",
+      "en": "-Raingauge."
+    },
+    {
+      "id": "c03-p070",
+      "kind": "p",
+      "en": "B so PHYSIOGRAPHY. [ClIAP."
+    },
+    {
+      "id": "c03-p071",
+      "kind": "p",
+      "en": "on the fall of snow. It is notable that different amounts of rain will be collected by gauges placed at different heights in the same locality; a gauge at a low level always reading higher than one above. In all cases the instrument must, of course, be placed in a freely-exposed situation. Every morning, at nine o'clock, the rain collected during the preceding twenty-four hours is transferred from the collecting can to the graduated measure -glass, and its amount accurately recorded."
+    },
+    {
+      "id": "c03-p072",
+      "kind": "p",
+      "en": "Of the rain which falls in any given district, such as the basin of the Thames, part is lost by evaporation and passes invisibly into the air; at the same time another part soaks into the soil, and this also appears to be lost; whilst part again flows off the surface of the ground to lower levels. Rain is thus disposed of in a threefold way, but the relative proportion between the three parts will vary considerably in different localities, and at different times in the same locality. It is dependent on climate and season, on the character of the soil, and on the physical features of the district. But whatever the proportion may be, the rain which is absorbed by the ground and that which flows off the surface will contribute sooner or later to the formation of springs and streams. * And in this way the rains indirectly nourish the rivers, since we have already seen that rivers are mainly fed by springs and streams. The more rain which"
+    },
+    {
+      "id": "c03-p073",
+      "kind": "p",
+      "en": "1 From what has been said respecting the origin of springs, it is obvious that, independently of the effects of evaporation, the quantity of water which reaches a river may be less than that which falls in the shape of rain upon its catchment basin; inasmuch as some may go to feed the springs of other catchment basins. And, on the other hand, the quantity of water conveyed by a river may be indefinitely greater than that which falls upon its catchment basin, if the geological structure of the basin is such as to lead the rain from beyond its limits into the springs of the river."
+    },
+    {
+      "id": "c03-p074",
+      "kind": "p",
+      "en": "[II.] RAIN AND DEW. 51 falls upon the surface, the greater therefore will be the yield of the river. \"Rivers,\"said Captain Maury, '* are the rain-gauges of Nature.\""
+    },
+    {
+      "id": "c03-p075",
+      "kind": "p",
+      "en": "Amospheric moisture is frequently condensed in other forms than that of rain. If a glass of water recently drawn from a cold spring be brought into a warm room, it will be found that the outer surface of the glass gradually loses its brightness; a dimness soon creeps over the surface that was previously clean and bright, and, before long, drops of water may be seen trickling down the sides of the vessel. It is true that certain kinds of glass, such as some of the old Venetian, constantly exude moisture, or \"sweat,\"so that after the surface has been dried it soon becomes moist again — an effect probably due to an excess of soda in the glass. But the moisture which appears on ordinary glass, under the circumstances indicated above, is clearly due to an entirely different cause, since it is produced with equal readiness on glass of any chemical constitution, or indeed upon a vessel of polished metal. It is evident then that the moisture is not derived from the substance of the vessel itself; neither is it obtained by percolation through the walls of the vessel, for the metal has no sensible pores. The only remaining source of moisture is the surrounding medium, or the atmosphere. That medium always contains more or less watery vapour ready to be deposited upon any object when sufficiently chilled, and the necessary refrigeration is brought about by the cold water in the glass or the metal vessel. Moisture which is thus deposited upon any cold surface, without production of mist, is termed dew."
+    },
+    {
+      "id": "c03-p076",
+      "kind": "p",
+      "en": "The proportion of watery vapour that can be held in the atmosphere depends principally on the temperature of the air; the lower the temperature the less it retains. If charged"
+    },
+    {
+      "id": "c03-p077",
+      "kind": "p",
+      "en": "E 2"
+    },
+    {
+      "id": "c03-p078",
+      "kind": "p",
+      "en": "[chap."
+    },
+    {
+      "id": "c03-p079",
+      "kind": "p",
+      "en": "so highly with moisture that it can take up no more, the air is then said to be saturated. AVhen a body of moist air is cooled, the point of saturation is gradually reached; and, when saturated, any further cooling causes a deposition of dew: hence the temperature at which this occurs is called the dew-point. This point may be determined in a variety of ways, but it is interesting to note that some of the instruments used for this determination are based on the principle to which reference has just been made. Thus, the instru-"
+    },
+    {
+      "id": "c03-p080",
+      "kind": "caption",
+      "en": "FiG. 13. — Daniell's hygrometer"
+    },
+    {
+      "id": "c03-p081",
+      "kind": "p",
+      "en": "ment designed by the late Prof. Daniell, and represented in Fig. 13, consists of a glass tube bent twice at right angles, and terminated at each extremity by a bulb: one of these bulbs. A, contains ether, while the other, B, is empty and inclosed in muslin. If a few drops of ether be poured upon this musUn, the ether-vapour within the tube is condensed, and the liquid in A rapidly evaporates; but this evaporation is attended with reduction of temperature, and"
+    },
+    {
+      "id": "c03-p082",
+      "kind": "p",
+      "en": "III.] RAIN AND DEW. 53 consequently the bulb A is rapidly cooled. When the temperature of the surrounding air is sufficiently lowered, the dew-point is reached, and a film of moisture is then deposited on the outside of the bulb A. The temperature at which this takes place is indicated approximately by the thermometer inside the bulb, while the temperature of the air outside is given by the thermometer placed on the upriglit stand. In another form of the instrument, devised by M. Regnault, the moisture is pi ecipitated upon the surface of a small vessel of polished silver. It will be seen, however, that both instruments are but refined modifications of our familiar experiment wath the tumbler of cold water."
+    },
+    {
+      "id": "c03-p083",
+      "kind": "p",
+      "en": "After sunset, on a clear night, the grass and other objects on the surface of the earth give off the heat which they have absorbed during the day, while the sun has been shining upon them, and their temperature is thus gradually lowered. The air in contact with these objects is also cooled \\ and, as it gets cool, it grows less able to retain its moisture, until at length the dew-point is reached, when drops of liquid are deposited on the blades of grass. Some bodies throw out, or radiate, their heat much more freely than others, and dew is therefore precipitated copiously upon such good radiators. Thus it may sometimes be seen in a garden that every blade cTf grass is bedecked with sparkling dew-drops, while the neighbouring gravel path remains almost dry. The grass has parted with its heat, and consequently become chilled, more readily than the gravel has cooled; and the dew is therefore distilled more abundantly upon the grass than upon the gravel."
+    },
+    {
+      "id": "c03-p084",
+      "kind": "p",
+      "en": "Whatever prevents the radiation or giving-off of heat from terrestrial bodies tends to hinder the formation of dew. A cloud, for example, acts in this way, since it reflects, or throws back upon the earth, the heat which would otherwise"
+    },
+    {
+      "id": "c03-p085",
+      "kind": "p",
+      "en": "54 PHYSIOGRAPHY. [CH. ili."
+    },
+    {
+      "id": "c03-p086",
+      "kind": "p",
+      "en": "be projected into space. Dew is therefore most copious on a cloudless night A calm atmosphere also promotes the formation of dew, for it is obvious that agitation by currents of air must be unfavourable to local refrigeration; while it promotes the evaporation of any dew that may have been deposited."
+    },
+    {
+      "id": "c03-p087",
+      "kind": "p",
+      "en": "It was not until the beginning of the present century that so common a phenomenon as the formation of dew was thoroughly understood. Observations on the subject had indeed been made at a much earlier date, but it remained for Dr. W. C. Wells, an American settled in this country, to undertake a systematic inquiry into the conditions under which dew is deposited. After much patient investigation he published, in 1814, his famous essay entitled The Theory of Dew, and the simple explanation which he set forth in this essay has been corroborated by subsequent investigators."
+    },
+    {
+      "id": "c03-p088",
+      "kind": "p",
+      "en": "Atmospheric moisture is precipitated not only as rain and dew — the particular forms which have been studied in this chapter — but also occasionally as snow and hoar-frost; the formation of these will form the subject of the next chapter."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "chunk_id": "c07_chunk02",
+  "chapter_number": 7,
+  "en_title": "The Chemical Composition of Pure Water",
+  "zh_title": "纯水的化学组成",
+  "paragraphs": [
+    {
+      "id": "c07-p022",
+      "kind": "p",
+      "en": "In the methods hitherto described for the decomposition of water, purely physical forces have been employed; in the one case it was electricity, in the other case heat. But a similar decomposition may be effected by means of chemical agencies. It has just been shown that water is a compound of oxygen and hydrogen; if, therefore, a body be presented to it which has a very strong attraction for one of these components, say the oxygen, it seems likely enough that we shall be able to draw this away, and leave the other constituent free. And such in truth is the case. Many of the metals have powerful attraction for oxygen; and, under proper conditions, are capable of removing it from water, and thus eliminating the hydrogen. There is, for example, a metal well known to chemists as potassium, so called in consequence of its existence in common \"potashes.\" Potassium so eagerly combines with oxygen that the moment it is exposed to the atmosphere its surface becomes covered with a film of oxide. Throw a small piece of potassium upon water, and immediately a brilliant little violet flame bursts forth upon the surface of the liquid, and darts hither and thither until all the metal is spent. By this means the water is broken up; and the potassium has dis-",
+      "zh": "迄今所述的分解水的方法，运用的都是纯粹的物理作用力：前一种是电，后一种是热。然而，借助化学作用也能实现类似的分解。前文已经表明，水是由氧和氢组成的化合物；因此，如果让一种对其中某一成分（比如氧）具有极强吸引力的物质与水接触，我们多半就能把这一成分夺走，让另一成分游离出来。事实确实如此。许多金属对氧都有极强的吸引力，在适当的条件下，它们能够从水中夺取氧，从而将氢分离出来。例如，化学家熟知一种名为钾的金属，它因存在于常见的“草木灰碱”（potashes）中而得名。钾与氧结合得如此急切，一旦暴露在大气中，其表面就会立刻覆上一层氧化膜。把一小块钾投到水面上，液面上顿时会迸出一小簇明亮的紫罗兰色火焰，四处飞窜，直至整块金属消耗殆尽。水由此被分解开来；钾已——"
+    },
+    {
+      "id": "c07-p023",
+      "kind": "p",
+      "en": "VII.]",
+      "zh": "〔第七章〕"
+    },
+    {
+      "id": "c07-p024",
+      "kind": "p",
+      "en": "COMPOSITION OF PURE WATER.",
+      "zh": "〔纯水的组成〕"
+    },
+    {
+      "id": "c07-p025",
+      "kind": "p",
+      "en": "placed a part of the hydrogen so energetically that sufficient heat has been produced to ignite the gas thus set free.",
+      "zh": "极其剧烈地置换出了一部分氢，所产生的热量足以点燃这股游离出来的气体。"
+    },
+    {
+      "id": "c07-p026",
+      "kind": "p",
+      "en": "Certain other metals closely related to potassium will also effect the decomposition of water, but the action is less energetic than with potassium. The metal sodium, one of the constituents of common \"soda,\" rends the water asunder, combining with its oxygen and turning out the hydrogen; but the liberated gas does not catch fire spontaneously, at least if the water be cold. Cautiously hold a piece of sodium under water by means of a little wire-gauze",
+      "zh": "与钾性质相近的另一些金属同样能分解水，只是作用不如钾那样剧烈。金属钠是常见“苏打”的组成成分之一，它也能将水拆解开来，与其中的氧结合并把氢驱逐出去；不过至少在冷水中，释放出的气体不会自燃。小心地把一块钠按在水下——只需用一只小小的金属丝网"
+    },
+    {
+      "id": "c07-p027",
+      "kind": "caption",
+      "en": "Fig. 27. — Decomposition of water by means of sodium.",
+      "zh": "图 27：用钠分解水。"
+    },
+    {
+      "id": "c07-p028",
+      "kind": "p",
+      "en": "spoon (Fig. 27), and bubbles of gas will immediately arise from the neighbourhood of the metal; this gas may be collected in a small inverted vessel filled with water, and will be found to burn with the characteristic flame of hydrogen. If a fragment of sodium be thrown on to the surface of hot water, it is at once surrounded by flame, just as the potassium was, but the flame in this case is yellow, instead of being violet-coloured.",
+      "zh": "匙（图 27）——金属周围便会立刻升起气泡；将这种气体收集在倒置的盛水小容器里，便会发现它燃烧时呈现出氢所特有的火焰。若将一小块钠投到热水表面，它也会像钾那样顿时被火焰包围，不过此时的火焰是黄色的，而非紫罗兰色。"
+    },
+    {
+      "id": "c07-p029",
+      "kind": "p",
+      "en": "Potassium and sodium are metals but little known outside the chemical laboratory. The decomposition of water may, 108",
+      "zh": "钾和钠这两种金属在化学实验室之外鲜为人知。不过，水的分解也可以〔108〕"
+    },
+    {
+      "id": "c07-p030",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "〔章〕"
+    },
+    {
+      "id": "c07-p031",
+      "kind": "p",
+      "en": "however, be effected by the aid of some of the common metals of every-day life. Iron, for instance, answers the purpose well enough provided the metal is assisted by heat to overcome the union of the constituents of water. Fig. 28 represents a common method of effecting the decomposition of water by means of iron. a is an iron tube, such as a gun-barrel, strongly heated in a furnace b; water is boiled in the vessel c, and its vapour conducted through the iron tube; in traversing the heated iron the",
+      "zh": "借助日常生活中某些常见的金属来完成。例如，铁就完全能胜任，只要有热量相助，使它能够克服水中各组分之间的结合力即可。图 28 展示了一种用铁分解水的常用方法。a 是一根铁管（例如枪管），在炉子 b 中强烈加热；水在容器 c 中煮沸，其水蒸气被导入铁管；在穿过这段灼热的铁时，"
+    },
+    {
+      "id": "c07-p032",
+      "kind": "caption",
+      "en": "Fig. 28. — Decomposition of water by means of heated iron.",
+      "zh": "图 28：用灼热的铁分解水。"
+    },
+    {
+      "id": "c07-p033",
+      "kind": "p",
+      "en": "steam is broken up, its oxygen combining with the iron to form an oxide, whilst its hydrogen is set free and may either be burnt directly, or collected in d. This experiment shows that steam, or water-gas, has the same chemical composition as liquid water. A gaseous compound of oxygen and hydrogen goes in at a, and free hydrogen comes out at d; the oxygen having been fixed by the iron which forms an oxide, not indeed the same as that which exists in iron-rust, but an oxide identical with that which forms the natural loadstone, whence it is called magnetic oxide of iron.",
+      "zh": "水蒸气便被分解：其中的氧与铁结合生成氧化物，氢则游离出来，既可以直接点燃，也可以收集在 d 中。这个实验表明，水蒸气（即气态水）与液态水具有相同的化学组成。氧和氢的气态化合物从 a 处进入，游离的氢从 d 处出来；氧被铁固定下来，形成一种氧化物——这种氧化物并非铁锈中的那一种，而是与构成天然磁石的氧化物完全相同，因此被称为磁性氧化铁。"
+    },
+    {
+      "id": "c07-p034",
+      "kind": "p",
+      "en": "In these experiments the hydrogen only has been set free;",
+      "zh": "在这些实验中，释放出来的只有氢；"
+    },
+    {
+      "id": "c07-p035",
+      "kind": "p",
+      "en": "VII.] COMPOSITION OF PURE WATER. 109 and, in order to complete the demonstration of the chemical decomposition of water, it is necessary to explain how the oxygen may be liberated. To obtain the oxygen in a free form, it is clearly necessary to present to the water some substance which has a strong attraction for hydrogen. Such a substance is found in the gaseous element known to chemists as chlorine. This body exists largely in common salt, and in the well known substances \"spirit of salt\" and \"chloride of lime.\" When set free it is an extremely poisonous gas, differing from all the gases to which we have hitherto referred, in that it possesses a very marked greenish-yellow colour, whence its name (χλωρός, chloros, green).",
+      "zh": "〔第七章 · 纯水的组成 · 109〕为了完整演示水的化学分解，我们还必须说明怎样才能将氧释放出来。要想获得游离态的氧，显然需要让一种对氢具有极强吸引力的物质与水接触。化学家称为“氯”的气态元素，正是这样一种物质。它大量存在于食盐以及众所周知的“盐精”（盐酸）和“氯化石灰”（漂白粉）之中。氯一旦游离出来，便是一种剧毒气体；与前文提及的所有气体不同，它呈现非常显眼的黄绿色，其名称正由此而来（源自希腊语 χλωρός，chloros，意为“绿色”）。"
+    },
+    {
+      "id": "c07-p036",
+      "kind": "p",
+      "en": "One of the most characteristic properties of chlorine is its powerful attraction for hydrogen. Mix the two gases together, and they combine with explosive violence, if exposed to sunshine; and, even in diffused daylight, they slowly and quietly unite. This attraction for hydrogen stands us in good stead when we wish to get oxygen from water. A mixture of chlorine and steam is passed through a strongly-heated tube, and the chlorine eagerly seizes on the hydrogen to form a compound known as hydrochloric acid gas, while the oxygen is set free. A similar action is indeed constantly being effected, in a less striking manner, in many of the industrial arts. Chlorine is largely used as a bleaching agent, but, in a dry state, it is powerless to bleach; it is only when it is associated with moisture that it becomes active. When moist, however, it slowly decomposes the water, combining with its hydrogen and disengaging its oxygen; and it is this oxygen, at the moment of its liberation, which is the really active agent in bleaching.",
+      "zh": "氯最显著的特性之一，便是它对氢有着极强的吸引力。把这两种气体混在一起，只要暴露在阳光下，它们就会伴随剧烈爆炸而化合；即便在漫射的日光下，它们也会缓慢而安静地结合起来。当我们想从水中提取氧时，对氢的这种吸引力便派上了大用场。让氯气和水蒸气的混合物通过一根烧得灼热的管子，氯就会急切地夺取氢，形成一种称为氯化氢气体的化合物，而氧则被释放出来。事实上，不少工业工艺中也在不断发生类似的作用，只是不那么引人注目罢了。氯被广泛用作漂白剂，但在干燥状态下，它毫无漂白能力；唯有与水分结合时，它才会变得活跃起来。一旦受潮，氯便会缓慢地分解水，与其中的氢结合并释放出氧；而真正起漂白作用的，正是这股在释放瞬间游离出来的氧。"
+    },
+    {
+      "id": "c07-p037",
+      "kind": "p",
+      "en": "The proof of the composition of water, derived from the 110 PHYSIOGRAPHY. [CHAP.",
+      "zh": "通过〔110 · 自然地理学 · 章〕"
+    },
+    {
+      "id": "c07-p038",
+      "kind": "p",
+      "en": "action of chemical agencies, on one or other of its components, is now complete. On the one hand, it has been seen that certain metals remove the oxygen and set free the hydrogen; on the other hand, chlorine removes the hydrogen and sets free the oxygen. Had these experiments been conducted with great care, the balance being used at each step, it would have been possible to determine the precise proportions in which oxygen and hydrogen exist in water. In fact, the experiment with iron furnished the French chemist, Lavoisier, with the means of proving the composition of water analytically for the first time. Suppose a given weight of water in the form of steam be passed through the hot-iron tube, and that the oxide of iron which is produced be weighed to ascertain how much oxygen has been obtained; it is thus easy to tell how much oxygen exists in a given weight of water, and the rest will of course be hydrogen. In this way it has been found that 100 parts by weight of water contain 88.89 of oxygen and 11.11 of hydrogen; in other words 8/9 by weight of water consists of oxygen, and 1/9 of hydrogen, so that every 9 pounds of water contain 8 pounds of oxygen and 1 of hydrogen. This, therefore, is the composition of water by weight, and it agrees perfectly with what was deduced from our first electrical experiment with reference to the composition of water by volume. It was then found, in dealing with bulks, that twice as much hydrogen as oxygen was obtained from water. Now oxygen is sixteen times heavier than hydrogen, taking bulk for bulk; if therefore we obtained from a given quantity of water a volume of oxygen that weighed 16 grains, then we should find an equal volume of hydrogen weighed 1 grain; but, as a matter of fact, we obtained in our experiment twice the bulk of hydrogen, so that this quantity, instead of weighing 1 grain, must",
+      "zh": "化学手段作用于水中任一组分来证明水的组成，这一论证至此已告完备。一方面，我们已经看到某些金属能夺去氧而释放出氢；另一方面，氯能夺去氢而释放出氧。若进行这些实验时格外严谨，每一步都用天平称量，我们原本就能测定氧和氢在水中所占的精确比例。事实上，铁管实验确实为法国化学家拉瓦锡提供了首次通过分析法证明水的组成的手段。假设将一定重量的水蒸气通入灼热的铁管，然后称量所生成的氧化铁，以确定从中获得了多少氧；这样便很容易算出一定重量的水中含有多少氧，余下的部分自然就是氢。用这种方法，人们测得按重量计，100 份水中含有 88.89 份氧和 11.11 份氢；换句话说，水的重量有 8/9 是氧，1/9 是氢，因此每 9 磅水中就含有 8 磅氧和 1 磅氢。这就是水的重量组成，它与我们在第一个电解实验中推论出的水的体积组成完全吻合。当时我们从体积入手，发现从水中得到的氢的体积是氧的两倍。而按同等体积比较，氧比氢重 16 倍；因此，倘若我们从一定量的水中得到了重 16 格令的一份氧，那么同等体积的氢便重 1 格令；然而事实上，我们在实验中得到的氢是氧体积的两倍，所以这些氢的重量并非 1 格令，而必定——"
+    },
+    {
+      "id": "c07-p039",
+      "kind": "p",
+      "en": "VII.] COMPOSITION OF PURE WATER. 111 weigh 2 grains. The proportion by weight is therefore 16 grains of oxygen to 2 of hydrogen; or 8 to 1, as was expressed above. Chemists are thus led to the conclusion that water consists of a combination of hydrogen and oxygen in the definite proportions of 2 volumes of hydrogen to 1 volume of oxygen, or of 2 parts by weight of hydrogen to 16 parts by weight of oxygen.",
+      "zh": "〔第七章 · 纯水的组成 · 111〕是 2 格令。因此，两者的重量比为 16 格令氧对 2 格令氢，即前文所说的 8 比 1。化学家由此得出结论：水是由氢和氧按固定比例化合而成的，按体积计为 2 体积氢比 1 体积氧，按重量计为 2 份氢比 16 份氧。"
+    },
+    {
+      "id": "c07-p040",
+      "kind": "p",
+      "en": "When a compound is resolved into its components the process is called analysis.¹ All the processes hitherto described have been analytical processes, but to complete the discussion of the subject it is necessary to show how the composition of water may be demonstrated by synthesis,² that is to say, by putting the constituents together and building up the compound. The discovery of the composition of water was indeed made originally by synthetical, and not by analytical, processes.",
+      "zh": "将一种化合物分解为其组成成分的过程，称为“分析”（analysis）。¹ 迄今所述的所有过程都属于分析法；然而，为了全面论述这一课题，我们还必须说明怎样通过“合成”（synthesis）²——也就是将各组分合在一起、构建出化合物——来证明水的组成。事实上，水的组成最初正是通过合成法，而非分析法发现的。"
+    },
+    {
+      "id": "c07-p041",
+      "kind": "p",
+      "en": "Let pure hydrogen be perfectly dried, and then burnt: hold over the jet of burning gas a cold dry glass jar, Fig. 29, and the surface becomes rapidly bedewed, the moisture condensing in drops which trickle down the side, and may be collected. These drops are nothing but pure water, which has been produced by the union of the burning hydrogen with the oxygen of the surrounding air. Most of our ordinary combustibles — such as coal, wood, oil, wax, tallow, and gas — are rich in hydrogen, and they consequently produce water during their combustion. Hold a cold bright mirror near to a flame, and the moisture is instantly condensed upon its surface.",
+      "zh": "将纯净的氢彻底干燥后点燃，在燃烧的气流上方罩上一只干冷的玻璃罐（图 29），罐壁表面很快就会蒙上一层水雾，水汽凝结成水珠，顺着罐壁淌下，可以收集起来。这些水珠不是别的，正是纯水，由燃烧的氢与周围空气中的氧化合而成。我们日常生活中大多数可燃物——如煤、木材、油、蜡、兽脂和煤气——都富含氢，因此它们在燃烧时都会生成水。只要把一面光洁冰冷的镜子凑近火焰，镜面上立刻就会凝结出一层水雾。"
+    },
+    {
+      "id": "c07-p042",
+      "kind": "p",
+      "en": "Instead of the hydrogen being burnt in air, and thus caused to combine with atmospheric oxygen, let the hydrogen be mixed with pure oxygen in the proper proportions",
+      "zh": "我们不必让氢在空气中燃烧、与大气中的氧结合，而可以将其与纯氧按恰当比例混合，"
+    },
+    {
+      "id": "c07-p043",
+      "kind": "p",
+      "en": "¹ Analysis, from ἀνά, ana, again; λύσις, lusis, a separation. ² Synthesis, from σύν, sun, together; θέσις, thesis, putting.",
+      "zh": "¹ Analysis（分析），源自 ἀνά（ana，意为“再次”）和 λύσις（lusis，意为“分离”）。² Synthesis（合成），源自 σύν（sun，意为“一起”）和 θέσις（thesis，意为“放置”）。"
+    },
+    {
+      "id": "c07-p044",
+      "kind": "p",
+      "en": "112 PHYSIOGRAPHY. [CHAP.",
+      "zh": "〔112 · 自然地理学 · 章〕"
+    },
+    {
+      "id": "c07-p045",
+      "kind": "p",
+      "en": "to form water. Such a mixture of gases may remain for any length of time, without combination being effected; they will form merely an intimate mechanical mixture of the gases, but no water will be produced as long as there is no chemical union. The moment, however, that a flame is applied to the gases, a violent explosion occurs; chemical combination is immediately brought about, the gases cease to exist as oxygen and hydrogen, contraction ensues, and water is produced. If the temperature were maintained sufficiently high, this water would retain the condition of steam, and it",
+      "zh": "以生成水。这样的混合气体无论放置多久，都不会化合；它们只是充分混匀的机械混合物，只要没有发生化学结合，就不会生成水。然而，一旦将火焰凑近这些气体，便会发生剧烈爆炸：化合瞬间完成，两种气体不再以氧和氢的形式存在，体积随之收缩，水也就生成了。倘若温度维持得足够高，生成的水就会保持水蒸气的状态，而且它——"
+    },
+    {
+      "id": "c07-p046",
+      "kind": "caption",
+      "en": "Fig. 29. — Formation of water by combustion of dry hydrogen.",
+      "zh": "图 29：干燥氢气燃烧生成水。"
+    }
+  ],
+  "notes": [
+    {
+      "note": "赫胥黎此处用 water-gas 泛指气态水（水蒸气），与现代化工中由炽热碳与水蒸气反应制得的“水煤气”（主要含一氧化碳与氢气）不同，阅读时须加区分。",
+      "term": "气态水（water-gas）"
+    },
+    {
+      "note": "现代视角：赫胥黎沿用了 19 世纪以“分解水放出氧”解释潮湿氯气漂白的说法。现代化学表明，常温下氯气与水发生可逆反应（Cl₂ + H₂O ⇌ HCl + HClO），真正起强氧化漂白作用的主要是次氯酸（HClO）；而在灼热管中，氯气与水蒸气确可发生置换反应生成氯化氢和氧气。",
+      "term": "氯的漂白作用"
+    },
+    {
+      "note": "正文沿用英制重量单位：1 常衡磅（lb）≈ 0.454 千克；1 格令（gr）≈ 0.0648 克（1 磅 = 7000 格令）。",
+      "term": "磅（pound）与格令（grain）"
+    }
+  ],
+  "audit_summary": "已完成第 07 章分块 c07_chunk02（c07-p022 至 c07-p046，共 25 段）的终审精修。核查要点：1. 经逐段比对，所有 25 段英文原文均无 OCR 乱码，希腊语词源（χλωρός、ἀνά、λύσις、σύν、θέσις）、图号（图 27–29）、装置标号（a–d）、页码及比例数值（88.89%、11.11%、8/9、1/9、16∶2、8∶1 等）全部精准无误；2. 统一将化学语境下的 attraction 译为“吸引力”，避免同段混用“亲和力/吸引力”；3. 修正跨页长句 c07-p037–p038 的主语错位（原初稿将 is now complete 误挂到“影响”而非“证明”上）；4. 润色多处翻译腔与用词（如将“动用天平”改为“用天平称量”、将“重达 2 格令”改为“是 2 格令”、将单数气体误作“它们”改为“它”、将“冰冷明亮的镜子”“湿润的水雾”等改为更符合学术科普语体的表达，并理顺跨图注断点衔接）；5. 全文符合《统一术语与地名表》（Physiography 译为“自然地理学”），无字面换行符，并补充 3 条高价值译注（英制单位换算、water-gas 词义辨析及氯气漂白作用的现代视角简注）。"
+}

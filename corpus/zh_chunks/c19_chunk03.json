@@ -1,0 +1,191 @@
+{
+  "chunk_id": "c19_chunk03",
+  "chapter_number": 19,
+  "en_title": "The Figure of the Earth — Construction of Maps",
+  "zh_title": "地球的形状与地图绘制",
+  "paragraphs": [
+    {
+      "id": "c19-p061",
+      "kind": "p",
+      "en": "The distance from the equator to the north pole is one-fourth of the earth's circumference, and therefore the latitude of the pole is said to be 90°, or one-fourth of 360° measured from the equator northwards. In like manner, the south pole is in 90° south latitude. London is described as being in \"51° 30' N. lat.\";¹ a description which tells us at once that London is situated in the northern hemisphere, at a distance of 51½°, or about 3,560 statute miles from the equator. The latitude of so large a place as London will of course vary in different parts: the middle of London Bridge is in 51° 30' 24\" N. lat.",
+      "zh": "从赤道到北极的距离是地球周长的四分之一，因此北极的纬度定为 90°，即从赤道向北量起的 360° 的四分之一。同理，南极位于南纬 90°。人们常说伦敦位于“北纬 51°30′”（51°30′N）¹；这一表述立刻告诉我们，伦敦地处北半球，距赤道 51½°，约合 3,560 法定英里（约 5,730 公里）。像伦敦这样范围广阔的城市，各处的纬度自然不尽相同：伦敦桥中点位于北纬 51°30′24″。"
+    },
+    {
+      "id": "c19-p062",
+      "kind": "p",
+      "en": "Latitude alone could never fix the position of a place. Any number of places, for example, might be situated, like London, on the circle which runs round the northern hemisphere at 51½° from the equator. Two sets of standard lines are therefore needed, just as two lines were required in Fig. 103. Geographers have consequently been led to draw a number of imaginary circles round the globe, all running through the north and south poles, as in Fig. 105. These are called lines of longitude, and they differ in several respects, beside that of direction, from lines of latitude. All lines of longitude form circles which have the earth's centre as their centre; in other words, they are all great circles. But all the lines of latitude, except the equator, are small circles. Again, the lines of latitude form equidistant circles, and are hence commonly called parallels of latitude. But no one can speak of \"parallels of longitude,\" because these",
+      "zh": "仅靠纬度，始终无法确定一个地点的位置。比方说，像伦敦那样位于北半球距赤道 51½° 纬圈上的地点，可以有无数个。因此，正如在图 103 中需要两条线一样，确定地理位置也需要两组基准线。于是，地理学家便在地球上绘出了一系列假想的圆圈，它们全都穿过南北两极，如图 105 所示。这些线叫作经线；除方向之外，它们还在好几个方面与纬线不同。所有经线都构成以地心为圆心的圆；换言之，它们全都是大圆。而纬线之中，除赤道以外，其余全都是小圆。再者，纬线构成彼此等距的圆圈，因此通称为“平行纬线”。可是谁也不能说“平行经线”，因为这些"
+    },
+    {
+      "id": "c19-p063",
+      "kind": "p",
+      "en": "¹ Each degree of latitude is divided into 60 equal parts called minutes, and each minute into 60 equal parts called seconds. Degrees are represented by the symbol °, minutes by ', and seconds by \". Minutes and seconds of time are distinguished by the initials m and s respectively. A minute of latitude is a geographical mile, called by nautical men a knot. The geographical mile contains 2028 yards, while our statute mile contains only 1760 yards.",
+      "zh": "¹ 纬度的每一度分为 60 等份，称为“分”，每一分再分为 60 等份，称为“秒”。度用符号 ° 表示，分用 ′ 表示，秒用 ″ 表示。时间的分和秒则分别用首字母 m 和 s 加以区分。纬度的一分即为一地理英里，航海人员称之为一“节”。地理英里长 2,028 码（约 1,854 米），而英国法定英里仅为 1,760 码（约 1,609 米）。"
+    },
+    {
+      "id": "c19-p064",
+      "kind": "p",
+      "en": "330 PHYSIOGRAPHY. [CHAP.",
+      "zh": "330 自然地理学 [第"
+    },
+    {
+      "id": "c19-p065",
+      "kind": "p",
+      "en": "lines are not parallel, inasmuch as they all meet together and cross at each of the poles. It is common, however, to refer to these imaginary north-and-south circles as meridians, for the reason pointed out on p. 7.",
+      "zh": "线并不平行——它们全都汇合于两极，并在北极与南极分别相交。不过，出于第 7 页所指出的原因，人们通常把这些假想的南北向圆圈称为“子午线”。"
+    },
+    {
+      "id": "c19-p066",
+      "kind": "p",
+      "en": "While latitude is always measured from the equator, longitude has no natural starting-line. The reckoning may begin indeed from any meridian, and different countries actually use different lines for this purpose. The meridian from which the reckoning begins is called the first, or prime, meridian; and, in this country, it is the meridian which passes through the observatory at Greenwich. Greenwich, therefore, has no longitude; and, in like manner, all places due north and south of Greenwich have no longitude, since they are on the same meridian. But all places to the east, or to the west, of this first meridian have their longitude, which is expressed in so many degrees or minutes or seconds, and is designated as east or as west, according to its position with reference to Greenwich. Thus London Bridge has a longitude of 5' 10\" W. As the equator is divided into 360 degrees, it may be supposed that a meridian passes through each of the 360 divisions. Hence a degree of longitude measured at the equator, is the 1/360th part of the circumference of the earth. But in going to the north, or to the south, of the equator, the meridians draw closer and closer together until they meet at the poles, as shown in Fig. 105. Each parallel of latitude, whether large or small, is divided, like the equator, into 360°; and, therefore, the length of a degree of longitude gets less and less in passing from the equator, where it measures 60 geographical miles, to either of the poles, where it vanishes altogether. The reckoning of longitude proceeds from the first meridian to the east and to the west, until the figures reach 180°; the reckoning of latitude proceeds from the equator to the north and to the",
+      "zh": "纬度总是从赤道算起，而经度却没有天然的起始线。诚然，经度可以从任意一条子午线算起，各国实际上也确实各自采用了不同的起始线。作为计算起点的子午线称为“第一子午线”或“本初子午线”；在英国，它就是穿过格林尼治天文台的那条子午线。因此，格林尼治本身没有经度；同理，所有位于格林尼治正北或正南的地点也都没有经度，因为它们处于同一条子午线上。至于这条本初子午线以东或以西的所有地点，则各有其经度，用若干度、分、秒来表示，并依其位于格林尼治之东或之西，标明为东经或西经。例如，伦敦桥的经度为西经 5′10″（5′10″W）。由于赤道被分为 360 度，我们可以设想这 360 个等分点上各有一条子午线穿过。因此，在赤道上量得的一度经度，便是地球周长的 1/360。可是，由赤道向北或向南延伸，各条子午线便靠得越来越近，直至在两极交会，如图 105 所示。每一条纬线，无论大小，都像赤道一样被分为 360°；因此，从赤道走向任一极点，一度经度的长度都会不断缩短：在赤道处长 60 地理英里（约 111 公里），到了两极便完全归零。经度自本初子午线起分别向东、向西推算，直至数值达到 180°；纬度则自赤道起向北和向"
+    },
+    {
+      "id": "c19-p067",
+      "kind": "p",
+      "en": "XIX.] THE FIGURE OF THE EARTH. 331 south, until the figures reach 90°. Hence no place can have a greater latitude than 90°, or a greater longitude than 180°.",
+      "zh": "19 章] 地球的形状 331 南推算，直至数值达到 90°。因此，任何地点的纬度都不可能超过 90°，经度也不可能超过 180°。"
+    },
+    {
+      "id": "c19-p068",
+      "kind": "p",
+      "en": "It would be too long a story to explain how latitude and longitude are practically determined. Unless people happen to be mariners, or surveyors, or travellers, they never have occasion to fix their position by these means. But, still, every one is concerned more or less with latitude and longitude, for it is by means of these co-ordinates that we can find out any given place upon a map or a globe. The cross-lines of latitude and longitude form, indeed, a framework on which the geographer traces the outlines, which show the distribution of land and water upon the surface of the earth.",
+      "zh": "要说明经纬度在实际中如何测定，说起来就话长了。除非是航海家、测量员或旅行家，一般人平日里从来用不着借此测定自己的位置。不过，每个人依然或多或少都要同经纬度打交道，因为正是借助这两组坐标，我们才能在地图或地球仪上找出任何一处指定的地点。的确，纵横交错的经纬线构成了一副框架，地理学家正是凭着这副框架勾勒轮廓，展现出地球表面的海陆分布。"
+    },
+    {
+      "id": "c19-p069",
+      "kind": "p",
+      "en": "On a terrestrial globe, it is easy enough to lay down the lines of latitude and longitude, and then to draw the outline of any country. But when a map, instead of a globe, is to be made, it is not so easy to see how these lines should be drawn. If the peel were taken off half an orange, it would be found impossible to spread this rounded peel upon a flat table, without the skin giving way at certain points. A map of the world, for this reason, can never give a true representation of the surface of the earth.",
+      "zh": "在地球仪上，画出经纬线再描出任一国家的轮廓，那是再容易不过的事。但如果要绘制平面地图而非地球仪，就不容易弄清这些线究竟该怎么画了。倘若剥下半个橙子的皮，便会发现，不让果皮在某些地方裂开，就根本无法把这片弧形果皮平铺在桌面上。正因如此，世界地图永远无法如实呈现地球表面。"
+    },
+    {
+      "id": "c19-p070",
+      "kind": "p",
+      "en": "It was said in the first chapter (p. 5) that a map of the Thames is an outline-sketch of the river, as it might be drawn by a person in a balloon, at a great height, immediately above the place which is mapped. This statement is perfectly true as far as it goes. As long as the man in the balloon looks at the country directly beneath him, he sees it in its true aspect; but, if he looks a long way off, the curvature of the earth produces distortion in the distant outlines. In one kind of map, however, the person who makes it is supposed to be standing at an immeasurable",
+      "zh": "第一章（第 5 页）曾提到，泰晤士河地图就好比有人乘气球高悬在所绘地区正上方，俯瞰着画出来的河流轮廓草图。就其适用范围而言，这一说法完全正确。只要气球上的人注视着正下方的地面，他看到的就是其真实模样；但若他放眼远眺，地球的曲率就会使远处的轮廓发生畸变。不过，在某一类地图中，假定绘图者站在无法丈量的"
+    },
+    {
+      "id": "c19-p071",
+      "kind": "p",
+      "en": "332",
+      "zh": "332"
+    },
+    {
+      "id": "c19-p072",
+      "kind": "p",
+      "en": "[CHAP. distance, and to depict what he sees upon a flat plane which is placed between his eye and the earth¹ (Fig. 106). But his representation will be distorted much in the same way as the shadows of objects are distorted when the light does not fall square upon their surfaces. Hold a plate in the sunshine, in front of a flat surface, and, when the light comes down perpendicularly upon it, the shadow is a true circle; but, incline the plate, and the circle passes into an ellipse; and, as the plate is inclined more and more, so the ellipse gets narrower and narrower, until at last, when",
+      "zh": "[第 距离之外，把所见景象绘在眼睛与地球之间的一个平面上¹（图 106）。不过，他绘出的图像会出现畸变，道理正如同光线未能垂直照在物体表面时，影子也会发生畸变一样。拿一只盘子迎着阳光举在一块平整的表面前：光线垂直照射盘面时，影子是一个正圆；将盘子倾斜，圆便变成椭圆；盘子越斜，椭圆也就越窄，直至最后，当"
+    },
+    {
+      "id": "c19-p073",
+      "kind": "p",
+      "en": "Fig. 106. — Orthographic projection.",
+      "zh": "图 106：正射投影。"
+    },
+    {
+      "id": "c19-p074",
+      "kind": "caption",
+      "en": "Fig. 107. — Globular projection.",
+      "zh": "图 107：球状投影。"
+    },
+    {
+      "id": "c19-p075",
+      "kind": "p",
+      "en": "the sunlight is passing along the edge of the plate, the shadow is reduced to a straight line. The shadow is said to be projected on to the flat surface; and the method of throwing a representation of the rounded surface of the earth on to a flat sheet of paper is also called projection.",
+      "zh": "阳光沿着盘子边缘掠过时，影子便缩成了一条直线。这时便说影子被“投影”到了平面上；同样，将地球曲面的图像投射到一张平纸上的方法，也叫作“投影”。"
+    },
+    {
+      "id": "c19-p076",
+      "kind": "p",
+      "en": "In the method of projection which has been just explained—that in which the eye of the map-maker is supposed to be infinitely distant—the central parts of the hemisphere",
+      "zh": "在刚才解释的这种投影法中——即假定绘图者的眼睛位于无穷远处——半球的中央部分"
+    },
+    {
+      "id": "c19-p077",
+      "kind": "p",
+      "en": "¹ This is the method of orthographic projection.",
+      "zh": "¹ 这就是正射投影法。"
+    },
+    {
+      "id": "c19-p078",
+      "kind": "p",
+      "en": "The parallels of latitude become straight lines, as seen in the figure.",
+      "zh": "如图所示，各条平行纬线都变成了直线。"
+    },
+    {
+      "id": "c19-p079",
+      "kind": "p",
+      "en": "XIX.] THE FIGURE OF THE EARTH. 333",
+      "zh": "19 章] 地球的形状 333"
+    },
+    {
+      "id": "c19-p080",
+      "kind": "p",
+      "en": "are accurately represented, but the countries towards the circumference are crowded together and diminished in size. This defect has led to another method of projection, in which the map-maker is supposed to have his eye on the very surface of the globe, and to look through the solid sphere as though it were a globe of glass, so as to see the countries which are on the opposite side; the outlines are then drawn as they would be projected on a transparent screen stretched across the middle of the sphere, and in front of the observer's eye.¹",
+      "zh": "能得到准确呈现，但靠近圆周边缘的地区却拥挤在一起，面积也随之缩小。这一缺陷催生了另一种投影法：假定绘图者的眼睛就贴在地球表面上，透过这个实心球体——仿佛它是一颗玻璃球——望向对面的各地区；然后，在观察者眼前张开一道横贯球体中央的透明屏幕，把这些轮廓按其投射在屏幕上的模样描绘下来。¹"
+    },
+    {
+      "id": "c19-p081",
+      "kind": "p",
+      "en": "In this method, it is found that the countries towards the centre are contracted, while those near the circumference are enlarged. The map is therefore distorted in exactly the opposite direction to that of the previous projection. Hence it seems natural that if the map-maker took up his position at some intermediate point, having his eye neither on the surface of the sphere, nor at an unlimited distance from it, an accurate representation might be obtained. The most favourable point of sight has been calculated, and although the view obtained in this way is still distorted, the distortion is less than in the other projections. This method is consequently the usual way in which the pair of hemispheres are drawn (Fig. 107).",
+      "zh": "人们发现，采用这种方法时，靠近中央的地区会收缩，而靠近圆周边缘的地区则会放大。因此，地图的畸变方向恰与前一种投影相反。由此看来，绘图者若选在某个中间位置——既不把眼睛贴在球面上，也不退到无穷远处——似乎理应能得到一幅准确的图像。人们已经算出了最佳视点位置；尽管这样得到的视图仍存在畸变，但畸变程度要比其他投影法小得多。因此，成对的半球图通常就采用这种方法绘制（图 107）。"
+    },
+    {
+      "id": "c19-p082",
+      "kind": "p",
+      "en": "If instead of attempting to represent half the world at once, the map-maker is required to represent only one country — say Europe — he usually resorts to a different device. Imagine a roll of paper screwed up like a sugarbag, and then placed over a model of the globe, like a paper extinguisher: this cap will not fit the globe completely, but can be made to touch the central parallel of latitude of the country which is to be mapped. Let the",
+      "zh": "如果绘图者不是想一次描绘半个世界，而只是要绘制某一个地区——比如欧洲——他通常会另辟蹊径。不妨想象将一张纸卷成圆锥形糖袋，像纸制熄烛罩一样扣在地球仪模型上：这顶纸帽无法完全贴合球面，但可以让它恰好与待绘地区中央的那条纬线相切。将该"
+    },
+    {
+      "id": "c19-p083",
+      "kind": "p",
+      "en": "¹ This is the method of stereographic projection: the lines of latitude are represented as arcs of circles. Fig. 107 may be taken to represent this projection, as it does not differ much from the globular projection.",
+      "zh": "¹ 这就是立体投影（又称球面投影）法：纬线在图上呈圆弧状。图 107 也可用来示意这种投影，因为它与球状投影相差不大。"
+    },
+    {
+      "id": "c19-p084",
+      "kind": "p",
+      "en": "[CHAP.",
+      "zh": "[第"
+    },
+    {
+      "id": "c19-p085",
+      "kind": "p",
+      "en": "outline of the country be projected on this cone; then, on unfolding the paper, it may be spread out on a flat surface: hence this method is known as that of conical development (Fig. 108). Most maps of Europe furnish examples of this construction.",
+      "zh": "地区的轮廓投影到这个圆锥面上；随后把纸展开，便可铺在平面上：因此，这种方法称为“圆锥展开法”（图 108）。大多数欧洲地图便是这种绘法的实例。"
+    },
+    {
+      "id": "c19-p086",
+      "kind": "p",
+      "en": "Any of these maps will serve tolerably well for the use of landsmen, but they are not what the mariner wants. He requires a chart which will give him the true bearing of places, so that he may steer direct from one point to another, and this he gets by the use of Mercator's projection.",
+      "zh": "上述任何一种地图，对陆上居民来说都还算够用，却不是航海家所需要的。他需要的是能标明各地真实方位的海图，以便从一点直接驶向另一点；这便要借助“墨卡托投影”。"
+    },
+    {
+      "id": "c19-p087",
+      "kind": "p",
+      "en": "Fig. 108. — Conical development.",
+      "zh": "图 108：圆锥展开法。"
+    },
+    {
+      "id": "c19-p088",
+      "kind": "p",
+      "en": "Suppose the outlines of the various countries of the world, and the system of lines of latitude and longitude, were depicted on a globular bladder placed inside a glass cylinder;",
+      "zh": "试想把世界各国的轮廓及整套经纬线系统都绘在一只置于玻璃圆筒内的球形气囊上；"
+    }
+  ],
+  "notes": [
+    {
+      "note": "1 码 = 0.9144 米，故文中 2,028 码约合 1,854 米，1,760 码约合 1,609 米。现代视角：国际标准海里（nautical mile）已定为精确的 1,852 米（约合地球平均子午线 1′ 弧长；因地球呈扁球体，1′ 纬度实际由赤道约 1,843 米增至两极约 1,862 米）。此外，现代航海严格区分距离单位“海里”与速度单位“节”（1 节 = 1 海里/小时），不再像 19 世纪那样混称。",
+      "term": "地理英里与节（c19-p063）"
+    },
+    {
+      "note": "现代视角：赫胥黎写作本书初版（1877 年）时，各国确实各自选用本国天文台作为经度起点；至 1884 年国际子午线会议，方才公议以穿过英国格林尼治天文台的经线作为全球统一本初子午线（0° 经线，法国等国稍后才陆续采用）。现今国际标准经度系基于地球质心与国际地球参考框架确定，现代本初子午线位于原格林尼治艾里中星仪以东约 102 米处。",
+      "term": "本初子午线（c19-p066）"
+    },
+    {
+      "note": "现代视角：墨卡托投影属于等角圆柱投影，其优势在于图上任意直线的方位角恒定，即“恒向线”（等角航线），便于航海者按固定罗盘航向行驶；但恒向线并非球面两点间的最短路径（最短路径为“大圆航线”），且该投影会显著夸大高纬度地区的面积（如格陵兰岛在图上看似接近非洲，实际面积仅约为非洲的十四分之一）。",
+      "term": "墨卡托投影与恒向线（c19-p086）"
+    }
+  ],
+  "audit_summary": "已完成第 19 章分块 c19_chunk03（c19-p061 至 c19-p088，共 28 段）终审精修，核对全部段落 ID 顺序无误、无字面 \\n，并与《统一术语与地名表》保持 100% 一致（如伦敦桥、自然地理学、格林尼治等）。主要修订如下：1）科学表达与量词勘误：修正 c19-p080 误用量词“这座实心球体”为“这个实心球体”，修正 c19-p065 “各自在极点相交”的语义偏差为“全都汇合于两极，并在北极与南极分别相交”，修正 c19-p061 “幅员辽阔的城市”为“范围广阔的城市”，修正 c19-p062 “地球仪上”误译（该处泛指地球球体本身），并将 c19-p066 “走去”等生硬措辞优化为“延伸”“推算”等精准书面语；2）消除翻译腔与长句拆分：精修 c19-p068、c19-p069、c19-p070、c19-p072、c19-p075、c19-p080、c19-p082、c19-p085、c19-p086 等段落，理顺盘影投影类比、立体投影与圆锥展开法的行文节奏，确保跨页断句衔接自然；3）版式与 OCR 洁净：去除 c19-p072 译文页眉残片中多余的闭括号（[第] → [第），并清除 c19-p079 英文页码后的 OCR 残点（333. → 333），其余英文段落经逐段复查无乱码；4）数值与译注核验：复核 3,560 法定英里 ≈ 5,730 公里、2,028 码 ≈ 1,854 米、1,760 码 ≈ 1,609 米、60 地理英里 ≈ 111 公里全部准确，并补充 3 条涵盖单位标准演进、1884 年国际子午线确立及墨卡托恒向线/面积畸变的“现代视角”译注。"
+}
