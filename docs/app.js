@@ -186,7 +186,8 @@ async function loadChapter(num) {
   const fnList = data.footnotes || [];
   const modernList = data.notes || [];
   const totalNotes = fnList.length + modernList.length;
-  $("#notes-toggle").textContent = totalNotes ? `注释 (${totalNotes})` : "注释";
+  const notesToggleBtn = $("#notes-toggle");
+  if (notesToggleBtn) notesToggleBtn.textContent = totalNotes ? `注释 (${totalNotes})` : "注释";
 
   const railParts = [];
   if (fnList.length) {
@@ -210,10 +211,13 @@ async function loadChapter(num) {
         .join("")}
     </div>`);
   }
-  $("#notes-rail-body").innerHTML = railParts.length
-    ? railParts.join("")
-    : `<div class="rail-empty">本章暂无原注与译注。</div>`;
-  $("#notes-rail-body").scrollTop = 0;
+  const railBody = $("#notes-rail-body");
+  if (railBody) {
+    railBody.innerHTML = railParts.length
+      ? railParts.join("")
+      : `<div class="rail-empty">本章暂无原注与译注。</div>`;
+    railBody.scrollTop = 0;
+  }
 
   const prevDisabled = num <= 0 ? "disabled" : "";
   const nextDisabled = num >= manifest.chapters.length - 1 ? "disabled" : "";
@@ -310,11 +314,15 @@ async function boot() {
     const isOverlay = window.innerWidth <= 1180 || document.documentElement.getAttribute("data-mode") === "bilingual";
     if (isOverlay) setNotes("closed", false);
   });
-  $("#notes-toggle").addEventListener("click", () => {
-    const cur = document.documentElement.getAttribute("data-notes");
-    setNotes(cur === "open" ? "closed" : "open", true);
-  });
-  $("#notes-close").addEventListener("click", () => setNotes("closed", true));
+  const notesToggleEl = $("#notes-toggle");
+  if (notesToggleEl) {
+    notesToggleEl.addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-notes");
+      setNotes(cur === "open" ? "closed" : "open", true);
+    });
+  }
+  const notesCloseEl = $("#notes-close");
+  if (notesCloseEl) notesCloseEl.addEventListener("click", () => setNotes("closed", true));
   $("#theme-toggle").addEventListener("click", () => {
     const cur = document.documentElement.getAttribute("data-theme");
     setTheme(cur === "night" ? "atlas" : "night");
