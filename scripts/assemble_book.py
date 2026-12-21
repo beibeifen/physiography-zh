@@ -46,7 +46,9 @@ INLINE_EN_HEADER_RE = re.compile(
 
 def clean_inline_headers(p: dict) -> dict:
     p = dict(p)
-    p["zh"] = INLINE_ZH_HEADER_RE.sub("", p["zh"]).strip()
+    zh = INLINE_ZH_HEADER_RE.sub("", p["zh"]).strip()
+    zh = re.sub(r"[〔［\[（\(][^〕］\]）\)]{0,40}原书页眉[^〕］\]）\)]{0,40}[〕］\]）\)]", "", zh)
+    p["zh"] = zh.strip()
     p["en"] = INLINE_EN_HEADER_RE.sub("", p["en"]).strip()
     return p
 
