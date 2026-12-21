@@ -373,11 +373,12 @@ html[data-notes="closed"] .notes-rail {
 .fn-ref {
   display: inline-block;
   text-indent: 0;
-  margin-left: 2px;
+  margin: 0 2px;
   padding: 0 4px;
-  font-family: var(--font-mono);
-  font-size: 0.68em;
-  line-height: 1.35;
+  font-family: var(--font-serif-zh);
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1.3;
   vertical-align: super;
   cursor: pointer;
   text-decoration: none;
