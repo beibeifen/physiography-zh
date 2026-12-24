@@ -8,7 +8,7 @@ import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(r"e:\Projects\github_star\physiography-zh")
+ROOT = Path(__file__).resolve().parent.parent
 DOCS_DATA = ROOT / "docs" / "data"
 PLATES_DIR = ROOT / "docs" / "images" / "plates"
 FIGS_DIR = ROOT / "docs" / "images" / "figures"

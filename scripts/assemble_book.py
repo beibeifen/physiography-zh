@@ -15,7 +15,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(r"e:\Projects\github_star\physiography-zh")
+ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_SRC = ROOT / "corpus" / "manifest.json"
 ZH_CHUNKS_DIR = ROOT / "corpus" / "zh_chunks"
 FIG_DIR = ROOT / "docs" / "images" / "figures"

@@ -3,8 +3,8 @@
 import json
 from pathlib import Path
 
-EN_DIR = Path(r"e:\Projects\github_star\physiography-zh\corpus\en")
-CHUNK_DIR = Path(r"e:\Projects\github_star\physiography-zh\corpus\chunks")
+EN_DIR = Path(__file__).resolve().parent.parent / "corpus" / "en"
+CHUNK_DIR = Path(__file__).resolve().parent.parent / "corpus" / "chunks"
 TARGET_WORDS = 1750
 
 

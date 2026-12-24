@@ -2,10 +2,11 @@
 """Forensic full-book audit for physiography-zh."""
 import json
 import re
+import sys
 from pathlib import Path
 
-DATA_DIR = Path(r"e:\Projects\github_star\physiography-zh\docs\data")
-FIG_DIR = Path(r"e:\Projects\github_star\physiography-zh\docs\images\figures")
+DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
+FIG_DIR = Path(__file__).resolve().parent.parent / "docs" / "images" / "figures"
 TERMINAL = tuple("。！？：；……”』）】》.!?\"'—")
 
 
@@ -66,6 +67,13 @@ def main():
     for x in unmatched_notes[:15]:
         print("     UNMATCHED NOTE:", x)
 
+
+    if not attached_figs:
+        print("[ERROR] No chapter data found — refusing to report a false pass.", file=sys.stderr)
+        sys.exit(1)
+    scan_headers = [x for x in leftover_meta if re.search(r"\[CHAP|\[CH\.|PHYSIOGRAPHY\.", x[1])]
+    if dup_figs or missing_fig_captions or scan_headers:
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()

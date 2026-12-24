@@ -2,11 +2,12 @@
 """Ingest Huxley's Physiography (1892 Appleton / Macmillan text) into chapter JSON files."""
 import json
 import re
+import os
 from pathlib import Path
 
-SRC = Path(r"C:\Users\yuanrun\.gemini\antigravity\brain\fcb26823-d176-4e0e-bf89-33c8e8bfb24d\scratch\huxley_physiography_1892.txt")
-OUT_DIR = Path(r"e:\Projects\github_star\physiography-zh\corpus\en")
-MANIFEST = Path(r"e:\Projects\github_star\physiography-zh\corpus\manifest.json")
+SRC = Path(os.environ.get("BOOK_SOURCE_PATH", str(Path(__file__).resolve().parent.parent / "source_input")))
+OUT_DIR = Path(__file__).resolve().parent.parent / "corpus" / "en"
+MANIFEST = Path(__file__).resolve().parent.parent / "corpus" / "manifest.json"
 
 # Verified 1-based start line numbers from huxley_physiography_1892.txt
 CHAPTERS = [

@@ -3,14 +3,15 @@
 import io
 import json
 import re
+import os
 from pathlib import Path
 
 import pymupdf
 from PIL import Image, ImageChops
 
-PDF_PATH = Path(r"C:\Users\yuanrun\.gemini\antigravity\brain\fcb26823-d176-4e0e-bf89-33c8e8bfb24d\scratch\huxley_physiography_1892.pdf")
-TXT_PATH = Path(r"C:\Users\yuanrun\.gemini\antigravity\brain\fcb26823-d176-4e0e-bf89-33c8e8bfb24d\scratch\huxley_physiography_1892.txt")
-OUT_DIR = Path(r"e:\Projects\github_star\physiography-zh\docs\images\figures")
+PDF_PATH = Path(os.environ.get("BOOK_SOURCE_PATH", str(Path(__file__).resolve().parent.parent / "source_input")))
+TXT_PATH = Path(os.environ.get("BOOK_SOURCE_PATH", str(Path(__file__).resolve().parent.parent / "source_input")))
+OUT_DIR = Path(__file__).resolve().parent.parent / "docs" / "images" / "figures"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

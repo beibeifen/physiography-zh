@@ -2,9 +2,10 @@
 """Deep quality audit across all 22 assembled chapters of Huxley's Physiography."""
 import json
 import re
+import sys
 from pathlib import Path
 
-DOCS_DATA = Path(r"e:\Projects\github_star\physiography-zh\docs\data")
+DOCS_DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
 
 TERM_CHECKS = [
     (re.compile(r"\bThames\b"), ["泰晤士"]),
@@ -58,6 +59,12 @@ def main():
     if len(issues) > 60:
         print(f" ... and {len(issues) - 60} more.")
 
+
+    if total_paras == 0:
+        print("[ERROR] No chapter files or paragraphs found — refusing to report a false pass.", file=sys.stderr)
+        sys.exit(1)
+    if issues:
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()
